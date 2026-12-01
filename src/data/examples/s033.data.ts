@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 34 of 144, from "0qztk". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 34 of 145, from "0qzpe". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qzpe\t1¦｜女王《じょおう》の｜訪問《ほうもん》を｜見越《みこ》して｜展示会《てんじかい》が｜開催《かいさい》された。¦An exhibition was given in anticipation of the Queen's visit.¦1¦35nn¦¦¦見越して",
+    "0qzq8\t1¦｜貧者《ひんじゃ》を｜見下《みくだ》してはいけない。¦Don't look down on the poor.¦3¦1tpr¦¦CK¦見下して",
+    "0qzqi\t1¦その｜建物《たてもの》から｜町全体《まちぜんたい》が｜見下《みお》ろせる。¦The building looks down on the whole town.¦3¦4iui¦¦¦見下ろせる",
+    "0qzr2\t1¦あなたの｜見解《けんかい》は｜私《わたし》とは｜正反対《せいはんたい》です。¦Your views are quite opposite to mine.¦3¦5021¦¦¦見解",
+    "0qzrc\t1¦ポストを｜探《さが》して｜辺《あた》りを｜見回《みまわ》した。¦I looked about for the mailbox.¦2¦1ram¦small_snow¦AlanF_US¦見回した",
+    "0qzrw\t1¦その｜小《ちい》さい｜男《おとこ》の｜子《こ》は｜目《め》を｜大《おお》きく｜見開《みひら》いて｜巨大《きょだい》な｜象《しょう》を｜見《み》た。¦The little boy gazed at the huge elephant, eyes wide open.¦2¦4hhr¦¦¦見開いて",
+    "0qzsg\t1¦その｜実施《じっし》｜見学《けんがく》は｜非常《ひじょう》にためになった。¦I found the field trip very educational.¦1¦4hr1¦¦CK¦見学",
+    "0qzta\t1¦ノートを｜教科書《きょうかしょ》と｜見間違《みまちが》えた。¦I mistook a notebook for a textbook.¦3¦3etf¦KK_kaku_¦¦見間違えた",
     "0qztk\t1¦｜何《なに》か｜新《あたら》しい｜考《かんが》えを｜思《おも》いつくたびに、｜彼《あれ》は｜前後《ぜんご》の｜見境《みさかい》もなくそれを｜実行《じっこう》する｜傾向《けいこう》がある。¦He's given to going overboard every time he gets a new idea.¦2¦4108¦¦AMIKEMA¦見境",
     "0qztu\t3¦｜眼《め》は｜手《て》を｜見極《みきわ》め｜得《え》るが、｜心《こころ》までは｜見極《みきわ》め｜得《え》ない。¦The eye may see for the hand, but not for the mind.¦1¦3xq3¦zurajama¦Whiskkebarr¦見極め",
     "0qzu4\t1¦ここだけの｜話《はなし》だけれど、あの｜太《ふと》った｜見苦《みぐる》しい｜魔女《まじょ》は｜減量《げんりょう》｜中《うち》なのだ。¦Between ourselves, the fat ugly witch is on a diet.¦1¦4td3¦mookeee¦¦見苦しい",
@@ -185,13 +193,5 @@ export const PIECE: WordsPiece = {
     "0r3a0\t1¦｜彼《あ》の｜演説《えんぜつ》には｜数々《かずかず》のすばらしい｜言《い》い｜回《まわ》しが｜含《ふく》まれていた。¦His speech contained many fine phrases.¦2¦2j3s¦¦¦言い回し",
     "0r3b4\t1¦｜彼《あれ》があまり｜熱心《ねっしん》に｜言《い》い｜寄《よ》ってきたので、その｜晩《ばん》｜彼《あ》のお｜相手《あいて》をした｜女性《じょせい》は、とうとう｜参《まい》ってしまった。¦He was so vigorous in making love that his companion for the evening went down for the count.¦3¦2lh2¦¦papabear¦言い寄って",
     "0r3dc\t1¦｜我々《われわれ》が｜静《しず》かに｜夕食《ゆうしょく》をとっていると、｜突然《とつぜん》、｜母《はは》がもう｜一度《いちど》｜学校《がっこう》に｜行《い》くつもりだと｜言《い》い｜出《だ》した。¦We were having a quiet supper when out of the blue my mother announced she was going back to school.¦1¦3zsu¦¦papabear¦言い出した\t2¦マネージャーは、｜私《わたし》が｜彼《あれ》と｜一緒《いっしょ》に｜空港《くうこう》に｜行《おこな》ってはどうかと｜言《い》い｜出《だ》した。¦The manager suggested that I go with him to the airport.¦3¦46pu¦¦CK¦言い出した",
-    "0r3dw\t1¦｜彼女《かのじょ》は、｜自分《じぶん》は｜正《ただ》しいと｜言《い》い｜切《き》った。¦She declared that she was right.¦¦20bk¦KK_kaku_¦CK¦言い切った",
-    "0r3e6\t1¦あなたと｜言《い》い｜争《あらそ》ってもむだだ。¦It is no good arguing with you.¦3¦50fp¦¦CM¦言い争って",
-    "0r3f0\t1¦「｜急《いそ》ぐな」と｜彼《あれ》は｜言《い》いたした。¦\"Don't hurry,\" he added.¦3¦52dn¦mookeee¦CM¦言いたした",
-    "0r3fu\t1¦｜彼《かれ》らはそれが｜本当《ほんとう》だと｜言《い》い｜張《は》った。¦They asserted that it was true.¦1¦23hg¦mookeee¦CK¦言い張った",
-    "0r3g4\t1¦この｜湖《みずうみ》についての｜不思議《ふしぎ》な｜伝説《でんせつ》が｜言《い》い｜伝《つた》えられている。¦A mysterious legend has been handed down about this lake.¦2¦4rbr¦¦CM¦言い伝えられている",
-    "0r3ge\t1¦いきなり｜解雇《かいこ》を｜言《い》い｜渡《わた》された。¦I was discharged without notice.¦2¦4wwj¦bunbuku¦CM¦言い渡された",
-    "0r3go\t1¦ある｜人《ひと》｜物《もの》がどこの｜出身《しゅっしん》であるかを｜言《い》い｜当《あ》てるのは｜非常《ひじょう》に｜難《むずか》しい。¦It is very hard to tell what country a person comes from.¦¦4xcj¦¦CK¦言い当てる",
-    "0r3gy\t1¦｜新入社員《しんにゅうしゃいん》は｜初《はじ》めての｜失敗《しっぱい》をうまくいいぬけた。¦The new employee glossed over his first mistake.¦3¦341r¦¦rul¦いいぬけた",
   ],
 };

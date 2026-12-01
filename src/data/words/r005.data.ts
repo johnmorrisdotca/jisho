@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 6 of 316, from "あしをう". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 6 of 317, from "あしわら". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あしわら\t葦原\t#1lq9s\t¦reed bed",
+    "アシわら\tアシ原\t#1lq9s\t¦reed bed",
+    "あしをあらう\t足を洗う\tg#13sdk\tid¦to quit (a shady business)¦to wash one's hands of¦to cut one's ties with\t¦to wash one's feet",
     "あしをうばわれる\t足を奪われる\ti#19fnw\t¦to be stranded¦to lose means of transportation",
     "あしをくずす\t足を崩す\tg#1i8o4\t¦to sit cross-legged¦to sit at ease",
     "あしをくむ\t足を組む|脚を組む\tg#u3x4\t¦to cross one's legs",
@@ -199,6 +202,7 @@ export const PIECE: WordsPiece = {
     "アジ・プロ\t\t#1p9wl\t¦agitprop",
     "アジール\t\t#1o1u4\t¦asylum",
     "あす\t明日\tC~ni05#xyqc\t¦tomorrow\t¦near future",
+    "あすあさって\t明日明後日\t#1pl4k\t¦tomorrow or the day after¦within the next day or two",
     "あすかきよみはらりつりょう\t飛鳥浄御原律令\t#1c02u\thist¦Asuka Kiyomihara Code (689 CE)",
     "あすかきよみはらりょう\t飛鳥浄御原令\t#3f2v4\twork¦Asuka Kiyomihara Code (689 A.D.)",
     "あすかじだい\t飛鳥時代\t#vu9a\thist¦Asuka period (550-710 CE)",
@@ -292,7 +296,7 @@ export const PIECE: WordsPiece = {
     "アスファルト・ジャングル\t\t#ls1u\t¦asphalt jungle",
     "アスファルト・フェルト\t\t#1h48u\t¦asphalt felt",
     "アスフォデル\t\t#1ncwm\t¦asphodel",
-    "あすぶ\t遊ぶ\tg#x1xs\t¦to play (games, sports)¦to enjoy oneself¦to have a good time\t¦to mess about (with alcohol, gambling, philandery, etc.)\t¦to be idle¦to do nothing¦to be unused\t¦to meet up (with friends)¦to hang out",
+    "あすぶ\t遊ぶ\tg#x1xs\t¦to play (games, sports)¦to enjoy oneself¦to have a good time\t¦to mess about (with alcohol, gambling, philandering, etc.)\t¦to be idle¦to do nothing¦to be unused\t¦to meet up (with friends)¦to hang out",
     "アスプ\t\t#1aawm\t¦asp (Naja haje)¦Egyptian cobra",
     "アスプくさりへび\tアスプ鎖蛇\tU#1aavs\tuk¦asp viper (Vipera aspis)",
     "アスベスト\t\tC~g#ls24\t¦asbestos",
@@ -585,7 +589,7 @@ export const PIECE: WordsPiece = {
     "あそびば\t遊び場\tC~n22#x1vk\t¦playground¦play space",
     "あそびほうける\t遊びほうける|遊び呆ける|遊び惚ける\ti#1i2mm\t¦to spend all of one's time in idle amusement",
     "あそびまわる\t遊びまわる|遊び回る|遊び廻る\tg#175l6\t¦to play around¦to gallivant about",
-    "あそぶ\t遊ぶ\tgC~mi25#x1xs\t¦to play (games, sports)¦to enjoy oneself¦to have a good time\t¦to mess about (with alcohol, gambling, philandery, etc.)\t¦to be idle¦to do nothing¦to be unused\t¦to meet up (with friends)¦to hang out",
+    "あそぶ\t遊ぶ\tgC~mi25#x1xs\t¦to play (games, sports)¦to enjoy oneself¦to have a good time\t¦to mess about (with alcohol, gambling, philandering, etc.)\t¦to be idle¦to do nothing¦to be unused\t¦to meet up (with friends)¦to hang out",
     "あそぶいと\t遊糸\t#1oxhr\tarch¦heat haze¦shimmer of hot air",
     "あそぶかねほしさ\t遊ぶ金欲しさ\t#1ox84\t¦desire for money for one's enjoyment (esp. as a motive for a crime)",
     "あそみ\t朝臣\t#1c74g\tarch¦Ason (second highest of the eight hereditary titles)",
@@ -802,9 +806,5 @@ export const PIECE: WordsPiece = {
     "あたりいったい\t辺り一帯|あたり一帯\t#1kyj6\t¦all around¦as far as the eye can see",
     "あたりかまわず\t辺り構わず\t#1mpd4\t¦indiscriminately¦without consideration¦irrespective of the occasion",
     "あたりき\t\t#1pj2c\t¦obviously¦of course¦it goes without saying",
-    "あたりきしゃりき\t当たりき車力\tU#1pj2d\tuk¦obviously¦of course¦it goes without saying",
-    "あたりきょうげん\t当たり狂言\t#128ju\t¦successful kyogen play¦hit",
-    "あたりぎ\t当たり木|当り木|当木\t#1p5xu\trare¦pestle",
-    "あたりくじ\t当たりくじ|当りくじ|当たり籤|当り籤\t#128q8\t¦winning ticket¦lucky number",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 39 of 144, from "0rln". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 39 of 145, from "0rl2u". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,28 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0rl2u\t1¦｜国防《こくぼう》のため｜大《おお》きな｜額《がく》が｜計上《けいじょう》された。¦A considerable amount of money was appropriated for the national defense.¦2¦3pih¦¦CM¦国防",
+    "0rl34\t1¦｜国防総省《こくぼうそうしょう》｜関係者《かんけいしゃ》は、｜異常《いじょう》がいつ｜発生《はっせい》したかについては｜口《くち》を｜閉《と》ざしており、｜飛行《ひこう》の｜詳細《しょうさい》についても｜論評《ろんぴょう》をさけました。¦Pentagon officials won't say when the problem turned up and refused to discuss details about the flight.¦1¦3pig¦¦¦国防総省",
+    "0rl3y\t1¦｜国民《こくみん》は｜歓呼《かんこ》して｜彼《あれ》を｜国王《こくおう》に｜迎《むか》えた。¦The people acclaimed him King.¦1¦3pia¦¦¦国民",
+    "0rl4s\t1¦｜国民総生産《こくみんそうせいさん》は｜一定《いってい》の｜期間《きかん》における｜一国《いっこく》の｜財《たから》｜及《およ》びサービスを｜貨幣価値《かへいかち》で｜計《はか》った｜総《ふさ》｜生産高《せいさんだか》である。¦Gross national product is a nation's total output of goods and services during a given period of time as measured in monetary value.¦1¦3phx¦¦¦国民総生産",
+    "0rl52\t1¦キルビーは１９４８年のギリシャ国民投票にエメット理論を適用した。¦Kilby applied Emmet's theory to his investigation of the referendum held in Greece in 1948.¦1¦4u6w¦¦Zifre¦国民投票",
+    "0rl5c\t1¦｜彼《あれ》は｜国務《こくむ》で｜忙《いそが》しい。¦He is busy with affairs of state.¦3¦2ar1¦¦¦国務",
+    "0rl66\t1¦｜国務長官《こくむちょうかん》は｜対外関係《たいがいかんけい》を｜統括《とうかつ》する。¦The Secretary of State administers foreign affairs.¦1¦3phv¦¦¦国務長官",
+    "0rl70\t1¦｜老人《ろうじん》のための｜国立《こくりつ》の｜病院《びょういん》がもっとあってしかるべきだ。¦There should be more national hospitals for old people.¦3¦1nn5¦mookeee¦CK¦国立の",
+    "0rl7u\t1¦ＵＮは「国連」を表します。¦UN stands for the United Nations.¦3¦515w¦Sim5634¦CK¦国連",
+    "0rl8o\t1¦｜国連総会《こくれんそうかい》は｜停戦《ていせん》｜決議案《けつぎあん》を｜採択《さいたく》した。¦The United Nations General Assembly adopted the cease-fire resolution.¦1¦3phl¦¦CM¦国連総会",
+    "0rl9s\t1¦あなたの｜菜園《さいえん》で｜作《つく》れる｜穀物《こくもつ》や｜野菜《やさい》を｜食《た》べて｜生活《せいかつ》する｜方《ほう》がずっと｜安上《やすあ》がりだ。¦It's much cheaper to live on grains and vegetables you can grow in your garden.¦1¦5003¦¦Lumi_alt¦穀物",
+    "0rlam\t1¦ビタミンＥを豊富に含む食物には、濃い緑色をした菜っ葉類・豆類・ナッツ類・全粒穀類がある。¦Foods rich in vitamin E include dark-green, leafy vegetables, beans, nuts and whole-grain cereals.¦1¦48gl¦wat¦CM¦穀類",
+    "0rlb6\t1¦｜救援機《きゅうえんき》は｜強風《きょうふう》と｜酷寒《こっかん》に｜対処《たいしょ》しなければならなかった。¦The rescue flight had to reckon with strong winds and freezing temperatures.¦1¦3wr7¦¦AlanF_US¦酷寒",
+    "0rlbq\t1¦｜酷使《こくし》されている｜不法《ふほう》｜外国人労働者《がいこくじんろうどうしゃ》は｜制度《せいど》の｜隙間《すきま》にこぼれ｜落《お》ちてしまうことが｜多《おお》いのです。¦Mistreated illegal foreign workers often fall between the cracks of the social system.¦¦3phg¦¦shekitten¦酷使",
+    "0rlde\t1¦２匹犬を飼っているが、１匹は白でもう１匹は黒だ。¦I have two dogs. One is white and the other black.¦1¦51mv¦e4zh1nmcz¦CK¦黒",
+    "0rldo\t1¦｜丈《たけ》の｜長《なが》い｜黒《くろ》いコートを｜着《き》た、あの｜長身《ちょうしん》の｜男《おとこ》だった。¦It was the tall man in the long, black coat.¦¦34sv¦¦¦黒い\t2¦ナンシーはヘレンよりもほんのすこし｜色《いろ》が｜黒《くろ》い。¦Nancy is a shade darker than Helen.¦4¦49ji¦¦Dejo¦黒い\t3¦｜州知事《しゅうちじ》は｜黒《くろ》い｜金《かね》に｜手《て》をつけました。¦The governor took the money out of a slush fund.¦2¦36dl¦¦CK¦黒い",
+    "0rlei\t1¦その｜講堂《こうどう》はひどく｜黒《くろ》ずんでいる。その｜原因《げんいん》の｜一《ひと》つは｜酸性雨《さんせいう》である。¦The auditorium is terribly stained. It is, in part, due to acid rain.¦1¦4ijy¦¦¦黒ずんでいる",
+    "0rles\t1¦その｜黒《くろ》っぽいコートは｜彼女《かのじょ》の｜浅黒《あさぐろ》い｜肌《はだ》には｜合《あ》わない。¦That dark coat does not match her dark skin.¦2¦4igx¦¦orcrist¦黒っぽい",
+    "0rlie\t1¦｜彼《あれ》は｜常《つね》に｜黒《くろ》メガネをかけている。¦He always wears dark glasses.¦3¦2881¦¦CK¦黒メガネ",
+    "0rljs\t1¦｜待《ま》っていたのは｜黒光《くろびか》りのする｜大型車《おおがたしゃ》だった。¦The waiting car was big and black and shiny.¦2¦2yfm¦mookeee¦¦黒光り",
+    "0rll6\t1¦あの｜人《ひと》は｜眼《め》の｜横《よこ》にほくろがある。¦That person has a mole at the side of his eye.¦1¦4y12¦mookeee¦¦ほくろ",
+    "0rllq\t1¦｜今月《こんげつ》は｜黒字《くろじ》である。¦We are in the black this month.¦4¦3p2e¦small_snow¦CC¦黒字",
     "0rlno\t1¦「なんだか｜焦《こ》げ｜臭《くさ》いね」「うっかりパンを｜黒《くろ》こげにしちゃったの」¦\"Can you smell something burning?\" \"Oh, I went and burnt the toast.\"¦1¦49if¦¦magnificentgoddess¦黒こげ",
     "0rlny\t1¦｜三原色《さんげんしょく》を｜混合《こんごう》すると｜黒色《くろいろ》ができる。¦Mixture of the three primary colors creates black.¦2¦3msi¦¦¦黒色",
     "0rlp2\t1¦マーテイン・ルーサー・キング・ジュニアは、｜黒人《こくじん》｜牧師《ぼくし》を｜父《ちち》として｜生《う》まれた。¦Martin Luther King, Jr., was the son of a black minister.¦1¦4737¦¦AlanF_US¦黒人",
@@ -194,31 +216,5 @@ export const PIECE: WordsPiece = {
     "0rpda\t1¦その城は、１４８５年に全焼して、再建されなかった。¦The castle, burnt down in 1485, was not rebuilt.¦2¦4h8n¦¦¦再建",
     "0rpee\t1¦エメット｜理論《りろん》の｜妥当性《だとうせい》について｜再検討《さいけんとう》する｜必要《ひつよう》があることを｜指摘《してき》しなければならない。¦I should point out that it is necessary to re-examine the validity of Emmet's theory.¦1¦4vux¦¦¦再検討",
     "0rpeo\t1¦｜僕《ぼく》は｜実験《じっけん》｜方法《ほうほう》を｜学《まな》んでいたのではなかったし、｜実験《じっけん》を｜再現《さいげん》する｜方法《ほうほう》を｜学《まな》んでいるのでさえなかった。¦I was not being taught to experiment or even to repeat experiments.¦1¦1r64¦¦¦再現",
-    "0rpgc\t1¦抜本的に事業の再構築を行ったおかげで、当社の黒字は３倍に膨らんだ。¦Thank to a fundamental restructuring, our surplus has swelled threefold.¦¦2lkr¦¦¦再構築",
-    "0rpgm\t1¦そうでないと、｜購入《こうにゅう》の｜再考《さいこう》をしなければなりません。¦We might otherwise have to reconsider the purchase.¦1¦4kzs¦¦¦再考",
-    "0rphq\t1¦｜私《わたし》の｜兄《あに》の｜未亡人《みぼうじん》は｜再婚《さいこん》した。¦My brother's widow has married again.¦2¦3ier¦¦¦再婚",
-    "0rpi0\t1¦｜彼《あれ》は｜私《わたし》に、｜再三《さいさん》｜電話《でんわ》をかけてきた。¦He telephoned me again and again.¦2¦29z5¦small_snow¦CM¦再三",
-    "0rpia\t1¦｜彼《あれ》は｜再三再四《さいさんさいし》それをやってみた。¦He tried it over and over again.¦2¦2ajn¦¦CK¦再三再四",
-    "0rpnk\t3¦｜私《わたし》たちは｜再生可能《さいせいかのう》なエネルギー｜源《げん》を｜開発《かいはつ》する｜必要《ひつよう》がある。¦We must develop renewable energy sources.¦¦3jwy¦bunbuku¦CK¦再生\t4¦｜録音《ろくおん》が｜終《お》わったらそれを｜再生《さいせい》して｜聞《き》かせてください。¦Please play it back for me after you've finished the recording.¦2¦1nlb¦mookeee¦CM¦再生",
-    "0rpoo\t1¦｜私達《わたしたち》はエネルギーの｜再生利用《さいせいりよう》を｜考《かんが》えなければならない。¦We must think about recycling energy.¦2¦395t¦¦¦再生利用",
-    "0rpqm\t1¦｜彼《あれ》が｜再選《さいせん》されるのは｜確実《かくじつ》だろう。¦His re-election seems certain.¦2¦2kv2¦mookeee¦sundown¦再選",
-    "0rpr6\t1¦わたしの｜再組織《さいそしき》｜計画案《けいかくあん》が｜失敗《しっぱい》した｜後《あと》、｜昇進《しょうしん》の｜願《ねが》いは｜全《すべ》て｜失敗《しっぱい》に｜終《お》わった。¦All hope of my promotion went up in smoke after my reorganization plan fell through.¦1¦442l¦¦AlanF_US¦再組織",
-    "0rprq\t1¦あなたからの｜最新《さいしん》のメールが｜見《み》つかりません。｜再送《さいそう》していただけるでしょうか。¦I can't seem to find your last e-mail, I wonder if you can resend it to me.¦2¦50nz¦¦¦再送",
-    "0rpte\t1¦｜彼《あれ》は｜事件《じけん》を｜最初《さいしょ》から｜再調査《さいちょうさ》しようと｜思《おも》った。¦He intended to reexamine the case from the beginning.¦2¦29b3¦¦¦再調査",
-    "0rpvc\t1¦それから、それが｜適切《てきせつ》であることを｜確認《かくにん》するために｜再度《さいど》｜見直《みなお》した。¦Then he went back over it to make sure it was right.¦2¦4ewl¦¦¦再度",
-    "0rpwg\t1¦｜化学《かがく》｜業界《ぎょうかい》はすべてが｜下火《したび》になるまで｜再投資《さいとうし》を｜控《ひか》えています。¦Chemical companies are waiting until everything dies down before reinvesting.¦1¦417y¦¦auxitt¦再投資",
-    "0rpyo\t1¦その｜問題《もんだい》が｜再燃《さいねん》した。¦The problem has come to the fore again.¦2¦4fcn¦¦¦再燃",
-    "0rq02\t1¦１９５５年にガンが再発し、彼女は１９５６年に４２歳で亡くなった。¦In 1955, the cancer returned and she died in 1956 at the age of 42.¦2¦520v¦mookeee¦CM¦再発",
-    "0rq0c\t1¦すぐに｜再発行《さいはっこう》していただけますか。¦Can you reissue them right away?¦2¦4lt7¦small_snow¦CK¦再発行",
-    "0rq4i\t1¦｜営業活動《えいぎょうかつどう》を｜強化《きょうか》するために｜再編成《さいへんせい》する｜必要《ひつよう》があります。¦We need to reorganize it in order to strengthen our business activities.¦2¦423s¦¦Yepthatscool¦再編成",
-    "0rq52\t1¦｜多《おお》くのアメリカ｜人《じん》はテレビで「アイ・ラブ・ルーシー」の｜再放送《さいほうそう》を｜観《み》るのが｜好《す》きだ。¦Many Americans love to watch reruns of the I Love Lucy show.¦2¦2yty¦¦¦再放送",
-    "0rq6g\t1¦再来月は１２月だ。¦The month after next is December.¦2¦3nsl¦bunbuku¦CK¦再来月",
-    "0rq6q\t1¦再来週の木曜日はどう？¦How about two weeks from Thursday?¦2¦3nsk¦small_snow¦CN¦再来週",
-    "0rq70\t1¦｜祖父《そふ》は、｜再来年《さらいねん》｜引退《いんたい》する｜予定《よてい》です。¦My grandfather is planning to retire the year after next.¦2¦30kw¦JGGG¦CK¦再来年",
-    "0rq84\t1¦ケンは｜三人《さんにん》のなかでもっとも｜速《はや》く｜走《はし》ります。¦Ken runs fastest of the three.¦3¦4tpr¦¦¦もっとも",
-    "0rq8e\t1¦｜彼《あれ》は｜最愛《さいあい》の｜息子《むすこ》をなくした。¦He lost his beloved son.¦3¦21vv¦KK_kaku_¦Luornu¦最愛の",
-    "0rq8o\t1¦｜私《わたし》たちは｜最悪《さいあく》の｜場合《ばあい》の｜覚悟《かくご》はできている。¦We are prepared for the worst.¦1¦3jwv¦¦CC¦最悪",
-    "0rq9i\t1¦｜最寄《もよ》りの｜電話《でんわ》はどこですか。¦Where is the nearest telephone?¦3¦3nr7¦bunbuku¦CK¦最寄りの",
-    "0rq9s\t1¦｜将来《しょうらい》、いつかコンピューターが｜文学作品《ぶんがくさくひん》の｜翻訳《ほんやく》に｜着手《ちゃくしゅ》するようになれば、われわれが｜知《し》るような｜文学《ぶんがく》は｜最期《さいご》を｜迎《むか》えることになるだろう。¦When, one day, computers undertake to translate literary works, it will be the end of literature as we know it.¦1¦35hq¦¦papabear¦最期",
   ],
 };

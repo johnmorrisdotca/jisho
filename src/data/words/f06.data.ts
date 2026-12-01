@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 7 of 70, from "ソフトウェア製". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 7 of 70, from "ソト". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ソト語\tソトご",
+    "ソナタ形式\tソナタけいしき",
+    "ソニー銀行\tソニーぎんこう",
+    "ソビエト共産党\tソビエトきょうさんとう",
+    "ソビエト社会主義共和国\tソビエトしゃかいしゅぎきょうわこく",
+    "ソビエト社会主義共和国連邦\tソビエトしゃかいしゅぎきょうわこくれんぽう",
+    "ソビエト社会主義自治共和国\tソビエトしゃかいしゅぎじちきょうわこく",
+    "ソビエト連邦\tソビエトれんぽう",
+    "ソファー席\tソファーせき",
+    "ソファ席\tソファせき",
+    "ソフトウェア使用許諾契約\tソフトウェアしようきょだくけいやく",
+    "ソフトウェア割り込み\tソフトウェアわりこみ",
+    "ソフトウェア工学\tソフトウェアこうがく",
+    "ソフトウェア構成\tソフトウェアこうせい",
+    "ソフトウェア無線\tソフトウェアむせん",
     "ソフトウェア製品\tソフトウェアせいひん",
     "ソフトウェア開発\tソフトウェアかいはつ",
     "ソフトウェア開発キット\tソフトウェアかいはつキット",
@@ -74,6 +89,7 @@ export const PIECE: WordsPiece = {
     "タイコ酸\tタイコさん",
     "タイタニック号\tタイタニックごう",
     "タイトル戦\tタイトルせん",
+    "タイトル画面\tタイトルがめん",
     "タイトル詐欺\tタイトルさぎ",
     "タイド援助\tタイドえんじょ",
     "タイプ打ち\tたいぷうち",
@@ -374,6 +390,7 @@ export const PIECE: WordsPiece = {
     "チェコ語\tチェコご",
     "チェジュ航空\tチェジュこうくう",
     "チェス盤\tチェスばん",
+    "チェック人\tチェックじん",
     "チェック印\tチェックじるし",
     "チェック表\tチェックひょう",
     "チェリー2000\tチェリーツーサウザンド",
@@ -1167,6 +1184,7 @@ export const PIECE: WordsPiece = {
     "トリクロル酢酸\tトリクロルさくさん",
     "トリクロロ酢酸\tトリクロロさくさん",
     "トリコモナス膣炎\tトリコモナスちつえん",
+    "トリスタン和音\tトリスタンわおん",
     "トリック撮影\tトリックさつえい",
     "トリニダード・トバゴ共和国\tトリニダードトバゴきょうわこく",
     "トリパノソーマ症\tトリパノソーマしょう",
@@ -1552,6 +1570,7 @@ export const PIECE: WordsPiece = {
     "ニペコチン酸\tニペコチンさん",
     "ニペコ酸\tニペコさん",
     "ニムラウス科\tニムラウスか",
+    "ニヤケ顔\tにやけがお",
     "ニヤッと笑う\tニヤッとわらう",
     "ニュルンベルク法\tニュルンベルクほう",
     "ニュルンベルク裁判\tニュルンベルクさいばん",
@@ -2261,31 +2280,5 @@ export const PIECE: WordsPiece = {
     "バラ肉\tばらにく",
     "バラ色\tバラいろ",
     "バラ銭\tバラせん",
-    "バリ3\tバリさん",
-    "バリイング変数\tバリイングへんすう",
-    "バリウム検査\tバリウムけんさ",
-    "バリオレートテンジクザメ属\tバリオレートテンジクザメぞく",
-    "バリオン間相互作用\tバリオンかんそうごさよう",
-    "バリ三\tバリさん",
-    "バリ語\tバリご",
-    "バルカン化\tバルカンか",
-    "バルカン半島\tバルカンはんとう",
-    "バルカン戦争\tバルカンせんそう",
-    "バルカン砲\tバルカンほう",
-    "バルカン蚯蚓蜥蜴\tバルカンみみずとかげ",
-    "バルク係数\tバルクけいすう",
-    "バルク化\tバルクか",
-    "バルク品\tバルクひん",
-    "バルサミコ酢\tバルサミコす",
-    "バルサムの木\tバルサムのき",
-    "バルサム樅\tバルサムもみ",
-    "バルジの戦い\tバルジのたたかい",
-    "バルタン星人\tバルタンせいじん",
-    "バルチック艦隊\tバルチックかんたい",
-    "バルト3国\tバルトさんごく",
-    "バルトリン腺\tバルトリンせん",
-    "バルト三国\tバルトさんごく",
-    "バルト語派\tバルトごは",
-    "バルバロッサ作戦\tバルバロッサさくせん",
   ],
 };

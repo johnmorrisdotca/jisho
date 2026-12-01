@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 10 of 316, from "あみい". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 10 of 317, from "あまんず". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あまんずる\t甘んずる\t#1j924\t¦to content oneself with¦to be resigned to (one's fate)¦to be contented (satisfied) with (one's lot)",
+    "アマンド\t\t#1o2bc\t¦almond",
+    "アマービレ\t\t#1g65m\tmusic¦amabile¦tender¦gentle\t¦semi-sweet (wine)",
+    "あみ\t網\tC~ni10#wvxo\t¦net¦netting\t¦web",
+    "アミ\t\t~h#ltyg\t¦friend",
+    "あみ\t醤蝦|糠蝦\tU#15uok\tuk¦opossum shrimp (Mysida spp.)¦mysid",
+    "アミ\t\tU#15uok\tuk¦opossum shrimp (Mysida spp.)¦mysid",
+    "アミア\t\t#1h5ac\t¦bowfin (Amia calva)¦mudfish",
+    "アミアイゴ\t\t#1iiiu\t¦little spinefoot (Siganus spinus)¦black spinefoot¦black trevally",
+    "あみあいご\t網藍子\t#1iiiu\t¦little spinefoot (Siganus spinus)¦black spinefoot¦black trevally",
+    "あみあげ\t編み上げ|編上げ\t#y09w\t¦high laced shoes or boots",
+    "あみあげぐつ\t編上靴|編み上げ靴|編上げ靴|編み上靴\t#114rc\t¦lace-up boots",
+    "あみあげブーツ\t編み上げブーツ\t#1pf8c\t¦high laced boots",
+    "あみあげる\t編み上げる|編みあげる|編上げる\ti#1bn7s\t¦to finish knitting\t¦to lace from bottom to top\t¦to finish compiling (e.g. a dictionary)¦to finish editing",
+    "あみあぶら\t網脂\t#1pg4x\tfood¦caul fat¦lace fat¦crépine",
+    "あみあわせる\t編み合わせる\ti#17m78\t¦to knit together¦to intertwine",
     "あみい\t網胃\t#1m1f6\tzool¦reticulum",
     "あみいし\t網石\t#1fvi0\trare¦stone(s) used to weigh down a fishing net",
     "あみいりガラス\t網入りガラス|網入ガラス|網入硝子\t#1nb8c\t¦wired glass¦wire-reinforced glass",
@@ -267,7 +283,7 @@ export const PIECE: WordsPiece = {
     "アメマス\t\tU#1om39\tuk¦white-spotted char (Salvelinus leucomaenis leucomaenis)¦Japanese char",
     "あめマーク\t雨マーク\t#1oqzc\t¦rain symbol (e.g. in a weather forecast)",
     "あめもよい\t雨もよい|雨催い\t#znwa\t¦threat of rain",
-    "あめもよう\t雨模様\t~m30#xsea\t¦signs of rain¦threat of rain",
+    "あめもよう\t雨模様\t~m30#xsea\t¦signs of rain¦threat of rain\t¦intermittently rainy weather¦weather with occasional light rain",
     "あめや\t飴屋\t#1kkig\t¦candy shop¦candy maker",
     "あめやま\t天山\t#1oy7l\tarch¦enormous thing\tarch¦greatly¦very",
     "あめゆ\t飴湯\t#1j3q6\tfood¦thick malt syrup poured into boiling water and sprinkled with cinnamon (used as a refreshing summer drink)",
@@ -534,7 +550,7 @@ export const PIECE: WordsPiece = {
     "あやつり\t操り\t~m32#u08w\t¦manipulation¦puppet",
     "あやつりしばい\t操り芝居\t#12zp2\t¦puppet show",
     "あやつりじょうるり\t操り浄瑠璃|操浄瑠璃\t#z3fc\trare¦Japanese puppet theatre",
-    "あやつりにんぎょう\t操り人形\t~m39#yrdq\t¦puppet¦marionette",
+    "あやつりにんぎょう\t操り人形\t~m39#yrdq\t¦puppet (toy)¦marionette\t¦person being manipulated by someone else¦puppet",
     "あやつりにんぎょうし\t操り人形師\t#1n27m\t¦puppeteer",
     "あやつる\t操る\tgC~mi35#u096\t¦to operate (e.g. a machine)¦to handle¦to manage\t¦to have a good command of (a language)¦to play proficiently (of a musical instrument)\t¦to work (a puppet)¦to pull the strings of a puppet\t¦to manipulate (a person, public opinion, etc.)¦to pull the strings¦to control from the shadows",
     "アヤトラ\t\t#lu7m\t¦ayatollah",
@@ -786,17 +802,5 @@ export const PIECE: WordsPiece = {
     "あらた\t新た\tnC~ni01#t6jq\t¦new¦fresh¦novel",
     "あらた\t新田\tC~n18#10vcq\t¦new rice field¦newly developed rice field\t¦wasteland or marshland newly reclaimed as a rice field (Edo period)",
     "あらた\t灼た\tn#1bjg8\tarch¦clear¦vivid¦brilliant\tarch¦prominent¦obvious¦evident",
-    "あらたか\t灼か|灼たか\tnU#1bjgi\tuk¦clearly miraculous¦remarkably miraculous¦striking",
-    "アラタたい\tアラタ体\t#1617u\tent¦corpus allatum",
-    "あらたなにちじょう\t新たな日常\t#1oz4z\t¦new normal",
-    "あらたま\t粗玉|荒玉|新玉|璞\t#11i3c\t¦unpolished and uncut gem",
-    "あらたま\t荒魂\t#1paze\tShinto¦wild spirit (one of the aspects of the soul of a kami)",
-    "あらたまった\t改まった\t~m30#13t20\t¦ceremonious¦formal",
-    "あらたまの\t新玉の|荒玉の\t#1jaw8\tarch¦welcome (new year, new spring, etc.)",
-    "あらたまる\t改まる|革まる\tgC~mi43#pqhm\t¦to be renewed¦to change\t¦to be improved¦to be reformed¦to be revised\t¦to stand on ceremony¦to be formal\t¦to take a turn for the worse (of an illness)¦to take a serious turn",
-    "あらたむ\t改む|革む\t#18lws\tarch¦to change¦to alter¦to revise\tarch¦to examine¦to check¦to inspect",
-    "あらため\t改め\t#17ma0\t¦now known as¦renamed as\tdated¦examination¦inspection¦investigation",
-    "あらためて\t改めて\tC~mi25#pqhw\t¦another time¦again¦over again\t¦formally¦especially¦intentionally",
-    "あらためる\t改める\tiC~ni11#pqi6\t¦to change¦to alter¦to revise\t¦to reform¦to correct¦to mend\t¦to examine¦to check¦to inspect\t¦to do properly¦to do formally",
   ],
 };

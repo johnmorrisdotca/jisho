@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 22 of 144, from "0pkic". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 22 of 145, from "0pke". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0pkeq\t1¦｜君《きみ》はその｜義務《ぎむ》を｜果《は》たすべきである。¦You must perform your duty.¦1¦3t5o¦¦Swift¦果たす",
+    "0pkf0\t1¦この｜汽車《きしゃ》は｜世界《せかい》の｜果《は》て｜行《い》きの｜終列車《しゅうれっしゃ》です。¦This train is the last train to the world's end.¦1¦32oc¦¦¦果て",
+    "0pkfu\t1¦この果てしない宇宙にいるのは、私たち人類だけですか？¦Are we humans alone in this infinite universe?¦1¦1lja¦fcbond¦fcbond¦果てしない",
+    "0pkgo\t1¦｜初《はじ》めから｜果敢《かかん》に｜前《さき》へ｜出《で》て｜圧倒《あっとう》し、｜体勢《たいせい》を｜崩《くず》した｜相手《あいて》を｜押《お》し｜出《だ》した。¦He resolutely pushed forward from the start, overwhelming and pushing out his off-balance opponent.¦1¦1lgm¦fcbond¦fcbond¦果敢に",
+    "0pkh8\t1¦｜果実《かじつ》になる｜花《はな》は｜少《すく》ない。¦Few flowers develop into fruit.¦3¦4055¦¦auxitt¦果実",
+    "0pki2\t1¦｜陽気《ようき》が｜暖《あたた》かでやがて｜果樹《かじゅ》の｜花《はな》が｜咲《さ》くだろう。¦The warm weather will bring the fruit trees into blossom soon.¦1¦1osh¦¦¦果樹",
     "0pkic\t1¦その｜農夫《のうふ》は｜男《おとこ》の｜子《こ》｜達《たち》が｜自分《じぶん》の｜果樹園《かじゅえん》でリンゴを｜盗《ぬす》んでいるのをみつけた。¦The farmer caught the boy stealing the apples in his orchard.¦¦4fxo¦¦¦果樹園",
     "0pkkk\t1¦｜彼《あれ》は｜果物《くだもの》の｜他《た》｜何《なに》も｜食《た》べない。¦He eats nothing else but fruit.¦3¦2c9j¦¦¦果物",
     "0pkku\t1¦｜彼《あれ》は｜最初《さいしょ》くだもの｜屋《や》に｜行《おこな》った。¦He went to a fruit store first.¦3¦2aib¦¦CK¦くだもの屋",
@@ -199,12 +205,5 @@ export const PIECE: WordsPiece = {
     "0pp3c\t1¦ネクタイがほどけてるよ。¦Your tie has come undone.¦5¦3tqm¦small_snow¦CK¦ほどけてる",
     "0pp3w\t1¦セーターの｜袖《そで》がほぐれ｜始《はじ》めた。¦The sleeves of the sweater began to unravel.¦¦4l6f¦¦FC_Barcelona¦ほぐれ",
     "0pp46\t1¦｜鮎漁《あゆりょう》が｜解禁《かいきん》になった。¦The ayu season has opened.¦1¦43n4¦small_snow¦AlanF_US¦解禁",
-    "0pp4g\t1¦その｜問題《もんだい》はまだ｜解決《かいけつ》されていない。¦The problem is not settled yet.¦3¦4fau¦mookeee¦CK¦解決",
-    "0pp4q\t1¦｜彼女《かのじょ》はいい｜解決策《かいけつさく》を｜思《おも》いついた。¦She thought of a good solution.¦1¦2015¦¦CK¦解決策",
-    "0pp50\t1¦いきなり｜解雇《かいこ》を｜言《い》い｜渡《わた》された。¦I was discharged without notice.¦2¦4wwj¦bunbuku¦CM¦解雇",
-    "0pp5k\t1¦｜警察《けいさつ》は、｜群衆《ぐんしゅう》を｜解散《かいさん》させた。¦The police broke up the crowd.¦1¦3s05¦¦CK¦解散\t1¦｜会《かい》は｜八時《はちじ》に｜解散《かいさん》した。¦The meeting broke up at eight.¦3¦3z2v¦¦CK¦解散\t3¦｜首相《しゅしょう》は｜国会《こっかい》を｜解散《かいさん》した。¦The prime minister dissolved the Diet.¦3¦36ic¦tommy__san¦¦解散",
-    "0pp5u\t1¦それは２通りに解釈できる。¦That reads two different ways.¦1¦4emn¦¦¦解釈",
-    "0pp6e\t2¦｜貿易障壁《ぼうえきしょうへき》は｜戦争《せんそう》｜終結《しゅうけつ》｜後《あと》｜解除《かいじょ》されました。¦Trade barriers were lifted after the war ended.¦1¦1rmy¦¦CM¦解除",
-    "0pp6o\t1¦｜私《わたし》は｜婚約《こんやく》を｜解消《かいしょう》しました。¦I have broken off our engagement.¦3¦1lsb¦fcbond¦fcbond¦解消",
   ],
 };

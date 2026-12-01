@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 37 of 144, from "0rd3c". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 37 of 145, from "0rcw". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0rcw4\t1¦｜彼《あれ》はまるで｜何《なん》でも｜知《し》っているかのような｜口《くち》ぶりだ。¦He talks as if he knew everything.¦3¦2dfu¦bunbuku¦CK¦口ぶり",
+    "0rcwe\t1¦｜私《わたし》の｜父《ちち》は｜口数《くちかず》が｜少《すく》ない。¦My father is a man of few words.¦3¦3hna¦small_snow¦CM¦口数が少ない",
+    "0rcy2\t2¦それ、私を口説いてるの？¦Are you making a pass at me?¦3¦4ex7¦small_snow¦CK¦口説いてる",
+    "0rcyc\t1¦｜口先《くちさき》だけの｜御世《みよ》｜辞《ことば》はやめてくれ。¦Don't pay lip service to me.¦3¦3q6f¦KK_kaku_¦sundown¦口先\t2¦｜言葉《ことば》が｜口先《くちさき》まで｜出《で》かかっているのだが、｜自分《じぶん》のいいたいことをどう｜表現《ひょうげん》したらいいのかよくわからない。¦The words are on the tip of my tongue, but I don't quite know how to put what I want to say.¦¦3qt7¦bunbuku¦¦口先",
+    "0rd1e\t1¦｜彼《あれ》は｜断固《だんこ》たる｜口調《くちょう》で「だめだ」と｜言《い》った。¦\"No\", he said in a decided tone.¦2¦26wo¦¦¦口調",
+    "0rd1o\t1¦お｜口直《くちなお》しにミカンをどうぞ。¦Have a satsuma for dessert.¦3¦4v9x¦¦¦口直し",
+    "0rd1y\t1¦｜彼《あれ》はメロディーを｜口笛《くちぶえ》で｜吹《ふ》き｜始《はじ》めた。¦He began to whistle a tune.¦1¦2ddg¦¦CK¦口笛",
+    "0rd32\t1¦その｜物《もの》｜語《かたり》は｜世代《せだい》から｜世代《せだい》へと｜口伝《くちづた》えで｜伝《つた》えられてきた。¦The story has been passed down from generation to generation by word of mouth.¦3¦4fn3¦¦CK¦口伝え",
     "0rd3c\t1¦このワイン｜口当《くちあ》たりが｜良《よ》くて｜飲《の》みやすいわ。¦This is a smooth wine which goes down easy.¦3¦4s1s¦small_snow¦sundown¦口当たり",
     "0rd3w\t1¦お｜母《かあ》さんに｜口答《くちごた》えしてはいけませんよ。¦Don't answer your mother back.¦4¦4uv5¦¦sundown¦口答え",
     "0rd46\t1¦｜刑事《けいじ》はその｜場《ば》で｜彼《あ》の｜口頭《こうとう》｜証言《しょうげん》を｜書《か》き｜取《と》った。¦The detective took down his oral testimony on the spot.¦1¦3sao¦¦¦口頭",
@@ -198,11 +206,5 @@ export const PIECE: WordsPiece = {
     "0rgse\t1¦ボクシングは｜必《かなら》ずしも｜荒《あら》っぽいスポーツではない。¦Boxing is not always a rough sport.¦2¦47jp¦¦AlanF_US¦荒っぽい",
     "0rgso\t1¦｜庭《にわ》を｜荒《あ》らしたのは｜誰《だれ》だ。¦Who destroyed the garden?¦¦2otl¦KK_kaku_¦CK¦荒らした\t2¦｜彼《かれ》らは｜私《わたし》の｜果実《かじつ》｜園《その》を｜荒《あ》らした。¦They robbed my orchard.¦2¦22uq¦¦¦荒らした\t3¦｜掲示板《けいじばん》を｜荒《あ》らす｜人《じん》の｜精神状態《せいしんじょうたい》がわかりません。¦I just don't understand what goes through the minds of people who troll forums.¦1¦1lwd¦fcbond¦fcbond¦荒らす",
     "0rgsy\t1¦｜海《うみ》はますます｜荒《あ》れてきた。¦The sea grew wilder and wilder.¦2¦3ytm¦tommy__san¦CK¦荒れて\t2¦｜村《むら》への｜道路《どうろ》はとても｜荒《あ》れています。¦The road to the village is very rough.¦2¦2zdf¦¦CM¦荒れています\t3¦｜唇《くちびる》が｜荒《あ》れています。¦I have chapped lips.¦1¦34et¦¦CK¦荒れています\t4¦なるほど｜彼《あれ》は｜剛速球《ごうそっきゅう》｜投手《とうしゅ》だが、よく｜荒《あ》れる。¦It is true he has a good fast ball, but he is often wild.¦1¦49ku¦¦AlanF_US¦荒れる",
-    "0rgt8\t1¦｜吹雪《ふぶき》はまる｜一週間《いっしゅうかん》｜荒《あ》れ｜狂《くる》った。¦The snowstorm raged for a full week.¦1¦32zt¦mookeee¦CM¦荒れ狂った",
-    "0rguc\t1¦｜荒稼《あらかせ》ぎしているらしいね。¦I heard you're raking in the money.¦1¦3pth¦¦CK¦荒稼ぎ",
-    "0rgvq\t1¦｜彼《かれ》らは｜風《ふり》と｜荒天《こうてん》のなすがままに、｜航海《こうかい》｜中《うち》に｜行方不明《ゆくえふめい》になった。¦They were lost at sea, at the mercy of wind and weather.¦2¦228a¦¦¦荒天",
-    "0rgw0\t1¦｜荒唐無稽《こうとうむけい》と｜皆《みな》に｜言《い》われた｜彼《あ》のビジネスプランだけど、｜今《いま》となっては｜我々《われわれ》の｜不明《ふめい》を｜恥《は》じるしかないのかね。¦Every one of us who ridiculed his business plan as a bunch of hokum should be embarrassed we did.¦¦3ptg¦¦¦荒唐無稽",
-    "0rgwa\t1¦その｜船《ふね》は｜荒波《あらなみ》にあった。¦The ship encountered rough seas.¦2¦4gtn¦¦sundown¦荒波",
-    "0rgwk\t1¦その｜国《くに》は｜戦争《せんそう》で｜荒廃《こうはい》してしまった。¦The country was wasted by war.¦1¦4iho¦¦¦荒廃",
   ],
 };

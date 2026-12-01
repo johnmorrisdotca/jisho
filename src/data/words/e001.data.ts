@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 2 of 219, from "0llcg". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 2 of 219, from "0llb". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0llb2\t\tダサい|ださい\tadj-i¦col¦uncool¦lame¦unfashionable¦unstylish¦tacky¦tasteless¦ugly¦corny¦pathetic (behaviour)¦sad",
+    "0llbc\t\tだったら\tconj¦col¦then¦in that case¦if so¦だ",
+    "0llc6\t\tだぶだぶ|ダブダブ\tadj-na,adj-no,adv,adv-to,vs¦on-mim¦loose (of clothing)¦baggy¦ぶかぶか・1|ゆったり・2|たぶたぶ・2\tadv,adv-to,vs¦on-mim¦flabby¦saggy\tadv,adv-to,adj-na,vs¦on-mim¦sloshing¦slopping¦overflowing\tadv,adv-to¦on-mim¦plenty (of pouring a liquid)¦drowning (e.g. in a sauce)",
     "0llcg\tだぼ鯊\tだぼはぜ|ダボハゼ~~~!\tn¦uk¦goby (fish)",
     "0llcq\tだまし取る|騙し取る|騙しとる~sK\tだましとる\tv5r,vt¦¦to take by deception¦to defraud someone of¦to swindle someone out of¦to cheat someone out of",
     "0lld0\t駄目になる\tだめになる\texp,v5r¦¦to spoil¦to break¦to go bad¦to go wrong¦to fail¦駄目・1",
@@ -124,7 +127,7 @@ export const PIECE: WordsPiece = {
     "0lmes\tと仮定しても\tとかていしても\texp¦¦even assuming that ...¦even granted that ...",
     "0lmf2\tと共に\tとともに\texp¦uk¦together with¦as X, then Y (e.g. as we age we gain wisdom, as wine matures it becomes more valuable, etc.)",
     "0lmfc\tという訳|と言う訳|と言うわけ~sK|とゆう訳~sK\tというわけ|とゆうわけ~sk\texp¦uk¦this is why¦that is the reason why¦it is the case that¦followed by a copula\texp,conj¦uk¦so¦thus¦with that¦for this reason¦because of this¦as such¦therefore¦oft. as ～で",
-    "0lmfm\tと言えば\tといえば\texp¦uk¦speaking of ...\texp¦uk¦when it comes to ...¦as for ...¦if one were to say ...",
+    "0lmfm\tと言えば\tといえば\texp¦uk¦speaking of ...¦come to think of ...\texp¦uk¦when it comes to ...¦as for ...¦if one were to say ...\texp¦uk¦if you say ..., I suppose it is ...¦it is certainly ..., but¦as Ａと言えばＡ",
     "0lmfw\t言える|云える\tいえる\tv1¦¦to be possible to say¦to be able to say¦言う・1\texp¦arch¦said¦have said¦oft. as. 言えるごとく",
     "0lmg6\tと言われる\tといわれる\texp,v1¦¦to be called ...¦to be referred to as ...",
     "0lmgg\tと考えられる\tとかんがえられる\texp,v1¦¦to be conceivable that¦to be thinkable that",
@@ -139,7 +142,7 @@ export const PIECE: WordsPiece = {
     "0lmiy\tどうって事はない|どうってことは無い~sK|どうって事は無い~sK\tどうってことはない\texp¦uk,col¦nothing special¦no big deal¦doesn't matter¦nothing to worry about",
     "0lmj8\tどうという事もない\tどうということもない\texp¦uk¦nothing special¦no big deal¦doesn't matter",
     "0lmji\t\tどうにか\tadv,vs¦¦in some way or other¦one way or another¦somehow¦only just¦barely",
-    "0lmjs\t\tどうも\tint¦abbr¦thank you¦thanks¦どうも有難う\tadv¦¦much (thanks)¦very (sorry)¦quite (regret)\tadv¦¦quite¦really¦mostly\tadv¦¦somehow\tadv¦¦in spite of oneself¦try as one might¦no matter how hard one may try (to, not to)¦どうしても・1\tint¦¦greetings¦hello¦goodbye",
+    "0lmjs\t\tどうも\tint¦abbr¦thank you¦thanks¦どうも有難う\tadv¦¦much (thanks)¦very (sorry)¦quite (regret)\tadv¦¦quite¦really¦mostly\tadv¦¦somehow\tadv¦¦in spite of oneself¦try as one might¦no matter how hard one may try (to, not to)¦どうしても・1\tint¦¦greetings¦hello¦goodbye\tadv¦¦apparently¦it seems (that)¦どうやら・1",
     "0lmk2\t\tどうやって\texp¦¦how¦in what way¦by what means¦どうして・1",
     "0lmkc\t\tどうやら\tadv¦¦possibly¦apparently¦(seem) likely¦seemingly\tadv¦¦somehow or other¦with difficulty¦barely¦after a fashion¦どうにか",
     "0lmkm\tどう致しまして|如何致しまして~rK\tどういたしまして\tint¦uk¦you're welcome¦don't mention it¦not at all¦my pleasure",
@@ -242,7 +245,7 @@ export const PIECE: WordsPiece = {
     "0lnew\t将又~rK\tはたまた\tconj¦uk¦or",
     "0lnf6\tはた迷惑|傍迷惑\tはためいわく\tadj-na,n¦¦nuisance to other people¦inconvenience to others",
     "0lnfg\t\tはちきん\tn¦tsb¦strong independent Japanese woman from the Kochi area",
-    "0lnfq\t\tはっきり|ハッキリ\tadv,adv-to¦on-mim¦clearly¦plainly¦distinctly\tvs¦¦to be clear¦to be definite¦to be certain¦to be exact¦to become clear¦to clear up",
+    "0lnfq\t\tはっきり|ハッキリ\tadv,adv-to¦on-mim¦clearly¦plainly¦distinctly\tvs¦on-mim¦to be clear¦to be definite¦to be certain¦to be exact¦to become clear¦to clear up\tvs¦on-mim¦to feel clear-headed¦to feel refreshed",
     "0lng0\t\tハッタリ|はったり\tn¦¦bluff",
     "0lnga\t\tはっと|ハッと\tadv,vs¦on-mim¦with a start¦in surprise\tadv¦on-mim¦suddenly (realize, remember, etc.)¦all of a sudden\tadv¦on-mim¦puffing (air)¦with a puff\tadv¦on-mim,obs¦suddenly (of a movement or change)\tadv¦on-mim,arch¦standing out¦being showy¦being gaudy",
     "0lngk\tはにかみ屋|ハニカミ屋\tはにかみや\tn¦¦bashful person¦very shy person",
@@ -294,7 +297,7 @@ export const PIECE: WordsPiece = {
     "0lnva\tひ弱い\tひよわい\tadj-i¦¦weak¦sickly",
     "0lnvk\t\tびくともしない|ビクともしない\texp,adj-i¦¦unperturbed¦undaunted¦retaining composure\texp,adj-i¦¦unyielding¦not giving an inch",
     "0lnvu\t\tビクビク|びくびく\tadv-to,adv,vs,adj-no¦on-mim¦being afraid of¦being fearful¦being timid¦being nervous\tadv-to,adv,vs,adj-no¦on-mim¦trembling¦shivering",
-    "0lnw4\t\tびしびし\tadv¦on-mim¦stickily¦relentlessly",
+    "0lnw4\t\tビシビシ|びしびし\tadv,adv-to¦on-mim¦rigorously (carrying out)¦relentlessly¦strictly¦stickily¦by all means\tadv,adv-to¦on-mim¦with repeated sharp blows¦whack after whack¦with crack after crack (of a whip)¦hard and repeatedly (striking)",
     "0lnwe\t\tびしょびしょ|びちょびちょ|ビショビショ|ビチョビチョ\tadj-no,adj-na¦on-mim¦soaked¦drenched¦sopping¦soppy¦wet\tadv,adv-to¦on-mim¦incessantly (raining)¦drizzling",
     "0lnwo\t\tびっしょり\tadj-na,adv¦on-mim¦wet through¦drenched",
     "0lnwy\t\tびっしり|ビッシリ|ぴっしり~sk|ピッシリ~sk\tadv,adv-to¦on-mim¦closely (packed, lined up, etc.)¦tightly¦densely\tadv,adv-to¦on-mim¦(work) sufficiently",
@@ -414,7 +417,7 @@ export const PIECE: WordsPiece = {
     "0love\t\tポツポツ|ぽつぽつ\tn¦¦dots¦spots\tadv,adv-to¦on-mim¦bit by bit¦little by little¦gradually\tadv,adv-to¦on-mim¦here and there¦scattered¦dotted\tadv,adv-to¦on-mim¦in drops¦(falling) lightly",
     "0lovy\t\tぽろぽろ|ポロポロ\tadj-na,adv,n,vs¦on-mim¦in large drops¦ぼろぼろ・3",
     "0low8\tポン引き|ぽん引き\tポンびき~~ポン引き|ポンぴき~~ポン引き|ぽんびき~~ぽん引き|ぽんぴき~~ぽん引き\tn¦¦tout¦swindler¦con-man",
-    "0lowi\t\tまあ|まー|まぁ|ま\tadv¦¦just (e.g. \"just wait here\")¦come now¦now, now¦when urging or consoling\tadv¦¦tolerably¦passably¦moderately¦reasonably¦fairly¦rather¦somewhat\tadv¦¦well ...¦I think ...¦it would seem ...¦you might say ...¦Hmmm, I guess so ...¦when hesitating to express an opinion\tint¦fem¦oh!¦oh dear!¦oh, my!¦wow!¦goodness gracious!¦good heavens!",
+    "0lowi\t\tまあ|まー|まぁ|ま\tadv¦¦just (e.g. \"just wait here\")¦come now¦now, now¦when urging or consoling\tadv¦¦tolerably¦passably¦moderately¦reasonably¦fairly¦rather¦somewhat\tadv¦¦well ...¦I think ...¦it would seem ...¦you might say ...¦Hmmm, I guess so ...¦when hesitating to express an opinion\tint¦fem¦oh!¦oh dear!¦oh, my!¦wow!¦goodness gracious!¦good heavens!\tadv¦¦really¦very¦so¦まあ¦for emphasis",
     "0lows\t\tまあね\texp¦¦well, I must admit ...",
     "0lox2\t\tまあまあ\tadj-no,adj-na,adv¦¦so-so¦passable¦not (so) bad¦reasonable\tint¦¦now, now¦there, there¦there now¦used to comfort someone or calm someone down\tint¦fem¦my, my¦oh my!¦dear me!¦expression of surprise or wonder",
     "0loxc\tまくり上げる|捲り上げる\tまくりあげる\tv1¦¦to tuck (e.g. sleeves)¦to roll up",
@@ -474,7 +477,7 @@ export const PIECE: WordsPiece = {
     "0lpfe\t軈て~rK|頓て~rK|漸て~oK\tやがて\tadv¦uk¦before long¦soon¦shortly\tadv¦uk¦almost¦nearly\tadv¦uk¦finally¦in the end¦eventually",
     "0lpfy\t\tやきもき|ヤキモキ\tadv,adv-to,vs¦on-mim¦anxiously¦impatiently¦worriedly¦fretting¦getting worked up",
     "0lpg8\t\tヤクザ|やくざ\tn¦¦(member of the) yakuza¦gangster¦mobster\tn¦¦hoodlum¦racketeer¦gambler\tadj-na,n¦¦useless¦worthless¦good-for-nothing¦trashy",
-    "0lpgi\t\tやけに\tadv¦col¦awfully¦frightfully¦desperately¦violently¦unduly¦extremely¦自棄¦from 自棄",
+    "0lpgi\t\tやけに\tadv¦col¦awfully¦frightfully¦desperately¦violently¦unduly¦extremely¦自棄・やけ\tadv¦col¦unusually¦strangely¦unaccountably¦surprisingly¦unexpectedly",
     "0lpgs\t\tやっちまう\texp,v5u¦col¦to screw up¦to goof¦to do (something one regrets)¦from 遣って + しまう\texp,v5u¦col¦to beat up¦to do in¦to get¦to take out",
     "0lph2\tやって来る|遣って来る\tやってくる\texp,vk¦uk¦to come along¦to come around¦to turn up\texp,vk¦uk¦to arrive at the present¦to get where one is¦to have been doing something (for a period of time)",
     "0lphc\t漸と~rK\tやっと\tadv¦on-mim,uk¦at last¦finally\tadv¦on-mim,uk¦barely¦narrowly¦just¦by the skin of one's teeth",
@@ -629,7 +632,7 @@ export const PIECE: WordsPiece = {
     "0lqt4\t\tアイメイト|アイメート|アイ・メイト|アイ・メート\tn¦¦seeing-eye dog¦guide dog¦engw~eye mate",
     "0lqte\t\tアイライン|アイ・ライン\tn¦¦eyeliner¦engw~eye line",
     "0lqto\t\tアイラッシュカーラー|アイラッシュ・カーラー\tn¦¦eyelash curler",
-    "0lqty\t\tアイリス\tn¦¦iris",
+    "0lqty\t\tアイリス\tn¦¦iris (plant; esp. a cultivated variety)\tn¦photo¦iris diaphragm (of a camera)\tn¦anat¦iris",
     "0lqui\t\tアイロニー\tn¦¦irony",
     "0lqus\t\tアイロニカル\tadj-na¦¦ironical¦ironic",
     "0lqv2\t\tアイロン\tn¦¦iron (for pressing clothes)\tn¦¦hair iron¦hair tong¦curling tong",
@@ -701,16 +704,5 @@ export const PIECE: WordsPiece = {
     "0lrei\t\tアクセル\tn¦¦accelerator (pedal)¦gas pedal¦アクセルペダル¦eng~accel(erator)",
     "0lres\t\tアクセラレータ|アクセラレーター|アクセレレーター~rk|アクセレレータ~sk|アクセルレーター~sk|アクセルレータ~sk\tn¦comp¦accelerator (hardware)\tn¦physics¦(particle) accelerator¦加速器\tn¦rare¦accelerator pedal¦gas pedal¦アクセル",
     "0lrf2\t\tアクセント\tn¦ling¦accent (on a syllable, word)¦stress¦pitch accent\tn¦¦intonation¦inflection¦cadence\tn¦¦(language) accent (e.g. American, British)\tn¦¦accent (e.g. in a design)¦highlight¦emphasis\tn¦music¦accent (on a note)",
-    "0lrfc\t\tアクター|アクタ\tn¦¦actor",
-    "0lrfm\t\tアクチニウム\tn¦¦actinium (Ac)",
-    "0lrfw\t\tアクティブディフェンス|アクティブ・ディフェンス\tn¦¦active defense¦active defence",
-    "0lrg6\t\tアクチュアリティー\tn¦¦actuality",
-    "0lrgg\t\tアクチュアル|アクチャル\tadj-na,n¦¦actual",
-    "0lrgq\t\tアクチュアルタイム|アクチュアル・タイム\tn¦¦actual time",
-    "0lrh0\t\tアクティビティ|アクティビティー~sk|アクティヴィティ~sk|アクテビティ~sk|アクティヴィティー~sk|アクテビティー~sk\tn¦¦activity",
-    "0lrha\t\tアクティブ|アクティヴ~sk|アクチブ~sk\tadj-na¦¦active",
-    "0lrhu\t\tアクティブソーラーハウス|アクティブ・ソーラー・ハウス\tn¦¦active solar house",
-    "0lri4\t\tアクティブホーミング|アクティブ・ホーミング\tn¦¦active homing",
-    "0lrie\t\tアクティベーション|アクチベーション~rk\tn¦¦activation\tn¦abbr,comp¦product activation¦プロダクトアクティベーション",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 17 of 144, from "0ouo". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 17 of 145, from "0oume". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0oume\t1¦その｜遺体《いたい》の｜身元《みもと》は｜頬《つら》のほくろで｜確認《かくにん》された。¦The dead body was identified by a mole on the cheek.¦¦4jux¦¦CM¦遺体",
+    "0oun8\t1¦この｜犯罪者《はんざいしゃ》は｜遺伝《いでん》の｜犠牲者《ぎせいしゃ》だ。¦This criminal is a victim of his heredity.¦1¦4pvi¦¦¦遺伝",
     "0ouoc\t1¦デオキシリボ｜核酸《かくさん》は、｜遺伝子《いでんし》を｜作《つく》っている｜複雑《ふくざつ》な｜化学物質《かがくぶっしつ》である。¦DNA is a complex chemical that makes up a gene.¦1¦4c5d¦¦¦遺伝子",
     "0oupq\t1¦｜子供《こども》は｜遺伝病《いでんびょう》を｜持《も》っています。¦My baby has a hereditary disease.¦1¦3m20¦¦CK¦遺伝病",
     "0ouss\t1¦｜強盗《ごうとう》は｜遺留品《いりゅうひん》の｜一《ひと》つから｜足《あし》がついた。¦The burglar was traced by one of the things he had left on the scene.¦1¦3v9b¦bunbuku¦CK¦遺留品",
@@ -204,8 +206,5 @@ export const PIECE: WordsPiece = {
     "0oz88\t1¦これは｜一読《いちどく》に｜値《あたい》する｜本《もと》だ。¦This is a worthwhile book.¦3¦4ole¦¦CK¦一読",
     "0oz8s\t1¦｜一難去《いちなんさ》ってまた｜一難《いちなん》。¦Out of the frying pan and into the fire.¦3¦42tr¦KK_kaku_¦shekitten¦一難",
     "0oz9m\t1¦｜年《とし》の｜功《こう》というのか、｜彼《あ》の｜意見《いけん》はさすがに｜一日《いちじつ》の｜長《ちょう》があるね。¦Maybe it's his age but his opinions seem a little more grounded in experience than everyone else's.¦1¦2m0m¦¦papabear¦一日の長",
-    "0oz9w\t2¦｜一日一日《いちにちいちにち》と｜寒《さむ》くなってきた。¦It is getting colder and colder day by day.¦3¦42t1¦¦CK¦一日一日と",
-    "0ozb0\t1¦１日中テニスをしていたのだから。¦He was playing tennis all day.¦5¦51uy¦e4zh1nmcz¦CH¦１日中",
-    "0ozbu\t1¦その｜知《し》らせで｜私達《わたしたち》の｜喜《よろこ》びもひとしおでした。¦The news added to our happiness.¦3¦4gh9¦¦Zifre¦ひとしお",
   ],
 };

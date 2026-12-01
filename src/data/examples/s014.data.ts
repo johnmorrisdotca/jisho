@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 15 of 144, from "0ojq". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 15 of 145, from "0ojn". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ojno\t1¦｜彼女《かのじょ》はここにレジャーで｜来《き》たのですか。¦Did she come here to relax?¦3¦1zom¦¦CK¦レジャー",
+    "0ojox\t1¦｜男性《だんせい》からの｜投稿《とうこう》や｜記事《きじ》へのレスは｜一切《いっさい》お｜断《ことわ》りしております。¦Men are absolutely not allowed to post or reply to articles.¦1¦1m4z¦fcbond¦fcbond¦レス",
+    "0ojpc\t1¦｜兄《あに》はレスキュー｜隊《たい》のメンバーだ。¦My brother is a member of the rescue squad.¦1¦3s9l¦¦CK¦レスキュー",
     "0ojq6\t1¦いいレストランをご｜存知《ぞんじ》でしょうか。¦Do you know a good restaurant?¦3¦4wzp¦¦CK¦レストラン",
     "0ojru\t1¦｜喫茶店《きっさてん》に｜入《い》ったら、｜二人《ふたり》の｜青年《せいねん》がテレビでレスリングの｜試合《しあい》を｜見《み》ていた。¦As I entered the café, I found two young men watching a wrestling match on television.¦2¦3x1o¦¦shekitten¦レスリング",
     "0ojse\t1¦｜旧友《きゅうゆう》がレセプションに｜招《まね》かれた。¦Old friends were invited to the reception.¦2¦3wp0¦¦alpucca¦レセプション",
@@ -207,7 +210,5 @@ export const PIECE: WordsPiece = {
     "0oq28\t1¦｜息子《むすこ》は｜箱《はこ》から｜飴《あめ》を｜一《ひと》つ｜取《と》った。¦My son took a candy from the box.¦¦2zyd¦¦Dejo¦飴",
     "0oq4q\t1¦｜彼女《かのじょ》は｜夫《おっと》が｜苦境《くきょう》にある｜時《とき》はいつも｜手助《てだす》けをした。¦She stood by her husband whenever he was in trouble.¦2¦1v3s¦¦CK¦ある時",
     "0oq50\t1¦ある｜人《ひと》が｜間違《まちが》いをしたからといってそれを｜笑《わら》うのは｜無作法《ぶさほう》である。¦It is not good manners to laugh at someone when he makes mistakes.¦¦4xct¦¦CS¦ある人",
-    "0oq5a\t1¦ある｜日《ひ》、｜彼《あれ》は｜弱《よわ》いカメを｜助《たす》けた。¦One day he helped a weak turtle.¦2¦4xbg¦¦¦ある日",
-    "0oq5u\t1¦どうしてなのか、｜心《こころ》が｜粟立《あわだ》つのを｜感《かん》じていた。¦I don't know what, but I felt in my heart something that gives me the chills.¦¦1n1u¦¦¦粟立つ",
   ],
 };

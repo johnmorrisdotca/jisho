@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Kanji in the written forms of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 32 of 50, from "笆". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Kanji in the written forms of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 32 of 50, from "笄". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "笄\tこうがい|こうがいわげ|こうがいぐる|リュウキュウコウガイ|リュウキュウ・コウガイ",
     "笆\tませ",
     "笈\tおい|おいずり|おいずる|グプタ|きゅう|きゅうをおう|しょきゅう",
     "笊\tざる|ざるほう|めざる|ざるそば|ざるがいか|ざるがい|きんざる|ざるみみ|ざるご",
@@ -165,7 +166,5 @@ export const PIECE: WordsPiece = {
     "糞\tくそ|ちんぷんかんぷん|ふん|ばば|むなくそがわるい|むねくそがわるい|じんぷん|ちんぷんかん|ちんぶんかん|くそみそにいう|くそどきょう|ふんにょう|ふんべん|くそだめ|ねこばば|はなくそ|やけくそ|ばふん|まぐそ|むなくそ|むねくそ|けいふん|だっぷん|めくそ|みみくそ|ふんど|くそみそ|くそまじめ|くそマジメ|くそべんきょう|くそおちつき|ふんづまり|くそばえ|くそぢから|くそくらえ|ぎゅうふん|よぐそみねばり|くそおもしろくない|ぼろくそ|きんぎょのふん|ふんころがし|めくそはなくそをわらう|まぐそだか|まぐそたか|くそとび|くそにんじん|はくそ|ふんせき|ちょうふんせき|かいちょうふん|ふんかせき|くそもみそもいっしょ|のぐそ|みそくそ|とおきははなのかちかきはくそのか|ばふんし|くそつぼ|くそむし|ふんちゅう|いっぽんぐそ",
     "糟\tかす|さけかす|かすじる|かすとり|かすづけ|あぶらかす|そうこう|しめかす|かすげ|かすざめ|そうこうのつま|かすをくう|いたかす|あまかす|そうはく|かすず|もっそう|みそかす|もっそ",
     "糠\tぬか|ぬかよろこび|ぬかみそ|こぬか|こめぬか|こぬかあめ|ぬかみそくさい|ぬかみそづけ|ぬかあぶら|ぬかあめ|そうこう|あみ|ぬかか|ぬかご|ぬかばえ|ひこうしん|こぬかぐさ|ぬかどこ|そうこうのつま|ぬかぶくろ|ぬかづけ|ジベルばらいろひこうしん|ぬかにくぎ|ひこう|ぬかすすき|ぬかぼしそう",
-    "糢\tもこ",
-    "糧\tしょくりょう|しょくりょうちょう|ひょうろう|りょうしょく|いりょう|しょくりょうえんじょ|しょくりょうはいきゅう|しょくりょうぶそく|こころのかて|ひょうろうぜめ|ひょうろうまい|ひびのかて|りょうどう|ばりょう|こうりょう|りょうまつ|しょくりょうじじょう|しょくりょうかんりほう|しょくりょうかんりせいど|こくれんしょくりょうのうぎょうきかん|せかいしょくりょうけいかく|かて|りょう|こくさいれんごうしょくりょうのうぎょうきかん|りょうしょくじゅんび|りょうまい|しょくりょうきき|しょくりょうほう|しんしょくりょうほう|しょくりょうぎんこう|けいたいりょうまつ|やせんりょうしょく|しょくりょうなん|せいかつのかて|しょくりょうあんぜんほしょう|いきるかて|ゆりょう|こくさいしょくりょうせいさくけんきゅうじょ|かりて",
   ],
 };

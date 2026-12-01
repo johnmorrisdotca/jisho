@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 7 of 144, from "0mdr". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 7 of 145, from "0mdr". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -111,7 +111,7 @@ export const PIECE: WordsPiece = {
     "0mihi\t1¦ガラスのコップを｜流《なが》しにおこうとしたら｜手《て》が｜滑《すべ》って、ガシャッと｜割《わ》れた。¦When I tried to set the glass down in the sink my hand slipped and it shattered to pieces.¦1¦4uj6¦¦sundown¦コップ",
     "0mii2\t1¦そのコテージは、｜彼女《かのじょ》と｜過《す》ごした｜楽《たの》しかった｜頃《ころ》を｜私《わたし》に｜思《おも》い｜出《だ》させた。¦The cottage reminded me of the happy times I had spent with her.¦¦4ki9¦¦CM¦コテージ",
     "0mij6\t1¦｜俺《おれ》には｜何《ど》のコネもないから、｜就職《しゅうしょく》するのが｜大変《たいへん》だ。¦My job search is really going rough. I don't have any connections.¦¦41da¦small_snow¦CK¦コネ",
-    "0min2\t1¦完成した本のコピーを１部送っていただくという条件で、私どものソフトウエアを収録することを許可します。¦You have our permission to include our software on condition that you send us a copy of the final product.¦¦3xy8¦¦fishda¦コピー",
+    "0min2\t1¦完成した本のコピーを１部送っていただくという条件で、私どものソフトウエアを収録することを許可します。¦You have our permission to include our software on condition that you send us a copy of the final product.¦¦3xy8¦¦fishda¦コピー\t1¦この書類を５枚コピーして下さい。¦Please make five copies of this document.¦2¦4qol¦¦CN¦コピー\t1¦このページをコピーして｜下《くだ》さい。¦Please copy this page.¦5¦4s8j¦bunbuku¦CK¦コピー",
     "0mip0\t1¦コペルニクスは｜地球《ちきゅう》が｜太陽《たいよう》の｜周《まわ》りを｜回《めぐ》ると｜教《おし》えた。¦Copernicus taught that the earth moves around the sun.¦2¦4p24¦¦CK¦コペルニクス",
     "0miqo\t1¦あのコマーシャルってインパクト｜強《つよ》いね。｜特《とく》に、｜音楽《おんがく》が｜耳《みみ》に｜残《のこ》るよ。¦That commercial makes a strong impression - especially the music. It stays in your head.¦3¦4yhv¦bunbuku¦¦コマーシャル",
     "0mit6\t1¦下記のｑｕｉｔコマンドを使うとアプリケーションを終了させることが出来ます。¦If you use the quit command noted below, you can make the application exit.¦2¦9omb¦blay_paul¦blay_paul¦コマンド",
@@ -216,6 +216,5 @@ export const PIECE: WordsPiece = {
     "0mobi\t1¦｜彼《あれ》はサラリーだけによって｜仕事《しごと》を｜選《えら》びます。¦He chooses his job only in term of salary.¦3¦2fo6¦¦¦サラリー",
     "0mobs\t1¦なあに、しがないサラリーマンですよ。¦Me? I'm a plain old salaryman.¦5¦49tq¦¦RoyalBee¦サラリーマン",
     "0mog8\t1¦｜鶏卵《けいらん》｜生産《せいさん》におけるサルモネラ｜汚染《おせん》を｜防止《ぼうし》することが｜必要《ひつよう》です。¦It is essential to prevent salmonella contamination in hen egg production.¦1¦ape8¦blay_paul¦blay_paul¦サルモネラ",
-    "0mohc\t1¦｜落《お》ち｜着《つ》いた｜雰囲気《ふんいき》のサロンでゆったりとした｜時間《じかん》をお｜楽《たの》しみください。¦Please enjoy a calm time in a relaxed atmosphere beauty salon.¦1¦1mdz¦mookeee¦¦サロン",
   ],
 };

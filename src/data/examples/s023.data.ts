@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 24 of 144, from "0psx". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 24 of 145, from "0psr". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0psrk\t1¦｜彼女《かのじょ》の｜外国製《がいこくせい》の｜香水《こうすい》はほのかな｜香《かお》りがする。¦Her exotic perfume has a subtle scent.¦1¦20zg¦¦¦外国製",
+    "0psts\t1¦｜彼《あれ》は｜外車《がいしゃ》を｜買《か》えるぐらい｜金持《かねも》ちだ。¦He is rich enough to buy a foreign-made car.¦3¦2c25¦¦CM¦外車",
+    "0psum\t1¦｜見《み》た｜目《め》には｜優《やさ》しそうだけど、｜彼《あれ》って｜皆《みな》から｜外柔内剛《がいじゅうないごう》の｜結構《けっこう》なタフネゴシエータと｜言《い》われているよ。¦He seems like a softy on the surface, but at the core he's got an iron will that makes him an extremely tough negotiator.¦1¦3r69¦¦CM¦外柔内剛",
+    "0psuw\t1¦ヒーターをつけたまま｜外出《がいしゅつ》した。¦I went out with the heater on.¦5¦48j7¦¦AlanF_US¦外出",
+    "0psv6\t1¦｜彼《あ》の｜負《お》った｜傷《きず》はすべて｜外傷《がいしょう》だ。¦All his injuries are external.¦1¦2hoj¦¦¦外傷",
+    "0psvq\t1¦｜食事《しょくじ》は｜家庭《かてい》で｜食《た》べますか、｜外食《がいしょく》ですか。¦Do you eat at home or eat out?¦3¦34iy¦¦¦外食",
     "0psxy\t1¦この｜電話《でんわ》で｜外線《がいせん》がかけられますか。¦Can I make an outside call on this phone?¦2¦4q1o¦small_snow¦sundown¦外線",
     "0psys\t1¦｜外相《がいしょう》は、｜戦争《せんそう》は｜避《さ》けられないと｜言《い》った。¦The Foreign Minister said that war was inevitable.¦1¦3yj4¦KK_kaku_¦shekitten¦外相",
     "0pt1a\t1¦｜父《ちち》は｜外泊《がいはく》するときはたいてい｜帽子《ぼうし》をかぶる。¦My father usually wears a hat when he goes out for the night.¦2¦1tad¦¦¦外泊",
@@ -38,7 +44,7 @@ export const PIECE: WordsPiece = {
     "0ptfg\t1¦このふたはあのジャーのふただ。¦This lid belongs with that jar.¦5¦4s9f¦¦CK¦ふた",
     "0ptga\t1¦ここは｜東京《とうきょう》のビジネス｜街《がい》だ。¦This is a business section of Tokyo.¦1¦4t25¦¦¦街",
     "0ptgk\t1¦あの｜町《まち》かどに｜公衆電話《こうしゅうでんわ》ボックスがある。¦There is a telephone booth at the corner of the street.¦1¦4xwv¦¦shekitten¦町かど",
-    "0ptho\t1¦このことは｜家《いえ》が沈み｜始《はじ》め、｜道路《どうろ》が｜裂《さ》けて｜街灯《がいとう》が｜途方《とほう》もない｜角度《かくど》に｜傾《かたむ》きつつあることを｜意味《いみ》する。¦This means that houses are starting to sink, roads are breaking up and lamp-posts are leaning at crazy angles.¦1¦4snw¦¦papabear¦街灯",
+    "0ptho\t1¦このことは｜家《いえ》が｜沈《しず》み｜始《はじ》め、｜道路《どうろ》が｜裂《さ》けて｜街灯《がいとう》が｜途方《とほう》もない｜角度《かくど》に｜傾《かたむ》きつつあることを｜意味《いみ》する。¦This means that houses are starting to sink, roads are breaking up and lamp-posts are leaning at crazy angles.¦1¦4snw¦¦papabear¦街灯",
     "0pti8\t1¦｜警察《けいさつ》は｜街頭《がいとう》デモを｜阻止《そし》しようとした。¦The police tried to stop the street demonstration.¦1¦3ryj¦¦¦街頭",
     "0ptii\t1¦｜街道《かいどう》｜沿《ぞ》いのドライブインで｜昼食《ちゅうしょく》をとった。¦We had lunch at a roadside restaurant.¦1¦3ygv¦¦CK¦街道",
     "0ptis\t1¦｜彼《かれ》らは｜街路《がいろ》の｜雪《ゆき》を｜取《と》り｜払《はら》った。¦They cleared the street of snow.¦1¦235e¦¦CK¦街路",
@@ -191,12 +197,5 @@ export const PIECE: WordsPiece = {
     "0pvya\t1¦｜登場人物《とうじょうじんぶつ》がうまく｜割《わ》り｜振《ふ》られていた。¦The characters were well cast.¦1¦2o4z¦¦¦割り振られていた",
     "0pvyk\t2¦９０の約数のうち、９でわり切れない数は何個あるでしょうか。¦Among the divisors of 90, how many numbers are not divisible by 9?¦2¦1ndh¦mookeee¦¦わり切れない",
     "0pvz4\t1¦あなたのおっしゃることはもっともだけれど、｜何《なに》か｜割《わ》り｜切《き》れないものがありますねえ。¦What you're saying is perfectly viable, but I can't shake off my unease.¦3¦509h¦¦¦割り切れない",
-    "0pw08\t1¦｜私《わたし》に｜新《あたら》しい｜部屋《へや》が｜割《わ》り｜当《あ》てられた。¦A new room was assigned to me.¦3¦3ito¦¦CK¦割り当てられた",
-    "0pw2q\t1¦彼は１万円私に割り戻した。¦He gave me a ten thousand yen rebate.¦3¦2gw8¦¦papabear¦割り戻した",
-    "0pw3k\t3¦マイケルは｜皿《さら》を｜割《わ》ってしまった。¦Michael broke the dishes.¦2¦470e¦¦une_monica¦割って",
-    "0pw44\t1¦プラスチックは｜割《わ》れにくい。¦Plastic does not break easily.¦3¦4818¦bunbuku¦CK¦割れ",
-    "0pw4y\t1¦その｜事《こと》｜件《けん》の｜説明《せつめい》は、｜紙面《しめん》が｜足《た》りないため｜割愛《かつあい》された。¦The explanation of the event was omitted for lack of space.¦3¦4i0g¦¦¦割愛",
-    "0pw8a\t1¦｜彼《あ》の｜行為《こうい》は｜世間《せけん》のかっさいを｜浴《あ》びた。¦His behavior won general applause.¦1¦2iky¦¦¦かっさい",
-    "0pw8u\t1¦｜彼《あれ》はあたかも｜病気《びょうき》であったかのような｜顔《かお》つきをしていた。¦He looked as if he had been ill.¦3¦2gpa¦¦CK¦あたかも",
   ],
 };

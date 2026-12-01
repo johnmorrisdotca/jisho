@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 9 of 316, from "あふりかと". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 9 of 317, from "あふりかぞ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "アフリカぞう\tアフリカ象\tU#yr8g\tuk¦African elephant (Loxodonta africana)¦African bush elephant",
+    "アフリカゾウ\t\tU#yr8g\tuk¦African elephant (Loxodonta africana)¦African bush elephant",
+    "アフリカたいりく\tアフリカ大陸\t#15zhc\t¦African continent",
+    "アフリカたんいつきげんせつ\tアフリカ単一起源説\t#1lob8\t¦Out-of-Africa theory (positing a recent African origin for modern humans)",
+    "アフリカつめがえる\tアフリカ爪蛙\tU#1l1k2\tuk¦African clawed frog (Xenopus laevis)",
+    "アフリカツメガエル\t\tU#1l1k2\tuk¦African clawed frog (Xenopus laevis)",
     "アフリカとんコレラ\tアフリカ豚コレラ\t#1ospo\t¦African swine fever¦AFS",
     "アフリカのつの\tアフリカの角\t#ltj6\t¦Horn of Africa",
     "アフリカのろば\tアフリカ野驢馬\tU#1mwe6\tuk¦African wild ass (Equus africanus)",
@@ -118,7 +124,7 @@ export const PIECE: WordsPiece = {
     "あぶみがわら\t鐙瓦\t#1j0g4\tarch¦eave-end roof tile (comprising a convex semi-cylindrical tile and a decorative pendant)",
     "あぶみこつ\tアブミ骨|あぶみ骨|鐙骨\t#1a4sc\tanat¦stirrup (bone of the ear)¦stapes",
     "あぶみつり\t鐙釣\t#1oqau\trare¦stirrup straps¦stirrup leather",
-    "あぶら\t油\tC~ni04#wz6m\t¦oil",
+    "あぶら\t油\tC~ni04#wz6m\t¦oil\tabbr,art¦oil painting",
     "あぶら\t脂|膏|膩\tC~ni15#s45i\t¦fat¦tallow¦lard",
     "あぶらあげ\t油揚げ|油揚\t~m39#wzai\tfood¦abura-age\t¦deep-frying¦deep-fried food",
     "あぶらあし\t脂足\t#10jxw\t¦greasy feet",
@@ -432,7 +438,7 @@ export const PIECE: WordsPiece = {
     "アホくさい\tアホ臭い\taU#124e4\tuk¦ridiculous¦stupid¦foolish",
     "あほくさい\t阿呆臭い\taU#124e4\tuk¦ridiculous¦stupid¦foolish",
     "あほぐち\t阿呆口\t#1m3iq\t¦stupid chatter¦foolish talk",
-    "あほげ\tアホ毛|あほ毛\t#1bby8\tcol¦frizz¦short tufts springing up from hair surface here and there¦kink",
+    "あほげ\tアホ毛|あほ毛|阿呆毛\t#1bby8\tcol¦flyaway hairs¦frizz¦short hairs sticking out from the rest of the hair\tm-sl¦antenna-like tuft of hair sticking up from the top of a character's head",
     "あほたれ\t阿呆垂れ\tU#1m3ig\tuk¦fool¦idiot",
     "アホたれ\t\tU#1m3ig\tuk¦fool¦idiot",
     "アホタレ\t\tU#1m3ig\tuk¦fool¦idiot",
@@ -528,6 +534,7 @@ export const PIECE: WordsPiece = {
     "あまいことば\t甘い言葉\t#1j58c\t¦alluring words¦endearing words¦sugared words",
     "あまいしょうせつ\t甘い小説\t#q09u\t¦sentimental novel",
     "あまいしるをすう\t甘い汁を吸う\tg#13swg\tid¦to be onto a good thing¦to make money without working¦to line one's pockets",
+    "あまいた\t甘えた\t#1pl0o\tcol¦person who wants to be pampered (esp. by their partner)¦needy person\tksb¦spoiled child¦pampered child",
     "あまいと\t亜麻糸\t#on8u\t¦flax yarn¦linen thread",
     "あまいマスク\t甘いマスク\t#1osbh\t¦handsome face¦beautiful features",
     "あまいもの\t甘いもの|甘い物\t#177kk\t¦sweets¦sweet food",
@@ -539,6 +546,8 @@ export const PIECE: WordsPiece = {
     "あまえ\t甘え\tC~n19#q0a4\t¦overdependence (on others; usu. one's fosterers or seniors)¦lack of self-reliance¦presumed acceptance (of one's behaviour)",
     "あまえかかる\t甘えかかる|甘え掛かる\tg#1mr1e\trare¦to come to depend on someone's kindness",
     "あまえじょうず\t甘え上手\tn#1ovxi\t¦being good at being spoiled¦being good at using puppy-dog eyes¦person who is good at getting others to spoil them",
+    "あまえた\t甘えた\t#1pl0o\tcol¦person who wants to be pampered (esp. by their partner)¦needy person\tksb¦spoiled child¦pampered child",
+    "アマエタ\t\t#1pl0o\tcol¦person who wants to be pampered (esp. by their partner)¦needy person\tksb¦spoiled child¦pampered child",
     "あまえっこ\t甘えっ子\t#q0ae\t¦spoilt child",
     "あまえび\t甘えび|甘海老\tU#z34s\tuk¦northern shrimp (Pandalus borealis)¦sweet shrimp¦northern pink prawn",
     "アマエビ\t\tU#z34s\tuk¦northern shrimp (Pandalus borealis)¦sweet shrimp¦northern pink prawn",
@@ -688,6 +697,7 @@ export const PIECE: WordsPiece = {
     "アマチュア・ボクシング\t\t#1okre\t¦amateur boxing",
     "アマチュア・マラソン\t\t#1g66q\t¦amateur marathon¦fun run",
     "アマチュア・レスリング\t\t#1oq8p\t¦amateur wrestling",
+    "あまちょろい\t甘ちょろい\ta#17m6y\t¦overly optimistic¦easygoing¦irresponsible",
     "あまっこ\t尼っ子\t#1bvdo\tcol¦native of Amagasaki",
     "あまっさえ\t剰え\tU#xvis\tdated,uk¦besides¦moreover¦in addition",
     "あまったるい\t甘ったるい\ta#q0b8\t¦sentimental¦mushy¦saccharine\t¦sickly-sweet¦sugary",
@@ -791,7 +801,7 @@ export const PIECE: WordsPiece = {
     "あまも\t甘藻\tU#12day\tuk¦eelgrass (Zostera marina)",
     "あまもや\t雨靄|雨もや\t#1p1mc\t¦precipitation fog¦mist caused by rain",
     "あまもよい\t雨もよい|雨催い\t#znwa\t¦threat of rain",
-    "あまもよう\t雨模様\t~m30#xsea\t¦signs of rain¦threat of rain",
+    "あまもよう\t雨模様\t~m30#xsea\t¦signs of rain¦threat of rain\t¦intermittently rainy weather¦weather with occasional light rain",
     "あまもり\t雨漏り\tsC~mi34#p4g0\t¦roof leak",
     "あまやか\t甘やか\tn#1jp00\t¦sweet (voice, fragrance, etc.)",
     "あまやかしてそだてる\t甘やかして育てる\ti#13sxk\t¦to bring up indulgently¦to coddle",
@@ -815,7 +825,7 @@ export const PIECE: WordsPiece = {
     "あまりゅう\t雨竜|螭竜\t#1oduc\t¦rain dragon",
     "あまりょう\t雨竜|螭竜\t#1oduc\t¦rain dragon",
     "アマリリス\t\t#15zja\t¦amaryllis",
-    "あまる\t余る\tgC~ni16#x3ae\t¦to remain¦to be left over¦to be in excess",
+    "あまる\t余る\tgC~ni16#x3ae\t¦to remain¦to be left over¦to be in excess\t¦to exceed (a limit, one's capacity, etc.)¦to be beyond",
     "アマルガム\t\t~h#ltxw\tchem¦amalgam",
     "アマルナじだい\tアマルナ時代\t#1b9ok\thist¦Amarna period (of Egyptian history)",
     "アマルナぶんしょ\tアマルナ文書\t#1b9oa\thist¦Amarna letters (archive of Egyptian correspondence, recorded on clay tablets)",
@@ -825,21 +835,5 @@ export const PIECE: WordsPiece = {
     "アマン\t\t~h#lty6\t¦lover",
     "あまんじゃく\t天邪鬼|天ん邪鬼\tn#utro\t¦perversity¦perverse person¦contrary person\t¦antagonistic demon in Japanese folklore\t¦demon under the feet of temple guardian statues",
     "あまんじる\t甘んじる\ti~m46#yra4\t¦to content oneself with¦to be resigned to (one's fate)¦to be contented (satisfied) with (one's lot)",
-    "あまんずる\t甘んずる\t#1j924\t¦to content oneself with¦to be resigned to (one's fate)¦to be contented (satisfied) with (one's lot)",
-    "アマンド\t\t#1o2bc\t¦almond",
-    "アマービレ\t\t#1g65m\tmusic¦amabile¦tender¦gentle\t¦semi-sweet (wine)",
-    "あみ\t網\tC~ni10#wvxo\t¦net¦netting\t¦web",
-    "アミ\t\t~h#ltyg\t¦friend",
-    "あみ\t醤蝦|糠蝦\tU#15uok\tuk¦opossum shrimp (Mysida spp.)¦mysid",
-    "アミ\t\tU#15uok\tuk¦opossum shrimp (Mysida spp.)¦mysid",
-    "アミア\t\t#1h5ac\t¦bowfin (Amia calva)¦mudfish",
-    "アミアイゴ\t\t#1iiiu\t¦little spinefoot (Siganus spinus)¦black spinefoot¦black trevally",
-    "あみあいご\t網藍子\t#1iiiu\t¦little spinefoot (Siganus spinus)¦black spinefoot¦black trevally",
-    "あみあげ\t編み上げ|編上げ\t#y09w\t¦high laced shoes or boots",
-    "あみあげぐつ\t編上靴|編み上げ靴|編上げ靴|編み上靴\t#114rc\t¦lace-up boots",
-    "あみあげブーツ\t編み上げブーツ\t#1pf8c\t¦high laced boots",
-    "あみあげる\t編み上げる|編みあげる|編上げる\ti#1bn7s\t¦to finish knitting\t¦to lace from bottom to top\t¦to finish compiling (e.g. a dictionary)¦to finish editing",
-    "あみあぶら\t網脂\t#1pg4x\tfood¦caul fat¦lace fat¦crépine",
-    "あみあわせる\t編み合わせる\ti#17m78\t¦to knit together¦to intertwine",
   ],
 };

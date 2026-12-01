@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 5 of 70, from "アンドロメ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 5 of 70, from "アンテ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "アンティキティラ島の機械\tアンティキティラとうのきかい",
+    "アンテナ利得率\tアンテナりとくりつ",
+    "アンデス山クイ\tアンデスやまクイ",
+    "アンデス山脈\tアンデスさんみゃく",
+    "アントラキノン染料\tアントラキノンせんりょう",
+    "アントラニル酸\tアントラニルさん",
+    "アントン症候群\tアントンしょうこうぐん",
+    "アンドを取る\tアンドをとる",
+    "アンドラ公国\tアンドラこうこく",
+    "アンドロイドは電気羊の夢を見るか?\tアンドロイドはでんきひつじのゆめをみるか",
     "アンドロメダのA\tアンドロメダのエー",
     "アンドロメダ座\tアンドロメダざ",
     "アンドロメダ銀河\tアンドロメダぎんが",
@@ -562,6 +572,7 @@ export const PIECE: WordsPiece = {
     "ウソ泣き\tウソなき",
     "ウソ発見器\tうそはっけんき",
     "ウソ臭い\tウソくさい",
+    "ウチの子\tうちのこ|うちのコ|ウチのコ",
     "ウドの大木\tうどのたいぼく",
     "ウドムルト語\tウドムルトご",
     "ウドンコ病\tうどんこびょう",
@@ -2186,23 +2197,5 @@ export const PIECE: WordsPiece = {
     "クリーニング店\tクリーニングてん",
     "クリープ現象\tクリープげんしょう",
     "クリーム入れ\tクリームいれ",
-    "クリーム分離器\tクリームぶんりき",
-    "クリーム剤\tクリームざい",
-    "クリーム煮\tクリームに",
-    "クリーム状\tクリームじょう",
-    "クリーム色\tクリームいろ",
-    "クリ胴枯病\tクリどうがれびょう",
-    "クルックス管\tクルックスかん",
-    "クルド人\tクルドじん",
-    "クルド語\tクルドご",
-    "クルペオギツネ属\tクルペオギツネぞく",
-    "クルマ離れ\tくるまばなれ",
-    "クルミ目\tクルミもく",
-    "クルミ科\tクルミか",
-    "クルーズ客船\tクルーズきゃくせん",
-    "クルーズ船\tクルーズせん",
-    "クル病\tくるびょう",
-    "クレアチン尿症\tクレアチンにょうしょう",
-    "クレアチン燐酸\tクレアチンりんさん",
   ],
 };

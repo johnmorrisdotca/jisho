@@ -9,9 +9,9 @@ import type { IndexManifest } from "../../words.types.ts";
  */
 export const EXTRA_INDEX_MANIFEST: IndexManifest = {
   source: "JMdict",
-  release: "2026-11-04",
+  release: "2026-12-01",
   meanings: {
-    starts: ["", "bask", "cog", "dre", "forci", "imb", "loin ", "nost", "preco", "sect", "supposedl", "virgini"],
+    starts: ["", "baseball ", "coe", "dou", "follow ", "idol co", "lit", "noo", "potatoes ", "scrubb", "sunday ", "vig"],
     load: [
       () => import("./xm00.data.ts").then((one) => one.PIECE),
       () => import("./xm01.data.ts").then((one) => one.PIECE),

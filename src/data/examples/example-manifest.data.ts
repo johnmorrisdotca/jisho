@@ -1,7 +1,7 @@
 import type { EntryManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces of the example sentences are: the first number of each, and how to fetch it. 144 pieces. Written by `scripts/build-examples.mjs`, never edited by hand.
+ * Where the pieces of the example sentences are: the first number of each, and how to fetch it. 145 pieces. Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,9 +10,9 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const EXAMPLE_MANIFEST: EntryManifest = {
   source: "JMdict_e_examp and Tatoeba",
-  release: "2026-11-04",
+  release: "2026-12-01",
   entries: {
-    starts: ["", "0li9c", "0lkx", "0ln", "0lqg", "0m3h", "0mdr", "0mol", "0myg", "0n49o", "0ngk", "0np", "0nz", "0o8o", "0ojq", "0oq6", "0ouo", "0ozc", "0p3q", "0p94", "0per", "0pkic", "0pp7", "0psx", "0pw9", "0q12", "0q5", "0q86a", "0qcdo", "0qi1", "0qmkw", "0qsd", "0qw1q", "0qztk", "0r3h", "0r85", "0rd3c", "0rgy", "0rln", "0rqa", "0rug", "0rzp", "0s3ay", "0s7b", "0sb8", "0sfru", "0sike", "0sn9k", "0ss9", "0swl", "0szl", "0t48", "0t7g", "0tb5", "0tflu", "0tjsy", "0tnlm", "0tsbm", "0twp", "0u1bi", "0u51", "0u91u", "0ucsk", "0ugj", "0ulc", "0upi", "0uszw", "0uy8", "0v2kw", "0v6g", "0vbz", "0vgna", "0vkok", "0vpw", "0vu1", "0vyxm", "0w3r", "0w8g", "0we3", "0wi5", "0wmow", "0ws4g", "0wvf", "0wzfs", "0x4v", "0x8t", "0xchs", "0xhfu", "0xox", "0xtzi", "0xx8g", "0y0s", "0y3lm", "0y73q", "0y9zw", "0ycpe", "0yfoc", "0yjiy", "0yqd", "0yz5", "0z5u", "0zfj", "0zq1s", "107d", "10o7", "1173", "11o", "127f", "12o3", "137f", "13mrw", "1427", "14pu", "15d", "15ju", "15rl", "16g9", "16t", "170f", "1736", "175wa", "17g", "17oa", "1897", "18k2", "18nk", "18w", "196k", "19iaw", "19sum", "1a4i", "1aub", "1bb0m", "1bjv", "1bxa", "1cd2", "1cq", "1ffc", "1fk0o", "1iqr", "1lw", "1ol", "1owbu", "1p86"],
+    starts: ["", "0li9c", "0lkx", "0ln", "0lqg", "0m3h", "0mdr", "0moh", "0myea", "0n44o", "0ngg", "0now", "0nys", "0o8h", "0ojn", "0oq5a", "0oume", "0oz9w", "0p3o", "0p8wk", "0pek", "0pke", "0pp4g", "0psr", "0pw", "0q0xg", "0q4w", "0q82o", "0qc9s", "0qht", "0qmgq", "0qs3", "0qvxa", "0qzpe", "0r3dw", "0r7zg", "0rcw", "0rgt", "0rl2u", "0rpg", "0rtr", "0rz9", "0s2xm", "0s6x", "0sae", "0ses", "0shv", "0sm0u", "0srb", "0svl", "0sz4", "0t36m", "0t6i", "0t9yi", "0te8o", "0thz", "0tlx", "0tq8", "0tuj", "0tzz", "0u3mu", "0u7o", "0ubeu", "0ufc", "0ujk", "0unji", "0uri", "0uw6", "0v0n", "0v4ak", "0v8ss", "0vev", "0vj4", "0vnqu", "0vsho", "0vx6u", "0w2", "0w6cu", "0wbe", "0wgi", "0wkg", "0wpi", "0wtzy", "0wxgy", "0x2l", "0x6vu", "0xagq", "0xfd", "0xl8", "0xs5", "0xvs", "0xz5h", "0y2d", "0y5d", "0y8l", "0yba", "0ye6q", "0yi6c", "0ykz", "0yve", "0z0yg", "0z9q", "0zk7s", "0zyw", "10h3", "10xk", "11g", "11ww", "12flg", "12x2", "13fk", "13rc", "14fe", "1508g", "15g7", "15my", "15xe", "16jky", "16xr", "171mo", "1749o", "178i", "17hl", "1824u", "18dto", "18lq", "18qkk", "191u", "19e8", "19num", "19xw", "1ae8", "1b5h", "1be4", "1bn0u", "1c9n", "1cghe", "1fbv", "1fhrk", "1g5", "1ji", "1nfg", "1oqp", "1p0n", "1pdfx"],
     load: [
       () => import("./s000.data.ts").then((one) => one.PIECE),
       () => import("./s001.data.ts").then((one) => one.PIECE),
@@ -158,6 +158,7 @@ export const EXAMPLE_MANIFEST: EntryManifest = {
       () => import("./s141.data.ts").then((one) => one.PIECE),
       () => import("./s142.data.ts").then((one) => one.PIECE),
       () => import("./s143.data.ts").then((one) => one.PIECE),
+      () => import("./s144.data.ts").then((one) => one.PIECE),
     ],
   },
 };

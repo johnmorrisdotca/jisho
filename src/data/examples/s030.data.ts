@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 31 of 144, from "0qmkw". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 31 of 145, from "0qmgq". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qmgq\t1¦クリスマスが｜近《ちか》づいてきた。¦Christmas is fast approaching.¦4¦4tzb¦small_snow¦CM¦近づいて",
+    "0qmh0\t1¦｜猫《ねこ》はトラと｜近縁《きんえん》である。¦Cats are related to tigers.¦1¦2m41¦¦CM¦近縁",
+    "0qmhu\t1¦｜彼《あれ》は｜近刊《きんかん》の｜本《もと》を｜批評《ひひょう》する。¦He criticizes a book recently published.¦1¦2bj6¦¦¦近刊",
+    "0qmi4\t1¦｜十人《じゅうにん》に｜一人《ひとり》は｜近眼《きんがん》である。¦One out of ten persons is nearsighted.¦1¦3691¦¦¦近眼",
+    "0qmie\t1¦｜彼《あれ》は｜彼女《かのじょ》に｜近寄《ちかよ》って｜握手《あくしゅ》をした。¦He went up to her and they shook hands.¦1¦25xr¦¦papabear¦近寄って",
+    "0qmio\t1¦｜高校《こうこう》になってからは、クロスカントリースキー、ノルディック｜複合《ふくごう》｜競技《きょうぎ》の｜大阪《おおさか》｜大会《たいかい》および｜近畿《きんき》｜大会《たいかい》で｜幾度《いくど》となく｜優勝《ゆうしょう》。¦In high school, I won the Osaka and Kinki championships in cross-country skiing and Nordic combined skiing on countless occasions.¦¦1mrs¦mookeee¦papabear¦近畿",
+    "0qmk2\t1¦｜彼《あれ》は｜東京《とうきょう》｜近郊《きんこう》に｜住《す》んでいる。¦He lives in the suburbs of Tokyo.¦2¦26it¦small_snow¦CK¦近郊",
+    "0qmkc\t1¦｜近頃《ちかごろ》は｜旅行《りょこう》は｜楽《らく》だ。¦Travelling is easy these days.¦¦3ur9¦KK_kaku_¦Zifre¦近頃\t1¦｜近《ちか》ごろ｜彼女《かのじょ》から｜便《たよ》りがない。¦I have not heard from her recently.¦3¦3us0¦bunbuku¦CH¦近ごろ",
     "0qmkw\t1¦｜私《わたし》は｜近視《きんし》なので、あの｜看板《かんばん》に｜何《なに》が｜書《か》いてあるか｜分《わ》からない。¦I am near-sighted, so I cannot make out what is written on that signboard.¦¦3dl2¦bunbuku¦CC¦近視",
     "0qmlq\t1¦｜彼《あれ》が｜近所《きんじょ》に｜越《こ》してきた。¦He moved into my neighborhood.¦3¦2ky5¦bunbuku¦CK¦近所",
     "0qmn4\t1¦ＡへはＢから近接ことができる。¦Access to A is available from B.¦2¦518d¦e4zh1nmcz¦¦近接",
@@ -217,14 +225,5 @@ export const PIECE: WordsPiece = {
     "0qry8\t1¦｜係官《かかりかん》は｜私《わたし》を｜通《とお》してくれた。¦The official in charge let me in.¦3¦3saw¦¦CK¦係官",
     "0qs0q\t1¦その｜係長《かかりちょう》は｜勤勉《きんべん》な｜男《おとこ》ではないが、｜上役《うわやく》にとり｜入《い》る｜術《じゅつ》を｜心得《こころえ》ているから、｜早《はや》く｜昇進《しょうしん》するのだ。¦The chief clerk is not a hardworking man, but gets ahead rapidly because he knows how to curry favor with his superiors.¦2¦4j1y¦¦¦係長",
     "0qs24\t1¦｜私《わたし》は｜君《きみ》の｜言《い》うことには｜熱心《ねっしん》に｜耳《みみ》を｜傾《かたむ》けている。¦I am all ears to what you say.¦2¦3dh2¦¦¦傾けている",
-    "0qs3i\t1¦その｜傾向《けいこう》はアメリカ｜人《じん》に｜強《し》いようですね。¦That tendency is strong among Americans.¦2¦4j1x¦¦¦傾向",
-    "0qs4c\t1¦その｜土地《とち》は｜川《かわ》に｜向《む》かって｜緩《ゆる》やかに｜傾斜《けいしゃ》している。¦The land slopes gently toward the river.¦1¦4g4y¦¦¦傾斜",
-    "0qs5q\t1¦その｜仕事《しごと》に｜全《ぜん》｜努力《どりょく》を｜傾注《けいちゅう》しなければならない。¦We must concentrate our efforts on the desk.¦2¦4ict¦¦¦傾注",
-    "0qs60\t1¦彼らは１語も聞きもらすまいと傾聴した。¦They listened attentively so as not to miss a single word.¦1¦23uf¦¦Jesse¦傾聴",
-    "0qs7e\t1¦｜彼《あれ》は｜懲役《ちょうえき》｜十年《じゅうねん》で、｜女房《にょうぼう》には｜三年《さんねん》の｜刑《けい》が｜下《くだ》った。¦He was given ten years and his wife three.¦1¦26sm¦¦¦刑",
-    "0qs7o\t1¦彼は１０年の刑期を務めた。¦He served a ten-year prison term.¦1¦2gyw¦bunbuku¦CK¦刑期",
-    "0qs8s\t1¦その｜泥棒《どろぼう》は｜刑事《けいじ》を｜見《み》ると｜走《はし》って｜逃《に》げた。¦The thief ran away at the sight of a detective.¦1¦4g90¦¦¦刑事",
-    "0qsc4\t1¦それは｜罪人《ざいにん》に｜対《たい》する｜最《もっと》も｜人道的《じんどうてき》な｜刑罰《けいばつ》ではないか。¦Isn't that the most humane punishment for criminals?¦¦4ebm¦¦CM¦刑罰",
-    "0qsce\t1¦｜証人《しょうにん》が｜事実《じじつ》を｜隠《かく》せば｜刑法《けいほう》の｜罪《つみ》に｜問《と》われる。¦The concealment of facts by a witness is a criminal offense.¦1¦34wq¦¦¦刑法",
   ],
 };

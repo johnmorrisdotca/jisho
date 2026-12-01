@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 18 of 144, from "0ozc". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 18 of 145, from "0oz9w". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0oz9w\t2¦｜一日一日《いちにちいちにち》と｜寒《さむ》くなってきた。¦It is getting colder and colder day by day.¦3¦42t1¦¦CK¦一日一日と",
+    "0ozb0\t1¦１日中テニスをしていたのだから。¦He was playing tennis all day.¦5¦51uy¦e4zh1nmcz¦CH¦１日中",
+    "0ozbu\t1¦その｜知《し》らせで｜私達《わたしたち》の｜喜《よろこ》びもひとしおでした。¦The news added to our happiness.¦3¦4gh9¦¦Zifre¦ひとしお",
     "0ozcy\t1¦｜彼《あれ》は｜東京《とうきょう》に｜一年間《いちねんかん》ずっといます。¦He has been in Tokyo for a year.¦3¦26j5¦bunbuku¦CK¦一年間",
     "0ozd8\t1¦わたしは｜去年《きょねん》｜一年《いちねん》｜生《うぶ》でした。¦I was a first year student last year.¦4¦4405¦¦CK¦一年生\t3¦なぜ｜一種《いっしゅ》の｜植物《しょくぶつ》が｜一年生《いちねんせい》の｜草本《そうほん》になったり、｜多年生《たねんせい》の｜木本《もくほん》になったりするのでしょうか。¦I wonder why it is that some plants become annuals and others perennials?¦2¦1n14¦¦rul¦一年生",
     "0ozds\t1¦その｜島《しま》は｜一年中《いちねんじゅう》あたたかい。¦The island is warm all year.¦2¦4g3l¦bunbuku¦CK¦一年中",
@@ -199,6 +202,5 @@ export const PIECE: WordsPiece = {
     "0p3n4\t1¦｜右手《みぎて》がしびれます。¦My right hand is numb.¦4¦42j8¦bunbuku¦CK¦右手",
     "0p3no\t1¦｜右上《みぎうえ》の｜親知《おやし》らずが｜痛《いた》みます。¦My upper right wisdom tooth hurts.¦3¦42j4¦bunbuku¦CK¦右上",
     "0p3ny\t1¦｜右折《うせつ》しなさい、そうすれば｜私《わたし》の｜事務所《じむしょ》が｜見《み》つかります。¦Turn to the right, and you'll find my office.¦3¦42j3¦¦al_ex_an_der¦右折",
-    "0p3oi\t1¦｜本日《ほんじつ》｜乗馬《じょうば》｜後《あと》、｜馬《うま》の｜手入《てい》れをしている｜時《とき》にうっかり｜右足《みぎあし》を｜踏《ふ》まれた。¦Today, after riding, while grooming the horse I carelessly got my right foot trod on.¦1¦1mev¦mookeee¦¦右足\t2¦｜私《わたし》はその｜事《こと》｜故《ゆえ》で｜右足《みぎあし》を｜負傷《ふしょう》した。¦I got my right leg hurt in the accident.¦1¦3fjd¦bunbuku¦CK¦右足",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 4 of 13, from "きょうせいせ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 4 of 13, from "きょうしょ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "きょうしょ\t教書\tC~n19#qimo\t¦message (delivered by the US president or a state governor)¦address\t¦decree¦(papal) bull\tobs¦textbook",
+    "きょうしょ\t挟書\t#1430c\t¦possession of books",
+    "きょうしょ\t校書\t#1oryb\trare¦collation¦examining and comparing¦checking (against the original text)\tarch¦geisha",
+    "きょうせい\t強制\tsC~ni03#qhz2\t¦compulsion¦coercion¦forcing (to do)",
+    "きょうせい\t共生|共棲\tsC~n11#qgnu\t¦coexistence¦living together\tbiol¦symbiosis\tgeol¦paragenesis",
+    "きょうせい\t矯正\tsC~n22#qj3c\t¦correction (of a fault, defect, flaw, etc.)¦remedy¦rectification",
+    "きょうせい\t匡正\ts#qhlg\t¦correction (of a fault, mistake, flaw, etc.)¦remedy¦rectification",
+    "きょうせい\t強勢\t#qi0g\tling¦stress¦accent¦emphasis",
+    "きょうせい\t嬌声\t#xkg6\t¦coquettish voice (of a woman)¦seductive squeal¦alluring cry",
+    "きょうせい\t強請\ts#xtn0\tform¦blackmail¦extortion¦coercion",
+    "きょうせい\t胸声\t#ygms\t¦chest voice",
+    "きょうせい\t教生\t#11r3s\tabbr¦student teacher",
+    "きょうせい\t強盛\tn#1iwek\tarch¦might¦mighty",
+    "きょうせい\t強精\t#1omsd\t¦aphrodisia¦stimulation (sexual)",
+    "きょうせい\t凶星\t#1owz7\t¦star of bad omen",
+    "きょうせい\t叫声\t#1p378\t¦yell¦shout¦cry",
     "きょうせいせいこう\t強制性交\t#1p3ko\tlaw¦forcible sexual intercourse¦rape",
     "きょうせいせいこうとうざい\t強制性交等罪\t#1pic6\tdated,law¦rape¦(crime of) forcible sexual intercourse",
     "きょうどうべんじょ\t共同便所\t#qgz8\t¦public lavatory\tsl¦sexually promiscuous woman",
@@ -493,6 +509,7 @@ export const PIECE: WordsPiece = {
     "こうか\t紅霞\t#1fqbc\t¦crimson mist¦crimson-tinted clouds (e.g. at sunset)",
     "こうか\t紅花\t#1pd6f\t¦red flower\t¦safflower (esp. as an ingredient in traditional Chinese medicine)",
     "こうか\t皇家\t#1phh1\t¦Imperial family",
+    "こうか\t閤下\t#1pl0g\thon,arch¦your Excellency¦his Excellency¦her Excellency",
     "こうがん\t厚顔\tn#rc42\t¦impudence¦audacity¦shamelessness",
     "こうがん\t紅顔\t#rg84\t¦rosy cheeks",
     "こうがん\t睾丸\t#xncc\tanat¦testicle¦testicles¦testes",
@@ -582,20 +599,7 @@ export const PIECE: WordsPiece = {
     "こうしょう\t高商\t#1p07m\thist,abbr¦higher commercial school (pre-WWII)¦commercial college",
     "こうしょう\t高承\t#1pdwz\thon,form¦knowledge¦awareness\thon,form¦acknowledgement¦compliance¦agreement",
     "こうしょう\t後檣\t#1phna\t¦mizzenmast¦mizzen",
-    "こうしょう\t降生|降世\ts#1pjjj\t¦birth of a deity or Buddha as a human being¦descent into this world",
+    "こうしょう\t降生\ts#1pjjj\t¦birth of a deity or Buddha as a human being¦descent into this world",
     "こうしょう\t高声\tn#znv6\t¦loud voice¦high-pitched voice",
-    "こうしょくか\t好色家\t#13ci6\t¦lustful person",
-    "こうしょくぶんがく\t好色文学\t#13chm\t¦erotic or pornographic literature (Edo period)",
-    "こうしょくぼん\t好色本\t#13chw\thist¦pornographic book (Edo period)",
-    "こうしょくもの\t好色物|好色もの\t#1p5c1\t¦pornographic book (Edo period)",
-    "こうしんこく\t後進国\t~m37#r7ry\t¦backward country\tdated,sens¦underdeveloped country¦developing country",
-    "こうせつ\t公設\tC~n21#rb5c\t¦public (institution)",
-    "こうせつ\t降雪\tsC~n23#rhwe\t¦snowfall¦snow",
-    "こうせつ\t巧拙\tC~mt46#red6\t¦skill¦workmanship¦dexterity",
-    "こうせつ\t交接\ts#r9mc\t¦sexual intercourse\tzool¦copulation¦mating",
-    "こうせつ\t巷説\t#zyqu\t¦gossip¦talk about town",
-    "こうせつ\t高説\t#12s7m\thon¦your excellent opinion",
-    "こうせつ\t講説\ts#13bb4\t¦explanation (by lecture)",
-    "こうせつ\t紅雪\t#1jvcw\t¦red snow (due to microscopic algae, yellow sand, etc.)",
   ],
 };

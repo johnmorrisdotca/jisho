@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 3 of 70, from "けり返". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 3 of 70, from "けた上げ数". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "けた上げ数\tけたあげすう",
+    "けた上り\tけたあがり",
+    "けた下\tけたした",
+    "けた位置\tけたいち",
+    "けた移動\tけたいどう",
+    "けた送り\tけたおくり",
+    "けちが付く\tけちがつく",
+    "けちん坊\tけちんぼう",
+    "けち臭い\tけちくさい",
+    "けっこう大変\tけっこうたいへん",
+    "けの汁\tけのしる",
+    "けむに巻く\tけむにまく",
+    "けもの道\tけものみち",
+    "けらけら笑う\tけらけらわらう",
+    "けりが付く\tけりがつく",
+    "けりを付ける\tけりをつける",
+    "けり殺す\tけりころす",
     "けり返す\tけりかえす",
     "けれん味\tけれんみ",
     "けんかが強い\tけんかがつよい",
@@ -752,6 +769,7 @@ export const PIECE: WordsPiece = {
     "しっぽを出す\tしっぽをだす",
     "しっぽを巻く\tしっぽをまく",
     "しっぽを振る\tしっぽをふる",
+    "しっぽ切り\tしっぽきり",
     "しつけ方\tしつけかた",
     "しつけ糸\tしつけいと",
     "しつつ行う\tしつつおこなう",
@@ -815,7 +833,6 @@ export const PIECE: WordsPiece = {
     "しゃれっ気\tしゃれっけ",
     "しゃれ込む\tしゃれこむ",
     "しゃんしゃん大会\tしゃんしゃんたいかい",
-    "しゃ断機\tしゃだんぺき",
     "しゅん烈\tしゅんれつ",
     "しょい込む\tしょいこむ",
     "しょうが湯\tしょうがゆ",
@@ -1243,7 +1260,7 @@ export const PIECE: WordsPiece = {
     "その場合には\tそのばあいには",
     "その場逃れ\tそのばのがれ",
     "その場限り\tそのばかぎり",
-    "その外\tそのほか|そのた",
+    "その外\tそのほか",
     "その実\tそのじつ",
     "その度\tそのたび",
     "その後\tそのあと|そのご|そののち",
@@ -1574,6 +1591,7 @@ export const PIECE: WordsPiece = {
     "だく足\tだくあし",
     "だけが能ではない\tだけがのうではない",
     "だけの事はある\tだけのことはある",
+    "だけ弁当\tだけべんとう",
     "ださ男\tださお",
     "だし巻\tだしまき",
     "だし巻き\tだしまき",
@@ -2359,6 +2377,7 @@ export const PIECE: WordsPiece = {
     "なき友\tなきとも",
     "なぎ倒す\tなぎたおす",
     "なぎ払う\tなぎはらう",
+    "なくし物\tなくしもの",
     "なくても良い\tなくてもいい|なくてもよい",
     "なくて七癖\tなくてななくせ",
     "なくなり次第\tなくなりしだい",
@@ -2483,6 +2502,7 @@ export const PIECE: WordsPiece = {
     "にも増して\tにもまして",
     "にも拘らず\tにもかかわらず",
     "にも関わらず\tにもかかわらず",
+    "にやけ顔\tにやけがお",
     "にやっと笑う\tにやっとわらう",
     "にょた百合\tにょたゆり",
     "によって異なる\tによってことなる",
@@ -2788,23 +2808,5 @@ export const PIECE: WordsPiece = {
     "はこべ塩\tはこべじお",
     "はごいた市\tはごいたいち",
     "はさみを入れる\tはさみをいれる",
-    "はさみ切る\tはさみきる",
-    "はさみ将棋\tはさみしょうぎ",
-    "はさみ焼き\tはさみやき",
-    "はしけ船\tはしけぶね",
-    "はしごを外される\tはしごをはずされる",
-    "はしごを掛ける\tはしごをかける",
-    "はしご段\tはしごだん",
-    "はしご車\tはしごしゃ",
-    "はしご酒\tはしござけ",
-    "はしご飲み\tはしごのみ",
-    "はしご高\tはしごだか",
-    "はした金\tはしたがね",
-    "はしゃぎ声\tはしゃぎごえ",
-    "はし立て\tはしたて",
-    "はし箱\tはしばこ",
-    "はじき出す\tはじきだす",
-    "はじき音\tはじきおん",
-    "はじき飛ばす\tはじきとばす",
   ],
 };

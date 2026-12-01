@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Kanji in the written forms of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 28 of 50, from "獺". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Kanji in the written forms of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 28 of 50, from "獸". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "獸\tそうていじゅう",
     "獺\tかわうそ|うそ|おそ|だつ|らっこ|だっさい|ユーラシアかわうそ|うみうそ|うみおそ|こつめかわうそ|かわうそうおをまつる|にほんかわうそ|おおかわうそ",
     "玄\tげんかん|げんまい|くろうと|くろと|げんかんさき|げんかんばん|げんそん|やしゃご|げんばく|げんぶがん|げんまいちゃ|くろごめ|しんげんぶくろ|おもてげんかん|ゆうげん|うちげんかん|ないげんかん|げんみょう|げんとう|けんとう|くろうとすじ|げんのう|げんかんばらい|げんこう|げんしょうせき|くろうとかたぎ|てんちげんこう|けんぽなし|くろうとはだし|げんぶ|げんむ|げんめい|しょうめんげんかん|げんかんぐち|げんばりょう|げんと|げんどう|げんかんホール|げんしつ|げんちょう|げんちょ|げんそう|そらのげんかん|げんまいこ|はつがげんまい|げんかいつつじ|げんぶがんしつマグマ|げんぶがんしつ|げんえん|そりゅうげんぶがん|げんまいパン|げんせき|こうそげんまい|げんかんマット|げんそば|げんようしゃ|しんげんもち",
     "率\tひりつ|こうりつ|ぜいりつ|しちょうりつ|のびりつ|そっちょく|だりつ|かくりつ|ばいりつ|りりつ|こうりつてき|ねんりつ|しぼうりつ|けいざいせいちょうりつ|しょうりつ|のうりつ|ていりつ|けいそつ|かどうりつ|どうりつ|りつ|しじょうせんゆうりつ|いんそつ|しきじりつ|とうそつ|ひきいる|よたいりつ|そっせん|コストこうりつ|あっしゅくりつ|えんしゅうりつ|おうごんりつ|かくだいりつ|かくりつモデル|かくりつかてい|かくりつごさ|かくりつひょうほん|かくりつへんすう|かくりつみつどかんすう|かくりつろん|かんさんりつ|がんじんりつ|きょくりつ|こうりつか|こうりつこうじょう|しほんりえきりつ|しつぎょうりつ|しゅうりつ|しゅうぎょうりつ|しゅっせきりつ|しんしゅくぜいりつ|しんそつ|しんがくりつ|じんこうみっしゅうりつ|せいちょうりつ|せいはくりつ|せきりつ|せんぶんりつ|あらりつ|ぞうせつりつ",

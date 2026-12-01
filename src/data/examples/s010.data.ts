@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 11 of 144, from "0ngk". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 11 of 145, from "0ngg". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ngga\t1¦｜次《つぎ》の｜瞬間《しゅんかん》ヘラクレスは｜怪獣《かいじゅう》を｜捕《つか》まえた。¦The next instant Hercules caught hold of the monster.¦1¦37ya¦¦¦ヘラクレス",
+    "0ngho\t1¦｜彼女《かのじょ》はハート｜型《がた》のイヤリングをしていた。¦She wore heart-shaped earrings.¦2¦1yt6¦¦CK¦ハート",
+    "0ngi8\t1¦ウーッ、｜今日《きょう》の｜練習《れんしゅう》はいつになくハードで｜辛《から》い。¦Whoo! Today's practice is tough - much harder than usual.¦2¦4w67¦¦¦ハード\t2¦Xbox 360については「いいハードです」と｜開口一番《かいこういちばん》｜切《き》り｜出《だ》した。¦On the Xbox 360 the very first thing he said was \"good hardware.\"¦3¦1l5z¦fcbond¦fcbond¦ハード\t3¦ハードが｜断片化《だんぺんか》を｜起《お》こしてるみたい。¦It looks like your hard disk is fragmented.¦2¦493n¦¦spockofvulcan¦ハード",
     "0ngkq\t1¦｜外付《そとづ》けのハードディスクに｜保存《ほぞん》しといて。¦Save it on the external hard drive.¦1¦3yj2¦small_snow¦CK¦ハードディスク",
     "0ngm4\t1¦あいつはハードボイルドなやつだ。¦He is a hard boiled egg.¦5¦511j¦mookeee¦¦ハードボイルドな",
     "0ngn8\t1¦バイクに｜乗《の》るのとハードロックのコンサートが｜大好《だいす》き。¦I love biking and hard rock concerts.¦3¦491m¦¦CK¦ハードロック",
@@ -233,10 +236,5 @@ export const PIECE: WordsPiece = {
     "0nor6\t1¦ビタミン｜剤《ざい》｜売《う》り｜場《ば》はどこですか。¦Where's the aisle for vitamins?¦1¦48gj¦¦CK¦ビタミン剤",
     "0norq\t1¦東京をビッグミカンってよぼうよ！¦Let's call Tokyo the Big Mikan!¦4¦2ntj¦¦¦ビッグ",
     "0nou8\t1¦これがビッグベンと｜呼《よ》ばれる｜鐘《かね》です。¦This is the bell called Big Ben.¦1¦4oyx¦¦¦ビッグベン",
-    "0nowg\t2¦ビデオで｜映画《えいが》を｜見《み》ました。¦I watched a movie on video.¦4¦48fz¦¦CM¦ビデオ\t3¦ビデオの代金を５回に分けて払った。¦I paid for the video in five installments.¦¦48fy¦small_snow¦AlanF_US¦ビデオ",
-    "0noxk\t1¦ちょっとあなたのビデオカメラを｜見《み》せて｜下《くだ》さい。¦Let me have a look at your video camera.¦5¦4cj4¦¦CN¦ビデオカメラ",
-    "0noy4\t1¦ビデオゲームは｜割《わり》に｜合《あ》わない。¦It doesn't pay to play video games.¦3¦48g1¦¦AlanF_US¦ビデオゲーム",
-    "0noye\t1¦ビデオショップは３時まで営業しています。¦The video shop is open until 3 o'clock.¦2¦48g0¦KK_kaku_¦CN¦ビデオショップ",
-    "0nozi\t1¦｜私《わたし》は｜今朝《けさ》、ビデオテープを｜借《か》りてきた。¦I rented a videotape this morning.¦4¦3d5h¦¦CN¦ビデオテープ",
   ],
 };

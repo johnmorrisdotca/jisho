@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 3 of 316, from "あおはた". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 3 of 317, from "あおはい". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あおはいいろ\t青灰色\t#1phcn\t¦grayish blue¦greyish blue¦ash grey",
+    "あおはしこう\t青嘴鸛\t#1oo7o\t¦Abdim's stork (Ciconia abdimii)¦white-bellied stork",
+    "アオハシコウ\t\t#1oo7o\t¦Abdim's stork (Ciconia abdimii)¦white-bellied stork",
     "アオハタ\t\tU#1ph3g\tuk¦yellow grouper (Epinephelus awoara)¦banded grouper",
     "あおはた\t青羽太\tU#1ph3g\tuk¦yellow grouper (Epinephelus awoara)¦banded grouper",
     "あおはだ\t青肌|青膚\tU#18azq\tuk¦Ilex macropoda (species of holly)",
@@ -128,7 +131,7 @@ export const PIECE: WordsPiece = {
     "あかあり\t赤蟻\t#1btp4\t¦red ant",
     "あかい\t赤い|紅い|朱い\taC~ni15#tnbc\t¦red¦crimson¦scarlet\tcol¦Red¦communist",
     "あかい\t亜界\t#1apfe\tbiol¦subkingdom",
-    "あかいいと\t赤い糸\t#19odi\t¦red string of fate",
+    "あかいいと\t赤い糸\t#19odi\tabbr¦red string of fate",
     "あかいいとでむすばれる\t赤い糸で結ばれる\ti#1ojb0\tid¦to be meant for each other (of a man and woman)¦to be connected through fate¦to be destined to marry (each other)",
     "あかいえか\t赤家蚊\tU#1g3qe\tuk¦common house mosquito (Culex pipiens)¦northern house mosquito",
     "アカイエカ\t\tU#1g3qe\tuk¦common house mosquito (Culex pipiens)¦northern house mosquito",
@@ -720,6 +723,7 @@ export const PIECE: WordsPiece = {
     "あきがっき\t秋学期\t#1pa1y\t¦autumn term (of school)¦fall semester¦autumn quarter",
     "あきがつお\t秋鰹\t#1nhk4\trare¦bonito caught in autumn",
     "あきがら\t空き殻\t#zx6q\t¦empty shell",
+    "あききょうしつ\t空き教室\t#1pl1s\t¦empty classroom",
     "アキギリ\t\tU#1phbr\tuk¦Salvia glabrescens (species of sage)",
     "あきぎり\t秋桐\tU#1phbr\tuk¦Salvia glabrescens (species of sage)",
     "あきくさ\t秋草\t#1160m\t¦plants which flower in autumn (fall)",
@@ -757,9 +761,5 @@ export const PIECE: WordsPiece = {
     "あきすひがい\t空き巣被害\t#1on5g\t¦burglary (carried out while a house is temporarily vacated)",
     "あきずしま\t秋津島|秋津洲|蜻蛉島|蜻蛉洲\t#1160w\tarch¦Japan\tarch¦Yamato Province",
     "あきぜみ\t秋蝉\t#1nhp4\t¦cicadas that sing when autumn comes",
-    "あきぞら\t秋空\t#1j438\t¦autumn sky¦clear blue autumnal sky",
-    "あきた\t秋田\t#1ozb4\t¦Akita (city, prefecture)",
-    "あきたいぬ\t秋田犬\t#zndo\t¦Akita (dog breed)",
-    "あきたかんごふくしだいがく\t秋田看護福祉大学\t#3f398\torganization¦Akita University of Nursing and Welfare",
   ],
 };

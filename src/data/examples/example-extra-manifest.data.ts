@@ -10,9 +10,9 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const EXTRA_EXAMPLE_MANIFEST: EntryManifest = {
   source: "JMdict_e_examp and Tatoeba",
-  release: "2026-11-04",
+  release: "2026-12-01",
   entries: {
-    starts: ["", "0xn"],
+    starts: ["", "0xk"],
     load: [
       () => import("./xs0.data.ts").then((one) => one.PIECE),
       () => import("./xs1.data.ts").then((one) => one.PIECE),

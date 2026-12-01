@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 5 of 13, from "こうな". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 5 of 13, from "こうしょく". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,19 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "こうしょくか\t好色家\t#13ci6\t¦lustful person",
+    "こうしょくぶんがく\t好色文学\t#13chm\t¦erotic or pornographic literature (Edo period)",
+    "こうしょくぼん\t好色本\t#13chw\thist¦pornographic book (Edo period)",
+    "こうしょくもの\t好色物|好色もの\t#1p5c1\t¦pornographic book (Edo period)",
+    "こうしんこく\t後進国\t~m37#r7ry\t¦backward country\tdated,sens¦underdeveloped country¦developing country",
+    "こうせつ\t公設\tC~n21#rb5c\t¦public (institution)",
+    "こうせつ\t降雪\tsC~n23#rhwe\t¦snowfall¦snow",
+    "こうせつ\t巧拙\tC~mt46#red6\t¦skill¦workmanship¦dexterity",
+    "こうせつ\t交接\ts#r9mc\t¦sexual intercourse\tzool¦copulation¦mating",
+    "こうせつ\t巷説\t#zyqu\t¦gossip¦talk about town",
+    "こうせつ\t高説\t#12s7m\thon¦your excellent opinion",
+    "こうせつ\t講説\ts#13bb4\t¦explanation (by lecture)",
+    "こうせつ\t紅雪\t#1jvcw\t¦red snow (due to microscopic algae, yellow sand, etc.)",
     "こうないせいこう\t口内性交\t#rd5a\t¦oral sex¦fellatio",
     "こうはいい\t後背位\t#1fp1s\t¦rear-entry position (sexual position)¦doggy style",
     "こうはちゅう\t硬派厨\t#1m9eo\tnet-sl,derog¦Internet tough guy",
@@ -505,6 +518,7 @@ export const PIECE: WordsPiece = {
     "しぎょう\t士業\t#1olw2\t¦professional occupation¦professional practice",
     "しぎょう\t志業\t#1oxpd\tarch¦ambition (in studies or work)¦ambitious undertaking",
     "しぎょう\t紙業\t#1p0fq\t¦paper industry",
+    "しぎょう\t仕業\ts#1pl9r\t¦operating machinery¦operating a vehicle",
     "しくさる\tし腐る|為腐る\tgU#1ieiy\tuk,derog,ksb¦to do¦to have the nerve to (do)",
     "しぐれ\t時雨\tC~mi33#s7c8\t¦rain shower in late autumn (fall) or early winter\t¦seasonable rain",
     "しけこむ\tしけ込む\tgU#1nal0\tuk¦to slip into (a place) for the purposes of having sex (e.g. a lover's house, hotel, red light district)¦to shack up with\tuk¦to shut oneself away at home (due to lack of money)",
@@ -551,16 +565,5 @@ export const PIECE: WordsPiece = {
     "ししょう\t私傷\t#1pk87\t¦injury sustained outside official duty¦off-duty injury",
     "ししょうくつ\t私娼窟\t#14ayg\tarch¦brothel¦house of ill repute¦red-light district",
     "しじちゅう\t指示厨\t#1p0tf\tnet-sl,derog¦person who posts unwanted advice in the comments section or chat of an online video or live stream (esp. Let's Play videos)¦backseater",
-    "しじゅうきん\t四重禁\t#1gkyy\tBuddh¦four grave prohibitions (killing, theft, adultery, and deceit)",
-    "しじゅうごん\t四重禁\t#1gkyy\tBuddh¦four grave prohibitions (killing, theft, adultery, and deceit)",
-    "しじゅうはって\t四十八手\t#xuqg\tsumo¦the 48 basic techniques\t¦every trick in the book\tcol¦the 48 basic sexual positions",
-    "しず\t賤\t#1c656\tarch¦lowly person¦lowliness\tarch,hum¦I",
-    "しず\t静\t#1oage\t¦quiet¦calm¦still",
-    "シズ\tＳＩＤＳ\t#1p9tx\tmed¦sudden infant death syndrome¦SIDS",
-    "しず\t鎮\t#1c7jq\tarch,Buddh¦a weight\t¦temple supervisor\t¦town (of China)",
-    "しずわ\t後輪\t~m31#zcqw\t¦rear wheel\t¦cantle",
-    "したのけ\t下の毛\t#1oyao\tcol¦pubic hair",
-    "したパイ\t下パイ\t#1jcoo\tvulg,sl¦underboob",
-    "しちしょく\t七色\t~m38#xuuc\t¦seven colours (of the rainbow)¦prismatic colors\tabbr¦blend of seven spices (cayenne, sesame, Japanese pepper, citrus peel, etc.)",
   ],
 };

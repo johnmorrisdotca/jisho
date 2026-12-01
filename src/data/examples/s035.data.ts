@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 36 of 144, from "0r85". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 36 of 145, from "0r7zg". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0r7zg\t1¦ハイジャック｜犯《はん》｜達《たち》は｜飛行機《ひこうき》の｜後部《こうぶ》に｜移《うつ》った。¦The hijackers moved to the rear of the plane.¦2¦491j¦¦CK¦後部",
+    "0r800\t1¦｜後《あと》｜片《かた》づけを｜手伝《てつだ》いましょうか。¦May I help you clear the table?¦2¦3qh5¦small_snow¦CK¦後片づけ",
+    "0r80k\t1¦キング｜牧師《ぼくし》は｜首《くび》を撃たれ、｜後方《こうほう》に｜倒《たお》れた。¦Rev. King fell backwards, shot in the neck.¦1¦4u66¦¦Zifre¦後方",
+    "0r81o\t1¦そのオレンジは｜後味《あとあじ》が｜変《へん》だった。¦The orange left a strange taste in my mouth.¦3¦4klg¦¦CM¦後味",
+    "0r81y\t1¦もうここまで｜来《き》たらやるしかないでしょう。もう｜後戻《あともど》りはできない。¦We've come this far, so we can't stop now. I don't want to backslide.¦3¦462c¦¦thomsmells¦後戻り",
+    "0r83m\t1¦｜私《わたし》はあなたの｜援助《えんじょ》のおかげで｜成功《せいこう》した。¦I succeeded through your help.¦1¦3grp¦¦¦おかげで\t1¦おかげでほぼ｜完徹《かんてつ》だ。¦Thanks to which I was up nearly all night.¦1¦1na3¦¦¦おかげで",
+    "0r83w\t1¦おかげさまで｜助《たす》かりました。¦Thank you very much for your help.¦3¦4vqp¦bunbuku¦CK¦おかげさまで",
+    "0r84q\t1¦｜私《わたし》はお｜母《かあ》さんにおとぎ｜話《ばなし》を｜読《よ》んでもらった。¦I had fairy tales read by my mother.¦4¦3ge9¦¦¦おとぎ話",
     "0r85k\t1¦｜私《わたし》たちの｜先生《せんせい》はごきげんです。¦Our teacher is in a good temper.¦4¦3ks5¦¦¦ごきげん",
     "0r864\t1¦｜私《わたし》たちがおかけしたご｜苦労《くろう》に｜対《たい》してどうしたら｜償《つぐな》いができるでしょう。¦How can we make it up to you for all that you have suffered because of us?¦1¦3l41¦¦papabear¦ご苦労",
     "0r86o\t1¦お｜互《たが》いさまだろ。¦It seems we are in the same boat.¦3¦4vag¦bunbuku¦CK¦お互いさま",
@@ -198,13 +206,5 @@ export const PIECE: WordsPiece = {
     "0rcry\t1¦｜喫煙《きつえん》による｜短期的《たんきてき》な｜影響《えいきょう》には、｜体調《たいちょう》が｜悪《にく》いこと、ぜいぜい｜息《いき》をすること、｜病気《びょうき》に｜対《たい》する｜抵抗力《ていこうりょく》の｜全般的《ぜんぱんてき》な｜低下《ていか》、｜口臭《こうしゅう》、｜肌荒《はだあ》れなどが｜含《ふく》まれる。¦Short-term effects of smoking include unfitness, wheezing, a general vulnerability to illness, bad breath, bad skin and so on.¦¦3x2v¦¦papabear¦口臭",
     "0rcss\t1¦｜他人《たにん》のことには｜口出《くちだ》ししないよう｜彼《あれ》に｜伝《つた》えてくれ。¦Tell him to mind his own business.¦3¦2yw5¦¦CK¦口出し",
     "0rct2\t1¦この｜前《まえ》の｜娘《むすめ》は｜口述《こうじゅつ》｜内容《ないよう》を｜筆記《ひっき》するのも｜無理《むり》だった。｜速記《そっき》なんて｜論外《ろんがい》さ。¦That girl couldn't take things down in longhand, let alone shorthand.¦¦4qbr¦¦CM¦口述",
-    "0rcw4\t1¦｜彼《あれ》はまるで｜何《なん》でも｜知《し》っているかのような｜口《くち》ぶりだ。¦He talks as if he knew everything.¦3¦2dfu¦bunbuku¦CK¦口ぶり",
-    "0rcwe\t1¦｜私《わたし》の｜父《ちち》は｜口数《くちかず》が｜少《すく》ない。¦My father is a man of few words.¦3¦3hna¦small_snow¦CM¦口数が少ない",
-    "0rcy2\t2¦それ、私を口説いてるの？¦Are you making a pass at me?¦3¦4ex7¦small_snow¦CK¦口説いてる",
-    "0rcyc\t1¦｜口先《くちさき》だけの｜御世《みよ》｜辞《ことば》はやめてくれ。¦Don't pay lip service to me.¦3¦3q6f¦KK_kaku_¦sundown¦口先\t2¦｜言葉《ことば》が｜口先《くちさき》まで｜出《で》かかっているのだが、｜自分《じぶん》のいいたいことをどう｜表現《ひょうげん》したらいいのかよくわからない。¦The words are on the tip of my tongue, but I don't quite know how to put what I want to say.¦¦3qt7¦bunbuku¦¦口先",
-    "0rd1e\t1¦｜彼《あれ》は｜断固《だんこ》たる｜口調《くちょう》で「だめだ」と｜言《い》った。¦\"No\", he said in a decided tone.¦2¦26wo¦¦¦口調",
-    "0rd1o\t1¦お｜口直《くちなお》しにミカンをどうぞ。¦Have a satsuma for dessert.¦3¦4v9x¦¦¦口直し",
-    "0rd1y\t1¦｜彼《あれ》はメロディーを｜口笛《くちぶえ》で｜吹《ふ》き｜始《はじ》めた。¦He began to whistle a tune.¦1¦2ddg¦¦CK¦口笛",
-    "0rd32\t1¦その｜物《もの》｜語《かたり》は｜世代《せだい》から｜世代《せだい》へと｜口伝《くちづた》えで｜伝《つた》えられてきた。¦The story has been passed down from generation to generation by word of mouth.¦3¦4fn3¦¦CK¦口伝え",
   ],
 };

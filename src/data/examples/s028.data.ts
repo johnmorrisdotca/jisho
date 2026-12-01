@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 29 of 144, from "0qcdo". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 29 of 145, from "0qc9s". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qc9s\t1¦｜事態《じたい》は｜急変《きゅうへん》した。¦There was a sudden change in the situation.¦1¦38bz¦bunbuku¦CM¦急変\t2¦サイレンが｜急変《きゅうへん》を｜知《し》らせました。¦The siren sounded an emergency.¦3¦1l7x¦fcbond¦fcbond¦急変",
+    "0qcam\t1¦あなたに｜急《きゅう》｜用《よう》がある。¦I have urgent business with you.¦4¦50bn¦¦CK¦急用",
+    "0qcaw\t1¦｜経済回復《けいざいかいふく》の｜遅《おく》れは｜自動車《じどうしゃ》の｜売《う》り｜上《あ》げを｜急落《きゅうらく》させました。¦Slow economic recovery has sent auto sales plummeting.¦2¦3s5s¦¦¦急落",
+    "0qcb6\t1¦この｜急流《きゅうりゅう》で｜泳《およ》ぐのはとても｜無謀《むぼう》なことだ。¦It is very imprudent to swim in the rapids.¦¦4rla¦¦¦急流",
+    "0qcbq\t1¦アフリカの｜難民《なんみん》が｜救《すく》いを｜求《もと》めている。¦Refugees in Africa are seeking help.¦1¦4xrk¦¦CN¦救い\t3¦「｜神《かみ》はわれらの｜救《すく》いである」と｜司祭《しさい》は｜言《い》った。¦\"God is our salvation,\" said the priest.¦1¦52au¦mookeee¦¦救い",
+    "0qcc0\t1¦｜向《む》こうが｜彼女《かのじょ》を｜捕《つか》まえる｜前《さき》に、｜彼女《かのじょ》を｜救《すく》い｜出《だ》せないか。¦Can you help her out before they get her?¦1¦3q5y¦¦¦救い出せない",
+    "0qcck\t1¦その｜犬《いぬ》は｜少女《しょうじょ》の｜命《いのち》を｜救《すく》った。¦The dog saved the girl's life.¦1¦4is9¦¦CK¦救った\t2¦｜神《かみ》だけがあなたを｜救《すく》える。¦Nothing but God can save you.¦1¦33u0¦¦¦救える",
+    "0qccu\t1¦｜彼《かれ》らは｜直《ただ》ちに｜我々《われわれ》の｜救援《きゅうえん》にやってきた。¦They came presently to our rescue.¦1¦22he¦¦sundown¦救援",
+    "0qcd4\t1¦｜救急《きゅうきゅう》｜診察《しんさつ》を｜受《う》けるにはどこへ｜行《い》けばいいですか。¦Where should I go to be admitted into the emergency room?¦1¦3wqy¦¦Dejo¦救急",
     "0qcdo\t1¦｜時《とき》を｜移《うつ》さず｜救急車《きゅうきゅうしゃ》がやってきた。¦An ambulance arrived immediately.¦1¦388n¦¦CK¦救急車",
     "0qcf2\t1¦その｜老人《ろうじん》は｜貧民《ひんみん》｜救済《きゅうさい》に｜多額《たがく》の｜金《かね》を｜寄付《きふ》した。¦The old man contributed a large sum of money to the poor.¦1¦4f0w¦¦CK¦救済",
     "0qcfw\t1¦｜彼《かれ》らはヘリコプターで｜救出《きゅうしゅつ》された。¦They were rescued by helicopter.¦1¦23dk¦¦CK¦救出",
@@ -191,16 +200,5 @@ export const PIECE: WordsPiece = {
     "0qhru\t1¦これと｜言《い》って｜趣味《しゅみ》はないんですが、｜強《し》いて｜言《い》えば、｜音楽《おんがく》｜鑑賞《かんしょう》ですかね。¦I don't know if you'd call it a hobby, but to stretch it a little, you could say music appreciation is my hobby.¦1¦4os6¦¦¦強いて言えば",
     "0qhs4\t1¦｜彼《かれ》らは｜我々《われわれ》に｜服従《ふくじゅう》を｜強《し》いた。¦They enforced obedience upon us.¦1¦236m¦¦¦強いた",
     "0qhsy\t1¦その｜言葉《ことば》で｜彼《あれ》に｜対《たい》する｜疑惑《ぎわく》はさらに｜強《つよ》まった。¦The words confirmed him in his suspicions.¦1¦4iqn¦¦sundown¦強まった",
-    "0qht8\t1¦｜彼《あれ》には｜富《とみ》と｜言《い》う｜強《つよ》みがある。¦He has the advantage of wealth.¦3¦2jmt¦¦CM¦強み",
-    "0qhti\t1¦フロントローラーのスラスト角は２度、多分レース時にはもう少し角度を強める予定です。¦The front-roller thrust angle is 2 degrees, probably there were plans to strengthen that angle a little when racing.¦¦1mzo¦¦¦強める",
-    "0qhu2\t1¦うちの｜一番《いちばん》｜腕利《うでき》きの｜交渉《こうしょう》｜者《もの》はいつも｜強引《ごういん》に｜有利《ゆうり》な｜取《と》り｜引《ひ》きをする。¦Our best negotiators always drive a hard bargain.¦1¦4w3r¦¦¦強引に",
-    "0qhuw\t1¦｜我々《われわれ》は｜組織《そしき》を｜強化《きょうか》しなくてはならん。¦We must beef up our organization.¦1¦3zal¦¦CK¦強化",
-    "0qhvq\t1¦あまり｜強《きょう》｜気《き》になるなよ。¦Don't press your luck, kid.¦4¦4xq3¦KK_kaku_¦Dejo¦強気",
-    "0qhw0\t1¦｜彼《あれ》は｜強健《きょうけん》どころか｜実《じつ》に｜虚弱《きょじゃく》だった。¦So far from being robust, he was extremely weak.¦1¦2bml¦¦¦強健",
-    "0qhwa\t1¦｜大統領《だいとうりょう》は｜強硬路線《きょうこうろせん》をとった。¦The President took a hard line.¦1¦2xz1¦¦CK¦強硬",
-    "0qhx4\t1¦｜日本《にほん》は｜力《ちから》のある｜強国《きょうこく》になっていた。¦Japan has become a powerful nation.¦4¦2mft¦¦CK¦強国",
-    "0qhz2\t1¦｜何《なに》も｜私《わたし》にそれをあきらめるように｜強制《きょうせい》することができない。¦Nothing can force me to give it up.¦3¦40t1¦¦CK¦強制",
-    "0qi06\t1¦｜彼女《かのじょ》は｜強制的《きょうせいてき》に｜私《わたし》を｜一緒《いっしょ》に｜連《つ》れ｜出《だ》した。¦She forced me to go out with her.¦¦1xte¦¦CK¦強制的に",
-    "0qi0q\t1¦｜彼《あれ》は｜父《ちち》にねだってとうとう｜新車《しんしゃ》を｜買《か》ってもらった。¦He finally talked his father into buying a new car.¦3¦25h1¦¦CK¦ねだって",
   ],
 };

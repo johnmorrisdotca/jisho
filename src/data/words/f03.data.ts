@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 4 of 70, from "はじけ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 4 of 70, from "はさみ切". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "はさみ切る\tはさみきる",
+    "はさみ将棋\tはさみしょうぎ",
+    "はさみ焼き\tはさみやき",
+    "はしけ船\tはしけぶね",
+    "はしごを外される\tはしごをはずされる",
+    "はしごを掛ける\tはしごをかける",
+    "はしご段\tはしごだん",
+    "はしご車\tはしごしゃ",
+    "はしご酒\tはしござけ",
+    "はしご飲み\tはしごのみ",
+    "はしご高\tはしごだか",
+    "はした金\tはしたがね",
+    "はしゃぎ回る\tはしゃぎまわる",
+    "はしゃぎ声\tはしゃぎごえ",
+    "はし立て\tはしたて",
+    "はし箱\tはしばこ",
+    "はじき出す\tはじきだす",
+    "はじき音\tはじきおん",
+    "はじき飛ばす\tはじきとばす",
     "はじけ飛ぶ\tはじけとぶ",
     "はす交い\tはすかい",
     "はす向い\tはすむかい",
@@ -192,7 +211,6 @@ export const PIECE: WordsPiece = {
     "ひき続く\tひきつづく",
     "ひき肉\tひきにく",
     "ひき臼\tひきうす",
-    "ひき込む\tひきこむ",
     "ひき逃げ\tひきにげ",
     "ひけを取らない\tひけをとらない",
     "ひけを取る\tひけをとる",
@@ -635,7 +653,7 @@ export const PIECE: WordsPiece = {
     "へそくり金\tへそくりがね",
     "へそで茶を沸かす\tへそでちゃをわかす",
     "へその緒\tへそのお",
-    "へそを曲げる\tへそをまげる",
+    "へそを曲げる\tへそをまげる|へそまげる",
     "へそ出し\tへそだし",
     "へそ出しルック\tへそだしルック",
     "へそ曲がり\tへそまがり",
@@ -700,7 +718,6 @@ export const PIECE: WordsPiece = {
     "ぺんぺん草が生える\tぺんぺんぐさがはえる",
     "ほい駕籠\tほいかご",
     "ほうおう座\tほうおうざ",
-    "ほうが良い\tほうがいい|ほうがよい",
     "ほうき星\tほうきぼし",
     "ほうき目\tほうきめ",
     "ほうじ茶\tほうじちゃ",
@@ -1353,7 +1370,6 @@ export const PIECE: WordsPiece = {
     "やむを得まい\tやむをえまい",
     "やむを得ません\tやむをえません",
     "やむを得ん\tやむをえん",
-    "やむ得ず\tやむえず",
     "やむ方なし\tやむかたなし",
     "やむ終えない\tやむおえない",
     "やむ負えない\tやむおえない",
@@ -1526,6 +1542,7 @@ export const PIECE: WordsPiece = {
     "よって来たる\tよってきたる",
     "よって来る\tよってきたる",
     "よみ人しらず\tよみびとしらず",
+    "よもぎ菊\tよもぎぎく",
     "よもぎ餅\tよもぎもち",
     "よもやま話\tよもやまばなし",
     "よりによって今日\tよりによってきょう",
@@ -2523,15 +2540,5 @@ export const PIECE: WordsPiece = {
     "アンチック体\tアンチックたい",
     "アンチノック剤\tアンチノックざい",
     "アンチノック性\tアンチノックせい",
-    "アンティキティラ島の機械\tアンティキティラとうのきかい",
-    "アンテナ利得率\tアンテナりとくりつ",
-    "アンデス山クイ\tアンデスやまクイ",
-    "アンデス山脈\tアンデスさんみゃく",
-    "アントラキノン染料\tアントラキノンせんりょう",
-    "アントラニル酸\tアントラニルさん",
-    "アントン症候群\tアントンしょうこうぐん",
-    "アンドを取る\tアンドをとる",
-    "アンドラ公国\tアンドラこうこく",
-    "アンドロイドは電気羊の夢を見るか?\tアンドロイドはでんきひつじのゆめをみるか",
   ],
 };

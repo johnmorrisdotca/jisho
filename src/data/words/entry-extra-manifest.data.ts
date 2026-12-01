@@ -9,7 +9,7 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const EXTRA_ENTRY_MANIFEST: EntryManifest = {
   source: "JMdict",
-  release: "2026-11-04",
+  release: "2026-12-01",
   entries: {
     starts: ["", "0t4fm", "11dp", "1br", "1nlu", "1p88x"],
     load: [

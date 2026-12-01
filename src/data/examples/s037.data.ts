@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 38 of 144, from "0rgy". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 38 of 145, from "0rgt". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0rgt8\t1¦｜吹雪《ふぶき》はまる｜一週間《いっしゅうかん》｜荒《あ》れ｜狂《くる》った。¦The snowstorm raged for a full week.¦1¦32zt¦mookeee¦CM¦荒れ狂った",
+    "0rguc\t1¦｜荒稼《あらかせ》ぎしているらしいね。¦I heard you're raking in the money.¦1¦3pth¦¦CK¦荒稼ぎ",
+    "0rgvq\t1¦｜彼《かれ》らは｜風《ふり》と｜荒天《こうてん》のなすがままに、｜航海《こうかい》｜中《うち》に｜行方不明《ゆくえふめい》になった。¦They were lost at sea, at the mercy of wind and weather.¦2¦228a¦¦¦荒天",
+    "0rgw0\t1¦｜荒唐無稽《こうとうむけい》と｜皆《みな》に｜言《い》われた｜彼《あ》のビジネスプランだけど、｜今《いま》となっては｜我々《われわれ》の｜不明《ふめい》を｜恥《は》じるしかないのかね。¦Every one of us who ridiculed his business plan as a bunch of hokum should be embarrassed we did.¦¦3ptg¦¦¦荒唐無稽",
+    "0rgwa\t1¦その｜船《ふね》は｜荒波《あらなみ》にあった。¦The ship encountered rough seas.¦2¦4gtn¦¦sundown¦荒波",
+    "0rgwk\t1¦その｜国《くに》は｜戦争《せんそう》で｜荒廃《こうはい》してしまった。¦The country was wasted by war.¦1¦4iho¦¦¦荒廃",
     "0rgy8\t1¦｜最《もっと》も｜荒涼《こうりょう》たる｜日《ひ》は｜一日中《いちにちじゅう》｜笑《わら》わなかった｜日《ひ》である。¦The most wasted day of all is that on which we have not laughed.¦2¦3ns5¦¦¦荒涼たる",
     "0rgyi\t1¦彼は１０行に１０個の間違いをした。¦He made ten mistakes in as many lines.¦2¦2gza¦¦sundown¦行",
     "0rgys\t1¦ふと通りに目をやると、行き交う人の中に、１人立ち止まり俺を見下ろす者がいた。¦As I glanced at the street there was somebody looking down at me in the middle of those walking past each other.¦¦1mzx¦mookeee¦¦行き交う",
@@ -117,9 +123,9 @@ export const PIECE: WordsPiece = {
     "0rixw\t1¦３１８号室のお客さんに持って行ってあげなさい。¦Take it to the men in Room 318.¦3¦51lt¦e4zh1nmcz¦¦号室",
     "0riy6\t1¦ビュッフェ、またはカフェテリアは９号車にあります。¦The buffet or the cafeteria is in Car 9.¦3¦48co¦¦Dejo¦号車",
     "0rj2m\t1¦このチョッキは｜前《さき》が｜合《あ》わない。¦This waistcoat won't meet at the front.¦3¦4shz¦¦¦合わない\t2¦この｜白《しろ》いコートはあなたによく｜合《あ》うでしょう。¦This white coat will look very nice on you.¦3¦4pwu¦¦CK¦合う\t4¦２人の女性はお互い微笑みあった。¦The two ladies smiled at each other.¦1¦51ob¦arnab¦CK¦あった",
-    "0rj3g\t1¦｜彼《あれ》はその｜破片《はへん》をくっつけ｜合《あ》わした。¦He stuck the broken pieces together.¦2¦2eru¦¦CK¦合わした",
+    "0rj3g\t1¦みんなに｜合《ごう》わしとけ。¦Go along with the crowd.¦3¦46fq¦mookeee¦AlanF_US¦合わし\t2¦お｜金《かね》を｜全部《ぜんぶ》｜合《あ》わしても｜足《た》りないだろう。¦All the money put together still won't be enough.¦3¦4vbh¦¦CM¦合わして\t3¦｜彼《あれ》はその｜破片《はへん》をくっつけ｜合《あ》わした。¦He stuck the broken pieces together.¦2¦2eru¦¦CK¦合わした\t3¦｜握手《あくしゅ》をする｜時《とき》には、｜視線《しせん》を｜合《あ》わすべきだ。¦Our eyes should meet when we shake hands.¦1¦43n8¦¦Dejo¦合わす\t5¦｜私《わたし》は｜収支《しゅうし》を｜合《あ》わすのに｜苦労《くろう》しました。¦I had a hard time making both ends meet.¦3¦3cel¦¦CK¦合わす",
     "0rj3q\t1¦いつも、いつも｜員数《いんずう》｜合《あ》わせなどと｜言《い》われないで、たまには｜嘘《うそ》でも｜良《よ》いから｜一騎当千《いっきとうせん》の｜兵《つわもの》と｜言《い》ってほしいよ。¦You always ask me to join your team because you need one more guy. Come on - just once I'd like you to say it's because I alone am worth ten of them - even if it is a lie.¦¦4wiu¦¦¦合わせ",
-    "0rj40\t1¦あなたの｜計画《けいかく》を｜私《わたし》に｜合《あ》わせなさい。¦Your plan must fit in with mine.¦3¦502f¦¦¦合わせ\t2¦３人は合わせて５０ポンド持っていた。¦The three men had £50 between them.¦3¦51jl¦e4zh1nmcz¦sundown¦合わせて\t4¦｜君《きみ》の｜答《こた》えを｜彼《あ》の｜答《こた》えと｜合《あ》わせてみなさい。¦Check your answers with his.¦3¦3tey¦¦CH¦合わせて\t6¦かれらは｜彼《あ》の｜両足《りょうあし》を｜縛《しば》りあわせた。¦They bound his legs together.¦1¦4uhq¦madoromi¦CM¦あわせた",
+    "0rj40\t1¦｜彼《あれ》は｜仲間《なかま》に｜歩調《ほちょう》を｜合《あ》わせた。¦He matched his gait to his companion's.¦2¦26th¦¦¦合わせた\t1¦｜彼《あれ》は｜自分《じぶん》のふるまいを｜新《あたら》しい｜境遇《きょうぐう》に｜合《あ》わせるよう｜努《つと》めた。¦He tried to adapt his conduct to his new environment.¦¦292r¦¦¦合わせる\t1¦｜私《わたし》たちはその｜曲《きょく》にあわせて｜踊《おど》った。¦We danced to the music.¦2¦3keu¦bunbuku¦CK¦あわせて\t1¦その｜書物《しょもつ》の｜出版《しゅっぱん》は｜著者《ちょしゃ》の｜誕生日《たんじょうび》に｜合《あ》わせられた。¦Publication of the book was timed to coincide with the author's birthday.¦1¦4hkw¦¦CK¦合わせられた\t1¦あなたの｜計画《けいかく》を｜私《わたし》に｜合《あ》わせなさい。¦Your plan must fit in with mine.¦3¦502f¦¦¦合わせ\t1¦｜彼女《かのじょ》は｜彼《あ》のスケジュールに｜自分《じぶん》のスケジュールを｜合《あ》わせた。¦She accommodated her schedule to his.¦¦1vek¦bunbuku¦CM¦合わせた\t1¦｜彼女《かのじょ》はそのドレスに｜合《あ》わせてつけるスカーフを｜選《えら》んだ。¦She chose a scarf to wear with the dress.¦3¦1zfv¦¦CK¦合わせて\t2¦｜彼《あれ》は｜他《た》の｜者《もの》みんなを｜合《あ》わせたよりもたくさんの｜本《もと》を｜持《も》っている。¦He's got more books than all the others put together.¦3¦2772¦¦CM¦合わせた\t2¦｜日本《にほん》の｜人口《じんこう》はイギリスとフランスを｜合《あ》わせたより｜多《おお》い。¦Japan's population is larger than that of Britain and France put together.¦3¦2mky¦¦CN¦合わせた\t2¦｜従業員《じゅうぎょういん》たちは｜力《ちから》を｜合《あ》わせて、｜経営《けいえい》｜側《そば》に｜昇給《しょうきゅう》を｜要求《ようきゅう》した。¦Workers pulled together and asked the management for a raise.¦1¦367n¦¦CM¦合わせて\t2¦｜我々《われわれ》はみんなで｜力《ちから》を｜合《あ》わせてテーブルを｜持《も》ち｜上《あ》げた。¦We lifted the table with our combined strength.¦1¦3zid¦¦aka_aj¦合わせて\t2¦３人は合わせて５０ポンド持っていた。¦The three men had £50 between them.¦3¦51jl¦e4zh1nmcz¦sundown¦合わせて\t3¦かれらは｜彼《あ》の｜両足《りょうあし》を｜縛《しば》りあわせた。¦They bound his legs together.¦1¦4uhq¦madoromi¦CM¦あわせた\t5¦｜君《きみ》の｜答《こた》えを｜彼《あ》の｜答《こた》えと｜合《あ》わせてみなさい。¦Check your answers with his.¦3¦3tey¦¦CH¦合わせて\t6¦｜私《わたし》は｜彼女《かのじょ》の｜顔《かお》にカメラの｜焦点《しょうてん》を｜合《あ》わせた。¦I focused the camera on her face.¦1¦3aab¦¦CK¦合わせた\t6¦父は目覚しを６時にあわせた。¦My father set the alarm for six o'clock.¦3¦1t2s¦small_snow¦CK¦あわせた\t6¦彼女はテレビを６チャンネルに合わせた。¦She tuned her television set to Channel 6.¦3¦1z12¦¦¦合わせた\t6¦｜彼女《かのじょ》は｜花《はな》にピントと｜合《あ》わせようとした。¦She tried to bring the flowers into focus.¦3¦1y2e¦¦¦合わせよう\t8¦｜証拠《しょうこ》は｜揃《そろ》った。アリバイがないことを｜合《あ》わせて｜考《かんが》えると、｜彼《あれ》が｜犯人《はんにん》に｜違《ちが》いない。¦The evidence is laid out before us. Considering that, together with the fact that he has no alibi, there's no question that he's the guilty one.¦¦34wx¦¦¦合わせて\t8¦｜先《さっき》の｜時間《じかん》に｜居眠《いねむ》りした｜分《ふん》も｜合《あ》わせて、｜今度《こんど》の｜試験《しけん》はどうも｜一筋縄《ひとすじなわ》ではいかない｜感《かん》じが｜漂《ただよ》っている。¦Taking into account the time I'd just spent napping, I'm really picking up the sense that this time's exam really won't be straight forward.¦¦1mla¦mookeee¦¦合わせて",
     "0rj5y\t1¦｜彼《かれ》らは｜休戦《きゅうせん》｜条件《じょうけん》で｜合意《ごうい》した。¦They agreed on cease-fire terms.¦1¦234b¦bunbuku¦CM¦合意",
     "0rj7c\t1¦｜私《わたし》の｜兄《あに》は｜試験《しけん》に｜合格《ごうかく》できなかった。¦My brother failed to pass the examination.¦3¦3idw¦bunbuku¦CK¦合格\t2¦｜新車《しんしゃ》はテストを｜受《う》けて｜首尾《しゅび》よく｜合格《ごうかく》した。¦The new car underwent its tests successfully.¦1¦3438¦¦¦合格",
     "0rj7w\t1¦｜合格者《ごうかくしゃ》の｜過半数《かはんすう》は｜大学《だいがく》｜出身者《しゅっしんしゃ》であった。¦The majority of the successful candidates were university graduates.¦¦3pm7¦¦CM¦合格者",
@@ -187,27 +193,5 @@ export const PIECE: WordsPiece = {
     "0rl02\t1¦アメリカへ｜行《い》くくらいなら、｜国内《こくない》にいるほうがましだ。¦You might as well stay at home as go to America.¦3¦4xl9¦¦CM¦国内",
     "0rl1q\t1¦｜貿易《ぼうえき》が｜国富《こくふ》を｜増大《ぞうだい》させた。¦Trade increased the country's wealth.¦2¦1rn4¦¦¦国富",
     "0rl2k\t1¦この国宝は年１回しか拝観を許されない。¦This national treasure can be seen by the public only once a year.¦2¦4r8b¦¦CM¦国宝",
-    "0rl2u\t1¦｜国防《こくぼう》のため｜大《おお》きな｜額《がく》が｜計上《けいじょう》された。¦A considerable amount of money was appropriated for the national defense.¦2¦3pih¦¦CM¦国防",
-    "0rl34\t1¦｜国防総省《こくぼうそうしょう》｜関係者《かんけいしゃ》は、｜異常《いじょう》がいつ｜発生《はっせい》したかについては｜口《くち》を｜閉《と》ざしており、｜飛行《ひこう》の｜詳細《しょうさい》についても｜論評《ろんぴょう》をさけました。¦Pentagon officials won't say when the problem turned up and refused to discuss details about the flight.¦1¦3pig¦¦¦国防総省",
-    "0rl3y\t1¦｜国民《こくみん》は｜歓呼《かんこ》して｜彼《あれ》を｜国王《こくおう》に｜迎《むか》えた。¦The people acclaimed him King.¦1¦3pia¦¦¦国民",
-    "0rl4s\t1¦｜国民総生産《こくみんそうせいさん》は｜一定《いってい》の｜期間《きかん》における｜一国《いっこく》の｜財《たから》｜及《およ》びサービスを｜貨幣価値《かへいかち》で｜計《はか》った｜総《ふさ》｜生産高《せいさんだか》である。¦Gross national product is a nation's total output of goods and services during a given period of time as measured in monetary value.¦1¦3phx¦¦¦国民総生産",
-    "0rl52\t1¦キルビーは１９４８年のギリシャ国民投票にエメット理論を適用した。¦Kilby applied Emmet's theory to his investigation of the referendum held in Greece in 1948.¦1¦4u6w¦¦Zifre¦国民投票",
-    "0rl5c\t1¦｜彼《あれ》は｜国務《こくむ》で｜忙《いそが》しい。¦He is busy with affairs of state.¦3¦2ar1¦¦¦国務",
-    "0rl66\t1¦｜国務長官《こくむちょうかん》は｜対外関係《たいがいかんけい》を｜統括《とうかつ》する。¦The Secretary of State administers foreign affairs.¦1¦3phv¦¦¦国務長官",
-    "0rl70\t1¦｜老人《ろうじん》のための｜国立《こくりつ》の｜病院《びょういん》がもっとあってしかるべきだ。¦There should be more national hospitals for old people.¦3¦1nn5¦mookeee¦CK¦国立の",
-    "0rl7u\t1¦ＵＮは「国連」を表します。¦UN stands for the United Nations.¦3¦515w¦Sim5634¦CK¦国連",
-    "0rl8o\t1¦｜国連総会《こくれんそうかい》は｜停戦《ていせん》｜決議案《けつぎあん》を｜採択《さいたく》した。¦The United Nations General Assembly adopted the cease-fire resolution.¦1¦3phl¦¦CM¦国連総会",
-    "0rl9s\t1¦あなたの｜菜園《さいえん》で｜作《つく》れる｜穀物《こくもつ》や｜野菜《やさい》を｜食《た》べて｜生活《せいかつ》する｜方《ほう》がずっと｜安上《やすあ》がりだ。¦It's much cheaper to live on grains and vegetables you can grow in your garden.¦1¦5003¦¦Lumi_alt¦穀物",
-    "0rlam\t1¦ビタミンＥを豊富に含む食物には、濃い緑色をした菜っ葉類・豆類・ナッツ類・全粒穀類がある。¦Foods rich in vitamin E include dark-green, leafy vegetables, beans, nuts and whole-grain cereals.¦1¦48gl¦wat¦CM¦穀類",
-    "0rlb6\t1¦｜救援機《きゅうえんき》は｜強風《きょうふう》と｜酷寒《こっかん》に｜対処《たいしょ》しなければならなかった。¦The rescue flight had to reckon with strong winds and freezing temperatures.¦1¦3wr7¦¦AlanF_US¦酷寒",
-    "0rlbq\t1¦｜酷使《こくし》されている｜不法《ふほう》｜外国人労働者《がいこくじんろうどうしゃ》は｜制度《せいど》の｜隙間《すきま》にこぼれ｜落《お》ちてしまうことが｜多《おお》いのです。¦Mistreated illegal foreign workers often fall between the cracks of the social system.¦¦3phg¦¦shekitten¦酷使",
-    "0rlde\t1¦２匹犬を飼っているが、１匹は白でもう１匹は黒だ。¦I have two dogs. One is white and the other black.¦1¦51mv¦e4zh1nmcz¦CK¦黒",
-    "0rldo\t1¦｜丈《たけ》の｜長《なが》い｜黒《くろ》いコートを｜着《き》た、あの｜長身《ちょうしん》の｜男《おとこ》だった。¦It was the tall man in the long, black coat.¦¦34sv¦¦¦黒い\t2¦ナンシーはヘレンよりもほんのすこし｜色《いろ》が｜黒《くろ》い。¦Nancy is a shade darker than Helen.¦4¦49ji¦¦Dejo¦黒い\t3¦｜州知事《しゅうちじ》は｜黒《くろ》い｜金《かね》に｜手《て》をつけました。¦The governor took the money out of a slush fund.¦2¦36dl¦¦CK¦黒い",
-    "0rlei\t1¦その｜講堂《こうどう》はひどく｜黒《くろ》ずんでいる。その｜原因《げんいん》の｜一《ひと》つは｜酸性雨《さんせいう》である。¦The auditorium is terribly stained. It is, in part, due to acid rain.¦1¦4ijy¦¦¦黒ずんでいる",
-    "0rles\t1¦その｜黒《くろ》っぽいコートは｜彼女《かのじょ》の｜浅黒《あさぐろ》い｜肌《はだ》には｜合《あ》わない。¦That dark coat does not match her dark skin.¦2¦4igx¦¦orcrist¦黒っぽい",
-    "0rlie\t1¦｜彼《あれ》は｜常《つね》に｜黒《くろ》メガネをかけている。¦He always wears dark glasses.¦3¦2881¦¦CK¦黒メガネ",
-    "0rljs\t1¦｜待《ま》っていたのは｜黒光《くろびか》りのする｜大型車《おおがたしゃ》だった。¦The waiting car was big and black and shiny.¦2¦2yfm¦mookeee¦¦黒光り",
-    "0rll6\t1¦あの｜人《ひと》は｜眼《め》の｜横《よこ》にほくろがある。¦That person has a mole at the side of his eye.¦1¦4y12¦mookeee¦¦ほくろ",
-    "0rllq\t1¦｜今月《こんげつ》は｜黒字《くろじ》である。¦We are in the black this month.¦4¦3p2e¦small_snow¦CC¦黒字",
   ],
 };

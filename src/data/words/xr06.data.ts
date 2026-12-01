@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 7 of 13, from "じむくろー". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 7 of 13, from "じぷ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ジプシー\t\tC~g#mtn6\tsens¦gypsy¦gipsy",
+    "じへいしょうじ\t自閉症児\t#18w2w\tsens¦autistic child",
+    "じポ\t児ポ\t#1oqmk\tabbr¦child pornography",
+    "じポほう\t児ポ法\t#1p7wy\tabbr¦Act on Regulation and Punishment of Acts Relating to Child Prostitution and Child Pornography, and the Protection of Children",
+    "ジミンガ\t\t#1orpa\tsl,derog¦it's the Liberal Democratic Party of Japan's fault¦LDP-blamer",
+    "ジミンガー\t\t#1orpa\tsl,derog¦it's the Liberal Democratic Party of Japan's fault¦LDP-blamer",
+    "ジムクロウ\t\t#mtok\tsens,derog¦Jim Crow¦black person\t¦segregation of blacks¦discrimination against blacks",
     "ジムクロー\t\t#mtok\tsens,derog¦Jim Crow¦black person\t¦segregation of blacks¦discrimination against blacks",
     "じゃいんかい\t邪淫戒|邪婬戒\t#1oy9w\tBuddh¦precept of marital chastity and sexual restraint¦precept of brahmacharya",
     "じゃくがい\t若害\t#1pbnw\tsl,derog¦problems caused by young people¦juvenile problem",
@@ -319,6 +326,7 @@ export const PIECE: WordsPiece = {
     "せいかん\t製函\t#1oy6h\t¦(cardboard) box manufacture",
     "せいかん\t正看\t#1pa8g\tabbr¦registered nurse¦RN",
     "せいかん\t星漢\t#1pfnn\trare,astron¦Milky Way",
+    "せいかん\t制汗\t#1pl95\t¦suppression of perspiration¦sweat reduction",
     "せいかんエステ\t性感エステ\t#1j4a6\t¦beauty parlour offering sexual massages",
     "せいかんせんしょう\t性感染症\t#1k6u8\tmed¦sexually transmitted infection¦STI¦sexually transmitted disease",
     "せいがんぐ\t性玩具\t#1ovnx\t¦sex toy",
@@ -633,15 +641,5 @@ export const PIECE: WordsPiece = {
     "セし\tセ氏\tC~i#yixa\tabbr¦Celsius¦centigrade",
     "せし\t狭し\t#1mib8\tarch¦narrow¦confined¦small\tarch¦narrow¦confined¦small",
     "せっきょうぼうず\t説教坊主\t#17wle\tderog¦tub-thumping preacher¦preacher (priest) who is good at delivering a sermon¦pulpiteer",
-    "セックス\t\tsC~ig#n156\t¦sex¦sexual intercourse\t¦gender¦(one's) sex",
-    "セックスアピール\t\t#1ggm0\t¦sex appeal",
-    "セックスいぞんしょう\tセックス依存症\t#1m45s\t¦sexual addiction¦sex dependency",
-    "セックスさんぎょう\tセックス産業\t#zb5e\t¦sex industry",
-    "セックスシンボル\t\t#1h0j8\t¦sex symbol",
-    "セックスシーン\t\t#1ovsk\t¦sex scene",
-    "セックスストライキ\t\t#1ov77\t¦sex strike",
-    "セックステ\t\t#1gbiy\tabbr¦sexual technique",
-    "セックステクニック\t\t#1gbio\t¦sexual technique",
-    "セックスレス\t\tn#1icea\t¦sexless¦without sex¦sexlessness",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 3 of 219, from "0lriy". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 3 of 219, from "0lrfc". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0lrfc\t\tアクター|アクタ\tn¦¦actor",
+    "0lrfm\t\tアクチニウム\tn¦¦actinium (Ac)",
+    "0lrfw\t\tアクティブディフェンス|アクティブ・ディフェンス\tn¦¦active defense¦active defence",
+    "0lrg6\t\tアクチュアリティー\tn¦¦actuality",
+    "0lrgg\t\tアクチュアル|アクチャル\tadj-na,n¦¦actual",
+    "0lrgq\t\tアクチュアルタイム|アクチュアル・タイム\tn¦¦actual time",
+    "0lrh0\t\tアクティビティ|アクティビティー~sk|アクティヴィティ~sk|アクテビティ~sk|アクティヴィティー~sk|アクテビティー~sk\tn¦¦activity",
+    "0lrha\t\tアクティブ|アクティヴ~sk|アクチブ~sk\tadj-na¦¦active",
+    "0lrhu\t\tアクティブソーラーハウス|アクティブ・ソーラー・ハウス\tn¦¦active solar house",
+    "0lri4\t\tアクティブホーミング|アクティブ・ホーミング\tn¦¦active homing",
+    "0lrie\t\tアクティベーション|アクチベーション~rk\tn¦¦activation\tn¦abbr,comp¦product activation¦プロダクトアクティベーション",
     "0lriy\t\tアクトレス\tn¦¦actress",
     "0lrji\t\tアクリル\tn,adj-no¦¦acrylic (esp. fibre or resin)¦ger~Acryl",
     "0lrjs\tアクリル酸\tアクリルさん\tn¦chem¦acrylic acid",
@@ -351,7 +362,7 @@ export const PIECE: WordsPiece = {
     "0luko\t\tアルト\tn¦music¦alto¦ita~",
     "0lul8\t\tアルバイト\tn,vs,vi¦¦part-time job¦side job¦ger~Arbeit\tn¦¦part-time worker",
     "0luli\t\tアルバトロス\tn¦¦albatross (seabird)¦アホウドリ\tn¦golf¦albatross (score)¦double eagle",
-    "0lum2\t\tアルバム\tn¦¦album",
+    "0lum2\t\tアルバム\tn¦¦album (for photographs, stamps, etc.)\tn¦music¦album (collection of recorded music)",
     "0lumc\t\tアルパイン\tn¦¦alpine",
     "0lumm\t羊駱駝~rK\tアルパカ~gikun\tn¦uk¦alpaca (Vicugna pacos)",
     "0lumw\t\tアルビノ|アルビーノ\tn¦¦albino",
@@ -399,7 +410,7 @@ export const PIECE: WordsPiece = {
     "0luz4\t\tアングロアラブ\tn¦¦Anglo-Arab",
     "0luze\t\tアングロサクソン|アングロ・サクソン\tn¦¦Anglo-Saxon",
     "0luzo\t\tアンケート\tn¦¦questionnaire¦survey¦poll¦fre~enquête",
-    "0luzy\t\tアンコール\tn,vs,vt,vi¦¦encore",
+    "0luzy\t\tアンコール\tn,vs,vt,vi¦music¦encore\tn¦¦repeat performance¦rerun¦repeat broadcast",
     "0lv08\t\tアンコールアワー|アンコール・アワー\tn¦¦time slot for reruns of popular TV shows¦engw~encore hour",
     "0lv0s\t\tアンサーフォン|アンサーホン|アンサホン~sk\tn¦rare¦answerphone¦answering machine¦留守番電話",
     "0lv12\t\tアンサンブル\tn¦music¦ensemble¦fre~\tn¦music¦harmony (between performers)¦coordination\tn¦¦ensemble (of clothes)¦outfit¦suit",
@@ -820,7 +831,7 @@ export const PIECE: WordsPiece = {
     "0lypu\t\tインポート\tn¦¦import¦imported goods\tn,vs,vt¦comp¦importing (data)¦エクスポート・2",
     "0lyq4\t\tインポシブル|インポッシブル\tadj-na¦¦impossible",
     "0lyr8\t\tインライン\tn,adj-no¦comp¦in-line¦inline",
-    "0lys2\t\tインヴァリアント\tn¦¦invariant",
+    "0lys2\t\tインバリアント|インヴァリアント~sk\tn¦¦invariant",
     "0lysc\t\tインヴェンション|インベンション\tn¦¦invention",
     "0lytg\tイ短調\tイたんちょう\tn¦music¦A minor",
     "0lytq\tイ長調\tイちょうちょう\tn¦music¦A major",
@@ -861,7 +872,7 @@ export const PIECE: WordsPiece = {
     "0lz7w\t\tウイニングショット|ウィニングショット|ウイニング・ショット|ウィニング・ショット\tn¦sports¦winning shot (tennis, ball games)",
     "0lz86\t\tウイニングボール|ウィニングボール|ウイニング・ボール|ウィニング・ボール\tn¦baseb¦winning ball",
     "0lz8g\t\tウィリー|ウイリー\tn¦¦wheelie",
-    "0lz8q\t\tウイルス|ウィルス\tn¦¦virus¦lat~",
+    "0lz8q\t\tウイルス|ウィルス\tn¦¦virus¦lat~\tn¦abbr,comp¦computer virus¦virus¦コンピューターウイルス",
     "0lz9a\t\tウインク|ウィンク\tn,vs,vi¦¦wink",
     "0lz9k\t\tウイング|ウィング\tn¦¦wing (of a bird, aircraft, etc.)\tn¦sports¦wing (in soccer, rugby, etc.)¦winger\tn¦¦wing (of a building)\tn¦¦unbalanced edge (in othello)",
     "0lz9u\t\tウイングカラー|ウイング・カラー\tn¦¦wing collar",
@@ -1117,17 +1128,5 @@ export const PIECE: WordsPiece = {
     "0m1kw\t\tエシャロット\tn¦¦shallot¦fre~échalote\tn¦¦Chinese onion (harvested when young; Allium chinense)¦Chinese scallion¦エシャレット|ラッキョウ・1",
     "0m1lg\t埃及~ateji,rK\tエジプト|エジブト~sk\tn¦uk¦Egypt",
     "0m1lq\tＳ|ｓ\tエス\tn¦¦S¦s\tn¦¦south\tn¦¦sulfur¦硫黄\tpref¦¦nth year in the Shōwa era (1926.12.25-1989.1.7)¦昭和・1\tn¦¦small\tn¦¦second\tn¦gramm¦subject¦主語\tn¦¦sadist¦sadistic¦Ｍ・3\tn¦¦sister (female partner in a homosexual relationship)\tn¦¦S rank (top rank on a SABCDEF scale)¦S grade¦best class¦likely from スーパー or スペシャル",
-    "0m1m0\tＳＦ\tエス・エフ|エスエフ~sk\tn¦¦science fiction¦sci-fi¦SF",
-    "0m1ma\tＳＭ\tエス・エム|エスエム~sk\tn¦¦SM¦S&M¦sado-masochism\tn¦¦shopping mall",
-    "0m1mk\tＳＯＳ\tエス・オー・エス|エスオーエス~sk\tn¦¦SOS (distress signal)",
-    "0m1n4\t\tエスカルゴ\tn¦¦(edible) snail (esp. Roman snail, Helix pomatia)¦fre~escargot",
-    "0m1ne\t\tエスカレーション\tn¦¦escalation",
-    "0m1no\t\tエスカレーター|エスカレータ\tn¦¦escalator",
-    "0m1ny\t\tエスカレート\tn,vs,vi¦¦escalation",
-    "0m1o8\t\tエスカロップ|エスカロープ~sk|エスカロプ~sk\tn¦¦escalope¦fre~",
-    "0m1oi\t\tエスキス|エスキース\tn¦¦sketch¦fre~esquisse",
-    "0m1os\t\tエスキモー\tn¦¦Eskimo¦イヌイット",
-    "0m1p2\t\tエスクワイア\tn¦¦esquire",
-    "0m1pc\t\tエスケープ\tn,vs,vi¦¦escape\tn,vs,vt¦dated¦skipping (a class)¦cutting class¦cutting school¦playing truant\tn¦comp¦escape (key)¦エスケープキー\tn¦¦escapement (clock mechanism)¦脱進機",
   ],
 };

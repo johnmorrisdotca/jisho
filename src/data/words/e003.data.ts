@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 4 of 219, from "0m1pm". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 4 of 219, from "0m1m". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0m1m0\tＳＦ\tエス・エフ|エスエフ~sk\tn¦¦science fiction¦sci-fi¦SF",
+    "0m1ma\tＳＭ\tエス・エム|エスエム~sk\tn¦¦SM¦S&M¦sado-masochism\tn¦¦shopping mall",
+    "0m1mk\tＳＯＳ\tエス・オー・エス|エスオーエス~sk\tn¦¦SOS (distress signal)",
+    "0m1n4\t\tエスカルゴ\tn¦¦(edible) snail (esp. Roman snail, Helix pomatia)¦fre~escargot",
+    "0m1ne\t\tエスカレーション\tn¦¦escalation",
+    "0m1no\t\tエスカレーター|エスカレータ\tn¦¦escalator",
+    "0m1ny\t\tエスカレート\tn,vs,vi¦¦escalation",
+    "0m1o8\t\tエスカロップ|エスカロープ~sk|エスカロプ~sk\tn¦¦escalope¦fre~",
+    "0m1oi\t\tエスキス|エスキース\tn¦¦sketch¦fre~esquisse",
+    "0m1os\t\tエスキモー\tn¦¦Eskimo¦イヌイット",
+    "0m1p2\t\tエスクワイア\tn¦¦esquire",
+    "0m1pc\t\tエスケープ\tn,vs,vi¦¦escape\tn,vs,vt¦dated¦skipping (a class)¦cutting class¦cutting school¦playing truant\tn¦comp¦escape (key)¦エスケープキー\tn¦¦escapement (clock mechanism)¦脱進機",
     "0m1pm\t\tエスコート\tn,vs,vt¦¦escort",
     "0m1q6\tＳサイズ\tエスサイズ|エス・サイズ\tn¦¦S size¦small size",
     "0m1qg\t\tエスタブリッシュメント|イスタブリッシュメント~sk|エスタブリシュメント~sk\tn¦¦establishment\tn¦¦the Establishment",
@@ -581,7 +593,7 @@ export const PIECE: WordsPiece = {
     "0m6p2\t\tオプティマイズ\tn¦¦optimize¦optimise",
     "0m6pc\t\tオプトエレクトロニクス\tn¦¦optoelectronics",
     "0m6pm\t\tオベリスク\tn¦¦obelisk¦fre~obélisque",
-    "0m6q6\t\tオペ\tn,vs¦abbr¦operation¦オペレーション",
+    "0m6q6\t\tオペ\tn,vs¦abbr¦operation¦オペレーション・1",
     "0m6qg\t\tオペーク\tn¦¦opaque",
     "0m6qq\t\tオペコード\tn¦comp¦operation code¦op-code",
     "0m6rk\t\tオペラ\tn¦music¦opera¦ita~",
@@ -590,7 +602,7 @@ export const PIECE: WordsPiece = {
     "0m6se\t\tオペラハウス|オペラ・ハウス\tn¦¦opera house",
     "0m6so\t\tオペランド\tn¦comp¦operand",
     "0m6sy\t\tオペレーショナル\tadj-na¦¦operational",
-    "0m6t8\t\tオペレーション\tn¦¦operation",
+    "0m6t8\t\tオペレーション\tn¦¦operation¦running (of equipment, etc.)\tn¦med¦surgery¦surgical operation\tn¦finc¦open market operation (by a central bank)\tn¦mil¦military operation\tn¦math¦mathematical operation",
     "0m6ti\t\tオペレーションズ\tn¦¦operations",
     "0m6ts\t\tオペレーションズリサーチ|オペレーションズ・リサーチ\tn¦¦operations research¦OR",
     "0m6u2\t\tオペレーションセンター|オペレーション・センター\tn¦¦operation center¦operation centre",
@@ -893,7 +905,7 @@ export const PIECE: WordsPiece = {
     "0m9eu\t\tカラーマーカー|カラー・マーカー\tn¦¦color marking pen¦colour marking pen",
     "0m9f4\t\tカラーリンス|カラー・リンス\tn¦¦color rinse¦colour rinse",
     "0m9fe\t\tカラーレス\tadj-na,adj-no¦¦collarless",
-    "0m9fo\t空オケ~rK\tカラオケ~~~!|からオケ\tn¦uk¦karaoke¦from 空 and オーケストラ",
+    "0m9fo\t空オケ~rK\tカラオケ~~~!|からオケ\tn¦uk¦karaoke¦from 空 and オーケストラ\tn¦uk¦karaoke backing track¦recorded accompaniment (without vocals)\tn¦uk¦karaoke machine",
     "0m9g8\t\tカラチ\tn¦¦Karachi",
     "0m9gi\t\tカラット\tn¦¦carat (unit of weight for gemstones and pearls)\tn¦¦karat (measure of purity of gold)¦carat",
     "0m9gs\t\tカラフル\tadj-na¦¦colorful¦colourful",
@@ -1093,7 +1105,7 @@ export const PIECE: WordsPiece = {
     "0mb5c\t\tキーホール\tn¦¦keyhole",
     "0mb5m\t\tキーホールジャーナリズム|キーホール・ジャーナリズム\tn¦¦keyhole journalism",
     "0mb5w\t\tキーホルダー|キー・ホルダー\tn¦¦keychain¦key chain¦engw~key holder\tn¦¦key ring (encryption)",
-    "0mb66\t\tキーボード\tn¦¦keyboard",
+    "0mb66\t\tキーボード\tn¦¦keyboard (of a computer, typewriter, etc.)\tn¦music¦keyboard (of a piano, organ, etc.)\tn¦music¦keyboard instrument (esp. an electronic keyboard)",
     "0mb6g\t\tキーポイント|キー・ポイント\tn¦¦key point¦the key",
     "0mb6q\t\tキーマーケット|キー・マーケット\tn¦¦key market",
     "0mb70\t\tキーマップ\tn¦¦key-map",
@@ -1199,21 +1211,5 @@ export const PIECE: WordsPiece = {
     "0mc1u\t\tキャンセル\tn,vs,vt¦¦cancellation¦eng~cancel\tn,vs,vt¦¦cancelling (a person, e.g. for an inflammatory remark)¦cancel culture",
     "0mc24\t\tキャンター\tn¦¦canter",
     "0mc2o\t\tキャンディ|キャンディー|キャンデー~sk\tn¦¦candy¦sweets",
-    "0mc38\t\tキャンドル\tn¦¦candle",
-    "0mc3i\t\tキャンドルサービス|キャンドル・サービス\tn¦¦candlelight service (e.g. in a church)\tn¦¦ceremony during a wedding reception where the bride and the groom go from table to table lighting a candle at each",
-    "0mc3s\t\tキャンドルスティック\tn¦¦candlestick",
-    "0mc42\t\tキャンバス|カンバス|キャンヴァス\tn¦¦canvas\tn¦baseb¦base¦キャンバス",
-    "0mc4c\t\tキャンパー\tn¦¦camper",
-    "0mc4m\t\tキャンパス\tn¦¦campus",
-    "0mc56\t\tキャンパスシューズ|キャンパス・シューズ\tn¦¦campus shoes",
-    "0mc5g\t\tキャンピング\tn¦¦camping",
-    "0mc5q\t\tキャンピングカー|キャンピング・カー\tn¦¦mobile home¦camper-van¦RV¦engw~camping car",
-    "0mc60\t\tキャンプ\tn,vs,vi¦¦camp¦camping",
-    "0mc6a\t\tキャンプイン|キャンプ・イン\tn¦¦beginning training camp¦engw~camp in",
-    "0mc6k\t\tキャンプサイト|キャンプ・サイト\tn¦¦camp site",
-    "0mc6u\t\tキャンプファイヤー|キャンプファイア|キャンプファイアー\tn¦¦campfire",
-    "0mc74\t\tキャンベラ|カンベラ~sk\tn¦¦Canberra (Australia)",
-    "0mc7e\t\tキャンペーン\tn¦¦(sales) promotion¦(sales, advertising) campaign\tn¦¦campaign (for an election, social change, etc.)¦movement¦drive (fund-raising, recruitment, etc.)\tn¦¦(military) campaign",
-    "0mc7o\t\tキャンペーンセール|キャンペーン・セール\tn¦¦sales campaign¦engw~campaign sale",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 42 of 144, from "0rzp". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 42 of 145, from "0rz9". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0rz9e\t1¦この｜侮辱《ぶじょく》はきっと｜仕返《しかえ》しをしてやるから。¦I'll get even with you for this insult!¦1¦4psz¦¦CE¦仕返し",
+    "0rz9o\t1¦｜彼《あれ》を｜待《ま》つより｜仕方《しかた》がない。¦All we can do is to wait for him.¦3¦21xp¦¦CK¦仕方がない\t2¦｜自分《じぶん》でやったことだから｜仕方《しかた》がないね。¦You brought it on yourself.¦¦37pn¦¦CK¦仕方がない\t3¦そんなに｜健康《けんこう》のことを｜心配《しんぱい》しても｜仕方《しかた》がない。¦There is no sense in your worrying about your health so much.¦1¦4dma¦¦CK¦仕方がない\t4¦｜全《まった》くあの｜男《おとこ》は｜仕方《しかた》がないうそつきだ。¦He is simply a hopeless liar.¦3¦4px3s¦JimBreen¦JimBreen¦仕方がない\t5¦コーヒーが｜飲《の》みたくて｜仕方《しかた》がない。¦I'm dying for a cup of coffee.¦4¦4tkc¦bunbuku¦CK¦仕方がない",
+    "0rz9y\t1¦｜彼《あれ》は｜遊《あそ》んでばかりでしかたのない｜奴《やつ》だ。¦He is always idling about and good for nothing.¦1¦24kd¦¦¦しかたのない",
+    "0rza8\t5¦パーティーが｜待《ま》ち｜遠《どお》しくて｜仕方《しかた》ない。¦I just can't wait for the party.¦3¦496n¦KK_kaku_¦orcrist¦仕方ない",
+    "0rzbw\t2¦｜仕様《しよう》、｜価格《かかく》は｜変更《へんこう》することがあります。¦Specifications and price are subject to change.¦1¦3meo¦¦CK¦仕様",
+    "0rzc6\t1¦｜彼《あ》の｜発言《はつげん》は｜他《ほか》に｜解釈《かいしゃく》のしようがない。¦His remarks allow of no other interpretation.¦1¦2hru¦¦¦しようがない\t2¦｜今回《こんかい》はあきらめな。しょうがないよ。¦Give up on this one. You're wasting your time.¦3¦3p3q¦small_snow¦CM¦しょうがない\t3¦｜空席《くうせき》があるのに｜立《た》っていてもしょうがない。¦There is no sense in standing when there are seats available.¦3¦3ud3¦¦CK¦しょうがない\t4¦あの｜子《こ》はしょうがない｜子《こ》だ。¦That child is impossible.¦5¦4y7v¦¦CM¦しょうがない\t5¦｜今日《きょう》は、もうだるくてしょうがない。¦I've had it for today. I'm too tired.¦5¦3ol0¦bunbuku¦¦しょうがない",
+    "0rzda\t1¦その｜上《うえ》｜着《ちゃく》の｜仕立《した》ては｜長《なが》すぎた。¦The jacket was cut too long.¦4¦4h8u¦¦Lumi_alt¦仕立て",
+    "0rzdk\t1¦｜生地《きじ》を｜預《あず》ければドレスを｜仕立《した》ててくれますか。¦Will you make me up a dress if I give you the material?¦2¦3260¦¦¦仕立てて",
+    "0rzdu\t1¦｜彼《あれ》は｜息子《むすこ》を｜仕立屋《したてや》に｜奉公《ほうこう》に｜出《だ》した。¦He bound his son to a tailor.¦1¦2792¦¦¦仕立屋",
+    "0rzhg\t1¦｜病気《びょうき》のため｜本日《ほんじつ》はうかがうことができませんでした。¦On account of illness, I couldn't call on you today.¦4¦1tsg¦¦¦うかがう\t2¦｜体重《たいじゅう》をおうかがいしてもよろしいですか。¦May I ask you what your weight is?¦4¦2ygo¦¦jakov¦おうかがい\t3¦ワイルダー｜氏《し》よりあなたのメールアドレスを｜伺《うかが》いました。¦Mr Wilder gave me your e-mail address.¦1¦447c¦¦Dejo¦伺いました",
+    "0rzi0\t1¦｜使《つか》いの｜途中《とちゅう》｜道草《みちくさ》をくうな。¦Don't delay on this errand.¦3¦3mej¦¦¦使い\t4¦ひとことで｜言《い》えば、｜彼《あれ》はおべっか｜使《つか》いだ。¦In a word, he is a flatterer.¦3¦48e7¦arnab¦AlanF_US¦使い",
+    "0rzik\t1¦｜彼《あれ》は｜英語《えいご》をうまく｜使《つか》いこなす。¦He has a good command of English.¦3¦2cmm¦¦CK¦使いこなす",
+    "0rziu\t1¦そのお｜金《かね》は｜使《つか》い｜果《は》たしてはいません。¦The money has not been used up.¦3¦4kl7¦¦CK¦使い果たして",
+    "0rzjo\t1¦とうとう｜使《つか》い｜慣《な》れた｜車《くるま》を｜処分《しょぶん》しました。¦We finally got rid of our old car.¦¦4b9r¦small_snow¦CK¦使い慣れた",
+    "0rzjy\t1¦さびつかせてしまうより｜使《つか》い｜古《ふる》す｜方《ほう》が｜良《い》い。¦It is better to wear out than to rust out.¦3¦4n8v¦¦¦使い古す",
+    "0rzk8\t1¦｜彼《あれ》は｜私《わたし》の｜資金《しきん》をすっかり｜使《つか》い｜込《こ》んでしまった。¦He has really made a hole in my finances.¦3¦29ng¦¦¦使い込んで",
+    "0rzm6\t1¦｜科学者《かがくしゃ》の｜中《なか》には｜百年《ひゃくねん》｜以内《いない》に｜世界《せかい》の｜石油資源《せきゆしげん》を｜使《つか》い｜切《き》るだろうと｜予言《よげん》する｜者《もの》もいる。¦Some scientists predict that the world oil reserves will be used up within a century.¦1¦4061¦¦auxitt¦使い切る",
+    "0rzn0\t1¦｜鉄《てつ》は｜使《つか》い｜道《みち》の｜多《おお》い｜金《かね》ぞくだ。¦Iron is a metal with many uses.¦2¦2on1¦¦CK¦使い道",
+    "0rzna\t1¦この｜古《ふる》いスーツはもうほとんど｜使《つか》いものにならない。｜新《あたら》しいのを買わなきゃならないだろう。¦This old suit has just about had it; I shall have to get a new one.¦4¦4rcc¦¦sundown¦使いもの",
+    "0rznk\t1¦｜引用《いんよう》した｜問題《もんだい》ではありませんが、｜関係代名詞《かんけいだいめいし》と｜関係副詞《かんけいふくし》の｜使《つか》い｜分《わ》けを｜問《と》う｜問題《もんだい》がリーディングセクションにはあります。¦The problem quoted isn't one, but there are problems in the reading section that ask you to distinguish relative pronouns from relative adverbs.¦¦1lw9¦fcbond¦fcbond¦使い分け",
+    "0rzoe\t1¦｜人類《じんるい》だけが｜火《ひ》の｜使《つか》い｜方《かた》を｜知《し》っている。¦Only man knows how to use fire.¦3¦331v¦¦¦使い方",
     "0rzpi\t1¦「あなたの｜辞書《じしょ》を｜使《つか》ってもいいですか」「はい、どうぞ」¦\"Can I use your dictionary?\" \"Yes, here you are.\"¦3¦5339¦mookeee¦CK¦使って\t2¦アジア｜諸国《しょこく》などから｜出稼《でかせ》ぎにきた｜外国人《がいこくじん》をメイドとして｜使《つか》うのが｜常識《じょうしき》のようになっている。¦It has become common practise to employ foreigners working abroad from Asian countries as maids.¦1¦1l7t¦fcbond¦fcbond¦使う\t3¦お｜湯《ゆ》を｜全部《ぜんぶ》｜使《つか》わないで。¦Don't use all the hot water.¦2¦4uzt¦small_snow¦CK¦使わないで",
     "0rzps\t1¦｜使者《ししゃ》はひそかにロンドンへ｜出発《しゅっぱつ》した。¦The messenger left for London in secret.¦4¦3mec¦¦¦使者",
     "0rzqm\t1¦｜政府《せいふ》は｜外国《がいこく》へ｜使節《しせつ》を｜派遣《はけん》した。¦The government dispatched missions abroad.¦1¦32fb¦¦¦使節",
@@ -185,29 +206,5 @@ export const PIECE: WordsPiece = {
     "0s2wi\t1¦｜私《わたし》たちは｜制服《せいふく》を｜支給《しきゅう》された。¦We were supplied with uniforms.¦3¦3jr5¦¦sundown¦支給",
     "0s2x2\t1¦｜我々《われわれ》はこぞって｜君《きみ》を｜支持《しじ》する。¦We are solidly behind you.¦1¦3zlp¦¦al_ex_an_der¦支持",
     "0s2xc\t1¦キング｜牧師《ぼくし》と｜彼《あ》の｜支持者《しじしゃ》は｜脅迫《きょうはく》された。¦Rev. King and his supporters were threatened.¦1¦4u6a¦¦Zifre¦支持者",
-    "0s2xm\t1¦６つの先端技術の会社がその県に支社を設立した。¦Six high-tech companies set up branch offices in that prefecture.¦1¦51e0¦e4zh1nmcz¦¦支社",
-    "0s2xw\t1¦｜彼女《かのじょ》は｜支出《ししゅつ》を｜徐々《じょじょ》に｜削減《さくげん》した。¦She pared down her expenditures.¦1¦1x7j¦¦¦支出",
-    "0s2y6\t1¦｜私《わたし》が｜行《い》くことに｜支障《ししょう》は｜何《なに》もありません。¦There is nothing to prevent my going.¦1¦3lfp¦¦CK¦支障",
-    "0s2za\t1¦７月１０日より札幌支店を開設いたします。¦On July 10, we will open our Sapporo branch.¦¦51bz¦e4zh1nmcz¦¦支店",
-    "0s304\t1¦すぐに｜旅《たび》の｜支度《したく》をしなさい。¦Get ready for the trip at once.¦3¦4lr5¦¦¦支度",
-    "0s30e\t1¦｜静《しず》けさが｜森《もり》を｜支配《しはい》していた。¦Silence reigned in the forest.¦2¦31ye¦¦¦支配",
-    "0s30o\t1¦｜彼《かれ》らは｜彼《あれ》を｜自分《じぶん》たちの｜支配者《しはいしゃ》だとおもっていた。¦They regarded him as their leader.¦¦22ap¦¦CK¦支配者",
-    "0s30y\t1¦あの｜支部《しぶ》は｜炭鉱《たんこう》｜労働組合《ろうどうくみあい》に｜属《ぞく》している。¦That branch is affiliated to the miners' union.¦1¦4y7b¦¦¦支部",
-    "0s318\t1¦私はその本に３ドル支払った。¦I paid 3 dollars for the book.¦3¦3fcw¦bunbuku¦CN¦支払った",
-    "0s322\t1¦アマゾン｜川《かわ》には｜多《おお》くの｜支流《しりゅう》がある。¦The Amazon is fed by a large number of tributaries.¦3¦4xr9¦tommy__san¦U2FS¦支流",
-    "0s32c\t1¦かくて、｜国際化《こくさいか》は｜日本人《にほんじん》にとって｜今《いま》はやりのスローガンになっている。¦Thus, internationalization has become a fashionable slogan for the Japanese.¦3¦4upq¦¦¦かくて",
-    "0s32m\t1¦｜彼女《かのじょ》は｜施《ほどこ》しを｜受《う》けることを｜拒《こば》んだ。¦She refused to accept charity.¦1¦1x7f¦¦CK¦施し",
-    "0s336\t1¦｜彼《あれ》は｜自分《じぶん》の｜王国《おうこく》に｜善政《ぜんせい》を｜施《ほどこ》した。¦He ruled his kingdom fairly.¦¦2925¦¦CK¦施した",
-    "0s33q\t1¦ドアが｜施錠《せじょう》されていて、｜私達《わたしたち》は｜中《なか》へ｜入《はい》れなかった。¦The door was locked and we couldn't get in.¦1¦4bsd¦bunbuku¦CK¦施錠",
-    "0s34a\t1¦｜教育施設《きょういくしせつ》を｜拡充《かくじゅう》する｜金《かね》をもっと｜多《おお》くと｜望《のぞ》んでいる。¦People want more money to expand educational institutions.¦1¦3v4s¦¦shekitten¦施設",
-    "0s35e\t2¦｜彼女《かのじょ》から｜結婚《けっこん》できませんという｜旨《むね》の｜手紙《てがみ》が｜届《とど》いた。¦I received a letter from her to the effect that she couldn't accept my marriage proposal.¦1¦21q0¦¦CM¦旨",
-    "0s35o\t1¦｜彼女《かのじょ》はテニスは｜上手《うま》いが、｜水泳《すいえい》は｜下手《へた》だ。¦She's very good at tennis, but she's not much of a swimmer.¦3¦1z1d¦¦CK¦上手い\t2¦あそこの｜食《た》べ｜物《もの》はうまいし｜値段《ねだん》も｜安《やす》いが、｜地《ち》の｜利《り》が｜悪《にく》いのが｜難点《なんてん》だね。¦That place's food is great, and their prices are good, but the fly in the ointment is their terrible location.¦3¦50ur¦mookeee¦shekitten¦うまい\t3¦それはあまりにもうますぎる｜話《はなし》だ。¦That's too good a story to be true.¦5¦4em0¦¦CM¦うま",
-    "0s36i\t1¦｜私《わたし》は｜彼女《かのじょ》に｜取《と》り｜入《い》ってうまく｜秘密《ひみつ》を｜聞《き》き｜出《だ》した。¦I charmed a secret out of her.¦1¦3abs¦¦CK¦うまく\t2¦｜我々《われわれ》の｜計画《けいかく》はうまく｜進《すす》んでいる。¦Our plans are progressing smoothly.¦1¦3zqp¦¦JimBreen¦うまく",
-    "0s36s\t1¦｜彼《かれ》らの｜計画《けいかく》はうまくいかないと｜思《おも》う。¦I do not think their plan will work out.¦3¦240t¦¦CC¦うまくいかない\t1¦｜会社《かいしゃ》の｜賭《か》けはうまくいきました。¦The company's gamble paid off.¦¦3yyb¦¦CK¦うまくいきました",
-    "0s37m\t1¦｜猫《ねこ》は｜枝《えだ》の｜間《あいだ》に｜隠《かく》れた。¦The cat hid among the branches.¦1¦2m3g¦mookeee¦CM¦枝",
-    "0s39a\t1¦｜枝葉末節《しようまっせつ》の｜議論《ぎろん》はもうそろそろ｜止《や》めにして、｜本筋《ほんすじ》の｜話《はなし》に｜移《うつ》りませんか。¦Why don't we stop arguing over these piddling matters and get to the issues at hand?¦1¦3lrp¦¦CM¦枝葉末節",
-    "0s39k\t1¦｜爪《つめ》を｜噛《か》むのはよしなさい。¦Don't bite your nails.¦¦2ovt¦small_snow¦CK¦よし",
-    "0s3a4\t1¦そして、｜電車《でんしゃ》はキーッという｜音《おと》を｜立《た》てて｜止《と》まった。¦Then, the train screeched to a halt.¦4¦4kri¦¦orcrist¦止まった\t2¦｜十分《じゅうぶん》な｜情報《じょうほう》を｜受《う》け｜取《と》ることができなかったという｜理由《りゆう》も｜一部《いちぶ》にはあって、ハーパーの｜描写《びょうしゃ》は｜不完全《ふかんぜん》なものにとどまっている。¦Partly because he could not receive enough information, Harper's description remains imperfect.¦¦368d¦¦¦とどまっている\t3¦あの｜木《き》の｜枝《えだ》に｜数《かず》｜羽《わ》の｜鳥《とり》がとまっている。¦Some birds are sitting on the branch of that tree.¦2¦4xsx¦¦CK¦とまっている",
-    "0s3ao\t1¦｜雨《あめ》がやみさえすればいいのになあ。¦If only it would stop raining!¦5¦52w9¦e4zh1nmcz¦CK¦やみ\t1¦｜敵《てき》の｜攻撃《こうげき》は｜夜明《よあ》けに｜止《や》んだ。¦The enemy attack ceased at dawn.¦1¦2opf¦KK_kaku_¦CK¦止んだ",
   ],
 };

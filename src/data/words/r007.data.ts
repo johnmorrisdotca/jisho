@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 8 of 316, from "あとみ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 8 of 317, from "あとへひ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あとへひく\t後へ引く|後へ退く\tg#y06u\t¦to back down¦to back out (of a commitment or plan)¦to turn back",
+    "あとへん\t足偏\t#1ar8y\t¦kanji \"leg\" or \"foot\" radical at left\t¦being (too) late¦the past¦the previous",
+    "あとぼう\t後棒\t#1iure\t¦rear carrier of a palanquin",
+    "アトマイザー\t\t#1mkac\t¦atomizer¦atomiser",
+    "アトマイズ\t\ts#1mlfg\t¦atomizing\t¦to atomize",
+    "あとまわし\t後回し\tC~ni22#r7jw\t¦putting off¦postponing",
     "あとみがくえんじょしだいがく\t跡見学園女子大学\t#38yv9\torganization¦Atomi University",
     "あとみじょしだいがく\t跡見女子大学\t#38yvd\torganization¦Atomi Women's University",
     "アトミズム\t\t#1b9mm\t¦atomism",
@@ -777,7 +783,7 @@ export const PIECE: WordsPiece = {
     "アビス\t\t#1pjhh\t¦abyss",
     "あびせかける\t浴びせかける|浴びせ掛ける\ti#175m0\t¦to throw (liquid) at¦to dash\t¦to inundate (with questions)¦to heap (praise)¦to hurl (abuse)",
     "あびせたおし\t浴びせ倒し\t#15wkw\t¦pushing down (one's opponent) by leaning on (him)",
-    "あびせる\t浴びせる\tiC~ni22#x60g\t¦to pour on",
+    "あびせる\t浴びせる\tiC~ni22#x60g\t¦to pour on¦to douse\t¦to shower (with criticism, abuse, questions, etc.)¦to bombard (with attacks, etc.)",
     "アビタ\t\t#lq76\t¦arbiter",
     "アビタシオン\t\t~h#ltdc\t¦habitation",
     "あびだつま\t阿毘達磨\t#1la1w\tBuddh¦abhidharma",
@@ -862,7 +868,7 @@ export const PIECE: WordsPiece = {
     "アフク\tＡＦＫ\t#1petx\t¦away from keyboard¦AFK",
     "アフケ\tＡＦＫ\t#1petx\t¦away from keyboard¦AFK",
     "あふげいごう\t阿付迎合|阿附迎合\ts#17qwe\tyoji¦ingratiation¦sycophancy",
-    "アフタ\t\t#1h44e\t¦aphtha",
+    "アフタ\t\t#1h44e\tmed¦aphtha",
     "アフタせいこうないえん\tアフタ性口内炎\t#1610m\tmed¦aphthous stomatitis",
     "アフタヌーン\t\tC~g#lthi\t¦afternoon\tabbr¦afternoon dress",
     "アフタヌーンシャドー\t\t#lths\t¦afternoon shadow",
@@ -937,11 +943,5 @@ export const PIECE: WordsPiece = {
     "アフリカすいみんびょう\tアフリカ睡眠病\t#1phks\tmed¦African sleeping sickness¦African trypanosomiasis",
     "アフリカすみれ\tアフリカ菫\tU#1gn46\tuk¦African violet",
     "アフリカスミレ\t\tU#1gn46\tuk¦African violet",
-    "アフリカぞう\tアフリカ象\tU#yr8g\tuk¦African elephant (Loxodonta africana)¦African bush elephant",
-    "アフリカゾウ\t\tU#yr8g\tuk¦African elephant (Loxodonta africana)¦African bush elephant",
-    "アフリカたいりく\tアフリカ大陸\t#15zhc\t¦African continent",
-    "アフリカたんいつきげんせつ\tアフリカ単一起源説\t#1lob8\t¦Out-of-Africa theory (positing a recent African origin for modern humans)",
-    "アフリカつめがえる\tアフリカ爪蛙\tU#1l1k2\tuk¦African clawed frog (Xenopus laevis)",
-    "アフリカツメガエル\t\tU#1l1k2\tuk¦African clawed frog (Xenopus laevis)",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 30 of 144, from "0qi1". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 30 of 145, from "0qht". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qht8\t1¦｜彼《あれ》には｜富《とみ》と｜言《い》う｜強《つよ》みがある。¦He has the advantage of wealth.¦3¦2jmt¦¦CM¦強み",
+    "0qhti\t1¦フロントローラーのスラスト角は２度、多分レース時にはもう少し角度を強める予定です。¦The front-roller thrust angle is 2 degrees, probably there were plans to strengthen that angle a little when racing.¦¦1mzo¦¦¦強める",
+    "0qhu2\t1¦うちの｜一番《いちばん》｜腕利《うでき》きの｜交渉《こうしょう》｜者《もの》はいつも｜強引《ごういん》に｜有利《ゆうり》な｜取《と》り｜引《ひ》きをする。¦Our best negotiators always drive a hard bargain.¦1¦4w3r¦¦¦強引に",
+    "0qhuw\t1¦｜我々《われわれ》は｜組織《そしき》を｜強化《きょうか》しなくてはならん。¦We must beef up our organization.¦1¦3zal¦¦CK¦強化",
+    "0qhvq\t1¦あまり｜強《きょう》｜気《き》になるなよ。¦Don't press your luck, kid.¦4¦4xq3¦KK_kaku_¦Dejo¦強気",
+    "0qhw0\t1¦｜彼《あれ》は｜強健《きょうけん》どころか｜実《じつ》に｜虚弱《きょじゃく》だった。¦So far from being robust, he was extremely weak.¦1¦2bml¦¦¦強健",
+    "0qhwa\t1¦｜大統領《だいとうりょう》は｜強硬路線《きょうこうろせん》をとった。¦The President took a hard line.¦1¦2xz1¦¦CK¦強硬",
+    "0qhx4\t1¦｜日本《にほん》は｜力《ちから》のある｜強国《きょうこく》になっていた。¦Japan has become a powerful nation.¦4¦2mft¦¦CK¦強国",
+    "0qhz2\t1¦｜何《なに》も｜私《わたし》にそれをあきらめるように｜強制《きょうせい》することができない。¦Nothing can force me to give it up.¦3¦40t1¦¦CK¦強制",
+    "0qi06\t1¦｜彼女《かのじょ》は｜強制的《きょうせいてき》に｜私《わたし》を｜一緒《いっしょ》に｜連《つ》れ｜出《だ》した。¦She forced me to go out with her.¦¦1xte¦¦CK¦強制的に",
+    "0qi0q\t1¦｜彼《あれ》は｜父《ちち》にねだってとうとう｜新車《しんしゃ》を｜買《か》ってもらった。¦He finally talked his father into buying a new car.¦3¦25h1¦¦CK¦ねだって",
     "0qi1k\t1¦｜強打者《きょうだしゃ》が｜簡単《かんたん》に｜凡退《ぼんたい》した。¦The slugger was easily put out.¦1¦3v9x¦¦mccarras¦強打者",
     "0qi1u\t1¦｜強大《きょうだい》な｜権力《けんりょく》を｜有《ゆう》する｜大国《たいこく》が｜存在《そんざい》する｜限《き》り、｜戦争《せんそう》は｜避《よ》け｜難《にく》い。¦As long as there are sovereign nations possessing great power, war is inevitable.¦1¦3v9y¦¦shekitten¦強大な",
     "0qi24\t1¦その｜男《おとこ》がスーザンからすべてのお｜金《かね》を｜強奪《ごうだつ》したのです。¦The man robbed Susan of all her money.¦1¦4gmt¦bunbuku¦CN¦強奪",
@@ -200,13 +211,5 @@ export const PIECE: WordsPiece = {
     "0qmfw\t1¦また｜近《ちか》いうちにお｜会《あ》いましょう。¦I hope I'll see you again soon.¦4¦46t9¦tommy__san¦CK¦近いうちに",
     "0qmg6\t1¦あなたの｜夢《ゆめ》は｜近《ちか》い｜将来《しょうらい》｜実現《じつげん》するでしょう。¦Your dream will come true in the near future.¦2¦4zsb¦¦CM¦近い将来",
     "0qmgg\t1¦｜彼女《かのじょ》は｜風呂《ふろ》｜付《つ》きの｜部屋《へや》を｜探《さが》していたのだが、この｜近《ちか》くで｜見《み》つけた。¦She was looking for a room with a bath, and found one near here.¦1¦1v0h¦¦¦近く\t2¦７時近くだ。学校へ行かなくては。¦It is close to seven o'clock. We have to go to school.¦4¦51av¦e4zh1nmcz¦CM¦近く\t3¦｜国会《こっかい》は｜近《ちか》く｜解散《かいさん》するだろう。¦The Diet will soon be dissolved.¦3¦3pjv¦¦¦近く",
-    "0qmgq\t1¦クリスマスが｜近《ちか》づいてきた。¦Christmas is fast approaching.¦4¦4tzb¦small_snow¦CM¦近づいて",
-    "0qmh0\t1¦｜猫《ねこ》はトラと｜近縁《きんえん》である。¦Cats are related to tigers.¦1¦2m41¦¦CM¦近縁",
-    "0qmhu\t1¦｜彼《あれ》は｜近刊《きんかん》の｜本《もと》を｜批評《ひひょう》する。¦He criticizes a book recently published.¦1¦2bj6¦¦¦近刊",
-    "0qmi4\t1¦｜十人《じゅうにん》に｜一人《ひとり》は｜近眼《きんがん》である。¦One out of ten persons is nearsighted.¦1¦3691¦¦¦近眼",
-    "0qmie\t1¦｜彼《あれ》は｜彼女《かのじょ》に｜近寄《ちかよ》って｜握手《あくしゅ》をした。¦He went up to her and they shook hands.¦1¦25xr¦¦papabear¦近寄って",
-    "0qmio\t1¦｜高校《こうこう》になってからは、クロスカントリースキー、ノルディック｜複合《ふくごう》｜競技《きょうぎ》の｜大阪《おおさか》｜大会《たいかい》および｜近畿《きんき》｜大会《たいかい》で｜幾度《いくど》となく｜優勝《ゆうしょう》。¦In high school, I won the Osaka and Kinki championships in cross-country skiing and Nordic combined skiing on countless occasions.¦¦1mrs¦mookeee¦papabear¦近畿",
-    "0qmk2\t1¦｜彼《あれ》は｜東京《とうきょう》｜近郊《きんこう》に｜住《す》んでいる。¦He lives in the suburbs of Tokyo.¦2¦26it¦small_snow¦CK¦近郊",
-    "0qmkc\t1¦｜近頃《ちかごろ》は｜旅行《りょこう》は｜楽《らく》だ。¦Travelling is easy these days.¦¦3ur9¦KK_kaku_¦Zifre¦近頃\t1¦｜近《ちか》ごろ｜彼女《かのじょ》から｜便《たよ》りがない。¦I have not heard from her recently.¦3¦3us0¦bunbuku¦CH¦近ごろ",
   ],
 };

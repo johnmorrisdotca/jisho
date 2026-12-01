@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 9 of 13, from "ちょうかい". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 9 of 13, from "ちゅうぶ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ちゅうぶる\t中古\tC~ni11#uivq\t¦used¦second-hand¦old\t¦Middle Ages (in Japan esp. Heian period)",
+    "ちゅうみせ\t中店\t#1jzpa\t¦mid-sized store\t¦middle-class brothel (in a red-light district)",
+    "ちょううんぼう\t朝雲暮雨\t#17xzo\tyoji¦sexual liaison\tyoji,arch¦morning clouds and evening rain",
+    "ちょうか\t超過\tsC~ni13#umxu\t¦excess¦surplus¦exceeding (a limit, estimate, etc.)",
+    "ちょうか\t長靴\t~m28#12j7g\t¦leather boots¦rubber boots¦wellingtons",
+    "ちょうか\t町家\t~m44#umf8\t¦machiya¦traditional wooden townhouse\t¦tradesman's house (esp. a home with a shop in front)¦merchant's house¦merchant's family",
+    "ちょうか\t弔歌\t#ulko\t¦elegy¦dirge",
+    "ちょうか\t朝家\t#10cpw\t¦the imperial family or household",
+    "ちょうか\t釣果\t#120n4\t¦catch (fishing)¦amount of fish caught¦caught fish",
+    "ちょうか\t朝霞\t#14l9k\tarch¦morning glow¦morning mist (haze)",
+    "ちょうか\t弔花\t#1iqnc\t¦funeral flowers",
+    "ちょうか\t長歌\t#1l0vw\t¦traditional Japanese poem with verses of five and seven morae repeated at least three times, usu. ending with a verse of seven\t¦long epic song with shamisen accompaniment (developed in Kyoto in the late 16th century)",
     "ちょうかい\t懲戒\tsC~n09#um08\t¦discipline¦punishment¦reprimand",
     "ちょうかい\t町会\t~m27#umfi\t¦town council",
     "ちょうかい\t朝会\t#um3a\t¦morning assembly¦morning gathering¦morning meeting\t¦early morning tea ceremony (on a summer day)",
@@ -97,6 +109,7 @@ export const PIECE: WordsPiece = {
     "ったって\t\tC~s#1ko3w\t¦even if¦even though\t¦although one might say¦although called",
     "っつう\t\t#1nz5g\tcol¦called¦known as¦that\tcol¦to say",
     "っつー\t\t#1nz5g\tcol¦called¦known as¦that\tcol¦to say",
+    "っぺ\t\t#1bfx0\tktb,thb¦word used at sentence-end (like a particle) to indicate speculation, volition or invitation\t¦familiar suffix used after a personal name",
     "つ\t箇|個\tU#1bl7u\tuk¦general-purpose counter\tuk¦... years old",
     "つ\t\t#1bm88\t¦indicates two contrasting actions\tarch¦indicates possessive (often found in place names and compound words)",
     "つ\t津\t#1jxr0\t¦Tsu (city in Mie)\t¦harbour¦harbor¦port\t¦ferry",
@@ -382,6 +395,7 @@ export const PIECE: WordsPiece = {
     "とさつにん\t屠殺人\t#18x3u\tsens¦butcher¦slaughterhouse worker",
     "としより\t年寄り|年寄|年より\tC~ni04#y9lq\tsens¦old person¦elderly person¦senior citizen\tsumo¦trustee of the Japan Sumo Association\t¦senior statesman (of the Tokugawa shogunate)\t¦important local official (under the Tokugawa Shogunate)",
     "とったん\t突端\t#xx04\t¦tip¦point¦end\t¦start¦(very) beginning",
+    "とっちゃん\t父ちゃん\tC~t#1hzpw\tchn¦dad¦daddy¦papa\tcol,fam¦husband",
     "とっぱし\t突端\t#xx04\t¦tip¦point¦end\t¦start¦(very) beginning",
     "とつおう\t凸凹\tnsC~mi44#xwzu\t¦unevenness¦roughness¦ruggedness\t¦inequality¦imbalance¦unevenness",
     "とつぎ\t嫁ぎ\t#1p07k\t¦marrying into (a family)¦being married off\tarch¦sexual intercourse",
@@ -492,7 +506,7 @@ export const PIECE: WordsPiece = {
     "なぁ\t\tC~s#17ho6\t¦don't\tabbr¦do\t¦hey¦listen¦look\t¦now, ...¦well, ...¦I tell you!",
     "なあ\t\tC~s#17ho6\t¦don't\tabbr¦do\t¦hey¦listen¦look\t¦now, ...¦well, ...¦I tell you!",
     "なあ\t七|７|漆\t#s9wq\t¦seven",
-    "なあんだ\t\tU#19fly\tuk¦what!¦oh\tuk¦what the heck¦what the¦damn",
+    "なあんだ\t\tU#19fly\tuk¦what!¦oh\tuk¦what the heck¦what the¦damn\tuk¦well¦um¦you know",
     "なあー\t\t#17ho6\t¦don't\tabbr¦do\t¦hey¦listen¦look\t¦now, ...¦well, ...¦I tell you!",
     "ないかい\t内海\tC~n18#xx18\t¦inland sea¦inlet¦gulf\tarch¦lake",
     "ないかい\t内科医\t~m32#v8vk\t¦physician¦internist",
@@ -528,20 +542,5 @@ export const PIECE: WordsPiece = {
     "ななたび\t七度\t#1oxr5\t¦seven times¦many times\tmusic¦seventh (interval)",
     "なに\t何\tC~ni02#xswc\t¦what\t¦you-know-what¦that thing\t¦whatsit¦whachamacallit¦what's-his-name\tcol,uk¦penis¦(one's) thing¦dick",
     "ナニ\t\tC~ni02#xswc\t¦what\t¦you-know-what¦that thing\t¦whatsit¦whachamacallit¦what's-his-name\tcol,uk¦penis¦(one's) thing¦dick",
-    "なにぼう\t何某\tU#xsyk\tuk¦certain amount¦some\t¦certain person¦Mr So-and-so¦a certain ...\thum,arch¦I¦me",
-    "なのだ\t\tC~s#19vju\t¦it is assuredly that ...¦can say with confidence that ...\tksb¦did not ...",
-    "なま\t生\tC~i#tjma\t¦raw¦uncooked¦fresh\t¦natural¦as it is¦unedited\tcol¦unprotected (sex)¦raw¦bareback\t¦live (i.e. not recorded)",
-    "なまハメ\t生ハメ\t#1p75c\tsl,vulg¦bareback sex¦unprotected sex",
-    "なまほり\t生掘り\t#1nwmw\t¦bareback sex (esp. male gay)¦unprotected sex",
-    "ナマポ\t\t#1ompc\tsl,abbr¦livelihood protection¦public assistance¦welfare\tsl,derog¦welfare recipient",
-    "なまぽ\t\t#1ompc\tsl,abbr¦livelihood protection¦public assistance¦welfare\tsl,derog¦welfare recipient",
-    "なみがた\t並み型\t#wbx4\trare¦ordinary size¦middle size¦standard size",
-    "なみがた\t波形\t#xxea\t¦wavy form¦ripply shape\tphysics¦waveform",
-    "なみがた\t波型\t#1buxk\t¦corrugated",
-    "なむたち\t汝等\t#1okyi\tarch,derog¦ye¦you\tarch¦me¦I¦us",
-    "なむだち\t汝等\t#1okyi\tarch,derog¦ye¦you\tarch¦me¦I¦us",
-    "なめくさる\t舐め腐る|なめ腐る|ナメ腐る\tg#1pizz\tderog,col¦to look down on¦to treat with contempt¦to mock\tderog,col¦to be cheeky¦to be impudent¦to be insolent",
-    "なめプレイ\t舐めプレイ\ts#1p0p2\tsl,vidg¦going insultingly easy on an opponent¦not trying one's best\tsl¦licking (as a part of sexual intercourse)",
-    "ナメプレイ\t\ts#1p0p2\tsl,vidg¦going insultingly easy on an opponent¦not trying one's best\tsl¦licking (as a part of sexual intercourse)",
   ],
 };

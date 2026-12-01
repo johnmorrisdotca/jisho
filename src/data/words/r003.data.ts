@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 4 of 316, from "あきたかんと". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 4 of 317, from "あきぞ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あきぞら\t秋空\t#1j438\t¦autumn sky¦clear blue autumnal sky",
+    "あきた\t秋田\t#1ozb4\t¦Akita (city, prefecture)",
+    "あきたいぬ\t秋田犬\t#zndo\t¦Akita (dog breed)",
+    "あきたかんごふくしだいがく\t秋田看護福祉大学\t#3f398\torganization¦Akita University of Nursing and Welfare",
     "あきたかんとうまつり\t秋田竿燈まつり|秋田竿燈祭り|秋田竿灯祭り\t#18zv0\t¦Akita Kantō Festival (3-6 August)",
     "あきたがい\t秋田貝\tU#1gex6\tuk¦Japanese scallop (Patinopecten yessoensis)",
     "アキタガイ\t\tU#1gex6\tuk¦Japanese scallop (Patinopecten yessoensis)",
@@ -259,7 +263,7 @@ export const PIECE: WordsPiece = {
     "あくかはりょうかをくちくする\t悪貨は良貨を駆逐する\ts#15ckw\tproverb¦when there is a legal tender currency, bad money drives out good money (Gresham's Law)",
     "あくかん\t悪感\t#ooio\t¦ill feeling¦ill will¦antipathy",
     "あくかんじょう\t悪感情\t#xrt6\t¦ill feeling¦ill will¦animosity",
-    "あくがた\t悪形|悪方\t#oony\t¦villain's part\t¦bad shape (shogi, othello)",
+    "あくがた\t悪形|悪方\t#oony\t¦villain's part",
     "あくがつよい\tアクが強い|灰汁が強い\ta#1afwm\t¦having a strong alkaline taste¦harsh to the taste\t¦excessively strong-willed¦fiercely individualistic¦strongly idiosyncratic",
     "アクきん\tアク禁\t#1bs0k\tcol,abbr,comp¦ban (from accessing a website, network service, etc.)¦blocking access",
     "アクキー\t\t#1phk6\tabbr¦acrylic keychain (oft. printed with images of popular characters)",
@@ -272,7 +276,7 @@ export const PIECE: WordsPiece = {
     "あくぎょう\t悪行|悪業\t#xruk\t¦misdeed¦wrongdoing¦wickedness",
     "あくぎょうざんまい\t悪行三昧\t#17qtw\t¦committing every evil¦being given to evil ways¦following the path of evil",
     "あくぎょうぜい\t悪行税\t#1p1a6\t¦sin tax (excise, etc. on certain goods deemed harmful to society and individuals)",
-    "あくけい\t悪形|悪方\t#oony\t¦villain's part\t¦bad shape (shogi, othello)",
+    "あくけい\t悪形\t#1pl99\t¦bad shape (shogi, othello)",
     "あくけい\t悪計\t#xrtq\t¦plot¦trick¦evil scheme",
     "あくげん\t悪言\t#oooi\t¦uncomplimentary remarks¦slander",
     "あくこう\t悪行\t#xruk\t¦misdeed¦wrongdoing¦wickedness",
@@ -906,10 +910,5 @@ export const PIECE: WordsPiece = {
     "あけ\t開け\t#1o884\t¦newly commenced ...¦just started ...",
     "あけい\t阿兄\t#13sas\t¦elder brother¦my dear brother",
     "あけい\t鴉髻\t#1jfiw\trare¦jet-black hair",
-    "アケイシャ\t\t~h#lr5w\t¦acacia",
-    "あけおめ\t明けおめ\tU#16i14\tabbr,col,uk¦Happy New Year",
-    "アケオメ\t明けおめ\tU#16i14\tabbr,col,uk¦Happy New Year",
-    "あけおめことよろ\t\t#19dti\tcol,abbr¦Happy New Year",
-    "アケオメコトヨロ\t\t#19dti\tcol,abbr¦Happy New Year",
   ],
 };

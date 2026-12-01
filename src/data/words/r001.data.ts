@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 2 of 316, from "あいと". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 2 of 317, from "あいでんてふ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "アイデンテファイ\t\ts#lqn0\t¦identify",
+    "アイデンテフィケイション\t\t#lqna\t¦identification",
     "あいとう\t哀悼\tsC~n18#onm6\t¦condolence¦regret¦tribute",
     "あいとう\t愛刀\t#1p3du\t¦favorite sword¦cherished sword",
     "あいとうしん\t愛党心\t#15ck2\t¦party loyalty",
@@ -318,7 +320,7 @@ export const PIECE: WordsPiece = {
     "アイランド・キッチン\t\t#1a70m\t¦kitchen island¦kitchen with a kitchen island",
     "アイランド・グレゴリー\t\t#1il50\t¦island gregory (Stegastes insularis)",
     "アイランド・ホッグフィッシュ\t\t#1im2m\t¦island hogfish (Bodianus insularis)",
-    "アイリス\t\tC~g#lqty\t¦iris",
+    "アイリス\t\tC~g#lqty\t¦iris (plant; esp. a cultivated variety)\tphoto¦iris diaphragm (of a camera)\tanat¦iris",
     "アイリスアウト\t\t#1hblu\t¦iris-out",
     "アイリスイン\t\t#1hblk\t¦iris-in",
     "アイリスト\t\t#1phyg\t¦eyelash technician¦beauty professional specializing in eyelash extension",
@@ -861,8 +863,5 @@ export const PIECE: WordsPiece = {
     "アオノメハタ\t\t#1iaug\t¦peacock grouper (Cephalopholis argus)",
     "あおのり\t青のり|青海苔\t#11ig4\t¦green laver (Enteromorpha)¦green dried seaweed¦nori",
     "あおはあいよりいでてあいよりあおし\t青は藍より出でて藍より青し\t#19vzy\tproverb¦the student has become the master",
-    "あおはいいろ\t青灰色\t#1phcn\t¦grayish blue¦greyish blue¦ash grey",
-    "あおはしこう\t青嘴鸛\t#1oo7o\t¦Abdim's stork (Ciconia abdimii)¦white-bellied stork",
-    "アオハシコウ\t\t#1oo7o\t¦Abdim's stork (Ciconia abdimii)¦white-bellied stork",
   ],
 };

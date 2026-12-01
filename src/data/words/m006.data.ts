@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 7 of 172, from "airwo". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 7 of 172, from "airship ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "airship etc\tゴンドラ",
+    "airsick\tエアシックバッグ|エアシック・バッグ",
+    "airsickness\tエアシックネス|こうくうびょう|ひこうきよい",
+    "airsoft\tサバゲ|サバゲー|サバイバルゲーム|サバイバル・ゲーム|エアガン|エアーガン|エア・ガン|エアー・ガン|でんどうガン|ビービーだん|エアソフトガン|エアーソフトガン|エアソフト・ガン|エアーソフト・ガン|ガスガン|ガス・ガン",
+    "airspace\tくういき|くうかん|りょうくう|おかす|くういきかんり|りょうくうしんぱん|こうくう",
+    "airspace etc\tおかす",
+    "airspeed\tたいきそくど",
+    "airstair\tエアステア",
+    "airstrip\tかっそうろ",
+    "airtech\tにほんエアーテックかぶしきがいしゃ",
+    "airtight\tきみつ|レトルト|みっぺい|きみつしつ|みっぺいようき",
+    "airtight vessel\tレトルト",
+    "airtightness\tきみつせい|こうきみつ",
+    "airwaves\tのせる",
+    "airwaves etc\tのせる",
+    "airway\tエアウェイ|エアウエイ|ふうどう|きどうへいそく",
+    "airways\tタイこくさいこうくう|ぜんにっくう|ぜんにっぽんくうゆ|みなみアフリカこうくう|にほんアジアこうくうかぶしきがいしゃ|にっぽんきんきょりこうくう|カンタスこうくう|エバーこうくう|えいこくこうくう",
     "airwolf\tエアウルフ",
     "airworthiness\tたいくうしょうめい",
     "airén\tアイレン",
@@ -161,6 +178,8 @@ export const PIECE: WordsPiece = {
     "albotaeniatus\tキツネベラ",
     "albula\tそといわし|ソトイワシ",
     "album\tアルバム|シングルス|シングルズ|ソロアルバム|ソロ・アルバム|かふ|がじょう|がちょう|しゃしんちょう|あかざ|アカザ|びゃくだん|ビャクダン|やどりぎ|サインブック|サイン・ブック|きってちょう|かんらん|カンラン|おどりこそう",
+    "album collection\tアルバム",
+    "album photographs\tアルバム",
     "albumen\tたんぱく|タンパク|らんぱく|はいにゅう",
     "albumin\tアルブミン|たんぱく|タンパク|らんアルブミン|けっせいアルブミン|タンニンさんアルブミン",
     "albuminuria\tアルブミンにょう",
@@ -303,6 +322,7 @@ export const PIECE: WordsPiece = {
     "alimentation\tしぜんえいよう",
     "alimony\tふようりょう",
     "alipay\tジーフーバオ",
+    "aliped\tよくしどうぶつ",
     "aliphatic\tしぼうぞくかごうぶつ",
     "alita\tがんむ",
     "aliteracy\tかつじばなれ",
@@ -336,7 +356,7 @@ export const PIECE: WordsPiece = {
     "all apartments\tぜんこ",
     "all appearances\tみたところ",
     "all armies\tぜんぐん",
-    "all around\tそうばな|よも|キョロキョロ|きょろきょろ|きょときょと|キョトキョト|あちこち|あちらこちら|あっちこっち|アチコチ",
+    "all around\tそうばな|よも|ぐるり|キョロキョロ|きょろきょろ|きょときょと|キョトキョト|あちこち|あちらこちら|あっちこっち|アチコチ",
     "all belongings\tまるはだか",
     "all cities\tぜんし",
     "all citizens\tこくみんてき",
@@ -658,18 +678,5 @@ export const PIECE: WordsPiece = {
     "alpheus\tてっぽうえび|テッポウエビ",
     "alpicola\tたかねにがな|タカネニガナ",
     "alpina\tだいもんじそう|ダイモンジソウ|ウラシマツツジ|うらしまつつじ",
-    "alpine\tアルパイン|こうざん|アルペンスキー|こうざんちょう|こうざんたい|こうざんしょくぶつ|いわひばり|イワヒバリ|アルペンしゅもく|ぎょうじゃにんにく|ギョウジャニンニク|みねざくら|ミネザクラ|たかねざくら|タカネザクラ|おやますずめ|オヤマスズメ|イワタバコ|いわタバコ|アイヌねぎ",
-    "alpine mountain\tこうざん",
-    "alpinia\tげっとう|ゲットウ|はなみょうが|ハナミョウガ",
-    "alpinism\tアルピニズム",
-    "alpinist\tやまおとこ|アルピニスト|がくじん",
-    "alpinum\tエーデルワイス|エーデルヴァイス|エーデルバイス",
-    "alpinus\tアカオオカミ|あかおおかみ|アークティックチャー|アークティック・チャー|ほっきょくいわな|ホッキョクイワナ|アルプスいわな|アルプスイワナ|ドール",
-    "alprenolol\tアルプレノロール",
-    "alps\tアルプス|アルプスさんみゃく|にほんアルプス|アルプスせき|アルプススタンド|アルプス・スタンド",
-    "already\tすでに|はや|もう|もはや|とっくに|そろそろ|ソロソロ|かねて|せんこく|はやくも|けっこう|ざいらい|おいうち|だから|いいかげん|いまさら|って|て|もうすっかり|きかん",
-    "already completely\tもうすっかり",
-    "already enough\tいいかげん",
-    "already entirely\tもうすっかり",
   ],
 };

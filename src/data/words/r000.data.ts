@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 1 of 316, from "". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 1 of 317, from "". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -604,6 +604,7 @@ export const PIECE: WordsPiece = {
     "アイソメトリック・エクササイズ\t\t#1a6vw\t¦isometric exercise",
     "あいそもこそもつきはてる\t愛想も小想も尽き果てる|愛想もこそも尽き果てる\ti#1jw8u\t¦to be completely disgusted with¦to be absolutely fed up with¦to run out of patience with",
     "あいそよく\t愛想よく|愛想良く\ts#1nj2u\t¦engagingly¦cordially¦amiably",
+    "アイソリズム\t\t#1pl3a\tmusic¦isorhythm",
     "アイソレイト\t\t#1a6w6\t¦isolate",
     "アイソレーション\t\t#lqiu\t¦isolation",
     "アイソレーションシンドローム\t\t#lqj4\t¦isolation syndrome",
@@ -734,7 +735,7 @@ export const PIECE: WordsPiece = {
     "あいづぬり\t会津塗\t#pozg\t¦Aizu lacquer ware",
     "あいづようごがっこう\t会津養護学校\t#32x5k\torganization¦Aizu Nursing School",
     "あいづわり\t相悪阻\t#1pbje\trare¦nausea triggered by seeing one's partner experiencing morning sickness¦sympathetic pregnancy",
-    "あいて\t相手\tC~ni01#u10o\t¦companion¦partner¦company\t¦other party¦addressee¦counterparty\t¦opponent (sports, etc.)",
+    "あいて\t相手\tC~ni01#u10o\t¦companion¦partner¦company\t¦other party¦addressee¦counterparty\t¦opponent (sports, etc.)\t¦target (of an action)¦object (of one's attention)",
     "あいて\t対手\t#1jhsu\t¦opponent (in combat)",
     "アイティー\tＩＴ\t#1ctw6\tcomp¦information technology¦IT",
     "アイティーエフ\tＩＴＦ\t#1ctwg\t¦international trade fair",
@@ -821,7 +822,5 @@ export const PIECE: WordsPiece = {
     "アイデンティフィケーション・カード\t\t#lqnk\t¦identification card",
     "アイデンティフケイション\t\t#lqna\t¦identification",
     "アイデンテティ\t\t#lqm6\t¦identity",
-    "アイデンテファイ\t\ts#lqn0\t¦identify",
-    "アイデンテフィケイション\t\t#lqna\t¦identification",
   ],
 };

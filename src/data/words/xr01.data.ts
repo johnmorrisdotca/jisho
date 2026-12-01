@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 2 of 13, from "うちじ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 2 of 13, from "うち". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "うちぐら\t内倉\t#v9im\trare¦godown within a compound¦warehouse within a building complex",
+    "うちぐら\t内蔵\t#1p06f\t¦storeroom (attached to a house)\thist¦Imperial warehouse",
     "うちじゅう\t家中\t~m30#pjy2\t¦whole family¦entire family¦all (members of) the family\t¦all over the house¦throughout the house\thist¦retainer of a daimyo¦feudal domain¦clan",
     "うちそと\t内外\tC~n03#xx1i\t¦inside and outside¦interior and exterior\t¦inside and outside the country¦home and abroad¦domestic and foreign\t¦around¦about¦approximately",
     "うちなあタイム\t沖縄タイム\t#1ovo1\tsens¦Okinawan time (i.e. a relaxed attitude to punctuality sometimes ascribed to Okinawans)¦island time",
@@ -63,7 +65,7 @@ export const PIECE: WordsPiece = {
     "うわきおんな\t浮気女\t#w3ge\t¦female adulterer¦adulteress",
     "うわきしょう\t浮気性|浮気症\t#1fzxg\t¦prone to adultery¦flirtatious",
     "うわきもの\t浮気者\t#w3g4\t¦cheater¦unfaithful person¦adulterer",
-    "うわくちびる\t上唇|上くちびる\tC~i#xvga\tanat¦upper lip\tzool¦labrum",
+    "うわくちびる\t上唇\tC~i#xvga\tanat¦upper lip\tzool¦labrum",
     "うわだい\t上代\t#t0mo\t¦ancient times (e.g. Heian and Nara periods in Japan)¦remote ages¦early history\t¦(nominal) retail price",
     "うわて\t上手\tn#xvg0\t¦upper part\t¦upper stream¦upper course of a river\t¦right side of the stage (audience's or camera's POV)¦stage left (actor's POV)\t¦skillful (in comparisons)¦dexterity",
     "うわん\t右腕\tC~n11#p3ru\t¦right arm\t¦right-hand man¦right hand¦right-hand person\tbaseb¦right-handed pitcher",
@@ -87,8 +89,8 @@ export const PIECE: WordsPiece = {
     "ウンダイ\t\t#1k6b2\t¦rape (seed oil plant, Brassica campestris)¦Chinese colza¦yuntai",
     "うんっ\t\t#lgg2\t¦yes¦yeah¦uh huh\t¦hum¦hmmm¦well\t¦oof",
     "うんどうりつ\t運動率\t#1ngzu\t¦motility (usu. sperm)¦moment",
-    "うーん\t\tC~s#16x28\t¦um¦er¦well\t¦nuh-uh¦no\t¦oof",
-    "ウーン\t\tC~s#16x28\t¦um¦er¦well\t¦nuh-uh¦no\t¦oof",
+    "うーん\t\tC~s#16x28\t¦um¦er¦well\t¦nuh-uh¦no\t¦oof\tcol¦hmm!¦wow!",
+    "ウーン\t\tC~s#16x28\t¦um¦er¦well\t¦nuh-uh¦no\t¦oof\tcol¦hmm!¦wow!",
     "え\t絵|画\tC~n02#proe\t¦picture¦drawing¦painting\t¦image (TV, film, etc.)¦picture¦footage",
     "え\t江\tC~n04#rfjo\t¦inlet¦bay",
     "え\t柄\tC~i#wbsy\t¦handle¦grip\t¦stalk (of a mushroom, leaf, etc.)",
@@ -378,6 +380,13 @@ export const PIECE: WordsPiece = {
     "おれら\t俺ら|俺等|己等\t#xsq8\t¦we¦us\t¦I¦me",
     "オレら\t\t#xsq8\t¦we¦us\t¦I¦me",
     "おれら\t爾ら|爾等\t#1p6pc\tarch,derog¦you (plural)¦you all",
+    "おん\t雄|牡\tCU~ni01#y286\tuk¦male (animal, plant)\tuk¦male (connector, part, etc.)",
+    "おん\t恩\tC~ni18#pcvm\t¦favour¦favor¦obligation\t¦kindness¦benevolence",
+    "オン\tＯＮ\tsCU~g#m7aq\tuk¦(switched) on\tuk,golf¦being on the green (of one's ball)",
+    "おん\t御\tCU~i#1okyo\thon,pol,hum,uk¦honorific/polite/humble prefix",
+    "おん\t音\tC~i#1pa55\t¦sound¦noise\t¦(speech) sound\t¦Chinese-derived reading of a kanji",
+    "おん\t\t#1gt18\t¦sacred grove¦(Okinawa) sacred site",
+    "おん\t唵\t#1p1po\t¦om (ritual chant in Hinduism, etc.)¦aum",
     "おんさき\t御先|御前\t#1bt22\tarch¦leader of a nobleman's cavalcade\t¦animal messenger of the gods (i.e. a fox)",
     "おんしゅう\t恩讐\t#pcyo\t¦love and hate",
     "おんしゅう\t温習\ts#xsqi\t¦review¦rehearsal",
@@ -533,9 +542,5 @@ export const PIECE: WordsPiece = {
     "かけい\t火計\t#1ovhi\t¦fire attack¦attacking and burning enemy troops, warships, provisions, etc.",
     "かけい\t科刑\ts#1owov\t¦imposing a punishment",
     "かけい\t化勁\t#1pj64\tMA¦Hua Jin",
-    "かげうらのまめもはじけどき\t陰裏の豆もはじけ時|陰うらの豆もはじけ時\t#1oz07\tproverb¦all girls eventually awaken to sex",
-    "かげま\t陰間|蔭間\t#18aba\tarch¦homosexual prostitute who sold his favors at banquets (Edo period)\tarch¦(kabuki) actor-in-training",
-    "かこい\t囲い\tC~ni22#orxq\t¦enclosure¦fence¦wall\t¦storage (of fruit, vegetables, etc.)\t¦partitioned area of a room for conducting tea ceremonies\tabbr¦mistress",
-    "かこいおんな\t囲い女\t#1hxuy\t¦mistress",
   ],
 };

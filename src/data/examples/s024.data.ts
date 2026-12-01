@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 25 of 144, from "0pw9". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 25 of 145, from "0pw". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0pw08\t1¦｜私《わたし》に｜新《あたら》しい｜部屋《へや》が｜割《わ》り｜当《あ》てられた。¦A new room was assigned to me.¦3¦3ito¦¦CK¦割り当てられた",
+    "0pw2q\t1¦彼は１万円私に割り戻した。¦He gave me a ten thousand yen rebate.¦3¦2gw8¦¦papabear¦割り戻した",
+    "0pw3k\t3¦マイケルは｜皿《さら》を｜割《わ》ってしまった。¦Michael broke the dishes.¦2¦470e¦¦une_monica¦割って",
+    "0pw44\t1¦プラスチックは｜割《わ》れにくい。¦Plastic does not break easily.¦3¦4818¦bunbuku¦CK¦割れ",
+    "0pw4y\t1¦その｜事《こと》｜件《けん》の｜説明《せつめい》は、｜紙面《しめん》が｜足《た》りないため｜割愛《かつあい》された。¦The explanation of the event was omitted for lack of space.¦3¦4i0g¦¦¦割愛",
+    "0pw8a\t1¦｜彼《あ》の｜行為《こうい》は｜世間《せけん》のかっさいを｜浴《あ》びた。¦His behavior won general applause.¦1¦2iky¦¦¦かっさい",
+    "0pw8u\t1¦｜彼《あれ》はあたかも｜病気《びょうき》であったかのような｜顔《かお》つきをしていた。¦He looked as if he had been ill.¦3¦2gpa¦¦CK¦あたかも",
     "0pw9e\t1¦｜将軍《しょうぐん》の｜堂々《どうどう》とした｜恰幅《かっぷく》は｜誰《だれ》でも｜威圧《いあつ》される。¦The general's massive presence awes everyone.¦¦35i5¦¦¦恰幅",
     "0pw9y\t1¦｜書類《しょるい》は｜全部《ぜんぶ》テープでくくられて｜金庫《きんこ》におさめられた。¦All the papers were taped up and kept in the safe.¦2¦35qf¦¦¦くくられて",
     "0pwa8\t1¦カッコ｜内《ない》の｜言葉《ことば》を｜短縮形《たんしゅくけい》にしなさい。¦Put the words in parentheses into abbreviated form.¦1¦4unj¦arnab¦orcrist¦カッコ",
@@ -201,11 +208,5 @@ export const PIECE: WordsPiece = {
     "0q0vs\t1¦｜彼《あれ》に｜財産《ざいさん》｜管理《かんり》を｜任《まか》せた。¦I entrusted my property to him.¦2¦2jib¦¦Eldad¦管理",
     "0q0wm\t1¦｜仕事場《しごとば》の｜管理者《かんりしゃ》は、｜正確《せいかく》さ、｜効率性《こうりつせい》、｜献身《けんしん》を｜期待《きたい》する。¦Office managers expect accuracy, efficiency, and dedication.¦¦3mf3¦mookeee¦CM¦管理者\t2¦｜管理《かんり》｜用《よう》｜画面《がめん》に｜管理者《かんりしゃ》しかアクセスできないようにしました。¦I made it so only root could access the administrative screen.¦2¦1lni¦fcbond¦fcbond¦管理者",
     "0q0x6\t1¦このセミナーは、｜日本企業《にほんきぎょう》のマーケティング｜担当《たんとう》｜管理職《かんりしょく》を｜対象《たいしょう》としたものです。¦This seminar will target senior marketing leaders from Japanese firms.¦1¦4sj2¦¦¦管理職",
-    "0q0xg\t1¦｜管理人《かんりにん》によってアカウントの｜認証《にんしょう》が｜行《おこな》われたあと、あなたに｜確認《かくにん》のメールが｜送《おく》られます。¦You will receive a confirmation email after your account has been activated by an administrator.¦1¦1m5f¦fcbond¦fcbond¦管理人",
-    "0q0ya\t1¦｜簡潔《かんけつ》は｜機知《きち》の｜精髄《せいずい》。¦Brevity is the soul of wit.¦1¦3xum¦¦Ooneykcall¦簡潔",
-    "0q0yk\t1¦｜芝刈《しばか》り｜機《き》が｜簡素《かんそ》な｜作《つく》りの｜荷車《にぐるま》に｜積《つ》んである。¦Some lawn equipment is loaded into the jerry-built cart.¦1¦376n¦¦¦簡素な",
-    "0q0ze\t1¦テニスをすることは｜私《わたし》には｜簡単《かんたん》だ。¦Playing tennis is easy for me.¦2¦4bzv¦¦Eldad¦簡単",
-    "0q10s\t1¦この｜辞書《じしょ》は｜簡約《かんやく》｜版《はん》だ。¦This dictionary is an abridged edition.¦2¦4qx5¦¦Eldad¦簡約",
-    "0q11m\t1¦この｜靴《くつ》は｜少《すこ》し｜緩《ゆる》い。¦These shoes are a little loose.¦1¦4rhq¦bunbuku¦CM¦緩い",
   ],
 };

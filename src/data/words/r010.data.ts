@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 11 of 316, from "あらだ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 11 of 317, from "あらたか". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あらたか\t灼か|灼たか\tnU#1bjgi\tuk¦clearly miraculous¦remarkably miraculous¦striking",
+    "アラタたい\tアラタ体\t#1617u\tent¦corpus allatum",
+    "あらたなにちじょう\t新たな日常\t#1oz4z\t¦new normal",
+    "あらたま\t粗玉|荒玉|新玉|璞\t#11i3c\t¦unpolished and uncut gem",
+    "あらたま\t荒魂\t#1paze\tShinto¦wild spirit (one of the aspects of the soul of a kami)",
+    "あらたまった\t改まった\t~m30#13t20\t¦ceremonious¦formal",
+    "あらたまの\t新玉の|荒玉の\t#1jaw8\tarch¦welcome (new year, new spring, etc.)",
+    "あらたまる\t改まる|革まる\tgC~mi43#pqhm\t¦to be renewed¦to change\t¦to be improved¦to be reformed¦to be revised\t¦to stand on ceremony¦to be formal\t¦to take a turn for the worse (of an illness)¦to take a serious turn",
+    "あらたむ\t改む|革む\t#18lws\tarch¦to change¦to alter¦to revise\tarch¦to examine¦to check¦to inspect",
+    "あらため\t改め\t#17ma0\t¦now known as¦renamed as\tdated¦examination¦inspection¦investigation",
+    "あらためて\t改めて\tC~mi25#pqhw\t¦another time¦again¦over again\t¦formally¦especially¦intentionally",
+    "あらためる\t改める\tiC~ni11#pqi6\t¦to change¦to alter¦to revise\t¦to reform¦to correct¦to mend\t¦to examine¦to check¦to inspect\t¦to do properly¦to do formally",
     "あらだき\t粗炊き\t#1fay0\tfood¦simmered fish",
     "あらだつ\t荒立つ\tg#ztii\t¦to become rough (waves, temper, etc.)¦to become excited\t¦to become aggravated",
     "あらだてる\t荒立てる\ti#rgxy\t¦to aggravate (a situation)¦to complicate matters¦to stir things up\t¦to roughen (waves, voice, feelings, etc.)¦to agitate",
@@ -440,7 +452,7 @@ export const PIECE: WordsPiece = {
     "アルギニン\t\t#1g2tm\t¦arginine",
     "アルギニンりんさん\tアルギニン燐酸\t#1m4rg\t¦arginine phosphoric acid",
     "アルギンさん\tアルギン酸\t#lugs\tchem¦alginic acid",
-    "あるく\t歩く\tgC~i#wggg\t¦to walk",
+    "あるく\t歩く\tgC~i#wggg\t¦to walk\t¦to go around¦to travel around¦to visit various places",
     "アルクトゥルス\t\t#1anjw\tastron¦Arcturus (star in the constellation Boötes)¦Alpha Bootis",
     "アルクトゥールス\t\t#1anjw\tastron¦Arcturus (star in the constellation Boötes)¦Alpha Bootis",
     "アルケミスト\t\t#1pkfn\t¦alchemist",
@@ -588,7 +600,7 @@ export const PIECE: WordsPiece = {
     "アルバニアきょうわこく\tアルバニア共和国\t#1p0la\t¦Republic of Albania",
     "アルバニアご\tアルバニア語\t#1b3im\t¦Albanian (language)",
     "アルバニアごは\tアルバニア語派\t#1b3ic\t¦Albanian languages",
-    "アルバム\t\tC~ig#lum2\t¦album",
+    "アルバム\t\tC~ig#lum2\t¦album (for photographs, stamps, etc.)\tmusic¦album (collection of recorded music)",
     "アルバリーニョ\t\t#1opk0\t¦Albariño (wine grape variety)¦Alvarinho",
     "アルバー\t\t#1m73w\t¦alvar",
     "アルバータ\t\t#1phzf\t¦Alberta (Canada)",
@@ -842,33 +854,5 @@ export const PIECE: WordsPiece = {
     "アレンジメント\t\t#luuo\t¦arrangement",
     "アレンジャー\t\t#luuy\t¦arranger (of music)",
     "アレンジレシピ\t\t#1p3yi\tfood¦new take on an (old) recipe¦modified recipe",
-    "アレンジ・ボール\t\t#1oaby\t¦arrange ball",
-    "アレンジ・レシピ\t\t#1p3yi\tfood¦new take on an (old) recipe¦modified recipe",
-    "アレンビック\t\t#1iwi6\t¦alembic",
-    "アレンレンチ\t\t#1owu5\t¦Allen wrench¦Allen key¦hex key",
-    "アレン・レンチ\t\t#1owu5\t¦Allen wrench¦Allen key¦hex key",
-    "アレヴィーは\tアレヴィー派\t#1oo0j\t¦Alevism¦Alevi",
-    "アレー\t\t~h#lusq\t¦array",
-    "アレー\t\t#1owhn\t¦alley¦lane¦alleyway\tsports¦lane (in bowling)\tsports¦alley (in tennis or badminton)",
-    "あれー\t\t#1p18c\t¦huh?¦eh?¦what?\tfem¦help!",
-    "アレース\t\t#1cg7e\tgrmyth¦Ares (god)",
-    "アレート\t\t#1oeni\t¦arête¦knife ridge",
-    "アロイ\t\t#1b1no\t¦alloy",
-    "アロウアンス\t\t#1iqgo\t¦allowance",
-    "あろうことか\t有ろう事か\tU#1icok\tuk¦of all things",
-    "あろうとなかろう\t\t#1icky\t¦whether or not¦presence or absence",
-    "アロエ\t\t#luv8\t¦aloe (esp. arborescens)",
-    "アロエベラ\t\t#1omt3\t¦Aloe vera",
-    "アロエ・ベラ\t\t#1omt3\t¦Aloe vera",
-    "アロカシア\t\t#1g7ce\t¦alocasia",
-    "アロケーション\t\t#luvi\t¦allocation",
-    "アロケート\t\t#luvs\tcomp¦allocate",
-    "アロサ\t\t#1khac\t¦shad (Alosa spp.)¦river herring",
-    "アロサウルス\t\t#1gk5s\t¦allosaurus¦allosaur",
-    "アロザイム\t\t#1oma9\tbiol¦allozyme",
-    "アロステリズム\t\t#1g968\t¦allosterism",
-    "アロステリック\t\t#1g96i\t¦allosteric",
-    "アロステリックこうか\tアロステリック効果\t#1fwxe\t¦allosteric effect",
-    "アロゼ\t\t#1pipq\tfood¦basting",
   ],
 };

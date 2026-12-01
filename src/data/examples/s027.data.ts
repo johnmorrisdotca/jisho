@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 28 of 144, from "0q86a". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 28 of 145, from "0q82o". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0q82o\t1¦あれは｜貴重《きちょう》な｜経験《けいけん》だった。¦That was a valuable experience.¦1¦4x91¦bunbuku¦CK¦貴重な",
+    "0q82y\t1¦この｜貴重品《きちょうひん》を｜預《あず》かってもらえますか。¦Could you hold these valuables?¦1¦4rlv¦¦mccarras¦貴重品",
+    "0q83i\t1¦｜彼《あれ》は｜貴族《きぞく》の｜出《で》である。¦He springs from a noble family.¦1¦2br6¦small_snow¦¦貴族の",
+    "0q84c\t1¦｜貴殿《きでん》の｜娘《むすめ》さんは｜麻薬《まやく》｜漬《づ》けです。¦Your daughter's on drugs.¦1¦3x7v¦¦CM¦貴殿",
+    "0q84w\t1¦｜彼女《かのじょ》には｜貴婦人《きふじん》の｜風格《ふうかく》がある。¦She has the air of being a lady.¦1¦21a3¦mookeee¦CM¦貴婦人",
+    "0q85b\t1¦｜毎晩《まいばん》｜十分《じゅうぶん》な｜睡眠《すいみん》をとれば、あなたはずっと｜気分《きぶん》がよくなるだろう。¦If you get enough rest every night, you'll feel much better.¦¦1qob¦¦CK¦あなた\t2¦ねえあなたたち｜行《い》かないで。¦Don't go, dears.¦5¦499s¦¦Eldad¦あなた",
+    "0q85q\t1¦｜職業《しょくぎょう》に｜貴賎《きせん》をつけちゃいけないよ〜。¦You can't go putting your values on people's work!¦¦1mn3¦mookeee¦¦貴賎",
+    "0q860\t1¦６時ごろ起きた。¦I got up at about six.¦4¦51dh¦bunbuku¦CK¦起きた\t2¦お｜子《こ》さんはまだ｜起《お》きているのですか。¦Is the kid still up?¦4¦4v8o¦¦¦起きている\t3¦「｜事故《じこ》が｜起《お》きれば、すぐにわかるよ」と｜彼《あれ》は｜言《い》う。¦\"If there is an accident,\" he says, \"they will know right away.\"¦1¦52bi¦mookeee¦¦起きれば",
     "0q86a\t1¦これを｜見《み》ると、｜彼《あれ》は｜起《お》き｜上《あ》がってでていった。¦At this, he got up and went out.¦3¦4ny1¦¦sundown¦起き上がって",
     "0q86k\t1¦わたしたちはその｜木《き》を｜起《お》こした。¦We got the tree up.¦4¦443f¦¦Dejo¦起こした\t1¦｜六時《ろくじ》｜半《はん》に｜起《お》こしてください。¦Please wake me up at 6:30.¦4¦1nle¦mookeee¦CK¦起こして\t1¦｜病気《びょうき》の｜子供《こども》はベッドの｜上《うえ》で｜体《からだ》を｜起《お》こした。¦The sick child sat up in bed.¦3¦1tsc¦¦CK¦起こした\t2¦メアリーを｜起《お》こして｜来《き》て。¦Go and wake up Mary.¦4¦4683¦bunbuku¦Eldad¦起こして\t2¦ジョンは｜眠《ねむ》っている｜赤《あか》ん｜坊《ぼう》を｜起《お》こさないようにした。¦John tried not to wake the sleeping baby.¦¦4m2d¦¦Swift¦起こさない\t3¦｜彼《あれ》は｜不注意《ふちゅうい》な｜運転《うんてん》で｜事故《じこ》を｜起《お》こした。¦He drove carelessly and had an accident.¦1¦25iq¦¦CK¦起こした\t3¦かんしゃくを｜起《お》こしても｜何《ど》の｜得《とく》もない。¦There is no advantage in losing your temper.¦3¦4ug7¦small_snow¦¦起こして\t3¦｜小《ちい》さな｜火花《ひばな》はしばしば｜大《おお》きな｜炎《ほのお》を｜起《お》こす。¦A small spark often kindles a large flame.¦1¦8cor¦Scott¦¦起こす\t4¦｜私《わたし》はその｜医者《いしゃ》を｜相手取《あいてど》って｜訴訟《そしょう》を｜起《お》こした。¦I brought a suit against the doctor.¦1¦3for¦mookeee¦CM¦起こした\t4¦どう｜考《かんが》えても｜今《いま》は｜新《しん》｜事業《じぎょう》を｜起《お》こすべきではない。¦This is hardly the time to start a new enterprise.¦4¦4b6a¦¦handsomelyian¦起こす\t4¦ある｜団体《だんたい》が｜雨林《うりん》を｜保護《ほご》する｜運動《うんどう》を｜起《お》こした。¦A group started a campaign to preserve rain forests.¦1¦4xcf¦¦CM¦起こした\t6¦｜教師《きょうし》｜達《たち》は｜生徒《せいと》にやる｜気《き》を｜起《お》こさせるように｜努力《どりょく》している。¦The teachers are trying to motivate their students.¦3¦3v17¦¦CK¦起こさせる\t6¦これが｜彼《あれ》にかんしゃくを｜起《お》こさせた。¦This flung him into a passion.¦3¦4ouy¦¦¦起こさせた\t7¦｜昨日《きのう》｜父《ちち》が｜心臓発作《しんぞうほっさ》を｜起《お》こしたが、｜診療所《しんりょうじょ》が｜近《ちか》くにあるのは｜好運《こううん》だった。¦My father had a heart attack yesterday, but he was lucky to have a clinic close at hand.¦1¦3n12¦¦papabear¦起こした\t7¦ジムはスキーをしていて｜脚《あし》に｜肉離《にくばな》れを｜起《お》こした。¦Jim pulled a muscle in his leg while skiing.¦1¦4mog¦¦CN¦起こした",
     "0q86u\t1¦そのようなことが｜再《ふたた》び｜起《お》こりうるだろうか。¦Can such a thing happen again?¦2¦4k02¦bunbuku¦CK¦起こりうる",
@@ -24,7 +32,7 @@ export const PIECE: WordsPiece = {
     "0q8fg\t1¦その衛星は地球の軌道を１０周した。¦The satellite made 10 orbits of the earth.¦1¦4jqq¦¦¦軌道",
     "0q8fq\t1¦その｜軍団《ぐんだん》は｜戦闘《せんとう》｜中《うち》｜多《おお》くの｜輝《かがや》かしい｜作戦《さくせん》に｜従事《じゅうじ》した。¦The army was involved in a number of brilliant actions during the battle.¦1¦4j1z¦¦¦輝かしい",
     "0q8ga\t1¦おまえの｜全《すべ》てが｜俺《おれ》の｜中《うち》で｜輝《かがや》きを放ち｜続《つづ》ける。¦All of you in my memory is still shining in my heart.¦¦4vkh¦¦¦輝き",
-    "0q8gk\t1¦｜空《から》には｜太陽《たいよう》が｜輝《かがや》いています。¦The sun is shining in the sky.¦1¦3ugv¦¦CK¦輝いています",
+    "0q8gk\t1¦｜空《から》には｜太陽《たいよう》が｜輝《かがや》いています。¦The sun is shining in the sky.¦1¦3ugv¦¦CK¦輝いています\t2¦｜彼《あ》の｜目《め》は｜興奮《こうふん》してきらきら｜輝《かがや》いた。¦His eyes shone with excitement.¦1¦2hhw¦¦¦輝いた\t2¦｜彼女《かのじょ》の｜目《め》はよろこびに｜輝《かがや》いた。¦Her eyes flashed with joy.¦1¦20fx¦tommy__san¦¦輝いた\t2¦｜彼女《かのじょ》の｜顔《かお》は｜喜《よろこ》びで｜輝《かがや》いていた。¦Her face beamed with joy.¦1¦20yo¦¦CM¦輝いていた",
     "0q8hy\t1¦｜何千《なんぜん》という｜人《じん》が｜飢《う》えで｜死《し》んだ。¦Thousands of people died of hunger.¦1¦40kk¦¦CK¦飢え",
     "0q8i8\t1¦｜彼《あれ》は｜飢《う》えた｜者《もの》に｜食《しょく》を｜与《あた》えた。¦He furnished food to the hungry.¦1¦2br2¦¦¦飢えた",
     "0q8ii\t1¦これらの｜国《くに》では｜飢餓《きが》が｜普通《ふつう》のことである。¦In these countries hunger is the rule.¦1¦4o4z¦¦¦飢餓",
@@ -103,7 +111,7 @@ export const PIECE: WordsPiece = {
     "0qafe\t1¦どうかしたのと｜彼女《かのじょ》は｜詰問《きつもん》した。¦\"What's the matter with you?\" she demanded.¦2¦4bm3¦¦CK¦詰問",
     "0qagi\t1¦｜高望《たかのぞ》みをするとかえって｜損《そん》をする。¦You may go farther and fare worse.¦2¦3pml¦¦¦かえって",
     "0qags\t1¦｜議長《ぎちょう》はその｜提案《ていあん》を｜却下《きゃっか》した。¦The chairman rejected the proposal.¦1¦3x46¦bunbuku¦CK¦却下",
-    "0qah2\t1¦｜夕食《ゆうしょく》にお｜客《きゃく》を｜招《まね》いていますか。¦Do you have guests for dinner?¦3¦1p1h¦¦CS¦客\t2¦｜春先《はるさき》だから｜客《きゃく》もあまりいませんでした。¦It was early spring, so there weren't many customers.¦3¦1lmj¦fcbond¦fcbond¦客",
+    "0qah2\t2¦｜春先《はるさき》だから｜客《きゃく》もあまりいませんでした。¦It was early spring, so there weren't many customers.¦3¦1lmj¦fcbond¦fcbond¦客",
     "0qai6\t1¦｜空港《くうこう》には｜数百《すうひゃく》｜台《だい》のタクシーがいて、｜皆《みな》｜客引《きゃくひ》きしていた。¦There were hundreds of taxis at the airport, all touting for business.¦3¦3ue3¦¦zumley¦客引き",
     "0qaj0\t1¦すべての｜実験《じっけん》には｜実験《じっけん》｜環境《かんきょう》の｜整備《せいび》と、まったく｜客観的《きゃっかんてき》な｜態度《たいど》が｜必要《ひつよう》だった。¦Every experiment required a protected environment and an entirely objective frame of mind.¦¦4lh7¦¦¦客観的な",
     "0qaja\t1¦この｜書斎《しょさい》は｜客間《きゃくま》｜兼用《けんよう》だ。¦I also use this study for receiving guests.¦1¦4qow¦¦CK¦客間",
@@ -200,14 +208,5 @@ export const PIECE: WordsPiece = {
     "0qc84\t1¦その｜車《くるま》は｜急停車《きゅうていしゃ》した。¦The car came to an abrupt stop.¦2¦4hpg¦¦CK¦急停車",
     "0qc8o\t1¦｜円《えん》の｜価値《かち》が｜急騰《きゅうとう》した。¦The value of the yen has soared.¦1¦41oy¦¦CK¦急騰",
     "0qc9i\t1¦｜急病《きゅうびょう》のために｜彼《あれ》はそこへ｜行《い》くことができなかった。¦A sudden illness prevented him from going there.¦3¦3wri¦mookeee¦CK¦急病",
-    "0qc9s\t1¦｜事態《じたい》は｜急変《きゅうへん》した。¦There was a sudden change in the situation.¦1¦38bz¦bunbuku¦CM¦急変\t2¦サイレンが｜急変《きゅうへん》を｜知《し》らせました。¦The siren sounded an emergency.¦3¦1l7x¦fcbond¦fcbond¦急変",
-    "0qcam\t1¦あなたに｜急《きゅう》｜用《よう》がある。¦I have urgent business with you.¦4¦50bn¦¦CK¦急用",
-    "0qcaw\t1¦｜経済回復《けいざいかいふく》の｜遅《おく》れは｜自動車《じどうしゃ》の｜売《う》り｜上《あ》げを｜急落《きゅうらく》させました。¦Slow economic recovery has sent auto sales plummeting.¦2¦3s5s¦¦¦急落",
-    "0qcb6\t1¦この｜急流《きゅうりゅう》で｜泳《およ》ぐのはとても｜無謀《むぼう》なことだ。¦It is very imprudent to swim in the rapids.¦¦4rla¦¦¦急流",
-    "0qcbq\t1¦アフリカの｜難民《なんみん》が｜救《すく》いを｜求《もと》めている。¦Refugees in Africa are seeking help.¦1¦4xrk¦¦CN¦救い\t3¦「｜神《かみ》はわれらの｜救《すく》いである」と｜司祭《しさい》は｜言《い》った。¦\"God is our salvation,\" said the priest.¦1¦52au¦mookeee¦¦救い",
-    "0qcc0\t1¦｜向《む》こうが｜彼女《かのじょ》を｜捕《つか》まえる｜前《さき》に、｜彼女《かのじょ》を｜救《すく》い｜出《だ》せないか。¦Can you help her out before they get her?¦1¦3q5y¦¦¦救い出せない",
-    "0qcck\t1¦その｜犬《いぬ》は｜少女《しょうじょ》の｜命《いのち》を｜救《すく》った。¦The dog saved the girl's life.¦1¦4is9¦¦CK¦救った\t2¦｜神《かみ》だけがあなたを｜救《すく》える。¦Nothing but God can save you.¦1¦33u0¦¦¦救える",
-    "0qccu\t1¦｜彼《かれ》らは｜直《ただ》ちに｜我々《われわれ》の｜救援《きゅうえん》にやってきた。¦They came presently to our rescue.¦1¦22he¦¦sundown¦救援",
-    "0qcd4\t1¦｜救急《きゅうきゅう》｜診察《しんさつ》を｜受《う》けるにはどこへ｜行《い》けばいいですか。¦Where should I go to be admitted into the emergency room?¦1¦3wqy¦¦Dejo¦救急",
   ],
 };

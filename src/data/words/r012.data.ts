@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 13 of 316, from "あんなんご". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 13 of 317, from "あんどー". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,36 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あんドーナッツ\t餡ドーナツ\tU#1pd1t\tuk,food¦doughnut filled with red bean paste",
+    "あんドーナツ\t餡ドーナツ\tU#1pd1t\tuk,food¦doughnut filled with red bean paste",
+    "アンドーナツ\t餡ドーナツ\tU#1pd1t\tuk,food¦doughnut filled with red bean paste",
+    "あんな\t\tC~i#lg26\t¦that sort of¦that kind of¦like that",
+    "あんな\t安和\t#18su8\thist¦Anna era (968.8.13-970.3.25)¦Anwa era",
+    "あんなあ\t\t#1o1sg\tksb¦look here¦I'll tell you what¦hey",
+    "あんない\t案内\tsC~ni07#or3g\t¦guidance¦leading (the way)¦showing around\t¦information¦notice¦notification\t¦announcement (of a visitor's arrival)¦informing (someone) of a visitor's arrival\t¦invitation",
+    "あんないカウンター\t案内カウンター\t#1p91g\t¦information desk",
+    "あんないがかり\t案内係\t#or3q\t¦information desk personnel¦guide¦usher",
+    "あんないき\t案内記\t#1oyql\t¦guidebook¦guide",
+    "あんないこうこく\t案内広告\t#1hxuo\t¦classified advertisement¦classified ad",
+    "あんないしゃ\t案内者\t#1b27o\t¦guide¦usher",
+    "あんないしょ\t案内書\t~m36#or4a\t¦guidebook¦guide",
+    "あんないしょてい\t案内書呈\t#13t9i\t¦presentation of a guidebook",
+    "あんないじょ\t案内所\t#or40\t¦information desk",
+    "あんないじょう\t案内状\t~m29#11nz0\t¦letter of invitation¦invitation card",
+    "あんないじょう\t案内嬢\t#or4k\t¦usherette",
+    "あんないず\t案内図\t#11nza\t¦guide map",
+    "あんないにん\t案内人\t#194ug\t¦guide (on a tour, etc.)",
+    "あんないばん\t案内板\t#1ouuy\t¦information board¦building directory",
+    "あんないパンフレット\t案内パンフレット\t#1osvl\t¦guide brochure¦introductory pamphlet",
+    "あんないぼうえんきょう\t案内望遠鏡\t#1om05\t¦guiding telescope",
+    "あんないもう\t案内申\t#1mlss\tarch¦hello!¦is anyone home?¦may I come in?",
+    "あんないやく\t案内役\t#19kbo\t¦guide¦host",
+    "あんなに\t\t#16gwa\t¦to that extent¦to that degree¦so much",
+    "アンナはちどり\tアンナ蜂鳥\tU#1azdg\tuk¦Anna's woodpecker (Calypte anna)",
+    "アンナハチドリ\t\tU#1azdg\tuk¦Anna's woodpecker (Calypte anna)",
+    "あんなふうに\tあんな風に\tU#170so\tuk¦in that way¦like that¦that way",
+    "アンナン\t安南\t#1op5h\t¦Annam (old name for Vietnam)",
+    "あんなん\t\t#1ouzn\tksb¦such a thing¦something like that",
     "アンナンご\t安南語|アンナン語\t#1ncww\tobs¦Annamese (language)¦Vietnamese",
     "アンナンとごふ\t安南都護府\t#1j64k\thist¦Protectorate General of Annam (Han-period Chinese office established in Hanoi in 622 CE)",
     "アンナンバードせつぞく\tアンナンバード接続\t#1cwnc\tcomp¦unnumbered connection",
@@ -624,6 +654,7 @@ export const PIECE: WordsPiece = {
     "アーミーナイフ\t\t#1oooy\t¦multipurpose knife¦Swiss Army knife",
     "アーミーブルー\t\t#lq8a\t¦army blue",
     "アーミールック\t\t#lq8k\t¦army look",
+    "アーミー・ナイフ\t\t#1oooy\t¦multipurpose knife¦Swiss Army knife",
     "アーミー・ブルー\t\t#lq8a\t¦army blue",
     "アーミー・ルック\t\t#lq8k\t¦army look",
     "アーム\t\tC~g#lq8u\t¦arm\t¦automated retroactive minimal moderation¦ARMM",
@@ -956,25 +987,5 @@ export const PIECE: WordsPiece = {
     "いいせんいってる\tいい線いってる|いい線行ってる|良い線いってる|良い線行ってる\ti#1fb9o\tcol¦to be on the right track¦to be doing well¦to be looking good",
     "いいせんをいく\tいい線を行く|良い線を行く|好い線を行く\tg#13tc0\t¦to be on the right track¦to go well",
     "いいそえる\t言い添える|言添える\ti#1836c\t¦to add (to what was said before)¦to say in addition",
-    "いいそこない\t言い損ない|言いそこない|言損ない\t#1op2e\t¦slip of the tongue¦verbal mistake¦using the wrong words",
-    "いいそこなう\t言い損なう|言損なう|言いそこなう\tg#13ma4\t¦to say incorrectly¦to use the wrong words¦to make a slip of the tongue\t¦to forget to say¦to miss one's chance to say",
-    "いいそびれる\t言いそびれる\ti#17mf0\t¦to miss one's chance to say¦to fail to mention",
-    "いいぞ\t\t#1fyx2\t¦way to go!¦attaboy!¦hear, hear!",
-    "いいたいほうだい\t言いたい放題\t#1fiow\t¦saying all one has to say (usu. negative, e.g. complaints, insults, etc.)",
-    "いいたげ\t言いたげ|言いた気\tn#1mvva\t¦seeming to want to say something¦looking like one wants to give one's opinion",
-    "いいたす\t言い足す|言いたす|言足す\tg#r3f0\t¦to say something additional¦to add (to what was said before)",
-    "いいたてる\t言い立てる\ti#r3kk\t¦to assert¦to declare¦to claim\t¦to list (one by one)¦to enumerate¦to count off\t¦to spread rumours (rumors)¦to go on and on (about)\tarch¦to use as an excuse",
-    "いいだくだく\t唯々諾々|唯唯諾諾\t#y0jm\tyoji¦obedient¦submissive¦tame",
-    "いいだくだくとして\t唯々諾々として|唯唯諾諾として\t#13tca\t¦obediently¦submissively¦readily",
-    "いいだこ\t飯蛸\tU#1agje\tuk¦ocellated octopus (Octopus ocellatus)",
-    "イイダコ\t\tU#1agje\tuk¦ocellated octopus (Octopus ocellatus)",
-    "いいださんぎょう\t飯田産業\t#3c2gg\tcompany¦Iida Home Max Co., Ltd",
-    "いいだし\t言い出し|言出し\t#1oli6\t¦opening words¦speaking out",
-    "いいだしっぺ\t言い出しっぺ|言いだしっぺ\t~m46#11n5a\t¦first person to say something¦first person to suggest something¦person who raised a matter",
-    "いいだしべ\t言い出しべ|言い出し屁\t#1mcdc\t¦first person to say something¦first person to suggest something¦person who originated something",
-    "いいだじょしたんだい\t飯田女子短大\t#3c2gl\torganization¦Iida Women's Junior College",
-    "いいだす\t言い出す\tgC~mi47#r3dc\t¦to begin to say¦to start talking¦to broach (a matter)\t¦to be the first to say¦to suggest (doing)¦to propose",
-    "いいちがい\t言い違い|言違い\t#17mfa\t¦slip of the tongue¦misstatement",
-    "いいちがえる\t言い違える|言違える\ti#13may\t¦to say by mistake¦to make a slip of the tongue",
   ],
 };

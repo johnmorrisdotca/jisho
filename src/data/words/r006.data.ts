@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 7 of 316, from "あたりげ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 7 of 317, from "あたりきし". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あたりきしゃりき\t当たりき車力\tU#1pj2d\tuk¦obviously¦of course¦it goes without saying",
+    "あたりきょうげん\t当たり狂言\t#128ju\t¦successful kyogen play¦hit",
+    "あたりぎ\t当たり木|当り木|当木\t#1p5xu\trare¦pestle",
+    "あたりくじ\t当たりくじ|当りくじ|当たり籤|当り籤\t#128q8\t¦winning ticket¦lucky number",
     "あたりげい\t当たり芸|あたり芸\t#128k4\t¦successful performance",
     "あたりさわらず\t当たり障らず\t#1flp8\trare¦avoiding committing oneself¦noncommittal",
     "あたりさわり\t当たり障り|当り障り\t#128ok\t¦obstacle",
@@ -64,6 +68,7 @@ export const PIECE: WordsPiece = {
     "あだなさけ\t徒情け|仇情け\t#1pisx\tdated¦fleeting love¦transient feelings\tdated¦(a) hint of kindness\tdated¦wasted compassion",
     "あだなす\t仇なす|仇成す|仇為す|寇なす\tg#1mymq\t¦to do (someone) a wrong¦to do (someone) an ill turn¦to take revenge\t¦to resent¦to bear a grudge",
     "あだになる\t仇になる\tg#1ar4i\t¦to backfire¦to have a harmful result",
+    "アダになる\t\tg#1ar4i\t¦to backfire¦to have a harmful result",
     "あだばな\t徒花|あだ花|仇花\t#uyjm\t¦non-fruit-bearing flower¦sterile flower\t¦something that is flashy with no content",
     "あだびと\t徒人\t#1lh8i\tarch¦capricious person¦fickle person\tarch¦stylish person",
     "あだびと\t他人\t#xw7s\t¦another person¦other people¦others",
@@ -797,11 +802,5 @@ export const PIECE: WordsPiece = {
     "アトピー\t\tC~g#lslk\tmed¦atopy\tabbr,med¦atopic dermatitis¦eczema",
     "アトピーせいひふえん\tアトピー性皮膚炎\t#160xa\tmed¦atopic dermatitis",
     "あとへはひく\t後へ引く|後へ退く\tg#y06u\t¦to back down¦to back out (of a commitment or plan)¦to turn back",
-    "あとへひく\t後へ引く|後へ退く\tg#y06u\t¦to back down¦to back out (of a commitment or plan)¦to turn back",
-    "あとへん\t足偏\t#1ar8y\t¦kanji \"leg\" or \"foot\" radical at left\t¦being (too) late¦the past¦the previous",
-    "あとぼう\t後棒\t#1iure\t¦rear carrier of a palanquin",
-    "アトマイザー\t\t#1mkac\t¦atomizer¦atomiser",
-    "アトマイズ\t\ts#1mlfg\t¦atomizing\t¦to atomize",
-    "あとまわし\t後回し\tC~ni22#r7jw\t¦putting off¦postponing",
   ],
 };

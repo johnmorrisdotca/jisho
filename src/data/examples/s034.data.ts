@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 35 of 144, from "0r3h". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 35 of 145, from "0r3dw". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0r3dw\t1¦｜彼女《かのじょ》は、｜自分《じぶん》は｜正《ただ》しいと｜言《い》い｜切《き》った。¦She declared that she was right.¦¦20bk¦KK_kaku_¦CK¦言い切った",
+    "0r3e6\t1¦あなたと｜言《い》い｜争《あらそ》ってもむだだ。¦It is no good arguing with you.¦3¦50fp¦¦CM¦言い争って",
+    "0r3f0\t1¦「｜急《いそ》ぐな」と｜彼《あれ》は｜言《い》いたした。¦\"Don't hurry,\" he added.¦3¦52dn¦mookeee¦CM¦言いたした",
+    "0r3fu\t1¦｜彼《かれ》らはそれが｜本当《ほんとう》だと｜言《い》い｜張《は》った。¦They asserted that it was true.¦1¦23hg¦mookeee¦CK¦言い張った",
+    "0r3g4\t1¦この｜湖《みずうみ》についての｜不思議《ふしぎ》な｜伝説《でんせつ》が｜言《い》い｜伝《つた》えられている。¦A mysterious legend has been handed down about this lake.¦2¦4rbr¦¦CM¦言い伝えられている",
+    "0r3ge\t1¦いきなり｜解雇《かいこ》を｜言《い》い｜渡《わた》された。¦I was discharged without notice.¦2¦4wwj¦bunbuku¦CM¦言い渡された",
+    "0r3go\t1¦ある｜人《ひと》｜物《もの》がどこの｜出身《しゅっしん》であるかを｜言《い》い｜当《あ》てるのは｜非常《ひじょう》に｜難《むずか》しい。¦It is very hard to tell what country a person comes from.¦¦4xcj¦¦CK¦言い当てる",
+    "0r3gy\t1¦｜新入社員《しんにゅうしゃいん》は｜初《はじ》めての｜失敗《しっぱい》をうまくいいぬけた。¦The new employee glossed over his first mistake.¦3¦341r¦¦rul¦いいぬけた",
     "0r3h8\t1¦その｜物《もの》｜体《からだ》がどんな｜物《もの》か｜言《い》い｜表《あらわ》す｜事《こと》が｜出来《でき》ますか。¦Can you describe the object?¦3¦4fms¦¦CK¦言い表す",
     "0r3hi\t1¦｜彼《あれ》はちゃんと｜私《わたし》が｜言《い》いつけておいたとおりにやった。¦He did exactly as I had told him.¦3¦2edz¦¦CK¦言いつけて\t2¦あなたが｜彼《あれ》に｜言《い》いつけたって｜私《わたし》はちっともかまわない。¦You can tell him for all I care.¦3¦50im¦¦CH¦言いつけた",
     "0r3i2\t1¦｜彼《あれ》には｜彼女《かのじょ》に｜反論《はんろん》する｜立派《りっぱ》な｜言《い》い｜分《ぶん》がある。¦He has a good case against her.¦¦2jn2¦¦CM¦言い分",
@@ -209,13 +217,5 @@ export const PIECE: WordsPiece = {
     "0r7y2\t1¦彼は私より３年後輩です。¦He is my junior by three years.¦1¦29ip¦¦¦後輩",
     "0r7yw\t1¦｜社長《しゃちょう》の｜挨拶《あいさつ》が｜長《なが》くて｜式《しき》の｜後半《こうはん》が｜押《お》せ｜押《お》せになってしまった。¦The company president's welcome was so long that we were squeezed for time in the second half of the ceremony.¦¦1moe¦bunbuku¦papabear¦後半",
     "0r7z6\t1¦｜我々《われわれ》は｜後半生《こうはんせい》に｜豊《ゆた》かな｜報酬《ほうしゅう》を｜手《て》にするだろう。¦We will reap rich rewards later on in life.¦1¦3zf1¦¦kremel¦後半生",
-    "0r7zg\t1¦ハイジャック｜犯《はん》｜達《たち》は｜飛行機《ひこうき》の｜後部《こうぶ》に｜移《うつ》った。¦The hijackers moved to the rear of the plane.¦2¦491j¦¦CK¦後部",
-    "0r800\t1¦｜後《あと》｜片《かた》づけを｜手伝《てつだ》いましょうか。¦May I help you clear the table?¦2¦3qh5¦small_snow¦CK¦後片づけ",
-    "0r80k\t1¦キング｜牧師《ぼくし》は｜首《くび》を撃たれ、｜後方《こうほう》に｜倒《たお》れた。¦Rev. King fell backwards, shot in the neck.¦1¦4u66¦¦Zifre¦後方",
-    "0r81o\t1¦そのオレンジは｜後味《あとあじ》が｜変《へん》だった。¦The orange left a strange taste in my mouth.¦3¦4klg¦¦CM¦後味",
-    "0r81y\t1¦もうここまで｜来《き》たらやるしかないでしょう。もう｜後戻《あともど》りはできない。¦We've come this far, so we can't stop now. I don't want to backslide.¦3¦462c¦¦thomsmells¦後戻り",
-    "0r83m\t1¦｜私《わたし》はあなたの｜援助《えんじょ》のおかげで｜成功《せいこう》した。¦I succeeded through your help.¦1¦3grp¦¦¦おかげで\t1¦おかげでほぼ｜完徹《かんてつ》だ。¦Thanks to which I was up nearly all night.¦1¦1na3¦¦¦おかげで",
-    "0r83w\t1¦おかげさまで｜助《たす》かりました。¦Thank you very much for your help.¦3¦4vqp¦bunbuku¦CK¦おかげさまで",
-    "0r84q\t1¦｜私《わたし》はお｜母《かあ》さんにおとぎ｜話《ばなし》を｜読《よ》んでもらった。¦I had fairy tales read by my mother.¦4¦3ge9¦¦¦おとぎ話",
   ],
 };

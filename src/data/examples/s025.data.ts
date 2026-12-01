@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 26 of 144, from "0q12". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 26 of 145, from "0q0xg". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0q0xg\t1¦｜管理人《かんりにん》によってアカウントの｜認証《にんしょう》が｜行《おこな》われたあと、あなたに｜確認《かくにん》のメールが｜送《おく》られます。¦You will receive a confirmation email after your account has been activated by an administrator.¦1¦1m5f¦fcbond¦fcbond¦管理人",
+    "0q0ya\t1¦｜簡潔《かんけつ》は｜機知《きち》の｜精髄《せいずい》。¦Brevity is the soul of wit.¦1¦3xum¦¦Ooneykcall¦簡潔",
+    "0q0yk\t1¦｜芝刈《しばか》り｜機《き》が｜簡素《かんそ》な｜作《つく》りの｜荷車《にぐるま》に｜積《つ》んである。¦Some lawn equipment is loaded into the jerry-built cart.¦1¦376n¦¦¦簡素な",
+    "0q0ze\t1¦テニスをすることは｜私《わたし》には｜簡単《かんたん》だ。¦Playing tennis is easy for me.¦2¦4bzv¦¦Eldad¦簡単",
+    "0q10s\t1¦この｜辞書《じしょ》は｜簡約《かんやく》｜版《はん》だ。¦This dictionary is an abridged edition.¦2¦4qx5¦¦Eldad¦簡約",
+    "0q11m\t1¦この｜靴《くつ》は｜少《すこ》し｜緩《ゆる》い。¦These shoes are a little loose.¦1¦4rhq¦bunbuku¦CM¦緩い",
     "0q12g\t1¦その｜規則《きそく》は｜最近《さいきん》｜緩《ゆる》められた。¦The rules were recently relaxed.¦1¦4j78¦¦CK¦緩められた",
     "0q12q\t2¦Ｖの角度が広ければ広いほど、スピードは緩やかになる。¦The wider the V angle, the slower the speed.¦1¦515o¦Chus¦Chus¦緩やか\t3¦この｜学校《がっこう》は｜規律《きりつ》がやや｜緩《ゆる》やかだ。¦Discipline is rather mild at this school.¦1¦4rrb¦¦¦緩やか",
     "0q13a\t3¦いつもお｜世話《せわ》になっていますから、｜一旦緩急《いったんかんきゅう》あれば、すぐさま｜馳《は》せ｜参《さん》じます。¦You're always there for me, so if you're ever in dire straits, just let me know and I'll come running.¦¦4win¦KK_kaku_¦Vortarulo¦緩急",
@@ -188,11 +194,5 @@ export const PIECE: WordsPiece = {
     "0q4sw\t1¦くしくも、レジでの合計額は７７７円であった。¦Strangely, the cash register's total was 777 yen.¦2¦1n8x¦¦shekitten¦くしくも",
     "0q4t6\t1¦｜岩《いわ》が｜風化《ふうか》して｜奇異《きい》な｜形《かたち》になる。¦The rocks are weathered into fantastic forms.¦1¦3xpt¦¦Zifre¦奇異な",
     "0q4tg\t1¦｜彼《あれ》は｜奇怪《きかい》な｜体験《たいけん》を｜詳《くわ》しく｜話《はな》した。¦He recounted his unusual experiences.¦1¦2btq¦¦¦奇怪な",
-    "0q4wi\t1¦１、３、５は奇数である。¦One, three, and five are odd numbers.¦1¦5273¦mookeee¦CK¦奇数",
-    "0q4x2\t1¦このミステリーのトリックは、｜奇想天外《きそうてんがい》だ。¦This mystery has a plot twist that's completely novel.¦1¦4s61¦¦¦奇想天外",
-    "0q4xw\t1¦｜彼《あれ》は、｜奇抜《きばつ》なアイデアを｜出《だ》すため、もっと｜保守的《ほしゅてき》な｜同僚《どうりょう》と｜何度《なんど》ももめごとをおこしている。¦His novel ideas are time and again getting him into trouble with his more conservative colleagues.¦¦2h65¦¦CM¦奇抜な",
-    "0q4yq\t1¦これはとても｜奇妙《きみょう》な｜手紙《てがみ》です。¦This is a very strange letter.¦1¦4ona¦¦CK¦奇妙な",
-    "0q4za\t1¦あなたに｜再会《さいかい》できてうれしい。¦I am pleased to see you again.¦2¦50be¦¦CK¦うれしい",
-    "0q4zk\t1¦その｜結果《けっか》の｜報道《ほうどう》に｜満足《まんぞく》して｜彼《あれ》は｜手《て》をもんでうれしがっていた。¦He was rubbing his hands over the report of the result.¦1¦4iwm¦¦fekundulo¦うれしがっていた",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 20 of 144, from "0p94". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 20 of 145, from "0p8wk". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0p8wk\t1¦｜傷《いた》むのを｜防《ふせ》ぐために、｜遠海《えんかい》で｜捕獲《ほかく》した｜魚《さかな》は｜直《ただ》ちに｜冷却《れいきゃく》される。¦To avoid spoiling, fish caught far out at sea are immediately cooled or even frozen.¦1¦35l2¦¦¦遠海",
+    "0p8yi\t1¦｜彼《あれ》は｜遠隔地《えんかくち》を｜旅《たび》するのを｜楽《たの》しんでいる。¦He enjoys exploring remote areas.¦1¦2cjc¦¦CM¦遠隔地",
+    "0p8zw\t1¦｜遠近感《えんきんかん》がとぼしいのです。¦I'm afraid my depth perception is very poor.¦3¦41ki¦¦CM¦遠近",
+    "0p906\t1¦｜遠近法《えんきんほう》がとられてないので、その｜絵《え》は｜変《へん》にみえる。¦The picture looks strange because it has no perspective.¦3¦41kh¦¦Luornu¦遠近法",
+    "0p90g\t1¦その｜絵《え》の｜遠景《えんけい》には｜城《しろ》がある。¦There is a castle in the background of the picture.¦2¦4jdp¦mookeee¦CK¦遠景",
+    "0p90q\t1¦｜山《やま》は｜遠見《えんけん》の｜方《ほう》がよい。¦Mountains look better viewed from a distance.¦3¦3mpv¦¦CM¦遠見",
+    "0p93s\t1¦これは｜遠心力《えんしんりょく》ですがニュートンは｜絶対運動《ぜったいうんどう》と｜見《み》なしています。¦This is centrifugal force, which Newton viewed as absolute motion.¦3¦1l8c¦fcbond¦blay_paul¦遠心力",
     "0p942\t1¦｜彼《あれ》はエベレスト｜登頂《とうちょう》の｜遠征隊《えんせいたい》の｜一員《いちいん》であった。¦He was a member of the expedition which climbed Mount Everest.¦1¦2g6k¦¦sundown¦遠征\t2¦｜私《わたし》たちは｜遠征試合《えんせいじあい》でほとんど｜負《ま》けてしまった。¦We lost almost all our away games.¦1¦3k4c¦bunbuku¦CK¦遠征",
     "0p94w\t1¦「まだ｜浅《あさ》いね。｜足《あし》とどく」「｜結構《けっこう》｜遠浅《とおあさ》だな。よつばもまだ｜足《あし》つくだろ」¦\"It's still shallow, eh. My feet still touch the bottom.\" \"It's quite a shallow beach. Yotsuba, you can still touch the bottom can't you?\"¦1¦1luu¦fcbond¦fcbond¦遠浅",
     "0p95g\t1¦｜学校《がっこう》の｜遠足《えんそく》で｜奈良《なら》に｜行《おこな》った。¦We went on a school trip to Nara.¦1¦3ybg¦small_snow¦Zifre¦遠足",
@@ -121,7 +128,7 @@ export const PIECE: WordsPiece = {
     "0pbp4\t1¦｜王女《おうじょ》があくどい｜化粧《けしょう》をしていた。¦The princess was wearing too much makeup.¦¦1mw5¦¦CK¦王女",
     "0pbrw\t3¦このメルマガは、｜昨今《さっこん》の｜語学《ごがく》｜産業界《さんぎょうかい》の｜甘言《かんげん》に｜躍《おど》らされることなく、｜文法解釈《ぶんぽうかいしゃく》という｜古典的《こてんてき》｜学習法《がくしゅうほう》こそ｜王道《おうどう》と｜信《しん》じて｜疑《うたが》わない｜方《ほう》のためのメルマガです。¦This e-zine is for those who, unswayed by the cajolery of the modern language industry, firmly trust that the traditional learning method of grammatical analysis is the way to go.¦¦1m15¦fcbond¦fcbond¦王道",
     "0pbs6\t1¦｜王妃《おうひ》は｜王《おう》のかたわらに｜立《た》っていた。¦The queen stood beside the king.¦1¦41f8¦bunbuku¦CK¦王妃",
-    "0pbt0\t1¦その｜王様《おうさま》はいつも｜王冠《おうかん》をかぶっている。¦The king always wears a crown.¦1¦4jpt¦¦CK¦王様",
+    "0pbt0\t1¦その｜王様《おうさま》はいつも｜王冠《おうかん》をかぶっている。¦The king always wears a crown.¦1¦4jpt¦waltheof_Northumbria¦CK¦王様",
     "0pbtu\t1¦うぐいすが｜鳴《な》いているのが｜聞《き》こえた。¦I heard a Japanese nightingale.¦3¦4w58¦¦CN¦うぐいす",
     "0pbue\t1¦カモメは｜風《かぜ》に｜乗《の》って｜滑空《かっくう》した。¦The sea gull glided on the wind.¦1¦4ujf¦¦rul¦カモメ",
     "0pbuo\t1¦｜何《なに》｜本《もと》か｜花《はな》がある。｜一本《いっぽん》は｜赤《あか》、もう｜一本《いっぽん》は｜白《しろ》で、その｜他《ほか》は｜黄《き》だ。¦There are several flowers. One is red, another is white, and the others are yellow.¦2¦40iu¦¦ToxicFriu¦黄",
@@ -209,12 +216,5 @@ export const PIECE: WordsPiece = {
     "0pei3\t2¦そこでベス下手より登場！¦Now Beth enters, stage right!¦3¦1lvl¦fcbond¦fcbond¦下手",
     "0pei8\t1¦｜彼《あれ》はイギリス｜生《う》まれだが、｜英語《えいご》がとても｜下手《へた》である。¦He comes from England, but is very poor at English.¦3¦2ghv¦¦¦下手\t2¦｜下手《へた》な｜動《うご》き｜方《ほう》をしない｜様《よう》に｜気《き》をつけなさい。¦Take care not to make a foolish move.¦3¦418i¦¦CK¦下手な",
     "0peii\t1¦｜私《わたし》のテニスは｜下手《へた》の｜横好《よこず》きだ。¦I like playing tennis, though I'm not very good at it.¦3¦3inq¦small_snow¦CK¦下手の横好き",
-    "0pekq\t1¦｜彼女《かのじょ》は｜学生《がくせい》を｜下宿《げしゅく》させている。¦She boards students.¦3¦1xz5¦¦CM¦下宿\t2¦｜私《わたし》は｜下宿《げしゅく》を｜探《さが》していました。¦I was on the hunt for lodgings.¦3¦3e1x¦¦sundown¦下宿",
-    "0pel0\t1¦｜高《たか》い｜料金《りょうきん》を｜下宿屋《げしゅくや》に払わねばならない。¦I have to pay high rates to the boarding.¦3¦3poc¦¦¦下宿屋",
-    "0pela\t1¦隣の下宿人は月３万円ぐらいで暮らしている。¦The lodger next door lives on about 30,000 yen a month.¦1¦1o0i¦mookeee¦sundown¦下宿人",
-    "0pelu\t1¦８月下旬に彼らは繁殖のために長い旅に出発します。¦In late August, they set off on a long journey for breeding.¦1¦51a9¦e4zh1nmcz¦Jesse¦下旬",
-    "0pemy\t1¦｜私《わたし》はスピーチの｜下書《したが》きを｜書《か》いています。¦I am writing a draft of the speech.¦4¦3fuf¦¦CM¦下書き",
-    "0pep6\t1¦｜彼《あれ》はあの｜女性《じょせい》に｜下心《したごころ》を｜抱《いだ》いている。¦He has designs on that girl.¦3¦2gnh¦¦¦下心",
-    "0pequ\t1¦｜下水《げすい》が｜完全《かんぜん》に｜詰《つ》まっている。¦The drains are blocked up.¦2¦418e¦¦CK¦下水",
   ],
 };

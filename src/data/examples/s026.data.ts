@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 27 of 144, from "0q5". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 27 of 145, from "0q4w". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0q4wi\t1¦１、３、５は奇数である。¦One, three, and five are odd numbers.¦1¦5273¦mookeee¦CK¦奇数",
+    "0q4x2\t1¦このミステリーのトリックは、｜奇想天外《きそうてんがい》だ。¦This mystery has a plot twist that's completely novel.¦1¦4s61¦¦¦奇想天外",
+    "0q4xw\t1¦｜彼《あれ》は、｜奇抜《きばつ》なアイデアを｜出《だ》すため、もっと｜保守的《ほしゅてき》な｜同僚《どうりょう》と｜何度《なんど》ももめごとをおこしている。¦His novel ideas are time and again getting him into trouble with his more conservative colleagues.¦¦2h65¦¦CM¦奇抜な",
+    "0q4yq\t1¦これはとても｜奇妙《きみょう》な｜手紙《てがみ》です。¦This is a very strange letter.¦1¦4ona¦¦CK¦奇妙な",
+    "0q4za\t1¦あなたに｜再会《さいかい》できてうれしい。¦I am pleased to see you again.¦2¦50be¦¦CK¦うれしい",
+    "0q4zk\t1¦その｜結果《けっか》の｜報道《ほうどう》に｜満足《まんぞく》して｜彼《あれ》は｜手《て》をもんでうれしがっていた。¦He was rubbing his hands over the report of the result.¦1¦4iwm¦¦fekundulo¦うれしがっていた",
     "0q50o\t1¦｜道《みち》の｜脇《かたわら》に｜寄《よ》せてください。¦Pull over to the side, please.¦¦2nd7¦¦pip¦寄せて\t2¦いすをもっと｜火《ひ》の｜近《ちか》くに｜寄《よ》せなさい。¦Draw your chair closer to the fire.¦3¦4wrr¦¦¦寄せ\t3¦｜誤字《ごじ》・｜誤訳《ごやく》のご｜指摘《してき》｜等《など》は｜下記《かき》メールアドレスよりお｜寄《よ》せください。¦Please send reports of mistypings and mistranslations to the email address below.¦1¦1lg7¦fcbond¦fcbond¦お寄せ",
     "0q518\t1¦｜二人《ふたり》は｜仲間《なかま》、｜三人《さんにん》は｜寄《よ》せ｜集《あつ》めの｜群《む》れ。¦Two's company, three's a crowd.¦2¦2myg¦¦CK¦寄せ集め",
     "0q51i\t1¦｜彼《かれ》らは｜母《はは》への｜贈《おく》り｜物《もの》を｜買《か》うだけの｜金《かね》を｜寄《よ》せ｜集《あつ》めた。¦They scraped up enough money to buy a gift for their mother.¦2¦227h¦¦CK¦寄せ集めた",
@@ -152,7 +158,7 @@ export const PIECE: WordsPiece = {
     "0q7bg\t1¦その｜町《まち》を｜色《いろ》にたとえていうと、ワインレッドかな、こう、なんか｜気品《きひん》があって、｜落《お》ち｜着《つ》くのよね。¦If that city were a color, it would be a color with a quiet sort of dignity ... wine red, say.¦3¦4gbn¦KK_kaku_¦¦気品",
     "0q7bq\t1¦｜私《わたし》は｜気《き》まずい｜思《おも》いで｜体《からだ》がほてった。¦I was feverish with embarrassment.¦4¦3dpk¦¦¦気まずい",
     "0q7c0\t1¦｜会社《かいしゃ》｜気付《きづけ》で｜彼《あれ》にこの｜小包《こづつみ》を｜送《おく》ってください。¦Send this parcel to him in care of his company.¦2¦3yx4¦¦CK¦気付",
-    "0q7cu\t1¦とても｜気分《きぶん》がリフレッシュされる。¦I feel like a brand new person.¦¦4asc¦¦CK¦気分",
+    "0q7cu\t1¦とても｜気分《きぶん》がリフレッシュされる。¦I feel like a brand new person.¦¦4asc¦¦CK¦気分\t2¦どうも｜気分《きぶん》がすぐれない。¦I am not feeling quite up to par.¦¦4b8l¦bunbuku¦CC¦気分\t3¦うちのマンションも｜古《ふる》くなったから、リフォームして｜気分《きぶん》を｜換《か》えるか。¦This condo is getting old. Why don't we redecorate to give it a fresh feel?¦¦4w3s¦¦CM¦気分",
     "0q7d4\t1¦あの｜人《ひと》って｜本当《ほんとう》に｜気分屋《きぶんや》ね。｜私《わたし》、ついていけない。¦He's so moody I have trouble keeping up with him.¦¦4y2o¦KK_kaku_¦CK¦気分屋",
     "0q7de\t1¦｜気分転換《きぶんてんかん》に｜散歩《さんぽ》しよう。¦Let's take a walk for a change.¦¦3xbk¦small_snow¦CK¦気分転換",
     "0q7e8\t1¦その｜事《こと》｜件《けん》には｜何《なん》となく｜気味《きみ》の｜悪《わる》いところがあった。¦There was something weird about the incident.¦3¦4i0n¦¦jakov¦気味",
@@ -198,13 +204,5 @@ export const PIECE: WordsPiece = {
     "0q80g\t1¦｜今年《ことし》になってやっとこれらの｜記録《きろく》がみんなに｜利用《りよう》できるようになった。¦It was not until this year that these documents were made available to the public.¦2¦3o9b¦¦CK¦記録\t1¦｜無言《むごん》が｜記録《きろく》されたためしはない。¦No silence was ever written down.¦¦1qg8¦¦¦記録\t2¦｜日本《にほん》の｜貿易黒字《ぼうえきくろじ》は｜史上最高《しじょうさいこう》を｜記録《きろく》しました。¦Japan's trade surplus soared to a record high.¦2¦2mk5¦small_snow¦CM¦記録\t2¦この｜種《しゅ》は｜長距離《ちょうきょり》｜移動《いどう》の｜記録《きろく》を｜持《も》っています。¦This species holds the record for long-distance migration.¦1¦4qq9¦¦¦記録",
     "0q80q\t1¦｜昨夜《ゆうべ》エイズの｜記録映画《きろくえいが》を｜見《み》て、その｜恐《こわ》ろしさがしみじみ｜分《わ》かった。¦The danger of AIDS came home to me when I saw a documentary film on it last night.¦¦3mxo¦bunbuku¦¦記録映画",
     "0q82e\t1¦｜当社《とうしゃ》には｜貴社《きしゃ》のシステムに｜対《たい》するニーズがありません。¦Your system isn't suited to our company's needs.¦1¦2npl¦¦¦貴社",
-    "0q82o\t1¦あれは｜貴重《きちょう》な｜経験《けいけん》だった。¦That was a valuable experience.¦1¦4x91¦bunbuku¦CK¦貴重な",
-    "0q82y\t1¦この｜貴重品《きちょうひん》を｜預《あず》かってもらえますか。¦Could you hold these valuables?¦1¦4rlv¦¦mccarras¦貴重品",
-    "0q83i\t1¦｜彼《あれ》は｜貴族《きぞく》の｜出《で》である。¦He springs from a noble family.¦1¦2br6¦small_snow¦¦貴族の",
-    "0q84c\t1¦｜貴殿《きでん》の｜娘《むすめ》さんは｜麻薬《まやく》｜漬《づ》けです。¦Your daughter's on drugs.¦1¦3x7v¦¦CM¦貴殿",
-    "0q84w\t1¦｜彼女《かのじょ》には｜貴婦人《きふじん》の｜風格《ふうかく》がある。¦She has the air of being a lady.¦1¦21a3¦mookeee¦CM¦貴婦人",
-    "0q85b\t1¦｜毎晩《まいばん》｜十分《じゅうぶん》な｜睡眠《すいみん》をとれば、あなたはずっと｜気分《きぶん》がよくなるだろう。¦If you get enough rest every night, you'll feel much better.¦¦1qob¦¦CK¦あなた\t2¦ねえあなたたち｜行《い》かないで。¦Don't go, dears.¦5¦499s¦¦Eldad¦あなた",
-    "0q85q\t1¦｜職業《しょくぎょう》に｜貴賎《きせん》をつけちゃいけないよ〜。¦You can't go putting your values on people's work!¦¦1mn3¦mookeee¦¦貴賎",
-    "0q860\t1¦６時ごろ起きた。¦I got up at about six.¦4¦51dh¦bunbuku¦CK¦起きた\t2¦お｜子《こ》さんはまだ｜起《お》きているのですか。¦Is the kid still up?¦4¦4v8o¦¦¦起きている\t3¦「｜事故《じこ》が｜起《お》きれば、すぐにわかるよ」と｜彼《あれ》は｜言《い》う。¦\"If there is an accident,\" he says, \"they will know right away.\"¦1¦52bi¦mookeee¦¦起きれば",
   ],
 };

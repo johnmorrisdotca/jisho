@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 6 of 70, from "クレオ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 6 of 70, from "クリーム分". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,10 +9,29 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "クリーム分離器\tクリームぶんりき",
+    "クリーム剤\tクリームざい",
+    "クリーム煮\tクリームに",
+    "クリーム状\tクリームじょう",
+    "クリーム色\tクリームいろ",
+    "クリ胴枯病\tクリどうがれびょう",
+    "クルックス管\tクルックスかん",
+    "クルド人\tクルドじん",
+    "クルド語\tクルドご",
+    "クルペオギツネ属\tクルペオギツネぞく",
+    "クルマ離れ\tくるまばなれ",
+    "クルミ目\tクルミもく",
+    "クルミ科\tクルミか",
+    "クルーズ客船\tクルーズきゃくせん",
+    "クルーズ船\tクルーズせん",
+    "クル病\tくるびょう",
+    "クレアチン尿症\tクレアチンにょうしょう",
+    "クレアチン燐酸\tクレアチンりんさん",
     "クレオソート丸\tクレオソートまる",
     "クレオソート油\tクレオソートゆ",
     "クレオパトラの鼻\tクレオパトラのはな",
     "クレオール語\tクレオールご",
+    "クレクレ星人\tくれくれせいじん",
     "クレジットカード与信照会用端末\tクレジットカードよしんしょうかいようたんまつ",
     "クレジットカード会社\tクレジットカードがいしゃ",
     "クレジットカード払い\tクレジットカードばらい",
@@ -474,6 +493,7 @@ export const PIECE: WordsPiece = {
     "コバルト酸リチウム\tコバルトさんリチウム",
     "コパイバ油\tコパイバゆ",
     "コビトマングース属\tコビトマングースぞく",
+    "コピー人間\tコピーにんげん",
     "コピー品\tコピーひん",
     "コピー商品\tコピーしょうひん",
     "コピー数多型\tコピーすうたけい",
@@ -727,6 +747,7 @@ export const PIECE: WordsPiece = {
     "コーパス言語学\tコーパスげんごがく",
     "コーパル油\tコーパルゆ",
     "コーヒーの木\tコーヒーのき",
+    "コーヒーの樹\tコーヒーのき",
     "コーヒーを入れる\tコーヒーをいれる",
     "コーヒーを淹れる\tコーヒーをいれる",
     "コーヒー屋\tコーヒーや",
@@ -1091,7 +1112,7 @@ export const PIECE: WordsPiece = {
     "サ行\tさぎょう",
     "サ行変格活用\tサぎょうへんかくかつよう",
     "サ高住\tサこうじゅう",
-    "ザソプラノズ哀愁のマフィア\tザソプラノズひげきのマフィア",
+    "ザソプラノズ哀愁のマフィア\tザソプラノズあいしゅうのマフィア",
     "ザベストオブJGバラード\tザベストオブジェージーバラード",
     "ザラメ糖\tざらめとう",
     "ザラ場\tザラば",
@@ -1100,7 +1121,7 @@ export const PIECE: WordsPiece = {
     "ザル法\tざるほう",
     "ザル蕎麦\tざるそば",
     "ザンビア共和国\tザンビアきょうわこく",
-    "ザ・ソプラノズ哀愁のマフィア\tザソプラノズひげきのマフィア",
+    "ザ・ソプラノズ哀愁のマフィア\tザソプラノズあいしゅうのマフィア",
     "ザーザー降り\tザーザーぶり",
     "ザ変\tザへん",
     "ザ変動詞\tザへんどうし",
@@ -1627,6 +1648,7 @@ export const PIECE: WordsPiece = {
     "スケベ椅子\tすけべいす",
     "スケート場\tスケートじょう",
     "スケート靴\tスケートぐつ",
+    "スケーリング則\tスケーリングそく",
     "スケ番\tスケばん",
     "スコットランド人\tスコットランドじん",
     "スコットランド英語\tスコットランドえいご",
@@ -2153,20 +2175,5 @@ export const PIECE: WordsPiece = {
     "ソップ形\tソップがた",
     "ソテツ目\tソテツもく",
     "ソテツ科\tソテツか",
-    "ソト語\tソトご",
-    "ソナタ形式\tソナタけいしき",
-    "ソニー銀行\tソニーぎんこう",
-    "ソビエト共産党\tソビエトきょうさんとう",
-    "ソビエト社会主義共和国\tソビエトしゃかいしゅぎきょうわこく",
-    "ソビエト社会主義共和国連邦\tソビエトしゃかいしゅぎきょうわこくれんぽう",
-    "ソビエト社会主義自治共和国\tソビエトしゃかいしゅぎじちきょうわこく",
-    "ソビエト連邦\tソビエトれんぽう",
-    "ソファー席\tソファーせき",
-    "ソファ席\tソファせき",
-    "ソフトウェア使用許諾契約\tソフトウェアしようきょだくけいやく",
-    "ソフトウェア割り込み\tソフトウェアわりこみ",
-    "ソフトウェア工学\tソフトウェアこうがく",
-    "ソフトウェア構成\tソフトウェアこうせい",
-    "ソフトウェア無線\tソフトウェアむせん",
   ],
 };

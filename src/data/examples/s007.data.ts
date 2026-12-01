@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 8 of 144, from "0mol". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 8 of 145, from "0moh". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0mohc\t1¦｜落《お》ち｜着《つ》いた｜雰囲気《ふんいき》のサロンでゆったりとした｜時間《じかん》をお｜楽《たの》しみください。¦Please enjoy a calm time in a relaxed atmosphere beauty salon.¦1¦1mdz¦mookeee¦¦サロン",
     "0mol8\t1¦｜度《たび》の｜強《つよ》いサングラスが｜欲《ほ》しいのですが。¦I need a good pair of sunglasses.¦3¦2o2l¦¦CK¦サングラス",
     "0mook\t1¦｜彼《あれ》はサンタクロースの｜扮装《ふんそう》をした。¦He got himself up as Santa Claus.¦¦2fo5¦¦¦サンタクロース",
     "0moq8\t1¦あんな｜底《そこ》の｜厚《あつ》いサンダル｜履《は》いてたら、｜転《ころ》んで｜捻挫《ねんざ》しちゃうぞ。¦You're going to fall and sprain your ankle wearing sandals with such huge platforms.¦¦4x3u¦small_snow¦¦サンダル",
@@ -227,6 +228,5 @@ export const PIECE: WordsPiece = {
     "0my9a\t1¦｜今回《こんかい》｜発売《はつばい》されたアルバムは、ストーリー｜仕立《した》てになっていて｜力作《りきさく》だ。¦Her latest album is a tour de force. It even has a storyline.¦3¦3p3d¦¦¦ストーリー",
     "0myc2\t1¦どうぞわたしにＸＹＺストアへ行く道を教えて下さい。¦Please tell me the way to the XYZ store.¦4¦4bbs¦¦¦ストア",
     "0mye0\t1¦このストッキングはとても｜高《たか》い。¦These stockings are very dear.¦5¦4sjt¦¦¦ストッキング",
-    "0myea\t1¦｜一生懸命《いっしょうけんめい》｜磨《みが》きました。｜困《こま》ったのは、｜意外《いがい》と｜低級《ていきゅう》｜宝石《ほうせき》のストックがないことです。¦I polished for all I was worth. The trouble is that my stock of low-grade gems was surprisingly low.¦1¦1l9n¦fcbond¦fcbond¦ストック",
   ],
 };

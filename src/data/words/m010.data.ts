@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 11 of 172, from "apte". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 11 of 172, from "april ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "april 1\tねんど",
+    "april 22\tアースデー|アースデイ|アース・デー|アース・デイ",
+    "april 5\tせいめい",
+    "april fool\tエイプリルフール|エープリルフール|エイプリル・フール|エープリル・フール",
+    "april fools\tエイプリルフール|エープリルフール|エイプリル・フール|エープリル・フール",
+    "aprion\tあおちびき|アオチビキ",
+    "apristurus\tヘラザメぞく|ヘラザメ|ナガヘラザメ|テングヘラザメ|ヤリヘラザメ|ニホンヘラザメ|アキヘラザメ|カリブヘラザメ|ヒメヘラザメ|アイスランドキャットシャーク|アイスランド・キャットシャーク",
+    "apron\tエプロン|スポット|まえかけ|まえだれ|さがり|サガリ|エプロンステージ|エプロン・ステージ|サロンエプロン|サロン・エプロン|ひぶた|かっぽうぎ|まえぶたい|はらがけ|けしょうまわし|ちゅうきじょう|はだかエプロン",
+    "apron airport\tエプロン",
+    "apron stage\tエプロン",
+    "apropos\tとつぜんだけど",
+    "après\tアフタースキー|アフター・スキー",
+    "apse\tアプス",
+    "apso\tラサアプソ|ラサ・アプソ",
+    "apt\tさんまい|ざんまい|ともすれば|がち|ともすると|じどうプログラムツール|とかく|ややもすれば|しげん|ややともすれば|てきひょう|めいもんく|ろあくしゅみ|こうげんれいしょくすくなしじん|ややもすると|おもいがち|しがち|ややともすると",
     "aptenodytes\tこうていペンギン|コウテイペンギン|キングペンギン|キング・ペンギン|エンペラーペンギン|エンペラー・ペンギン|おうさまペンギン|オウサマペンギン",
     "apterygote\tむしこんちゅう",
     "apterygotes\tむしるい|むしこんちゅうるい",
@@ -328,7 +343,7 @@ export const PIECE: WordsPiece = {
     "argentipes\tひかげしびれたけ|ヒカゲシビレタケ",
     "argentite\tきぎんこう|りゅうぎんこう",
     "argentiventris\tたかべ|タカベ",
-    "argh\tああ|あー|アイゴー",
+    "argh\tああ|あー|えい|アイゴー",
     "arginase\tアルギナーゼ",
     "arginine\tアルギニン|アルギニンりんさん",
     "argiope\tコガネグモ|こがねぐも|ナガコガネグモ|ながこがねぐも",
@@ -386,7 +401,7 @@ export const PIECE: WordsPiece = {
     "arirang\tアリラン",
     "arisaema\tうらしまそう|ウラシマソウ|まむしぐさ|マムシグサ|むさしあぶみ|ムサシアブミ",
     "arisaka\tさんぱちしきほへいじゅう",
-    "arise\tきいん|しょうずる|めばえる|もとづく|しょうじる|わきおこる|まきおこる|ひゃくしゅつ",
+    "arise\tきいん|しょうずる|うまれる|めばえる|もとづく|しょうじる|わきおこる|まきおこる|ひゃくしゅつ",
     "arises\tおりにふれて|むしょうほうにん|むしょうにん",
     "arising\tえんぎ|ぎろんひゃくしゅつ|かいおん|ごうおん|しょうてん|ふしょうふめつ|ファビョン|ファッピョン|ひびょう|かびょう|ぜしょうめっぽう|じゅうにえんぎせつ|けんじわく|いんねんせいき|おんなでいり|ごよく",
     "arista\tのぎ",
@@ -519,7 +534,7 @@ export const PIECE: WordsPiece = {
     "aromatization\tほうこうぞくか",
     "aron\tアロンアルフア|アロン・アルフア",
     "arothron\tミゾレフグ|けしょうふぐ|ケショウフグ",
-    "around\tころ|ごろ|ないがい|うちそと|ぜんご|アラウンド|けんとう|あたり|くらい|ぐらい|ていめい|にちや|さんじ|あんない|きんき|たつ|ひろげる|めのまえ|にじゅうよじかんせい|ねまわし",
+    "around\tころ|ごろ|ないがい|うちそと|ぜんご|アラウンド|ぐるり|けんとう|あたり|くらい|ていめい|にちや|さんじ|あんない|きんき|たつ|ひろげる|めのまえ|にじゅうよじかんせい|ねまわし",
     "around 10am\tみ|し",
     "around 10pm\tい",
     "around 2am\tうし",
@@ -635,27 +650,6 @@ export const PIECE: WordsPiece = {
     "arrival ship\tにゅうせん|らいこう",
     "arrival ships\tらいこう",
     "arrivals\tしんにゅうか",
-    "arrive\tたどりつく|つく|さいする|のりつける|いたる|たっする|くる|とどく|とげる|ふる|せんちゃく|ひっちゃく|いっちゃく|いちばんのり|やってくる|おとずれる|のりこむ|かかる|おみえになる|いきつく",
-    "arrive car\tのりつける",
-    "arrive certain\tとげる",
-    "arrive e\tいたる",
-    "arrive no\tひっちゃく",
-    "arrive present\tやってくる",
-    "arrive season\tおとずれる",
-    "arrived\tしんにゅう|しんちゃく|みちゃく|しんらい|きんちゃく",
-    "arrives\tよこす|いなおおせどり",
-    "arrives received\tよこす",
-    "arriving\tちゃく|せんちゃく|とびこみ|にゅうこう|ちこく|きちゃく|くろふね|とうきょうちゃく|ばっぱい|どうちゃく|みやこいり|ちゃくはつ|ちゃくべい|じゅうやくしゅっきん|ちそうじかん|しゅうちゃく|らいとう|げんざいにいたる|ばっしゅ|ちゃくじん",
-    "arriving first\tせんちゃく",
-    "arriving harbor\tにゅうこう",
-    "arriving home\tきちゃく",
-    "arriving late\tちこく",
-    "arriving unannounced\tとびこみ",
-    "arriving west\tくろふね",
-    "arrogance\tぼうじゃくぶじん|ごうがんぶれい|きょうまん|おごり|ごうがんふそん|ごうまんぶれい",
-    "arrogant\tおうへい|おごる|こうまん|のほうず|ごうまん|ほこらしい|おうふう|こうまんちき|ひとをくった|いたか|とのさま|ぞうちょう|えいようえいが|えようえいが|そんだいふそん|ふうきえいが|あごでつかう|ひともなげ|あごでひとをつかう|おおへい",
-    "arrogant man\tとのさま",
-    "arrogantly\tとらのいをかるきつね|おごりたかぶる",
-    "arrow\tや|アロー|やじるし|そや|さ|やさき|はなつ|むく|やおもて|いる|いっし|ちょうど|はざま|ゆみや|きゅうし|はず|それや|とおや|こういんやのごとし|にのや",
+    "arrive\tたどりつく|つく|さいする|のりつける|いたる|たっする|くる|とどく|とげる|ふる|せんちゃく|ひっちゃく|いっちゃく|いちばんのり|やってくる|とびこむ|おとずれる|のりこむ|かかる|おみえになる",
   ],
 };

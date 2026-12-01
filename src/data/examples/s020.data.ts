@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 21 of 144, from "0per". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 21 of 145, from "0pek". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0pekq\t1¦｜彼女《かのじょ》は｜学生《がくせい》を｜下宿《げしゅく》させている。¦She boards students.¦3¦1xz5¦¦CM¦下宿\t2¦｜私《わたし》は｜下宿《げしゅく》を｜探《さが》していました。¦I was on the hunt for lodgings.¦3¦3e1x¦¦sundown¦下宿",
+    "0pel0\t1¦｜高《たか》い｜料金《りょうきん》を｜下宿屋《げしゅくや》に払わねばならない。¦I have to pay high rates to the boarding.¦3¦3poc¦¦¦下宿屋",
+    "0pela\t1¦隣の下宿人は月３万円ぐらいで暮らしている。¦The lodger next door lives on about 30,000 yen a month.¦1¦1o0i¦mookeee¦sundown¦下宿人",
+    "0pelu\t1¦８月下旬に彼らは繁殖のために長い旅に出発します。¦In late August, they set off on a long journey for breeding.¦1¦51a9¦e4zh1nmcz¦Jesse¦下旬",
+    "0pemy\t1¦｜私《わたし》はスピーチの｜下書《したが》きを｜書《か》いています。¦I am writing a draft of the speech.¦4¦3fuf¦¦CM¦下書き",
+    "0pep6\t1¦｜彼《あれ》はあの｜女性《じょせい》に｜下心《したごころ》を｜抱《いだ》いている。¦He has designs on that girl.¦3¦2gnh¦¦¦下心",
+    "0pequ\t1¦｜下水《げすい》が｜完全《かんぜん》に｜詰《つ》まっている。¦The drains are blocked up.¦2¦418e¦¦CK¦下水",
     "0pero\t1¦そして｜汚水《おすい》を｜流《なが》すために｜地下《ちか》に｜下水道《げすいどう》を｜持《も》っていた。¦The house has pipes under the ground to carry dirty water away.¦2¦4kqy¦¦¦下水道",
     "0peu6\t2¦｜彼《あ》の｜一生《いっしょう》は｜社会《しゃかい》の｜下積《したづ》みで｜終《お》わった。¦He lived and died in obscurity.¦3¦2jda¦Kaede¦CM¦下積み",
     "0peug\t1¦｜下線《かせん》のある｜文《ふみ》を｜訳《やく》しなさい。¦Translate the underlined sentences.¦1¦418c¦¦CK¦下線",
@@ -207,11 +214,5 @@ export const PIECE: WordsPiece = {
     "0pkcs\t1¦彼は酔払い運転のかどで５ポンドの科料に処せられた。¦He was fined five pounds for drunken driving.¦1¦27uc¦¦¦科料",
     "0pkd2\t1¦｜暇《ひま》なときはいつでも｜遊《あそ》びに｜来《き》て｜下《くだ》さい。¦Come and see me whenever you are free.¦1¦405h¦KK_kaku_¦CC¦暇なとき",
     "0pkdw\t1¦｜暇潰《ひまつぶ》しに｜街《まち》をぶらぶらした。¦I strolled along the streets to kill time.¦¦4058¦¦CM¦暇潰し",
-    "0pkeq\t1¦｜君《きみ》はその｜義務《ぎむ》を｜果《は》たすべきである。¦You must perform your duty.¦1¦3t5o¦¦Swift¦果たす",
-    "0pkf0\t1¦この｜汽車《きしゃ》は｜世界《せかい》の｜果《は》て｜行《い》きの｜終列車《しゅうれっしゃ》です。¦This train is the last train to the world's end.¦1¦32oc¦¦¦果て",
-    "0pkfu\t1¦この果てしない宇宙にいるのは、私たち人類だけですか？¦Are we humans alone in this infinite universe?¦1¦1lja¦fcbond¦fcbond¦果てしない",
-    "0pkgo\t1¦｜初《はじ》めから｜果敢《かかん》に｜前《さき》へ｜出《で》て｜圧倒《あっとう》し、｜体勢《たいせい》を｜崩《くず》した｜相手《あいて》を｜押《お》し｜出《だ》した。¦He resolutely pushed forward from the start, overwhelming and pushing out his off-balance opponent.¦1¦1lgm¦fcbond¦fcbond¦果敢に",
-    "0pkh8\t1¦｜果実《かじつ》になる｜花《はな》は｜少《すく》ない。¦Few flowers develop into fruit.¦3¦4055¦¦auxitt¦果実",
-    "0pki2\t1¦｜陽気《ようき》が｜暖《あたた》かでやがて｜果樹《かじゅ》の｜花《はな》が｜咲《さ》くだろう。¦The warm weather will bring the fruit trees into blossom soon.¦1¦1osh¦¦¦果樹",
   ],
 };

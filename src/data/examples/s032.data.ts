@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 33 of 144, from "0qw1q". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 33 of 145, from "0qvxa". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qvxa\t1¦｜交渉《こうしょう》の｜決裂《けつれつ》は｜戦争《せんそう》を｜引《ひ》き｜起《お》こすことになるだろう。¦A breakdown in the negotiations will mean war.¦1¦3qef¦¦CM¦決裂",
+    "0qvxk\t1¦｜出処進退《しゅっしょしんたい》の潔さをわきまえている、と｜彼《あれ》は｜言《い》っているけれど、いざとなったらどうだかね。¦He always talks as though he knows how to handle himself but you never know how he'll act when the chips are down.¦1¦3603¦¦¦潔",
+    "0qvy4\t1¦｜私《わたし》は｜彼《あれ》が｜潔白《けっぱく》だと｜断言《だんげん》した。¦I affirmed that he was innocent.¦1¦3b7g¦¦¦潔白",
+    "0qvyo\t1¦そして｜各《かく》チームはボールを｜蹴《け》ってこの｜穴《あな》に｜通《とお》そうと｜互《たが》いに｜競《きそ》い｜合《あ》ったのです。¦And the teams competed with each other to try to kick the ball through this hole.¦¦4kqu¦¦¦穴\t5¦ミーティングに｜穴《あな》をあけてしまったことに｜対《たい》し、｜再度《さいど》お｜詫《わ》びします。¦Let me apologize once again for missing our meeting.¦¦46k6¦¦Dejo¦穴",
+    "0qvyy\t1¦｜時々《ときどき》、｜自分《じぶん》のけつを｜思《おも》いきり｜蹴《け》りあげてやりたくなる。¦Sometimes I feel like kicking my own rump.¦¦383i¦¦¦けつ",
+    "0qw0m\t1¦アナグマは｜深《ふか》い｜穴《あな》を｜掘《ほ》る。¦Badgers dig deep holes.¦1¦9mfo¦blay_paul¦blay_paul¦アナグマ",
+    "0qw16\t1¦この｜温泉《おんせん》は｜穴場《あなば》だね。¦This hot spring is a great find.¦1¦4rzb¦tommy__san¦orcrist¦穴場",
     "0qw1q\t3¦その｜国《くに》は｜貿易《ぼうえき》｜上《うえ》の｜赤字《あかじ》の｜穴埋《あなう》めに｜懸命《けんめい》である。¦The country is trying hard to make up for her trade deficit.¦1¦4ih7¦¦¦穴埋め",
     "0qw20\t1¦｜彼女《かのじょ》は｜髪《かみ》を｜結《ゆ》ってもらうために｜美容院《びよういん》に｜行《おこな》った。¦She went to the hairdresser's to have her hair done.¦1¦1vj8¦¦CK¦結って",
     "0qw34\t1¦｜彼《あ》の｜努力《どりょく》が｜好成績《こうせいせき》に｜結《むす》びついた。¦His efforts led to good results.¦1¦2huv¦¦¦結びついた",
@@ -193,13 +200,5 @@ export const PIECE: WordsPiece = {
     "0qzoa\t1¦１０ページの５行目をみなさい。¦Let's begin with the fifth line on page 10.¦4¦525u¦mookeee¦¦み\t2¦｜頭《とう》がくらくらしているので、｜深《ふか》く｜考《かんが》えずにいい｜加減《かげん》なことを｜書《か》いてみる。¦My head is swimming, so I'll try writing any old stuff without any deep thought.¦2¦1lvs¦fcbond¦fcbond¦みる\t3¦｜私《わたし》も｜親《おや》の｜面倒《めんどう》とか｜見《み》られないですね。¦I can't look after my parents and such either.¦3¦1l4e¦fcbond¦fcbond¦見られない\t4¦映画を観に行かない？¦Would you like to take in a movie?¦3¦422f¦KK_kaku_¦CK¦観\t5¦｜私《わたし》たちはお｜互《たが》いを｜理解《りかい》してみるべきだ。¦We should try to understand one another.¦3¦3kj7¦bunbuku¦CK¦みる",
     "0qzok\t1¦あまりにお｜変《か》わりになっていて｜見違《みちが》えるほどです。¦You have changed so much that I can hardly recognize you.¦3¦4xqx¦¦CK¦見違える",
     "0qzp4\t1¦｜彼《あれ》は｜大学《だいがく》を｜卒業《そつぎょう》して、いつも｜見栄《みえ》を｜張《は》っていた。¦He had graduated from the university and was always showing off.¦1¦271g¦¦¦見栄を張っていた",
-    "0qzpe\t1¦｜女王《じょおう》の｜訪問《ほうもん》を｜見越《みこ》して｜展示会《てんじかい》が｜開催《かいさい》された。¦An exhibition was given in anticipation of the Queen's visit.¦1¦35nn¦¦¦見越して",
-    "0qzq8\t1¦｜貧者《ひんじゃ》を｜見下《みくだ》してはいけない。¦Don't look down on the poor.¦3¦1tpr¦¦CK¦見下して",
-    "0qzqi\t1¦その｜建物《たてもの》から｜町全体《まちぜんたい》が｜見下《みお》ろせる。¦The building looks down on the whole town.¦3¦4iui¦¦¦見下ろせる",
-    "0qzr2\t1¦あなたの｜見解《けんかい》は｜私《わたし》とは｜正反対《せいはんたい》です。¦Your views are quite opposite to mine.¦3¦5021¦¦¦見解",
-    "0qzrc\t1¦ポストを｜探《さが》して｜辺《あた》りを｜見回《みまわ》した。¦I looked about for the mailbox.¦2¦1ram¦small_snow¦AlanF_US¦見回した",
-    "0qzrw\t1¦その｜小《ちい》さい｜男《おとこ》の｜子《こ》は｜目《め》を｜大《おお》きく｜見開《みひら》いて｜巨大《きょだい》な｜象《しょう》を｜見《み》た。¦The little boy gazed at the huge elephant, eyes wide open.¦2¦4hhr¦¦¦見開いて",
-    "0qzsg\t1¦その｜実施《じっし》｜見学《けんがく》は｜非常《ひじょう》にためになった。¦I found the field trip very educational.¦1¦4hr1¦¦CK¦見学",
-    "0qzta\t1¦ノートを｜教科書《きょうかしょ》と｜見間違《みまちが》えた。¦I mistook a notebook for a textbook.¦3¦3etf¦KK_kaku_¦¦見間違えた",
   ],
 };

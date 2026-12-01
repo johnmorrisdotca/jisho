@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 16 of 144, from "0oq6". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 16 of 145, from "0oq5a". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0oq5a\t1¦ある｜日《ひ》、｜彼《あれ》は｜弱《よわ》いカメを｜助《たす》けた。¦One day he helped a weak turtle.¦2¦4xbg¦¦¦ある日",
+    "0oq5u\t1¦どうしてなのか、｜心《こころ》が｜粟立《あわだ》つのを｜感《かん》じていた。¦I don't know what, but I felt in my heart something that gives me the chills.¦¦1n1u¦¦¦粟立つ",
     "0oq6e\t1¦これはバーゲン｜商品《しょうひん》なので｜定価《ていか》よりやすくなっているんじゃないですか。¦Aren't you selling this at a discount price?¦1¦4omh¦¦CK¦やすく",
     "0oq6o\t1¦｜彼女《かのじょ》の｜服《ふく》はとても｜安《やす》っぽい｜生地《きじ》でできていた。¦Her dress was made of very cheap material.¦3¦20in¦¦CM¦安っぽい",
     "0oq6y\t1¦｜心安《こころやす》ければ｜眠《ねむ》りも｜安《やす》らか。¦A good conscience is a soft pillow.¦3¦34bq¦¦CM¦安らか",
@@ -204,7 +206,5 @@ export const PIECE: WordsPiece = {
     "0oujw\t1¦｜叔父《おじ》は｜去年《きょねん》｜遺書《いしょ》を｜作《つく》った。¦My uncle made a will last year.¦1¦3650¦¦CK¦遺書",
     "0oul0\t1¦｜新《あたら》しい｜遺跡《いせき》で｜未《ひつじ》｜発掘《はっくつ》はいくつだったのですか。¦How many new sites were uncovered?¦1¦348f¦¦¦遺跡",
     "0oum4\t1¦｜音楽家《おんがくか》が｜死《し》んで｜遺族《いぞく》は｜貧困《ひんこん》にさらされた。¦The musician left his family poor.¦1¦419b¦¦CaspieChi¦遺族",
-    "0oume\t1¦その｜遺体《いたい》の｜身元《みもと》は｜頬《つら》のほくろで｜確認《かくにん》された。¦The dead body was identified by a mole on the cheek.¦¦4jux¦¦CM¦遺体",
-    "0oun8\t1¦この｜犯罪者《はんざいしゃ》は｜遺伝《いでん》の｜犠牲者《ぎせいしゃ》だ。¦This criminal is a victim of his heredity.¦1¦4pvi¦¦¦遺伝",
   ],
 };

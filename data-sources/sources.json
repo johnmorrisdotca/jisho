@@ -64,36 +64,36 @@
     "address": "http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz",
     "terms": "https://www.edrdg.org/edrdg/licence.html",
     "licence": "CC BY-SA 4.0 and the Group's conditions",
-    "dateOfCreation": "2026-11-04",
-    "sha256": "7f6dc7a4a50411e5a99c35969f28740e174714f04708ea84d50d6bdc09a001ed",
-    "retrieved": "2026-11-04"
+    "dateOfCreation": "2026-12-01",
+    "sha256": "b73d8e46647f8183fa92ebe419f016b278223fb4db2b7458edfffc2bb0a86417",
+    "retrieved": "2026-12-01"
   },
   "jmdictExamples": {
     "address": "http://ftp.edrdg.org/pub/Nihongo/JMdict_e_examp.gz",
     "terms": "https://www.edrdg.org/edrdg/licence.html",
     "licence": "CC BY-SA 4.0 and the Group's conditions; the sentences are Tatoeba's, CC BY 2.0 FR",
-    "dateOfCreation": "2026-11-04",
-    "sha256": "178b74238e060340fb6d66b2b324ca706cfe6b9ec43fc24429404faade726ae0",
-    "retrieved": "2026-11-04"
+    "dateOfCreation": "2026-12-01",
+    "sha256": "14a12469ae3c04dceace24742dbbda7ec5ed1910d64b4a3c32d6c7c3724ff6d4",
+    "retrieved": "2026-12-01"
   },
   "tatoeba": {
     "site": "https://tatoeba.org",
     "terms": "https://tatoeba.org/en/terms_of_use",
     "licence": "CC BY 2.0 FR",
     "note": "Read for the authors of the sentences; the sentences themselves are those JMdict_e_examp holds.",
-    "retrieved": "2026-11-04",
+    "retrieved": "2026-12-01",
     "files": {
       "jpn_sentences_detailed.tsv.bz2": {
         "address": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences_detailed.tsv.bz2",
-        "sha256": "ef4b273dec34a6d4c3be746189c5dd2fafe88e614aa059ec59c6897cd57a9b42"
+        "sha256": "3d1c4247488050eb5df8becc051c5289033fe04c4ab675e4eab05a2a5dd980e3"
       },
       "eng_sentences_detailed.tsv.bz2": {
         "address": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2",
-        "sha256": "7d8a98a1322c63eb62199b0e928efc5b9afbf8f4bb9bc4b60ebde1ea99a30cda"
+        "sha256": "a81306a6c9b2c69735604f55b1118a4eb578d6c08f3e8863eb00332235bd6f33"
       },
       "links.tar.bz2": {
         "address": "https://downloads.tatoeba.org/exports/links.tar.bz2",
-        "sha256": "69a55057566127a4c2f5cd618ae47167cb66972d67a3f8f39f368c106cd6f50c"
+        "sha256": "e541ac06768b04ed2556d3a8e3bc2870f93f5f200271f155f0e64eda3e9c27e8"
       }
     }
   },

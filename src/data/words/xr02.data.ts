@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 3 of 13, from "かこいめ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 3 of 13, from "かげ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "かげうらのまめもはじけどき\t陰裏の豆もはじけ時|陰うらの豆もはじけ時\t#1oz07\tproverb¦all girls eventually awaken to sex",
+    "かげま\t陰間|蔭間\t#18aba\tarch¦homosexual prostitute who sold his favors at banquets (Edo period)\tarch¦(kabuki) actor-in-training",
+    "かこい\t囲い\tC~ni22#orxq\t¦enclosure¦fence¦wall\t¦storage (of fruit, vegetables, etc.)\t¦partitioned area of a room for conducting tea ceremonies\tabbr¦mistress",
+    "かこいおんな\t囲い女\t#1hxuy\t¦mistress",
     "かこいめ\t囲い女\t#1hxuy\t¦mistress",
     "かこいもの\t囲い者\t#zqr2\t¦mistress",
     "かごのとり\t籠の鳥|篭の鳥\t#1apko\t¦caged bird\tid¦person whose freedom has been restricted (esp. a prostitute, mistress, concubine, etc.)",
@@ -92,7 +96,7 @@ export const PIECE: WordsPiece = {
     "かっぺ\t\t#19qfo\tabbr,derog¦country bumpkin¦yokel¦hick",
     "カッペ\t\t#19qfo\tabbr,derog¦country bumpkin¦yokel¦hick",
     "カッペ\t\t#1pb6t\tmining¦link bar (roof support)",
-    "かつえじに\t飢え死に|餓え死に|飢死に|飢え死|飢死|饑死\tsC~i#1m66a\tsens¦starving to death¦(death from) starvation",
+    "かつえじに\t飢え死に|餓え死に\tsC~i#1m66a\tsens¦starving to death¦(death from) starvation",
     "かつど\t黠奴\t#1p2lu\tderog,arch¦cunning person¦crafty person",
     "かつやま\t勝山\t#1jji8\thist¦Katsuyama hairstyle",
     "かトンボ\t蚊トンボ\t#1adme\t¦crane fly¦daddy longlegs (insect of family Tipulidae)\tderog¦a tall, gangly person¦string bean",
@@ -160,7 +164,7 @@ export const PIECE: WordsPiece = {
     "からゆき\t唐行き\tU#1m4d0\tuk¦karayuki-san",
     "からゆきさん\t唐行きさん|唐行き様|唐行様\tU#1m4cg\tuk¦karayuki-san",
     "かり\t狩り|狩|猟\tC~n15#sh8m\t¦hunting¦hunt¦shooting\t¦gathering (mushrooms, shellfish, etc.)¦picking (berries, fruit, etc.)¦viewing (e.g. autumn leaves)\t¦hunting down (a criminal, etc.)¦rounding up (e.g. communists)¦witch-hunt",
-    "かり\t借り\tC~ni18#sd90\t¦borrowing¦debt¦loan",
+    "かり\t借り\tC~ni18#sd90\t¦borrowing¦debt¦loan\t¦favour owed¦obligation\t¦score to settle¦grudge\tabbr¦debtor¦debit",
     "かり\t雁|鴈\tCU~n22#1pdr9\tuk¦wild goose\tuk,abbr,col¦glans¦head of a penis",
     "カリ\t\tCU~n22#1pdr9\tuk¦wild goose\tuk,abbr,col¦glans¦head of a penis",
     "かり\t仮|仮り\tC~i#pg4a\t¦temporary¦provisional¦interim\t¦fictitious¦assumed (name)¦alias\t¦hypothetical¦theoretical",
@@ -183,6 +187,7 @@ export const PIECE: WordsPiece = {
     "かわゆか\t川床\t#pkws\t¦riverbed\t¦raised platform on the bank of a river for enjoying the cool in summer",
     "かわらこじき\t河原乞食\t#1249e\tderog¦actors¦players",
     "かわらもの\t河原者\t#1249o\thist¦labourer or entertainer of the lowest social rank (in medieval Japan)\tderog,arch¦kabuki actor (Edo period)¦theatre people",
+    "かわろう\t河伯|河郎\t#1mnek\t¦kappa (mythical water-dwelling creature)\t¦river god",
     "かん\t管\tC~ni03#xtbm\t¦pipe¦tube\t¦wind instrument\tanat¦vessel¦duct¦tract\t¦counter for tube-shaped objects",
     "かん\t缶\tC~ni06#q158\t¦can¦tin\tabbr¦canned food",
     "カン\t\tC~ni06#q158\t¦can¦tin\tabbr¦canned food",
@@ -560,21 +565,5 @@ export const PIECE: WordsPiece = {
     "きょうしゃ\t挟射\ts#1ooa1\tsl,vulg¦ejaculation during mammary intercourse¦titjob cumshot",
     "きょうしゃ\t教者\t#1p1k5\t¦teacher (esp. in Buddhism)",
     "きょうしゃく\t警策\t#1clpq\tabbr¦Zen stick (used by a Zen priest to strike an inattentive zazen sitter)¦warning stick (Rinzai Zen)¦encouragement stick (Soto Zen)\t¦horsewhip",
-    "きょうしょ\t教書\tC~n19#qimo\t¦message (delivered by the US president or a state governor)¦address\t¦decree¦(papal) bull\tobs¦textbook",
-    "きょうしょ\t挟書\t#1430c\t¦possession of books",
-    "きょうしょ\t校書\t#1oryb\trare¦collation¦examining and comparing¦checking (against the original text)\tarch¦geisha",
-    "きょうせい\t強制\tsC~ni03#qhz2\t¦compulsion¦coercion¦forcing (to do)",
-    "きょうせい\t共生|共棲\tsC~n11#qgnu\t¦coexistence¦living together\tbiol¦symbiosis\tgeol¦paragenesis",
-    "きょうせい\t矯正\tsC~n22#qj3c\t¦correction (of a fault, defect, flaw, etc.)¦remedy¦rectification",
-    "きょうせい\t匡正\ts#qhlg\t¦correction (of a fault, mistake, flaw, etc.)¦remedy¦rectification",
-    "きょうせい\t強勢\t#qi0g\tling¦stress¦accent¦emphasis",
-    "きょうせい\t嬌声\t#xkg6\t¦coquettish voice (of a woman)¦seductive squeal¦alluring cry",
-    "きょうせい\t強請\ts#xtn0\tform¦blackmail¦extortion¦coercion",
-    "きょうせい\t胸声\t#ygms\t¦chest voice",
-    "きょうせい\t教生\t#11r3s\tabbr¦student teacher",
-    "きょうせい\t強盛\tn#1iwek\tarch¦might¦mighty",
-    "きょうせい\t強精\t#1omsd\t¦aphrodisia¦stimulation (sexual)",
-    "きょうせい\t凶星\t#1owz7\t¦star of bad omen",
-    "きょうせい\t叫声\t#1p378\t¦yell¦shout¦cry",
   ],
 };

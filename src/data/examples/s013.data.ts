@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 14 of 144, from "0o8o". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 14 of 145, from "0o8h". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0o8hg\t1¦このミステリーのトリックは、｜奇想天外《きそうてんがい》だ。¦This mystery has a plot twist that's completely novel.¦1¦4s61¦¦¦ミステリー",
+    "0o8jy\t1¦この｜教科書《きょうかしょ》は、｜急《いそ》いで｜印刷《いんさつ》したためにミスプリントがたくさんある。¦This textbook, having been printed in haste, has a lot of printing mistakes.¦2¦4rkh¦bunbuku¦CM¦ミスプリント",
+    "0o8l2\t1¦｜彼《かれ》らはミズーリ｜州《しゅう》に｜植民《しょくみん》する｜計画《けいかく》を｜立《た》てている。¦They are planning to settle Missouri.¦2¦23cq¦¦¦ミズーリ",
     "0o8oe\t1¦｜明日《あした》は｜朝《あさ》イチで｜大事《だいじ》なミッションがあるのだ。こんなことしてる｜場合《ばあい》じゃない。¦Tomorrow, I've got an important mission first thing in the morning. I shouldn't be wasting my time with this.¦3¦1mem¦mookeee¦papabear¦ミッション",
     "0o8p8\t1¦｜木綿《もめん》のミットをつければ｜赤《あか》ちゃんは｜自分《じぶん》の｜顔《かお》をひっかかなくなる。¦Cotton mittens will prevent the baby from scratching his own face.¦¦1prz¦¦CM¦ミット",
     "0o8pi\t1¦その｜色《いろ》は「ミッドナイト・ブルー」と｜言《い》います。¦We call that color \"midnight blue\".¦4¦4h6k¦¦¦ミッドナイト",
@@ -216,8 +219,5 @@ export const PIECE: WordsPiece = {
     "0ojj8\t1¦レシートはなくしてしまったのですが、｜返金《へんきん》できますか。¦I lost my receipt. Can I still get a refund?¦3¦44f8¦¦CK¦レシート",
     "0ojl6\t1¦くしくも、レジでの合計額は７７７円であった。¦Strangely, the cash register's total was 777 yen.¦2¦1n8x¦¦shekitten¦レジ\t2¦レジはどこですか。¦Where's the checkout counter?¦5¦44f6¦bunbuku¦CK¦レジ",
     "0ojmk\t3¦4つのレジスタは、｜呼《よ》び｜出《だ》された｜関数《かんすう》｜側《そば》が｜保存《ほぞん》する。¦The contents of the four registers are preserved by the called subroutine.¦1¦1l73¦fcbond¦fcbond¦レジスタ",
-    "0ojno\t1¦｜彼女《かのじょ》はここにレジャーで｜来《き》たのですか。¦Did she come here to relax?¦3¦1zom¦¦CK¦レジャー",
-    "0ojox\t1¦｜男性《だんせい》からの｜投稿《とうこう》や｜記事《きじ》へのレスは｜一切《いっさい》お｜断《ことわ》りしております。¦Men are absolutely not allowed to post or reply to articles.¦1¦1m4z¦fcbond¦fcbond¦レス",
-    "0ojpc\t1¦｜兄《あに》はレスキュー｜隊《たい》のメンバーだ。¦My brother is a member of the rescue squad.¦1¦3s9l¦¦CK¦レスキュー",
   ],
 };

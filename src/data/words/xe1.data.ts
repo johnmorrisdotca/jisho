@@ -221,7 +221,7 @@ export const PIECE: WordsPiece = {
     "0xz84\t聾\tつんぼ\tn¦sens¦deafness¦deaf person",
     "0xzc0\t倅|伜|悴~rK|忰~rK\tせがれ\tn¦uk,hum¦son\tn¦uk¦punk¦brat\tn¦uk,col¦penis",
     "0xzd4\t傀儡\tかいらい|くぐつ~gikun\tn¦¦puppet¦marionette\tn¦¦puppet (person, organization, government, etc.)¦figurehead¦stooge¦dummy\tn¦arch¦prostitute¦くぐつ",
-    "0xzvg\t愛欲|愛慾\tあいよく\tn¦¦passion¦sexual desire¦lust\tn¦Buddh¦attachment (esp. to one's family or a member of the opposite sex)",
+    "0xzvg\t愛欲|愛慾~rK\tあいよく\tn¦¦passion¦sexual desire¦lust\tn¦Buddh¦attachment (esp. to one's family or a member of the opposite sex)",
     "0y19q\t淫欲|淫慾~rK\tいんよく\tn¦form¦sexual desire¦carnal desire¦lust",
     "0y1pk\t売り子|売子~sK|売り児~sK\tうりこ\tn¦¦salesperson¦shop assistant¦hawker¦peddler¦vendor¦販売員\tn¦arch¦male prostitute",
     "0y20y\tお菜~rK|お数~rK|御菜~sK|御数~sK\tおかず|オカズ~sk\tn¦uk,food¦small dish (usu. one of several accompanying rice)¦side dish\tn¦uk,col,music¦fill¦fill-in (drumming)\tn¦uk,vulg,sl¦jack-off material¦something to masturbate to¦oft. as オカズ",

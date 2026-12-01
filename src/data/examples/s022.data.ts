@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 23 of 144, from "0pp7". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 23 of 145, from "0pp4g". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0pp4g\t1¦その｜問題《もんだい》はまだ｜解決《かいけつ》されていない。¦The problem is not settled yet.¦3¦4fau¦mookeee¦CK¦解決",
+    "0pp4q\t1¦｜彼女《かのじょ》はいい｜解決策《かいけつさく》を｜思《おも》いついた。¦She thought of a good solution.¦1¦2015¦¦CK¦解決策",
+    "0pp50\t1¦いきなり｜解雇《かいこ》を｜言《い》い｜渡《わた》された。¦I was discharged without notice.¦2¦4wwj¦bunbuku¦CM¦解雇",
+    "0pp5k\t1¦｜警察《けいさつ》は、｜群衆《ぐんしゅう》を｜解散《かいさん》させた。¦The police broke up the crowd.¦1¦3s05¦¦CK¦解散\t1¦｜会《かい》は｜八時《はちじ》に｜解散《かいさん》した。¦The meeting broke up at eight.¦3¦3z2v¦¦CK¦解散\t3¦｜首相《しゅしょう》は｜国会《こっかい》を｜解散《かいさん》した。¦The prime minister dissolved the Diet.¦3¦36ic¦tommy__san¦¦解散",
+    "0pp5u\t1¦それは２通りに解釈できる。¦That reads two different ways.¦1¦4emn¦¦¦解釈",
+    "0pp6e\t2¦｜貿易障壁《ぼうえきしょうへき》は｜戦争《せんそう》｜終結《しゅうけつ》｜後《あと》｜解除《かいじょ》されました。¦Trade barriers were lifted after the war ended.¦1¦1rmy¦¦CM¦解除",
+    "0pp6o\t1¦｜私《わたし》は｜婚約《こんやく》を｜解消《かいしょう》しました。¦I have broken off our engagement.¦3¦1lsb¦fcbond¦fcbond¦解消",
     "0pp78\t1¦ヒートアイランド｜現象《げんしょう》の｜実体《じったい》｜解析《かいせき》と｜対策《たいさく》のあり｜方《かた》について。¦An analysis of the nature of the heat island phenomenon and countermeasures.¦1¦1ldm¦fcbond¦fcbond¦解析",
     "0pp7s\t1¦｜彼《あ》の｜解説《かいせつ》がわかった｜人《じん》はほとんどいなかった。¦Few people understood his comment.¦3¦2iz3¦bunbuku¦CK¦解説",
     "0pp82\t1¦その｜解説者《かいせつしゃ》は｜食糧危機《しょくりょうきき》を｜強調《きょうちょう》しすぎる。¦The newscaster puts too much emphasis on the food crisis.¦1¦4je4¦¦CM¦解説者",
@@ -94,7 +101,7 @@ export const PIECE: WordsPiece = {
     "0pqr2\t1¦その｜百科事典《ひゃっかじてん》の｜改訂版《かいていばん》が｜出版《しゅっぱん》された。¦A revised edition of the encyclopedia was published.¦1¦4fs8¦KK_kaku_¦CM¦改訂版",
     "0pqt0\t1¦コンピューターはたえず｜改良《かいりょう》されている。¦Computers are constantly being improved.¦2¦4nmw¦¦CK¦改良",
     "0pqtu\t1¦｜私《わたし》の｜同僚《どうりょう》は｜報告書《ほうこくしょ》を｜改《かい》ざんした。¦My colleague doctored the report.¦1¦3hqo¦¦CM¦改ざん",
-    "0pque\t1¦｜何《なん》としても｜海《うみ》をひと｜目《め》みたいものだ。¦I ache for a sight of the sea.¦4¦40vu¦¦auxitt¦海",
+    "0pque\t1¦｜何《なん》としても｜海《うみ》をひと｜目《め》みたいものだ。¦I ache for a sight of the sea.¦4¦40vu¦¦auxitt¦海\t1¦ここから｜海《うみ》の｜音《おと》が｜聞《き》こえる。¦We can hear the ocean from here.¦4¦4tfc¦mookeee¦CK¦海\t3¦｜人生《じんせい》はせいぜい｜苦難《くなん》の｜海《うみ》だ。¦Life is, at best, a sea of troubles.¦3¦333t¦¦¦海",
     "0pquo\t1¦｜北海道《ほっかいどう》に｜行《おこな》ったら、やっぱり｜海《うみ》の｜幸《さち》を｜食《た》べないと｜行《おこな》った｜意味《いみ》がないでしょう。¦A trip to Hokkaido is not a trip to Hokkaido unless you try the seafood.¦3¦1rm4¦small_snow¦CN¦海の幸",
     "0pquy\t1¦この｜海域《かいいき》を｜航行《こうこう》するのはとても｜気持《きも》ちがいい。¦It is very pleasant to sail these waters.¦2¦4rst¦¦¦海域",
     "0pqvi\t1¦｜海運《かいうん》｜会社《かいしゃ》に｜勤《つと》めています。¦I work for a shipping company.¦3¦3yt6¦bunbuku¦CK¦海運",
@@ -203,11 +210,5 @@ export const PIECE: WordsPiece = {
     "0pspw\t1¦あなたは｜外国《がいこく》の｜本《もと》を｜持《も》っていますか。¦Do you have any foreign books?¦4¦4z4z¦¦CK¦外国",
     "0psqg\t1¦あなたはなぜ｜外国語《がいこくご》を｜勉強《べんきょう》するのですか。¦What do you study a foreign language for?¦4¦4zcn¦¦orcrist¦外国語",
     "0psqq\t1¦｜日本《にほん》の｜天井《てんじょう》は｜外国人《がいこくじん》には｜低《ひく》すぎる。¦In Japan the ceilings are quite low for foreigners.¦1¦2mnc¦¦¦外国人\t1¦この｜国《くに》には｜外国人《がいこくじん》の｜観光客《かんこうきゃく》が｜大勢《おおぜい》いる。¦Foreign tourists in this country are numerous.¦2¦4r97¦¦Lumi_alt¦外国人\t1¦ある｜外国人《がいこくじん》が｜私《わたし》に｜駅《えき》がどこにあるかと｜聞《き》いた。¦A foreigner asked me where the station was.¦4¦4xe1¦¦CK¦外国人\t1¦「｜居住《きょじゅう》｜外国人《がいこくじん》」とは、どういう｜意味《いみ》ですか。¦What does \"resident alien\" mean?¦3¦52cm¦mookeee¦CK¦外国人",
-    "0psrk\t1¦｜彼女《かのじょ》の｜外国製《がいこくせい》の｜香水《こうすい》はほのかな｜香《かお》りがする。¦Her exotic perfume has a subtle scent.¦1¦20zg¦¦¦外国製",
-    "0psts\t1¦｜彼《あれ》は｜外車《がいしゃ》を｜買《か》えるぐらい｜金持《かねも》ちだ。¦He is rich enough to buy a foreign-made car.¦3¦2c25¦¦CM¦外車",
-    "0psum\t1¦｜見《み》た｜目《め》には｜優《やさ》しそうだけど、｜彼《あれ》って｜皆《みな》から｜外柔内剛《がいじゅうないごう》の｜結構《けっこう》なタフネゴシエータと｜言《い》われているよ。¦He seems like a softy on the surface, but at the core he's got an iron will that makes him an extremely tough negotiator.¦1¦3r69¦¦CM¦外柔内剛",
-    "0psuw\t1¦ヒーターをつけたまま｜外出《がいしゅつ》した。¦I went out with the heater on.¦5¦48j7¦¦AlanF_US¦外出",
-    "0psv6\t1¦｜彼《あ》の｜負《お》った｜傷《きず》はすべて｜外傷《がいしょう》だ。¦All his injuries are external.¦1¦2hoj¦¦¦外傷",
-    "0psvq\t1¦｜食事《しょくじ》は｜家庭《かてい》で｜食《た》べますか、｜外食《がいしょく》ですか。¦Do you eat at home or eat out?¦3¦34iy¦¦¦外食",
   ],
 };

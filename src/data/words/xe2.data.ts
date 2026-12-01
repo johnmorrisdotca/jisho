@@ -90,7 +90,7 @@ export const PIECE: WordsPiece = {
     "13iyo\t風俗営業\tふうぞくえいぎょう\tn¦¦businesses offering food and entertainment¦cabaret, club, gambling and restaurant businesses\tn¦¦sex industry¦sex-related businesses",
     "13jum\t犬死に|犬死~io\tいぬじに\tn,vs,vi¦sens¦dying in vain¦wasteful sacrifice of life",
     "13kva\t見初める|見染める|見そめる~sK\tみそめる\tv1,vt¦¦to fall in love at first sight\tv1,vt¦arch¦to see for the first time¦to meet for the first time\tv1,vt¦arch¦to have sexual relations for the first time",
-    "13lyg\t請け出す|受け出す|請出す\tうけだす\tv5s,vt¦¦to redeem¦to take out of pawn\tv5s,vt¦¦to buy a geisha or prostitute out of bondage (by paying off her debt to her employer)¦身請け",
+    "13lyg\t請け出す|受け出す|受けだす~sK|請出す~sK\tうけだす\tv5s,vt¦¦to redeem¦to take out of pawn\tv5s,vt¦¦to buy a geisha or prostitute out of bondage (by paying off her debt to her employer)¦身請け",
     "13o16\t川向こう\tかわむこう\tn¦¦the other side of a river\tn¦sens¦the other side of the tracks¦place where lower class people live",
     "13o5c\t色づく|色付く|色ずく~sK\tいろづく\tv5k,vi¦¦to change color (of leaves in autumn)¦to turn red¦to turn yellow\tv5k,vi¦¦to ripen (and change color)\tv5k,vi¦¦to become sexually aware¦to reach puberty",
     "13qg4\t小店|小見世\tしょうてん~~小店|こみせ\tn¦¦little shop¦small shop¦small store\tn¦hum¦my shop¦しょうてん\tn¦hist¦low class whorehouse in Yoshiwara (Edo period)¦low class brothel¦こみせ\tn¦¦passage formed under the eaves of houses after heavy snowfalls (Tōhoku region)¦こみせ",

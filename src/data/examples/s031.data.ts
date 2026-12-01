@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 32 of 144, from "0qsd". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 32 of 145, from "0qs3". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qs3i\t1¦その｜傾向《けいこう》はアメリカ｜人《じん》に｜強《し》いようですね。¦That tendency is strong among Americans.¦2¦4j1x¦¦¦傾向",
+    "0qs4c\t1¦その｜土地《とち》は｜川《かわ》に｜向《む》かって｜緩《ゆる》やかに｜傾斜《けいしゃ》している。¦The land slopes gently toward the river.¦1¦4g4y¦¦¦傾斜",
+    "0qs5q\t1¦その｜仕事《しごと》に｜全《ぜん》｜努力《どりょく》を｜傾注《けいちゅう》しなければならない。¦We must concentrate our efforts on the desk.¦2¦4ict¦¦¦傾注",
+    "0qs60\t1¦彼らは１語も聞きもらすまいと傾聴した。¦They listened attentively so as not to miss a single word.¦1¦23uf¦¦Jesse¦傾聴",
+    "0qs7e\t1¦｜彼《あれ》は｜懲役《ちょうえき》｜十年《じゅうねん》で、｜女房《にょうぼう》には｜三年《さんねん》の｜刑《けい》が｜下《くだ》った。¦He was given ten years and his wife three.¦1¦26sm¦¦¦刑",
+    "0qs7o\t1¦彼は１０年の刑期を務めた。¦He served a ten-year prison term.¦1¦2gyw¦bunbuku¦CK¦刑期",
+    "0qs8s\t1¦その｜泥棒《どろぼう》は｜刑事《けいじ》を｜見《み》ると｜走《はし》って｜逃《に》げた。¦The thief ran away at the sight of a detective.¦1¦4g90¦¦¦刑事",
+    "0qsc4\t1¦それは｜罪人《ざいにん》に｜対《たい》する｜最《もっと》も｜人道的《じんどうてき》な｜刑罰《けいばつ》ではないか。¦Isn't that the most humane punishment for criminals?¦¦4ebm¦¦CM¦刑罰",
+    "0qsce\t1¦｜証人《しょうにん》が｜事実《じじつ》を｜隠《かく》せば｜刑法《けいほう》の｜罪《つみ》に｜問《と》われる。¦The concealment of facts by a witness is a criminal offense.¦1¦34wq¦¦¦刑法",
     "0qsd8\t1¦ここには｜刑務所《けいむしょ》があった。¦There used to be a prison here.¦1¦4t6x¦¦CK¦刑務所",
     "0qsfg\t1¦｜私《わたし》の｜兄《あに》は｜技師《ぎし》になった。¦My brother became an engineer.¦2¦3ie4¦¦CK¦兄",
     "0qsfq\t1¦｜兄《にい》さんはよくおなりだと｜思《おも》いますが。¦I hope your brother is better.¦4¦3sae¦¦¦兄さん",
@@ -197,12 +206,5 @@ export const PIECE: WordsPiece = {
     "0qvwg\t1¦きっと｜無罪《むざい》になるだけの｜決定的《けっていてき》｜切《き》り｜札《ふだ》を｜隠《かく》し｜持《も》っているに｜違《ちが》いない。¦I'm sure he has something up his sleeve.¦¦4udj¦¦CM¦決定的",
     "0qvwq\t1¦｜西《にし》｜園《その》｜寺《てら》は｜決闘《けっとう》に｜勝《か》つと｜思《おも》っていたのに｜負《ま》けた。¦Kyouichi Saionji, who he supposed would win the duel, has lost.¦1¦321q¦¦¦決闘",
     "0qvx0\t1¦｜仲間《なかま》と｜決別《けつべつ》してから、｜他《た》のプレイヤーを｜邪魔《じゃま》するようになった・・。¦After the break-up with her game partners she started to make trouble for other players.¦1¦1mjn¦kamojun¦¦決別",
-    "0qvxa\t1¦｜交渉《こうしょう》の｜決裂《けつれつ》は｜戦争《せんそう》を｜引《ひ》き｜起《お》こすことになるだろう。¦A breakdown in the negotiations will mean war.¦1¦3qef¦¦CM¦決裂",
-    "0qvxk\t1¦｜出処進退《しゅっしょしんたい》の潔さをわきまえている、と｜彼《あれ》は｜言《い》っているけれど、いざとなったらどうだかね。¦He always talks as though he knows how to handle himself but you never know how he'll act when the chips are down.¦1¦3603¦¦¦潔",
-    "0qvy4\t1¦｜私《わたし》は｜彼《あれ》が｜潔白《けっぱく》だと｜断言《だんげん》した。¦I affirmed that he was innocent.¦1¦3b7g¦¦¦潔白",
-    "0qvyo\t1¦そして｜各《かく》チームはボールを｜蹴《け》ってこの｜穴《あな》に｜通《とお》そうと｜互《たが》いに｜競《きそ》い｜合《あ》ったのです。¦And the teams competed with each other to try to kick the ball through this hole.¦¦4kqu¦¦¦穴\t5¦ミーティングに｜穴《あな》をあけてしまったことに｜対《たい》し、｜再度《さいど》お｜詫《わ》びします。¦Let me apologize once again for missing our meeting.¦¦46k6¦¦Dejo¦穴",
-    "0qvyy\t1¦｜時々《ときどき》、｜自分《じぶん》のけつを｜思《おも》いきり｜蹴《け》りあげてやりたくなる。¦Sometimes I feel like kicking my own rump.¦¦383i¦¦¦けつ",
-    "0qw0m\t1¦アナグマは｜深《ふか》い｜穴《あな》を｜掘《ほ》る。¦Badgers dig deep holes.¦1¦9mfo¦blay_paul¦blay_paul¦アナグマ",
-    "0qw16\t1¦この｜温泉《おんせん》は｜穴場《あなば》だね。¦This hot spring is a great find.¦1¦4rzb¦tommy__san¦orcrist¦穴場",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 9 of 144, from "0myg". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 9 of 145, from "0myea". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0myea\t1¦｜一生懸命《いっしょうけんめい》｜磨《みが》きました。｜困《こま》ったのは、｜意外《いがい》と｜低級《ていきゅう》｜宝石《ほうせき》のストックがないことです。¦I polished for all I was worth. The trouble is that my stock of low-grade gems was surprisingly low.¦1¦1l9n¦fcbond¦fcbond¦ストック",
     "0mygs\t1¦｜厳《きび》しい｜資金不足《しきんぶそく》で｜計画《けいかく》はストップしている。¦An acute lack of funds is holding up the plan.¦1¦3r0m¦¦¦ストップ",
     "0myh2\t1¦これは｜日本製《にほんせい》のストップウオッチ。¦This is a stop watch made in Japan.¦1¦4obw¦¦¦ストップウオッチ",
     "0myj0\t1¦｜労働者《ろうどうしゃ》｜達《たち》はストライキ｜中《うち》です。¦The workers are on strike.¦3¦1nov¦mookeee¦CK¦ストライキ",
@@ -217,7 +218,5 @@ export const PIECE: WordsPiece = {
     "0n43u\t1¦｜生産性《せいさんせい》をあげるため｜新《あら》たなツールを｜探《さが》してます。¦We'll employ a new tool to increase productivity.¦3¦3265¦¦CM¦ツール",
     "0n444\t1¦そのツアーには｜昼食《ちゅうしょく》は｜含《ふく》まれていますか。¦Is lunch included in the tour?¦2¦4kbq¦¦¦ツアー",
     "0n44e\t1¦｜彼《あれ》は｜古《ふる》いツイードの｜服《ふく》を｜着《き》ている。¦He is dressed in an old tweed suit.¦3¦2azv¦¦CK¦ツイード",
-    "0n44o\t1¦ツインの｜部屋《へや》にエキストラベッドを｜入《い》れてください。¦I'd like a twin with an extra bed.¦3¦4cbt¦¦orcrist¦ツイン",
-    "0n494\t1¦｜極端《きょくたん》に｜言《い》うと、｜彼《あれ》は、｜自己《じこ》のテーゼに｜完全《かんぜん》に｜自信《じしん》を｜持《も》っているものが｜発揮《はっき》できる｜虚心坦懐《きょしんたんかい》さで｜書《か》いてはいないのである。¦He does not, in short, write with the candor of a man who is completely confident of his thesis.¦¦3uw1¦¦papabear¦テーゼ",
   ],
 };

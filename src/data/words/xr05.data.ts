@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 6 of 13, from "しちほ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 6 of 13, from "しじゅ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "しじゅうきん\t四重禁\t#1gkyy\tBuddh¦four grave prohibitions (killing, theft, adultery, and deceit)",
+    "しじゅうごん\t四重禁\t#1gkyy\tBuddh¦four grave prohibitions (killing, theft, adultery, and deceit)",
+    "しじゅうはって\t四十八手\t#xuqg\tsumo¦the 48 basic techniques\t¦every trick in the book\tcol¦the 48 basic sexual positions",
+    "しず\t賤\t#1c656\tarch¦lowly person¦lowliness\tarch,hum¦I",
+    "しず\t静\t#1oage\t¦quiet¦calm¦still",
+    "シズ\tＳＩＤＳ\t#1p9tx\tmed¦sudden infant death syndrome¦SIDS",
+    "しず\t鎮\t#1c7jq\tarch,Buddh¦a weight\t¦temple supervisor\t¦town (of China)",
+    "しずわ\t後輪\t~m31#zcqw\t¦rear wheel\t¦cantle",
+    "したのけ\t下の毛\t#1oyao\tcol¦pubic hair",
+    "したパイ\t下パイ\t#1jcoo\tvulg,sl¦underboob",
+    "しちしょく\t七色\t~m38#xuuc\t¦seven colours (of the rainbow)¦prismatic colors\tabbr¦blend of seven spices (cayenne, sesame, Japanese pepper, citrus peel, etc.)",
     "しちほう\t七宝\t~m35#sa52\tBuddh¦the seven treasures (gold, silver, pearls, agate, crystal, coral, lapis lazuli)\tabbr¦cloisonne ware\tabbr¦shippō pattern (of overlapping circles)\t¦shippō emblem",
     "しっか\t失火\ts~m40#sade\t¦accidental fire¦fire caused by negligence\t¦misfire¦failure to ignite",
     "しっか\t膝下\t#10wmu\t¦near one's knee\t¦(by) one's side¦(at) one's hand\t¦place under the protection (of one's parents, etc.)¦(under) the care (of)\t¦territory of a powerful person",
@@ -50,7 +61,7 @@ export const PIECE: WordsPiece = {
     "しにうま\t死に馬\t#1myoo\t¦dead horse\tderog¦stupid horse¦useless horse¦crowbait",
     "しにそこない\t死に損ない\t#11w06\t¦person who has escaped death¦failed suicide\tderog¦person who has outlived their time¦dotard¦doddering old man",
     "しにぞこない\t死に損ない\t#11w06\t¦person who has escaped death¦failed suicide\tderog¦person who has outlived their time¦dotard¦doddering old man",
-    "しぬ\t死ぬ\tgC~mi46#s3d6\t¦to die¦to pass away\t¦to lose spirit¦to lose vigor¦to look dead\t¦to cease¦to stop",
+    "しぬ\t死ぬ\tgC~mi46#s3d6\t¦to die¦to pass away\t¦to lose spirit¦to lose vigor¦to look dead\t¦to cease¦to stop\tgo¦to die (of stones that are captured or cannot avoid capture)",
     "しぬ\t篠\t#1cdiq\t¦thin-culmed dwarf bamboo (growing in clusters)\tabbr¦Japanese transverse bamboo flute (high-pitched; usu. with seven holes)\t¦sliver (strand of loose fibers)",
     "しぬ\t氏ぬ\tg#1mjcq\tjoc,net-sl¦to die",
     "しぬ\t４ぬ\tg#1pdv8\tnet-sl¦to die",
@@ -572,12 +583,5 @@ export const PIECE: WordsPiece = {
     "じにん\t自任\tsC~n18#z1mw\t¦regarding oneself (as)¦fancying oneself (as)¦seeing oneself (as)",
     "じにん\t自認\ts~m35#s9da\t¦admission¦(self-)acknowledgment¦(self-)acknowledgement\t¦self-identification",
     "じにん\t神人\t#11tt0\t¦gods and men\t¦godlike person¦person as powerful as a god¦person as refined as a god\tarch¦low-ranking Shinto priest",
-    "ジプシー\t\tC~g#mtn6\tsens¦gypsy¦gipsy",
-    "じへいしょうじ\t自閉症児\t#18w2w\tsens¦autistic child",
-    "じポ\t児ポ\t#1oqmk\tabbr¦child pornography",
-    "じポほう\t児ポ法\t#1p7wy\tabbr¦Act on Regulation and Punishment of Acts Relating to Child Prostitution and Child Pornography, and the Protection of Children",
-    "ジミンガ\t\t#1orpa\tsl,derog¦it's the Liberal Democratic Party of Japan's fault¦LDP-blamer",
-    "ジミンガー\t\t#1orpa\tsl,derog¦it's the Liberal Democratic Party of Japan's fault¦LDP-blamer",
-    "ジムクロウ\t\t#mtok\tsens,derog¦Jim Crow¦black person\t¦segregation of blacks¦discrimination against blacks",
   ],
 };

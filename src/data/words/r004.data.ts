@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 5 of 316, from "あけが". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 5 of 317, from "あけいし". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "アケイシャ\t\t~h#lr5w\t¦acacia",
+    "あけおめ\t明けおめ\tU#16i14\tabbr,col,uk¦Happy New Year",
+    "アケオメ\t明けおめ\tU#16i14\tabbr,col,uk¦Happy New Year",
+    "あけおめことよろ\t\t#19dti\tcol,abbr¦Happy New Year",
+    "アケオメコトヨロ\t\t#19dti\tcol,abbr¦Happy New Year",
     "あけがた\t明け方|明方\tC~ni24#wubw\t¦dawn¦daybreak",
     "あけがらす\t明烏|あけ烏|明け烏\t#17eda\t¦daybreak sound of a crow\t¦(name of) poetry anthology",
     "あけくち\t開け口\t#1pjdi\t¦opening\t¦pull tab",
@@ -744,7 +749,7 @@ export const PIECE: WordsPiece = {
     "あしもとからとりがたつ\t足元から鳥が立つ\tg#1or84\tid¦for something unexpected to happen (to someone or something one is close to)\tid¦at the turn of a dime¦(deciding to do something) abruptly",
     "あしもとにつけこむ\t足元につけ込む|足元に付け込む|足下につけ込む|足下に付け込む\tg#1owd4\trare¦to take advantage (of another's weakness)",
     "あしもとにひがつく\t足元に火が付く|足元に火がつく\tg#1oxxb\t¦to be in imminent peril¦to be in imminent danger",
-    "あしもとにもおよばない\t足元にも及ばない|足元にもおよばない|足元にも及ば無い\ta#1ayws\t¦to be no match for¦to not hold a candle to",
+    "あしもとにもおよばない\t足元にも及ばない\ta#1ayws\t¦to be no match for¦to not hold a candle to",
     "あしもとのあかるいうちに\t足元の明るいうちに|足下の明るいうちに|足もとの明るいうちに|足元の明るい内に|足下の明るい内に|足もとの明るい内に\t#1owcf\t¦while it is light¦before dark\t¦while the going is good¦before things get worse",
     "あしもとへもよりつけない\t足下へも寄りつけない\ta#1owd3\trare¦to be no match for¦to not hold a candle to",
     "あしもとをすくう\t足元をすくう|足元を掬う\tg#17hf0\t¦to trip someone up¦to pull the carpet from under",
@@ -785,8 +790,5 @@ export const PIECE: WordsPiece = {
     "アシロ\t\tU#1kh9i\tuk¦Ophidion asiro (species of cusk eel)",
     "あしわ\t足輪\t#17ei0\t¦leg band (e.g. on bird or hospital patient)¦ring¦anklet",
     "あしわざ\t足技|足業\t#u3xy\tMA¦foot technique (in judo, sumo wrestling, etc.)¦footwork\trare¦tricks performed with the feet",
-    "あしわら\t葦原\t#1lq9s\t¦reed bed",
-    "アシわら\tアシ原\t#1lq9s\t¦reed bed",
-    "あしをあらう\t足を洗う\tg#13sdk\tid¦to quit (a shady business)¦to wash one's hands of¦to cut one's ties with\t¦to wash one's feet",
   ],
 };

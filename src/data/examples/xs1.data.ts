@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole list of examples, as JMdict_e_examp has it, for each entry whose list is not the same in safe mode, in the same format. Only for a lookup that asks for everything. Piece 2 of 2, from "0xn". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The whole list of examples, as JMdict_e_examp has it, for each entry whose list is not the same in safe mode, in the same format. Only for a lookup that asks for everything. Piece 2 of 2, from "0xk". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0xkno\t1¦｜彼《あ》の｜肖像画《しょうぞうが》は｜装飾《そうしょく》の｜施《ほどこ》された｜額縁《がくぶち》にはめられた。¦His portrait was mounted in the fancy frame.¦1¦2i7r¦¦¦はめられた\t2¦｜彼女《かのじょ》は｜左手《ひだりて》の｜薬指《くすりゆび》にダイヤの｜指輪《ゆびわ》をはめていた。¦She wore a diamond ring on her left third finger.¦2¦1xet¦small_snow¦¦はめていた\t4¦｜奴《やつ》が｜俺《おれ》をわなにはめてスキャンダルにおとしいれた。¦He set me up for the scandal.¦¦2o0x¦¦¦はめて\t4¦オレ、うまくハメられた。¦I was nicely framed.¦5¦4vi3¦small_snow¦¦ハメられた\t6¦｜一発《いっぱつ》で｜命中《めいちゅう》しなくたって、｜妊娠《にんしん》するまでハメ｜続《つづ》ければいいだけだし。¦Even if we don't get lucky on the first try we can just keep fucking till I get pregnant.¦1¦1m2p¦fcbond¦fcbond¦ハメ",
+    "0xmws\t1¦「や、それほどでも。せいぜい、大きさ比べたり、わい談するくらいだし」「大きさって何の？」「ナニの」¦\"No, not so much. At most comparing sizes, telling dirty stories.\" \"Sizes of what?\" \"Of 'that'.\"¦2¦1nf0¦¦¦わい談",
     "0xn7c\t1¦｜奴等《やつら》の｜無遠慮《ぶえんりょ》がしゃくなんだ。¦I'm annoyed by their impudence.¦¦2o0n¦mookeee¦¦しゃく",
     "0xncc\t1¦アレが痛いんですよ、アレが。んー、何て言うの？コーガン？とにかく、男性の大事なものです。¦Down there hurts, down there. Er, what do you call them? Testicles? In any case a male's 'important parts'.¦3¦1nbn¦¦¦コーガン",
     "0xnfy\t1¦そのろくでなしどもはクビになりましたよ。¦Those good-for-nothing layabouts were sacked.¦5¦1la3¦fcbond¦fcbond¦ろくでなし",

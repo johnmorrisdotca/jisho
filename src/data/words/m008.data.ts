@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 9 of 172, from "anarchy". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 9 of 172, from "ananas ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ananas comosus\tパイナップル|パインアップル",
+    "ananassa\tいちご|イチゴ|オランダいちご|オランダイチゴ|とちおとめ",
+    "ananassoides\tなつひめ|ナツヒメ",
+    "anandamide\tアナンダミド|アナンダマイド",
+    "anandria\tせんぼんやり|センボンヤリ|むらさきたんぽぽ",
+    "anapaest\tアナパイストス",
+    "anapest\tよくよくようかく",
+    "anaphalis\tやまははこ|ヤマハハコ",
+    "anaphylactic\tアナフィラキシーショック|アナフィラキシー・ショック",
+    "anaphylaxis\tアナフィラキシー|アナフィラキシ",
+    "anaphylaxy\tペニシリンアナフィラキシー|ペニシリン・アナフィラキシー",
+    "anaplasmosis\tアナプラズマびょう",
+    "anaplastic\tたいけいせいせい|みぶんかさいぼう",
+    "anapsid\tむきゅうるい",
+    "anarchism\tむせいふしゅぎ|アナーキズム|アナキズム",
+    "anarchist\tしゅぎしゃ|アナーキスト|アナキスト|むせいふしゅぎしゃ|だいぎゃくじけん|たいぎゃくじけん",
+    "anarcho\tアナルコサンジカリズム|アナルコサンディカリスム|アナルコサンジカリスム|アナルコサンディカリズム|アナルコ・サンジカリズム|アナルコ・サンディカリスム|アナルコ・サンジカリスム|アナルコ・サンディカリズム|あかはたじけん|むせいふしほんしゅぎ|むせいふきょうさんしゅぎ|アナルコキャピタリズム|アナルコ・キャピタリズム",
     "anarchy\tむせいふ|アナーキー|むけいさつ|らんま|むせいふじょうたい",
     "anarhichas\tおおかみうお|オオカミウオ",
     "anarhynchus\tはしまがりちどり|ハシマガリチドリ",
@@ -245,6 +262,7 @@ export const PIECE: WordsPiece = {
     "anima\tアニマ|コンアニマ|コン・アニマ",
     "animal\tどうぶつ|アニマル|どうぶつせい|いきもの|けもの|けだもの|じゅう|ケモノ|ケダモノ|ちくしょう|かつどう|こ|みず|おす|おん|オス|つかう|しょぶん|の|お",
     "animal behaviour\tマウント|マウンティング",
+    "animal character\tぬいぐるみ|ヌイグルミ",
     "animal collar\tくびわ",
     "animal e\tさとご",
     "animal feed\tえさ|え|エサ",
@@ -257,6 +275,7 @@ export const PIECE: WordsPiece = {
     "animal opponent\tしとめる",
     "animal organization\tえいめい",
     "animal origin\tどうぶつせい",
+    "animal other\tどうぶつ",
     "animal plant\tおす|おん|オス|の|めす|メス|めん",
     "animal puppet\tつかう",
     "animal realm\tちくしょう|ちきしょう",
@@ -553,7 +572,7 @@ export const PIECE: WordsPiece = {
     "answering door\tとりつぎ",
     "answering own\tじもんじとう",
     "answerphone\tアンサーフォン|アンサーホン|アンサホン",
-    "answers\tアンサーズ|あわせる|もんどう|ぜんもんどう|せいとうりつ|ぐもんぐとう|タウンミーティング|タウン・ミーティング|こっかいとうべん|おしえてくん|こたえあわせ|そうていもんどうしゅう|そうていもんどう|ごはんろんぽう",
+    "answers\tアンサーズ|もんどう|ぜんもんどう|せいとうりつ|ぐもんぐとう|タウンミーティング|タウン・ミーティング|こっかいとうべん|おしえてくん|こたえあわせ|そうていもんどうしゅう|そうていもんどう|ごはんろんぽう",
     "ant\tあり|アリ|ありんこ|アリンコ|はあり|はねあり|くろあり|クロアリ|ありばち|はたらきあり|じょおうアリ|じょおうあり|ぐんたいあり|くろおおあり|クロオオアリ|くまあり|クマアリ|あかあり|やまあり|ヤマアリ",
     "antacid\tせいさんやく",
     "antagonism\tはんたい|たいりつ|かくしつ|かくしゅう|てきたい|はんかん|はんもく|アンタゴニズム|たいりつかんけい|きっこうさよう|せいじこうそう",
@@ -644,26 +663,5 @@ export const PIECE: WordsPiece = {
     "anti aircraft\tこうしゃほう|こうしゃとっか",
     "anti american\tはんべい",
     "anti establishment\tはんたいせい",
-    "anti foreign\tはいがい",
-    "anti god\tしゅら|すら",
-    "anti human\tたいじん",
-    "anti japanese\tはいにち|はんにち|こうにち",
-    "anti personnel\tたいじん",
-    "anti slip\tすべりどめ",
-    "anti submarine\tアスロック",
-    "anti tank\tエー・ティー・エム",
-    "anti war\tはんせん|ふせん",
-    "antibacterial\tこうきん|こうきんせい|こうきんやく",
-    "antiballistic\tエー・ビー・エム|エービーエム",
-    "antibiosis\tこうせい",
-    "antibiotic\tこうせいぶっしつ|こうせいざい|たいせいきん|ふくごうこうせいぶっしつせいざい|ベータラクタムけい|アミセチン|オレアンドマイシン|カルバペネムけいこうせいぶっしつ|こうせいぶっしつたいせい|セフェムけいこうせいぶっしつ",
-    "antibiotic resistant\tたいせいきん",
-    "antibody\tこうたい|めんえきたい|モノクローナル|たいしょう|こうげんこうたいはんのう|こうたいさんせい|モノクローナルこうたい|ちゅうわこうたい|こうたいカクテルりょうほう|こうたいカクテル|こうたいけんさ|こうかくこうたい",
-    "antibonding\tはんけつごう",
-    "anticancer\tこうがん|こうがんざい|こうガンざい",
-    "anticarcinogen\tナイトロジェンマスタード|ナイトロジェン・マスタード",
-    "anticholinergic\tこうコリンやく|こうコリンざい",
-    "antichrist\tはんキリスト|アンチキリスト|アンチクリスト",
-    "anticipate\tみこむ|みこす|まつ|あてこむ|さきんじる|おもいもうける|よみきる",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 8 of 13, from "せっくすわ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 8 of 13, from "せっく". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "セックス\t\tsC~ig#n156\t¦sex¦sexual intercourse\t¦gender¦(one's) sex",
+    "セックスアピール\t\t#1ggm0\t¦sex appeal",
+    "セックスいぞんしょう\tセックス依存症\t#1m45s\t¦sexual addiction¦sex dependency",
+    "セックスさんぎょう\tセックス産業\t#zb5e\t¦sex industry",
+    "セックスシンボル\t\t#1h0j8\t¦sex symbol",
+    "セックスシーン\t\t#1ovsk\t¦sex scene",
+    "セックスストライキ\t\t#1ov77\t¦sex strike",
+    "セックステ\t\t#1gbiy\tabbr¦sexual technique",
+    "セックステクニック\t\t#1gbio\t¦sexual technique",
+    "セックスレス\t\tn#1icea\t¦sexless¦without sex¦sexlessness",
     "セックスワーカー\t\t#1nol6\t¦sex worker",
     "セックスワーク\t\t#1ooir\t¦sex work",
     "セックス・アピール\t\t#1ggm0\t¦sex appeal",
@@ -291,6 +301,7 @@ export const PIECE: WordsPiece = {
     "そらがき\t空書き|空書\t#1owp7\t¦air writing\t¦spacial calligraphy (artform)",
     "それしゃ\t其れ者|其者\t#1jqke\t¦expert\t¦geisha¦prostitute",
     "それっ\t\t#1bi1e\t¦there!¦look!\t¦go on!¦right!¦here goes!",
+    "それは\t\t#19r4o\t¦very¦extremely\t¦that is\tcol¦of course¦naturally",
     "そん\t村\tC~ni03#u5ic\t¦village",
     "そん\t損\tnsC~ni05#u5dw\t¦loss¦damage¦harm\t¦disadvantage¦handicap¦drawback",
     "そん\t\tCU~s#lkvi\tuk¦that¦the\tuk¦part (as in \"part two\")\t¦um ...¦er ...¦uh ...",
@@ -318,7 +329,7 @@ export const PIECE: WordsPiece = {
     "たいえき\t退役\tsC~n18#ypm4\t¦retiring from military service",
     "たいえき\t体液\t~m29#u7dk\t¦body fluid\teuph¦semen",
     "たいかい\t大会\tC~ni01#uaf0\t¦mass meeting¦convention¦rally\t¦tournament¦competition¦contest\t¦grand event",
-    "たいかい\t大海\tC~mt30#uafk\t¦ocean¦large sea\t¦fabric pattern",
+    "たいかい\t大海\tC~mt30#uafk\t¦ocean¦large sea\t¦ocean-themed fabric pattern",
     "たいかい\t退会\ts~m31#u8zm\t¦withdrawal (from a society, club, etc.)¦resignation¦secession",
     "たいかい\t大塊\t#1pkqc\t¦large mass (of soil, rock, ice, etc.)¦huge lump¦large clod\tform¦Earth¦nature¦the universe",
     "たいかがたセクハラ\t対価型セクハラ\t#1fyl4\t¦quid pro quo sexual harassment",
@@ -365,6 +376,7 @@ export const PIECE: WordsPiece = {
     "ただみ\tただ見|只見\t#1oxdi\tcol¦watching without paying (a film, play, etc.)¦watching for free (e.g. on illegal streaming sites)¦reading for free (e.g. pirated manga)",
     "たちバック\t立ちバック\t#1p9za\tsl¦standing sex from behind¦standing doggy style",
     "たちぶるまい\t立ち振る舞い|立ち振舞い|立振舞\t#1icx6\t¦movements¦bearing¦deportment\t¦farewell dinner (given by someone about to leave on a trip)",
+    "たっとい\t尊い|貴い\taC~mi27#y9i4\t¦precious¦valuable¦priceless\t¦noble¦exalted¦sacred\tcol¦precious¦adorable¦deeply endearing (of an idol, character, etc.)",
     "たつ\t竜|龍\tC~n04#yx2q\t¦dragon (esp. a Chinese dragon)\t¦naga\tabbr,shogi¦promoted rook",
     "たつ\t辰\tC~n07#ucte\t¦the Dragon (fifth sign of the Chinese zodiac)\tobs¦hour of the Dragon (around 8am, 7-9am, or 8-10am)\tobs¦east-southeast\tobs¦third month of the lunar calendar",
     "たつ\t建つ\tgC~ni17#y8ad\t¦to be erected¦to be built",
@@ -569,7 +581,7 @@ export const PIECE: WordsPiece = {
     "ちゅう\t忠\t#1jl6i\t¦loyalty¦devotion¦fidelity\t¦inspector of the Imperial Prosecuting and Investigating Office (ritsuryō system)",
     "ちゅう\t誅\t#1l2me\t¦death penalty",
     "ちゅう\t駐\t#1p7kg\tabbr¦parking¦parking lot¦parking space",
-    "ちゅうごく\t中国\tC~n01#uiz2\t¦China\t¦Chūgoku region (western part of Honshu comprising the prefectures of Okayama, Hiroshima, Yamaguchi, Tottori and Shimane)\t¦central part of a country¦main region\thist¦province of the second lowest rank (ritsuryō system)",
+    "ちゅうごく\t中国\tC~n01#uiz2\t¦China\tabbr¦Chūgoku region (western part of Honshu comprising the prefectures of Okayama, Hiroshima, Yamaguchi, Tottori and Shimane)\t¦central part of a country¦main region\thist¦province of the second lowest rank (under the ritsuryō system)",
     "ちゅうごく\t虫国|蟲国\t#1os6d\tderog,net-sl¦China",
     "ちゅうさん\t昼餐\t#ukkk\t¦luncheon",
     "ちゅうさん\t昼三|中三\t#1jkcs\tarch¦highest ranking prostitute in Edo's Yoshiwara red-light district (from the Hōreki era onward)",
@@ -582,17 +594,5 @@ export const PIECE: WordsPiece = {
     "ちゅうてん\t中天\t#ujjc\t¦mid-air¦mid-heaven¦zenith",
     "ちゅうてん\t中点\t#ujjm\t¦middle point¦median point\t¦middle dot (typographical symbol used between parallel terms, names in katakana, etc.)¦full-stop mark at mid-character height¦interpoint (interword separation)",
     "ちゅうテン\t中テン\t#ujjm\t¦middle point¦median point\t¦middle dot (typographical symbol used between parallel terms, names in katakana, etc.)¦full-stop mark at mid-character height¦interpoint (interword separation)",
-    "ちゅうぶる\t中古\tC~ni11#uivq\t¦used¦second-hand¦old\t¦Middle Ages (in Japan esp. Heian period)",
-    "ちゅうみせ\t中店\t#1jzpa\t¦mid-sized store\t¦middle-class brothel (in a red-light district)",
-    "ちょううんぼう\t朝雲暮雨\t#17xzo\tyoji¦sexual liaison\tyoji,arch¦morning clouds and evening rain",
-    "ちょうか\t超過\tsC~ni13#umxu\t¦excess¦surplus¦exceeding (a limit, estimate, etc.)",
-    "ちょうか\t長靴\t~m28#12j7g\t¦leather boots¦rubber boots¦wellingtons",
-    "ちょうか\t町家\t~m44#umf8\t¦machiya¦traditional wooden townhouse\t¦tradesman's house (esp. a home with a shop in front)¦merchant's house¦merchant's family",
-    "ちょうか\t弔歌\t#ulko\t¦elegy¦dirge",
-    "ちょうか\t朝家\t#10cpw\t¦the imperial family or household",
-    "ちょうか\t釣果\t#120n4\t¦catch (fishing)¦amount of fish caught¦caught fish",
-    "ちょうか\t朝霞\t#14l9k\tarch¦morning glow¦morning mist (haze)",
-    "ちょうか\t弔花\t#1iqnc\t¦funeral flowers",
-    "ちょうか\t長歌\t#1l0vw\t¦traditional Japanese poem with verses of five and seven morae repeated at least three times, usu. ending with a verse of seven\t¦long epic song with shamisen accompaniment (developed in Kyoto in the late 16th century)",
   ],
 };

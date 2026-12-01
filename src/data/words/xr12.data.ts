@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 13 of 13, from "よし". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole answer, as JMdict has it, for each reading whose answer is not the same in safe mode, each row: reading, written forms joined by "|", flags, then one field for each sense. Only for a lookup that asks for everything. Piece 13 of 13, from "ようき". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,28 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ようきゅうてん\t楊弓店\t#1jzq4\tarch¦toy bow archery range (sometimes front for a brothel)",
+    "ようきゅうば\t楊弓場\t#1izp6\tarch¦archery range (sometimes a front for a brothel)",
+    "ようこん\t幼根\t#1on7b\tbot¦radicle",
+    "ようこん\t陽根\t#1on7c\t¦penis¦phallus",
+    "ようしょう\t要衝\tC~n20#zmnk\t¦important point¦strategic position¦key point",
+    "ようしょう\t幼少\tnC~n23#x4as\t¦infancy¦childhood¦tender age",
+    "ようしょう\t要償\t#13cv8\t¦claim",
+    "ようしょう\t洋妾\t#179us\tobs,derog¦Westerner's mistress",
+    "ようしょう\t葉鞘\t#1pajp\tbot¦leaf sheath¦vagina",
+    "ようじポルノ\t幼児ポルノ\t#x49e\t¦child pornography",
+    "ようそつ\t幼卒|ヨウ卒\t#1p3ke\tnet-sl,derog,joc¦person who has completed no schooling beyond kindergarten¦uneducated person¦idiot\tnet-sl¦person who attended a kindergarten as a child (as opposed to a nursery school)",
+    "ようパン\t洋パン\t#1mo58\tsl¦prostitute who serves Westerners",
+    "ようぶつ\t陽物\t#x5q6\t¦phallus¦penis",
+    "ようぶつ\t妖物\t#1pcmg\trare¦ghost¦apparition",
+    "ようりゅう\t楊柳\tC~n08#wz3u\t¦willow (any tree of genus Salix)\t¦weeping willow (Salix babylonica)",
+    "よがりごえ\tよがり声|善がり声|良がり声\t#1ph5b\t¦sexual moan¦cries of pleasure",
+    "よくじょう\t浴場\tC~n21#x61a\t¦bathhouse¦(public) bath\t¦bathroom",
+    "よくじょう\t欲情\ts#zeis\t¦passion¦passions¦(sexual) desire",
+    "よくじょう\t翼状\t#151i0\t¦wing shape",
+    "よける\t避ける|除ける\tiC~i#xxng\t¦to avoid (physical contact with)\t¦to avoid (situation)¦to evade (question, subject)¦to shirk (one's responsibilities)\t¦to ward off¦to avert\t¦to put aside¦to move out of the way",
+    "よこばい\t横ばい|横這い\tsC~n09#ylzk\t¦sidewise crawl (e.g. of a crab)¦crawling sideways\tuk¦leafhopper (insect)¦jassid\tabbr,uk¦sidewinder (Crotalus cerastes)\t¦levelling off (of prices, etc.)¦stabilizing",
+    "ヨコバイ\t\tsC~n09#ylzk\t¦sidewise crawl (e.g. of a crab)¦crawling sideways\tuk¦leafhopper (insect)¦jassid\tabbr,uk¦sidewinder (Crotalus cerastes)\t¦levelling off (of prices, etc.)¦stabilizing",
     "よしわらことば\t吉原言葉\t#1g01c\thist¦sociolect used by prostitutes in the Yoshiwara red light district during the Edo period",
     "よたか\t夜鷹|蚊母鳥|怪鴟\tU#wxvy\tuk¦grey nightjar (Caprimulgus indicus)\tuk¦nightjar (any bird of family Caprimulgidae)¦goatsucker\t¦streetwalker¦low class prostitute (Edo period)\tabbr¦soba vendors who walk around at night¦soba sold by these vendors",
     "ヨタカ\t\tU#wxvy\tuk¦grey nightjar (Caprimulgus indicus)\tuk¦nightjar (any bird of family Caprimulgidae)¦goatsucker\t¦streetwalker¦low class prostitute (Edo period)\tabbr¦soba vendors who walk around at night¦soba sold by these vendors",
@@ -216,7 +238,6 @@ export const PIECE: WordsPiece = {
     "わきコキ\t脇コキ|腋コキ\t#1pafe\tsl,vulg¦armpit job¦armpit sex",
     "ワキコキ\t脇コキ|腋コキ\t#1pafe\tsl,vulg¦armpit job¦armpit sex",
     "ワギナ\t\t#njee\tanat¦vagina",
-    "わげ\t和解\tsC~ni03#xh9q\t¦reconciliation¦amicable settlement¦accommodation\tlaw¦court-mediated settlement\tarch¦translation of a foreign language into Japanese",
     "わげもの\t曲げ物|曲物|綰物\t#qkls\t¦circular box\t¦article for pawning",
     "わじょう\t和尚|和上\tC~mt30#xhc8\thon,Buddh¦priestly teacher¦preceptor\tBuddh¦monk (esp. the head monk of a temple)¦priest¦head priest\tBuddh¦second highest priestly rank in Buddhism\t¦master (of one's art, trade, etc.)",
     "わじるし\tわ印|〇印\t#1p2rq\tobs¦shunga¦pornographic picture",

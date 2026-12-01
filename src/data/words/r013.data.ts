@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 14 of 316, from "いいちら". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 14 of 317, from "いいそこ". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "いいそこない\t言い損ない|言いそこない|言損ない\t#1op2e\t¦slip of the tongue¦verbal mistake¦using the wrong words",
+    "いいそこなう\t言い損なう|言損なう|言いそこなう\tg#13ma4\t¦to say incorrectly¦to use the wrong words¦to make a slip of the tongue\t¦to forget to say¦to miss one's chance to say",
+    "いいそびれる\t言いそびれる\ti#17mf0\t¦to miss one's chance to say¦to fail to mention",
+    "いいぞ\t\t#1fyx2\t¦way to go!¦attaboy!¦hear, hear!",
+    "いいたいほうだい\t言いたい放題\t#1fiow\t¦saying all one has to say (usu. negative, e.g. complaints, insults, etc.)",
+    "いいたげ\t言いたげ|言いた気\tn#1mvva\t¦seeming to want to say something¦looking like one wants to give one's opinion",
+    "いいたす\t言い足す|言いたす|言足す\tg#r3f0\t¦to say something additional¦to add (to what was said before)",
+    "いいたてる\t言い立てる\ti#r3kk\t¦to assert¦to declare¦to claim\t¦to list (one by one)¦to enumerate¦to count off\t¦to spread rumours (rumors)¦to go on and on (about)\tarch¦to use as an excuse",
+    "いいたりる\t言い足りる\ti#1pl43\t¦to say enough¦to express oneself fully",
+    "いいだくだく\t唯々諾々|唯唯諾諾\t#y0jm\tyoji¦obedient¦submissive¦tame",
+    "いいだくだくとして\t唯々諾々として|唯唯諾諾として\t#13tca\t¦obediently¦submissively¦readily",
+    "いいだこ\t飯蛸\tU#1agje\tuk¦ocellated octopus (Octopus ocellatus)",
+    "イイダコ\t\tU#1agje\tuk¦ocellated octopus (Octopus ocellatus)",
+    "いいださんぎょう\t飯田産業\t#3c2gg\tcompany¦Iida Home Max Co., Ltd",
+    "いいだし\t言い出し|言出し\t#1oli6\t¦opening words¦speaking out",
+    "いいだしっぺ\t言い出しっぺ|言いだしっぺ\t~m46#11n5a\t¦first person to say something¦first person to suggest something¦person who raised a matter",
+    "いいだしべ\t言い出しべ|言い出し屁\t#1mcdc\t¦first person to say something¦first person to suggest something¦person who originated something",
+    "いいだじょしたんだい\t飯田女子短大\t#3c2gl\torganization¦Iida Women's Junior College",
+    "いいだす\t言い出す\tgC~mi47#r3dc\t¦to begin to say¦to start talking¦to broach (a matter)\t¦to be the first to say¦to suggest (doing)¦to propose",
+    "いいちがい\t言い違い|言違い\t#17mfa\t¦slip of the tongue¦misstatement",
+    "いいちがえる\t言い違える|言違える\ti#13may\t¦to say by mistake¦to make a slip of the tongue",
     "いいちらす\t言い散らす|言散らす\tg#r3c8\t¦to spread (a report)",
     "いいっこなし\t言いっこなし|言いっこ無し\t#197cq\t¦let's not say (such things) to each other",
     "いいっていう\tいいって言う|良いって言う\tgU#1p06o\tuk¦to say something is all right¦to give the all-clear (e.g. to do something)",
@@ -661,6 +682,7 @@ export const PIECE: WordsPiece = {
     "いきあわせる\t行き合わせる|行き合せる\ti#rgz2\t¦to happen upon (someone or something)¦to happen to meet",
     "いきいき\t生き生き|活き活き\tsC~ni11#yhm2\t¦in a lively way¦vividly¦freshly",
     "イキイキ\t生き生き|活き活き\ts#yhm2\t¦in a lively way¦vividly¦freshly",
+    "いきいきプラザ\t\t#1pl1e\t¦community center (usu. for elderly people)",
     "いきいそぐ\t生き急ぐ\tg#1g4zy\t¦to live fast (and recklessly)",
     "いきうお\t活き魚|生き魚\t#1ovrs\t¦live fish",
     "いきうつし\t生き写し\t#137ue\t¦spitting image¦dead ringer¦exact resemblance",
@@ -731,30 +753,5 @@ export const PIECE: WordsPiece = {
     "いきしな\t行きしな\t#1opbq\t¦(on) the way¦(on) one's way¦(en) route",
     "いきしに\t生き死に|生死\t#137v8\t¦life and death¦life or death",
     "いきしめ\t活き締め|活締め\t#1ky4q\t¦fasting fish for several days to preserve flavour and quality (and reduce mortality during transport)\t¦killing fish in a fishtank (immediately before cooking)¦fish killed in a fishtank",
-    "いきしゅ\t異機種\t#ot6g\t¦heterogenous equipment¦dissimilar equipment",
-    "いきしゅかんきょう\t異機種環境\t#1e68q\tcomp¦heterogeneous environment",
-    "いきしょうちん\t意気消沈|意気銷沈\ts~m43#osbw\tyoji¦low spirits¦depression¦dejection",
-    "いきしょうてん\t意気衝天\t#11pyo\tyoji¦in high spirits",
-    "いきしょうにん\t生き証人\t#1kf0e\t¦living witness",
-    "いきしろし\t息白し\t#1ka54\t¦visible breath (i.e. when it's cold)¦frosty breath¦white breath",
-    "いきじ\t意気地\tC~mi42#oscg\t¦self-respect¦self-confidence¦guts",
-    "いきじ\t遺棄児\t#1nyfc\t¦abandoned child",
-    "いきじごく\t生き地獄|生地獄\t~m46#137w2\t¦hell on earth¦living hell",
-    "いきじびき\t生き字引|生き字引き|生字引\t#y0me\t¦walking encyclopedia¦walking dictionary",
-    "いきじめ\t活じめ|活きじめ\t#17fzm\t¦fresh-frozen (e.g. fish)¦quickly frozen",
-    "いきじめ\t活き締め|活締め\t#1ky4q\t¦draining blood from a live fish (from above the gills and at the base of the tail) to keep it fresh\t¦fasting fish for several days to preserve flavour and quality (and reduce mortality during transport)\t¦killing fish in a fishtank (immediately before cooking)¦fish killed in a fishtank",
-    "いきすぎ\t行き過ぎ\tC~ni14#yhmc\t¦going too far¦going to extremes",
-    "いきすぎる\t行き過ぎる\tiC~n18#yhmm\t¦to pass by¦to go past\t¦to go to extremes¦to overdo it¦to go too far",
-    "いきすじ\t粋筋\t#1oqh5\t¦red-light district¦pleasure quarters\t¦love affair¦romance",
-    "いきすだま\t生き霊|生魑魅|生き魑魅\t#1pjx4\tarch¦vengeful spirit (spawned from a person's hate)¦doppelgänger¦co-walker",
-    "いきずたま\t生き霊|生魑魅|生き魑魅\t#1pjx4\tarch¦vengeful spirit (spawned from a person's hate)¦doppelgänger¦co-walker",
-    "いきずり\t行きずり|行き摺り|行き摩り\t#yezw\t¦passing¦(person) who happens to pass by\t¦(place) that one happens to pass by\t¦casual (e.g. romance)¦momentary¦transient",
-    "いきせき\t息急き|息せき\t#1iame\t¦pant¦gasp",
-    "いきせききる\t息せき切る|息急き切る\tg#13o48\t¦to pant (while rushing)¦to gasp¦to puff and blow",
-    "いきそこなう\t行き損なう\tg#1i04w\t¦to miss (boat, plane, train, etc.)",
-    "いきそそう\t意気阻喪|意気沮喪\ts#osc6\tyoji¦depressed in spirits¦rejection¦disheartened",
-    "いきそびれる\t行きそびれる\ti#1o2ks\t¦to miss out on going¦to fail to go",
-    "いきた\t生きた\t#1ngau\t¦live¦living",
-    "いきたい\t生き体\t#137y0\tsumo¦still having slim chances of victory",
   ],
 };

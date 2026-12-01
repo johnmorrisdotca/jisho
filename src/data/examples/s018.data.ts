@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 19 of 144, from "0p3q". Written by `scripts/build-examples.mjs`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 19 of 145, from "0p3o". Written by `scripts/build-examples.mjs`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,6 +10,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0p3oi\t1¦｜本日《ほんじつ》｜乗馬《じょうば》｜後《あと》、｜馬《うま》の｜手入《てい》れをしている｜時《とき》にうっかり｜右足《みぎあし》を｜踏《ふ》まれた。¦Today, after riding, while grooming the horse I carelessly got my right foot trod on.¦1¦1mev¦mookeee¦¦右足\t2¦｜私《わたし》はその｜事《こと》｜故《ゆえ》で｜右足《みぎあし》を｜負傷《ふしょう》した。¦I got my right leg hurt in the accident.¦1¦3fjd¦bunbuku¦CK¦右足",
     "0p3qq\t1¦２年前に右目を失明しました。¦I lost the eyesight in my right eye two years ago.¦3¦51n4¦e4zh1nmcz¦CM¦右目",
     "0p3ru\t1¦｜右腕《みぎうで》を｜骨折《こっせつ》したようです。¦I think my right arm is broken.¦2¦42ir¦¦CK¦右腕",
     "0p3s4\t1¦｜宇宙《うちゅう》には｜限《き》りはない。¦There is no limit to the universe.¦1¦42il¦¦CK¦宇宙",
@@ -93,7 +94,7 @@ export const PIECE: WordsPiece = {
     "0p5ly\t1¦あなたの｜忠告《ちゅうこく》は｜彼《かれ》らに｜影響《えいきょう》を｜及《およ》ぼすでしょう。¦I daresay your advice will have its effect on them.¦1¦4zux¦¦¦影響を及ぼす",
     "0p5m8\t1¦｜彼《あ》の｜意見《いけん》には｜強《つよ》い｜影響力《えいきょうりょく》がある。¦His ideas carry a lot of weight.¦1¦2j6l¦¦CM¦影響力",
     "0p5ms\t1¦それは｜高《たか》い｜木《き》の｜影法師《かげぼうし》にすぎなかった。¦It was nothing but the shadow of a tall tree.¦1¦4eca¦¦CM¦影法師",
-    "0p5n2\t1¦｜自分《じぶん》の｜姿《すがた》を｜鏡《かがみ》にうつして｜見《み》なさい。¦Look at yourself in the mirror.¦¦37m0¦¦CK¦うつして",
+    "0p5n2\t1¦｜水《みず》たまりに｜映《うつ》った｜影《かげ》が｜見《み》えた。¦Reflections could be seen in the puddles.¦1¦32ys¦¦CM¦映った\t1¦｜彼女《かのじょ》は｜鏡《かがみ》に｜映《うつ》った｜自分《じぶん》に｜笑《わら》いかけた。¦She smiled at herself in the mirror.¦¦1xs8¦KK_kaku_¦CK¦映った\t1¦｜湖《みずうみ》に｜山《やま》の｜影《かげ》が｜映《うつ》っていた。¦We could see the reflection of the mountains in the lake.¦1¦3qna¦¦CK¦映っていた\t2¦｜日本人《にほんじん》の｜中《なか》には｜自分《じぶん》｜達《たち》の｜国《くに》が｜外国人《がいこくじん》の｜眼《め》にどう｜映《うつ》るのか｜気《き》にする｜者《もの》がいる。¦Some Japanese are concerned about how their country looks in the eyes of foreigners.¦¦2mcq¦¦¦映る",
     "0p5nc\t1¦その｜映画《えいが》をもう｜一度《いちど》｜見《み》たいな。¦I want to see the movie again.¦4¦4jrh¦bunbuku¦CK¦映画",
     "0p5nm\t1¦その本が映画化されてから５年になる。¦It is five years since the book was made into a movie.¦3¦4fi1¦¦¦映画化",
     "0p5nw\t1¦ある｜映画監督《えいがかんとく》が｜一目見《ひとめみ》てケイトに｜魅了《みりょう》されました。¦The movie director was enchanted by Kate at first sight.¦1¦4xe4¦¦CP¦映画監督",
@@ -210,12 +211,5 @@ export const PIECE: WordsPiece = {
     "0p8vg\t1¦｜魚《さかな》は｜遠火《とおび》でゆっくり、こんがり｜焼《や》き｜上《あ》げます。¦The fish is baked slowly till browned over a not-too-close fire.¦2¦1mtl¦mookeee¦¦遠火",
     "0p8w0\t1¦｜遠《とお》まわしに｜彼《あ》の｜意見《いけん》を｜探《さぐ》った。¦I sounded him out about his views.¦3¦41kr¦¦AMIKEMA¦遠まわしに",
     "0p8wa\t1¦もし｜遠回《とおまわ》りでなければポストに｜入《い》れてください。¦Please drop it in the mail if it's not out of your way.¦3¦45i4¦¦CM¦遠回り",
-    "0p8wk\t1¦｜傷《いた》むのを｜防《ふせ》ぐために、｜遠海《えんかい》で｜捕獲《ほかく》した｜魚《さかな》は｜直《ただ》ちに｜冷却《れいきゃく》される。¦To avoid spoiling, fish caught far out at sea are immediately cooled or even frozen.¦1¦35l2¦¦¦遠海",
-    "0p8yi\t1¦｜彼《あれ》は｜遠隔地《えんかくち》を｜旅《たび》するのを｜楽《たの》しんでいる。¦He enjoys exploring remote areas.¦1¦2cjc¦¦CM¦遠隔地",
-    "0p8zw\t1¦｜遠近感《えんきんかん》がとぼしいのです。¦I'm afraid my depth perception is very poor.¦3¦41ki¦¦CM¦遠近",
-    "0p906\t1¦｜遠近法《えんきんほう》がとられてないので、その｜絵《え》は｜変《へん》にみえる。¦The picture looks strange because it has no perspective.¦3¦41kh¦¦Luornu¦遠近法",
-    "0p90g\t1¦その｜絵《え》の｜遠景《えんけい》には｜城《しろ》がある。¦There is a castle in the background of the picture.¦2¦4jdp¦mookeee¦CK¦遠景",
-    "0p90q\t1¦｜山《やま》は｜遠見《えんけん》の｜方《ほう》がよい。¦Mountains look better viewed from a distance.¦3¦3mpv¦¦CM¦遠見",
-    "0p93s\t1¦これは｜遠心力《えんしんりょく》ですがニュートンは｜絶対運動《ぜったいうんどう》と｜見《み》なしています。¦This is centrifugal force, which Newton viewed as absolute motion.¦3¦1l8c¦fcbond¦blay_paul¦遠心力",
   ],
 };
