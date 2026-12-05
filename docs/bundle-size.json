@@ -14,8 +14,8 @@
       "gzip": 9099582
     },
     "./examples": {
-      "minified": 11922871,
-      "gzip": 2919894
+      "minified": 11922950,
+      "gzip": 2919924
     },
     "./grades": {
       "minified": 18121,

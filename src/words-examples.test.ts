@@ -24,6 +24,7 @@ describe("the examples of a word", () => {
     expect(one?.japanese).toContain("犬");
     expect(one?.credit.id).toBeGreaterThan(0);
     expect(Object.isFrozen(one)).toBe(true);
+    expect(one?.furigana.every(Object.isFrozen)).toBe(true);
   });
 
   it("are given by the number of the entry as well, and by sense", async () => {
@@ -34,12 +35,16 @@ describe("the examples of a word", () => {
     const some = await loadExamples(word, { sense: first });
     expect(some.length).toBeGreaterThan(0);
     expect(some.every((one) => one.sense === first)).toBe(true);
+    expect(Object.isFrozen(some)).toBe(true);
     expect(await loadExamples(word, { sense: 99 })).toEqual([]);
   });
 
   it("are none for a word with none, and for a number that is not an entry", async () => {
-    expect(await loadExamples(1)).toEqual([]);
-    expect(await loadExamples(999_999_999_999)).toEqual([]);
+    for (const id of [1, 999_999_999_999]) {
+      const examples = await loadExamples(id);
+      expect(examples).toEqual([]);
+      expect(Object.isFrozen(examples)).toBe(true);
+    }
   });
 
   it("refuse what is not a word or a mode", async () => {

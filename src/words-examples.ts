@@ -18,6 +18,7 @@ const extraExampleManifest: () => Promise<EntryManifest> = once("manifest", () =
 );
 
 const RUBY = /｜([^《]+)《([^》]+)》/g;
+const NO_EXAMPLES: readonly Example[] = Object.freeze([]);
 
 /**
  * A sentence stored with its furigana marked ｜kanji《かな》 as pieces: the text and the kana over the kanji.
@@ -82,7 +83,7 @@ export function readExamples(line: string): { readonly id: number; readonly exam
         return Object.freeze({
           sense: Number(sense),
           japanese: ruby.replace(RUBY, "$1"),
-          furigana: Object.freeze(furiganaOfExample(ruby)),
+          furigana: Object.freeze(furiganaOfExample(ruby).map((part) => Object.freeze(part))),
           english,
           level: level === "" ? null : (`N${level}` as JlptLevel),
           headword,
@@ -109,7 +110,7 @@ async function lineIn(kind: WordsPieceKind, manifest: EntryManifest, key: string
  *
  * @param word - A word a lookup gave, or the number of its entry.
  * @param options - `mode`, `"safe"` unless you say `"unfiltered"`, and `sense`, to keep the examples of one sense (the number of `Entry.senses[].number`).
- * @returns The examples, in the order of their senses; none when the word has none.
+ * @returns The frozen list of examples in sense order, empty when the word has none.
  * @example
  * ```ts
  * import { loadExamples } from "@johnmorrisdotca/jisho/examples";
@@ -128,7 +129,7 @@ export async function loadExamples(
   if (typeof id !== "number" || !Number.isInteger(id) || id < 0)
     throw new TypeError("loadExamples takes a word a lookup gave, or the number of an entry.");
   const key = entryKey(id);
-  if (key.length > ENTRY_KEY_WIDTH) return [];
+  if (key.length > ENTRY_KEY_WIDTH) return NO_EXAMPLES;
   const [manifest, extra] = await Promise.all([
     exampleManifest(),
     mode === "unfiltered" ? extraExampleManifest() : undefined,
@@ -138,8 +139,9 @@ export async function loadExamples(
     extra === undefined ? undefined : lineIn("extra-examples", extra, key),
   ]);
   const line = whole ?? plain;
-  const examples = line === undefined ? [] : readExamples(line).examples;
-  return options.sense === undefined ? examples : examples.filter((one) => one.sense === options.sense);
+  if (line === undefined) return NO_EXAMPLES;
+  const { examples } = readExamples(line);
+  return options.sense === undefined ? examples : Object.freeze(examples.filter((one) => one.sense === options.sense));
 }
 
 /**

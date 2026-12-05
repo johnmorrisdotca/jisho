@@ -12,6 +12,7 @@ All notable changes to this project are written here. The format follows
 - Return each entry and reading once from `allWords` and `searchMeanings` when both its reading and a written form were loaded.
 - Keep a newer dictionary piece request cached when an earlier, evicted request fails.
 - Reject invalid reader modes and lists before fetching data, including for empty text.
+- Freeze empty and sense-filtered example lists and their furigana parts, and update the guides' safe-mode example coverage.
 
 ## [2.11.0] - 2026-11-04
 

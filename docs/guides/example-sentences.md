@@ -50,4 +50,4 @@ The links from a sense to a sentence are the EDRDG's (JMdict_e_examp). The furig
 
 ## What it costs
 
-The examples are 144 pieces of about 20 kB gzipped for 28,730 words, and two more for the words whose list safe mode cuts. Together they make the package 2.9 MB larger to download.
+Safe mode has 144 pieces of about 20 kB gzipped with examples for 28,756 entries. Two additional pieces hold the lists that differ in unfiltered mode. Together they make the package about 2.9 MB larger to download.
