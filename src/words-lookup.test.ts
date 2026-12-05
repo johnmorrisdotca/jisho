@@ -1,12 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { MANIFEST } from "./data/words/manifest.data.ts";
 import {
+  allWords,
   commonestFirst,
   findByMeaning,
   isLoaded,
   loadCommonWords,
   loadWords,
   meaningOf,
+  readCommonWords,
+  searchMeanings,
   withoutMarks,
   wordsOf,
 } from "./words.ts";
@@ -161,6 +164,31 @@ describe("every written form is found by itself", () => {
 });
 
 describe("the rows a lookup keeps", () => {
+  it("lists a row once when loaded by both reading and written form", async () => {
+    const together = await loadWords(["日本", "にほん"]);
+    const extended = await loadWords("にほん", { previous: await loadWords("日本") });
+    const [japan] = wordsOf(together, "日本");
+    expect(japan?.id).toBeDefined();
+    for (const words of [together, extended]) {
+      expect(
+        allWords(words)
+          .filter((word) => word.id === japan?.id)
+          .map((word) => word.reading),
+      ).toEqual(["にほん", "にっぽん"]);
+      expect(searchMeanings(words, "Japan").filter((word) => word.id === japan?.id)).toHaveLength(2);
+      expect(wordsOf(words, "にほん").map((word) => word.written)).toContain("二本");
+    }
+  });
+
+  it("keeps distinct rows without entry numbers in an older common table", () => {
+    const words = readCommonWords({
+      source: "JMdict",
+      release: "2026-11-02",
+      rows: ["かみ\t紙\tC\t¦paper", "かみ\t神\tC\t¦god"],
+    });
+    expect(allWords(words).map((word) => word.written)).toEqual(["紙", "神"]);
+  });
+
   it("cannot be changed by a caller: the next lookup of the word sees what the dictionary says", async () => {
     const words = await loadWords("かみ");
     const word = wordsOf(words, "かみ")[0];

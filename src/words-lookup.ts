@@ -103,12 +103,14 @@ export function isLoaded(words: Words, text: string, options: LookupOptions = {}
  * ```
  */
 export function allWords(words: Words): Word[] {
-  const seen = new Set<WordRow>();
+  const seen = new Set<string | WordRow>();
   const out: Word[] = [];
   for (const rows of words.entries.values()) {
     for (const row of rows) {
-      if (seen.has(row)) continue;
-      seen.add(row);
+      // Loading a written form and its reading can parse the same row separately.
+      const key = row.id === undefined ? row : `${row.id}\t${row.reading}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
       out.push(wordOf(row, shown(row)));
     }
   }

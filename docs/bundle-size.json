@@ -38,8 +38,8 @@
       "gzip": 1083779
     },
     "./words": {
-      "minified": 67758529,
-      "gzip": 14897929
+      "minified": 67758575,
+      "gzip": 14938085
     },
     "./words-common": {
       "minified": 2875795,
