@@ -183,7 +183,9 @@ export function indexed(
   const made = attempt(load, kind, at, set.load.length).then((piece: WordsPiece) => indexLines(piece.rows, keyOfLine));
   held.set(at, made);
   remember(held, at);
-  made.catch(() => forget(held, at));
+  made.catch(() => {
+    if (held.get(at) === made) forget(held, at);
+  });
   return made;
 }
 

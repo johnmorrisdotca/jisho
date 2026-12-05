@@ -92,6 +92,27 @@ describe("the pieces a process keeps", () => {
     await expect(indexed("readings", set, 0, key)).rejects.toBeInstanceOf(WordsLoadError);
     expect((await indexed("readings", set, 0, key)).get("a")).toEqual(["a\t1"]);
   });
+
+  it("keep a replacement when an evicted request fails", async () => {
+    cacheLimit.pieces = 1;
+    let release!: () => void;
+    const slow = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    const { set, calls } = setOf(async (call) => {
+      if (call === 1) await slow;
+      if (call !== 2) throw new TypeError("down");
+      return piece;
+    });
+    const eviction = five();
+    const failed = expect(indexed("readings", set, 0, key)).rejects.toBeInstanceOf(WordsLoadError);
+    await indexed("readings", eviction.set, 0, key);
+    const replacement = await indexed("readings", set, 0, key);
+    release();
+    await failed;
+    expect(await indexed("readings", set, 0, key)).toBe(replacement);
+    expect(calls()).toBe(3);
+  });
 });
 
 describe("a piece is fetched once however many lookups ask at the same moment", () => {
