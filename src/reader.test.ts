@@ -62,6 +62,13 @@ describe("readText", () => {
     expect((await readText("良かった")).tokens[0]).toMatchObject({ reading: "よかった", form: "良い" });
     expect((await readText("来なかった")).tokens[0]).toMatchObject({ reading: "こなかった" });
     expect((await readText("来ました")).tokens[0]).toMatchObject({ reading: "きました" });
+    expect((await readText("来い！")).tokens[0]).toMatchObject({ reading: "こい" });
+    expect((await readText("来ずに。")).tokens[0]).toMatchObject({
+      reading: "こずに",
+      form: "来る",
+      path: ["negative"],
+    });
+    expect((await readText("来ぬ。")).tokens[0]).toMatchObject({ reading: "こぬ", form: "来る", path: ["negative"] });
   });
 
   it("lists what no word fits, once each, and keeps it in place", async () => {

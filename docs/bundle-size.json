@@ -6,8 +6,8 @@
       "gzip": 900
     },
     "./deinflect": {
-      "minified": 7089,
-      "gzip": 2132
+      "minified": 7629,
+      "gzip": 2332
     },
     "./entries": {
       "minified": 31556129,
@@ -38,8 +38,8 @@
       "gzip": 1098173
     },
     "./words": {
-      "minified": 67758623,
-      "gzip": 14938175
+      "minified": 67759181,
+      "gzip": 14938400
     },
     "./words-common": {
       "minified": 2875795,

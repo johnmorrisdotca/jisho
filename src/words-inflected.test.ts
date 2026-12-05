@@ -28,6 +28,38 @@ describe("the golden set against the dictionary", () => {
 });
 
 describe("findInflected", () => {
+  it.each([
+    // NINJAL Japanese Grammar Pattern Bank and NPCMJ's annotation guide, and the Japan Foundation's lesson on commands.
+    ["書け", "書く", "imperative"],
+    ["食べろ", "食べる", "imperative"],
+    ["食べよ", "食べる", "imperative"],
+    ["来い", "来る", "imperative"],
+    ["こい", "くる", "imperative"],
+    ["しろ", "する", "imperative"],
+    ["せよ", "する", "imperative"],
+    // The Japan Foundation's Marugoto Intermediate 1, Topic 6, and its Vず（に） grammar lesson.
+    ["読まずに", "読む", "negative"],
+    ["食べずに", "食べる", "negative"],
+    ["来ずに", "来る", "negative"],
+    ["手術せず", "手術", "negative"],
+    ["慣れず", "慣れる", "negative"],
+    ["変わらぬ", "変わる", "negative"],
+    ["忘れられぬ", "忘れる", "potential or passive,negative"],
+    // TUFS Language Modules (敬語 and やりもらい) and the Japan Foundation's lesson on ございます.
+    ["いらっしゃいます", "いらっしゃる", "polite"],
+    ["おっしゃいます", "おっしゃる", "polite"],
+    ["なさいます", "なさる", "polite"],
+    ["くださいました", "くださる", "polite,past"],
+    ["ございます", "ござる", "polite"],
+  ])("finds %s as a form of %s", async (surface, form, path) => {
+    expect(await findInflected(surface)).toContainEqual(expect.objectContaining({ form, path: path.split(",") }));
+  });
+
+  it("keeps the い stem for its own verbs and uses せ before ず for する", async () => {
+    expect((await findInflected("座います")).some((one) => one.form === "座る")).toBe(false);
+    expect((await findInflected("しずに")).some((one) => one.form === "する")).toBe(false);
+  });
+
   it("finds 食べる for 食べなかった and says how: the negative, then the past", async () => {
     const found = await findInflected("食べなかった");
     expect(found[0]?.word.written).toBe("食べる");

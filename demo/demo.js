@@ -227,6 +227,7 @@ const PATH_JA = {
   past: "過去",
   te: "て形",
   volitional: "意志",
+  imperative: "命令形",
   "ba-conditional": "条件（ば）",
   "tara-conditional": "条件（たら）",
   tari: "たり",
