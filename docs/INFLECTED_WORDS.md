@@ -11,7 +11,7 @@ for (const text of ["食べなかった", "高くて", "勉強していた"]) {
 }
 ```
 
-For many texts, load them with `inflected: true` and read each with `inflectedOf`, which waits for nothing. The rules alone, with no dictionary and no fetch, are `deinflect` at `@johnmorrisdotca/jisho/deinflect` (about 2.1 kB gzipped); they only propose, and what is real is for the dictionary to say.
+For many texts, load them with `inflected: true` and read each with `inflectedOf`, which waits for nothing. The rules alone, with no dictionary and no fetch, are `deinflect` at `@johnmorrisdotca/jisho/deinflect` (about 2.3 kB gzipped); they only propose, and what is real is for the dictionary to say.
 
 ```ts
 import { deinflect } from "@johnmorrisdotca/jisho/deinflect";

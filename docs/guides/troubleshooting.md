@@ -27,7 +27,7 @@ You may have a compatibility character, which looks the same and is a different 
 
 ## A conjugated word finds nothing
 
-`wordsOf` and `loadWords` look up exactly what the dictionary lists, so 食べなかった finds nothing there. Use [`findInflected`](conjugated-words.md), or load with `inflected: true` and read with `inflectedOf`. If that finds nothing too, the form may be one it does not read (the imperative, honorific forms, a noun with だ) or a typo: [what is covered](conjugated-words.md#what-is-covered) lists both.
+`wordsOf` and `loadWords` look up exactly what the dictionary lists, so 食べなかった finds nothing there. Use [`findInflected`](conjugated-words.md), or load with `inflected: true` and read with `inflectedOf`. If that finds nothing too, check for a typo and see [what is covered](conjugated-words.md#what-is-covered). Prohibitions such as 食べるな and nouns with だ are outside its coverage.
 
 ## `readText` cuts a word wrongly, or does not find a word
 

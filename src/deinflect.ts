@@ -8,7 +8,8 @@
  * adjectives with だ, です and ではない; in the polite, negative, past, te, conditional, volitional, potential, passive,
  * causative and causative-passive forms, with want-to (たい), looks-like (そう), too-much (すぎる), easy-to and hard-to, while
  * (ながら) and the commonest verbs a te-form leads (ている, てしまう, ておく, てみる, ていく, てくる, てくれる, てあげる, てもらう),
- * and chains of all of them. Not covered: the imperative, keigo verbs, 〜ず, 〜なければならない and nouns with だ.
+ * and chains of them. Also covered: plain imperatives, the negatives 〜ず（に） and 〜ぬ, and irregular ます forms of five honorific and
+ * polite verbs. The guides give the sources and the limits of these rules.
  */
 
 /**
@@ -69,14 +70,18 @@ const rule = (from: string, to: string, [, labels, needs = ""]: Template, gives:
   only,
 });
 
-/** The endings that follow a verb's stem (食べ-, 書き-). */
-const STEM: readonly Template[] = [
+const POLITE: readonly Template[] = [
   ["ます", "polite"],
   ["ました", "polite,past"],
   ["ません", "polite,negative"],
   ["ませんでした", "polite,negative,past"],
   ["ましょう", "polite,volitional"],
   ["まして", "polite,te"],
+];
+
+/** The endings that follow a verb's stem (食べ-, 書き-). */
+const STEM: readonly Template[] = [
+  ...POLITE,
   ["たい", "want to", "a"],
   ["そう", "looks like"],
   ["すぎる", "too much", "i"],
@@ -124,25 +129,36 @@ type Verb = {
   i: string;
   /** What it takes before ない. */
   a: string;
+  /** The stem before ず and ぬ when it differs from the ない stem (せず). */
+  literaryNegativeStem?: string;
   /** The passive, causative and causative-passive endings, and the potential. */
   voices: readonly Template[];
   /** The conditional (ば), volitional, te and past endings. */
   ba: string;
   volitional: string;
+  imperative: readonly string[];
   te: string;
   ta: string;
 };
 
 const NEGATIVE: Template = ["ない", "negative", "a"];
+const LITERARY_NEGATIVES: readonly Template[] = [
+  ["ず", "negative"],
+  ["ずに", "negative"],
+  ["ぬ", "negative"],
+];
 
 function verbRules(verb: Verb, gives: string, only?: RegExp): Rule[] {
   const make = (from: string, to: string, template: Template) => rule(from, to, template, gives, only);
+  const literaryNegativeStem = verb.literaryNegativeStem ?? verb.a;
   return [
     ...STEM.map((template) => make(verb.i + template[0], verb.to, template)),
     make(verb.a + NEGATIVE[0], verb.to, NEGATIVE),
+    ...LITERARY_NEGATIVES.map((template) => make(literaryNegativeStem + template[0], verb.to, template)),
     ...verb.voices.map((template) => make(template[0], verb.to, template)),
     make(verb.ba, verb.to, ["", "ba-conditional"]),
     make(verb.volitional, verb.to, ["", "volitional"]),
+    ...verb.imperative.map((ending) => make(ending, verb.to, ["", "imperative"])),
     make(verb.te, verb.to, ["", "te", "t"]),
     make(verb.ta, verb.to, ["", "past"]),
     make(`${verb.ta}ら`, verb.to, ["", "tara-conditional"]),
@@ -186,6 +202,7 @@ const godanRules = GODAN.flatMap(([to, i, a, e, o, te, ta]) =>
       ],
       ba: `${e}ば`,
       volitional: `${o}う`,
+      imperative: [e],
       te,
       ta,
     },
@@ -206,6 +223,7 @@ const ichidanRules = verbRules(
     ],
     ba: "れば",
     volitional: "よう",
+    imperative: ["ろ", "よ"],
     te: "て",
     ta: "た",
   },
@@ -218,6 +236,7 @@ const SURU: Verb = {
   to: "する",
   i: "し",
   a: "し",
+  literaryNegativeStem: "せ",
   voices: [
     ["される", "passive", "i"],
     ["させる", "causative", "i"],
@@ -225,6 +244,7 @@ const SURU: Verb = {
   ],
   ba: "すれば",
   volitional: "しよう",
+  imperative: ["しろ", "せよ"],
   te: "して",
   ta: "した",
 };
@@ -244,6 +264,7 @@ const KURU: readonly [Verb, RegExp | undefined][] = [
       ],
       ba: "来れば",
       volitional: "来よう",
+      imperative: ["来い"],
       te: "来て",
       ta: "来た",
     },
@@ -261,6 +282,7 @@ const KURU: readonly [Verb, RegExp | undefined][] = [
       ],
       ba: "くれば",
       volitional: "こよう",
+      imperative: ["こい"],
       te: "きて",
       ta: "きた",
     },
@@ -268,6 +290,10 @@ const KURU: readonly [Verb, RegExp | undefined][] = [
   ],
 ];
 const kuruRules = KURU.flatMap(([verb, only]) => verbRules(verb, "k", only));
+
+/** These verbs take い before ます where other godan verbs ending in る take り. */
+const POLITE_I = /^(?:いらっしゃる|おっしゃる|仰る|なさる|為さる|くださる|下さる|ござる|御座る)$/;
+const politeIRules = POLITE.map((template) => rule(`い${template[0]}`, "る", template, "g", POLITE_I));
 
 /** The i-adjective, whose endings follow the stem (高-). */
 const adjectiveRules: Rule[] = (
@@ -331,6 +357,7 @@ const RULES: readonly Rule[] = [
   ...naRules,
   ...helperRules,
   ...ikuRules,
+  ...politeIRules,
 ];
 
 const BY_LAST = new Map<string, Rule[]>();

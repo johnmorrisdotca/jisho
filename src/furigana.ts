@@ -60,9 +60,9 @@ export function furiganaOf(written: string, reading: string): FuriganaPart[] {
   return runs.map((run) => (run.kanji ? { text: run.text, reading: found[group++] ?? "" } : { text: run.text }));
 }
 
-/** 来's reading in a form: こ before ない and the passive, causative and volitional endings, く before る and れば, き otherwise. */
+/** 来's reading in a form: こ in 来い and before negative, passive, causative and volitional endings, く before る and れば, き otherwise. */
 function kuruReading(rest: string): string {
-  if (/^(?:ない|なかっ|なく|なけれ|ず|られ|させ|よう)/.test(rest)) return "こ";
+  if (/^(?:い$|ない|なかっ|なく|なけれ|ず|ぬ|られ|させ|よう)/.test(rest)) return "こ";
   return /^(?:る|れ)/.test(rest) ? "く" : "き";
 }
 

@@ -27,7 +27,7 @@ JMdictにその文字列の単語がないときも、単語の語義がすべ�
 
 ## 活用した語が見つからない
 
-`wordsOf`と`loadWords`は、辞書に載っているとおりの形しか引かないので、「食べなかった」はここでは見つかりません。[`findInflected`](conjugated-words.md)を使うか、`inflected: true`付きで読み込んで`inflectedOf`で読んでください。それでも見つからないときは、対応していない形（命令形、敬語の形、「だ」を伴う名詞）か、打ち間違いかもしれません。[対応している形](conjugated-words.md#対応している形)に両方の一覧があります。
+`wordsOf`と`loadWords`は、辞書に載っているとおりの形しか引かないので、「食べなかった」はここでは見つかりません。[`findInflected`](conjugated-words.md)を使うか、`inflected: true`付きで読み込んで`inflectedOf`で読んでください。それでも見つからないときは、打ち間違いがないか確かめ、[対応している形](conjugated-words.md#対応している形)を参照してください。「食べるな」などの禁止形や、「だ」を伴う名詞は対応範囲外です。
 
 ## `readText`が語を間違って切る、または語が見つからない
 

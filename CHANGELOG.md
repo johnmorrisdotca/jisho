@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Recognize plain imperatives, negatives ending in ず, ずに or ぬ, and the irregular ます forms of five honorific and polite verbs in conjugated lookups and the reader.
+- 活用形の検索とテキストの読み取りで、命令形、「ず」「ずに」「ぬ」を使った否定形、敬語で使う5つの動詞の不規則なます形に対応しました。
+
 ## [2.11.1] - 2026-12-06
 
 A patch version: fixes and corrected documentation only; nothing that 2.11.0 gave is taken away.
