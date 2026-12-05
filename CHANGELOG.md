@@ -6,10 +6,14 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.12.0] - 2026-12-06
+
+A minor version: new forms are read; nothing that 2.11.1 gave is taken away.
+
 ### Added
 
-- Recognize plain imperatives, negatives ending in ず, ずに or ぬ, and the irregular ます forms of five honorific and polite verbs in conjugated lookups and the reader.
-- 活用形の検索とテキストの読み取りで、命令形、「ず」「ずに」「ぬ」を使った否定形、敬語で使う5つの動詞の不規則なます形に対応しました。
+- Recognize plain imperatives, negatives ending in ず, ずに or ぬ, and the irregular ます forms of five honorific and polite verbs in conjugated lookups and the reader. Plain imperatives are read by `findInflected` and `inflectedOf` only; `readText` leaves them out, because without the sentence around it a stem and an e-row kana would turn ordinary text into a verb (のレ as のる).
+- 活用形の検索とテキストの読み取りで、命令形、「ず」「ずに」「ぬ」を使った否定形、敬語で使う5つの動詞の不規則なます形に対応しました。命令形を読むのは`findInflected`と`inflectedOf`だけで、`readText`は文の前後がわからないため読みません。
 
 ## [2.11.1] - 2026-12-06
 

@@ -201,7 +201,12 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
     if (wanted.length === 0) return;
     const words = await loadWords(wanted, { ...options, mode, inflected: true });
     release = words.release;
-    for (const span of wanted) cache.set(span, inflectedOf(words, span));
+    // Without the sentence around it, any godan stem plus an e-row kana would be an imperative (のレ as のる).
+    for (const span of wanted)
+      cache.set(
+        span,
+        inflectedOf(words, span).filter((one) => !one.path.includes("imperative")),
+      );
   };
   const tokens: ReadToken[] = [];
   const other = (piece: string): ReadToken => ({

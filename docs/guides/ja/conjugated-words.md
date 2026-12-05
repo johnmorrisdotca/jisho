@@ -52,7 +52,7 @@ console.log(inflectedOf(words,"書いている")[0]?.word.written);
 - 五段動詞、一段動詞、する（「勉強した」は「勉強」、「愛した」は「愛する」）、来る（漢字とかな）。
 - い形容詞と、「だ」「です」「ではない」などを伴うな形容詞（「静かだった」は「静か」）。
 - 丁寧（ます）、否定、過去、て形、条件（ばとたら）、意志、たり、可能、受け身、使役、使役受け身。
-- 命令形（書け、食べろ、食べよ、しろ、せよ、来い）。[国立国語研究所の日本語文型バンク](https://www2.ninjal.ac.jp/bunkeibank/about.html)、[コーパスのアノテーション解説](https://www2.ninjal.ac.jp/npcmj/wp-content/uploads/2022/03/02_annotation.pdf#page=9)、[国際交流基金の命令表現の解説](https://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/201603.html)
+- 命令形（書け、食べろ、食べよ、しろ、せよ、来い）。`findInflected`だけが対応し、`readText`は読みません。前後の文がないと、五段動詞の語幹にえ段のかなが付いた形がすべて命令形になってしまうためです（「のレ」が「のる」になる）。[国立国語研究所の日本語文型バンク](https://www2.ninjal.ac.jp/bunkeibank/about.html)、[コーパスのアノテーション解説](https://www2.ninjal.ac.jp/npcmj/wp-content/uploads/2022/03/02_annotation.pdf#page=9)、[国際交流基金の命令表現の解説](https://www.jpf.go.jp/j/project/japanese/teach/tsushin/grammar/201603.html)
 - 「〜ず」「〜ずに」「〜ぬ」を使った否定形（読まず、せずに、変わらぬ）。[国際交流基金の「Vず（に）」](https://www.kyozai.jpf.go.jp/kyozai/material/BMA00030/ja/render.do)、[『まるごと』中級1 トピック6](https://marugoto.jpf.go.jp/assets/docs/teacher/resource/intermediate1/intermediate1_teaching_topic.pdf#page=107)
 - 「いらっしゃる」「おっしゃる」「なさる」「くださる」「ござる」の不規則なます形。「いらっしゃいます」は「いらっしゃる」として見つかり、道すじは`polite`（丁寧）です。[東京外国語大学の「敬語」](https://www.coelang.tufs.ac.jp/mt/ja/gmod/contents_m/explanation/092.html)、[「やりもらい」](https://www.coelang.tufs.ac.jp/mt/ja/gmod/courses/c01/lesson22/step1/explanation/085.html)、[国際交流基金の「ございます」](https://www.kyozai.jpf.go.jp/kyozai/material/BMA00093/ja/render.do)
 - たい、そう、すぎる、やすい、にくい、ながら、なさい。

@@ -3,7 +3,7 @@
   "entries": {
     ".": {
       "minified": 1639,
-      "gzip": 900
+      "gzip": 899
     },
     "./deinflect": {
       "minified": 7629,
@@ -19,35 +19,35 @@
     },
     "./grades": {
       "minified": 18121,
-      "gzip": 8009
+      "gzip": 8091
     },
     "./jlpt": {
       "minified": 13386,
-      "gzip": 5991
+      "gzip": 6052
     },
     "./kanji": {
       "minified": 471637,
-      "gzip": 146044
+      "gzip": 146646
     },
     "./look-alike": {
       "minified": 230041,
-      "gzip": 50561
+      "gzip": 50672
     },
     "./strokes": {
       "minified": 2715496,
       "gzip": 1087418
     },
     "./words": {
-      "minified": 67759181,
-      "gzip": 14938400
+      "minified": 67759223,
+      "gzip": 14938419
     },
     "./words-common": {
       "minified": 2875795,
-      "gzip": 908984
+      "gzip": 913199
     },
     "./words-common-extra": {
       "minified": 90195,
-      "gzip": 29499
+      "gzip": 29645
     }
   }
 }
