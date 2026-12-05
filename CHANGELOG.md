@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.11.1] - 2026-12-06
+
+A patch version: fixes and corrected documentation only; nothing that 2.11.0 gave is taken away.
+
 ### Fixed
 
 - Correct the README and the English and Japanese guides for safe mode, document all package entry points, and update the release and reduced-motion notes.
