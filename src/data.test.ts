@@ -170,6 +170,10 @@ describe("the pairs that look alike", () => {
     }
   });
 
+  it("score traditional forms made available by the updated KanjiVG paths", () => {
+    expect(lookAlikes(LOOK_ALIKE, "擊")).toContainEqual({ kanji: "撃", score: 73, strokes: 0, parts: 0, shape: 73 });
+  });
+
   it("give nearly every kanji added to the jōyō list in 2010 a look-alike, which Yencken's measures could not", () => {
     const scored = new Set<string>();
     for (const file of ["jyouyou__strokeEditDistance.csv", "jyouyou__yehAndLiRadical.csv"])

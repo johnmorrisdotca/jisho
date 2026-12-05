@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The strokes of some kanji, in the order they are written, each line the kanji and then the SVG paths KanjiVG draws its strokes with, apart by "|", in a square of 109 by 109. Piece 1 of 56, from "". Written by `scripts/build-strokes.mjs` from KanjiVG r20260714, never edited by hand.
+ * The strokes of some kanji, in the order they are written, each line the kanji and then the SVG paths KanjiVG draws its strokes with, apart by "|", in a square of 109 by 109. Piece 1 of 57, from "". Written by `scripts/build-strokes.mjs` from KanjiVG 70a0b7a, never edited by hand.
  *
  * Made from KanjiVG (https://kanjivg.tagaini.net), copyright Ulrich Apel and its contributors, which is distributed under the Creative
  * Commons Attribution-Share Alike 3.0 licence (https://creativecommons.org/licenses/by-sa/3.0/). This table is derived from it and is under

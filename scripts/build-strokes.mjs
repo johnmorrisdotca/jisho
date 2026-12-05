@@ -1,8 +1,8 @@
 // Writes src/data/strokes/ from KanjiVG, so that the stroke order of every kanji is machine output anybody can make again,
 // in pieces of about 48 kB (20 kB gzipped), each holding some kanji, so that the stroke order of one kanji is one small fetch.
 //
-//   node scripts/build-strokes.mjs                    fetches KanjiVG's release
-//   node scripts/build-strokes.mjs kanjivg-main.zip   reads a copy already here
+//   node scripts/build-strokes.mjs                    fetches the pinned KanjiVG archive
+//   node scripts/build-strokes.mjs kanjivg.zip        reads a copy already here
 //
 // KanjiVG (https://kanjivg.tagaini.net, Ulrich Apel and its contributors) draws each kanji as one SVG path for each stroke, in the order the strokes
 // are written. It is under the Creative Commons Attribution-Share Alike 3.0 licence, which asks every file made from it to say so in its own header and
@@ -17,8 +17,8 @@ import { pathToFileURL } from "node:url";
 
 import { cut } from "./build-words.mjs";
 
-const RELEASE = "r20260714";
-const URL_OF_ZIP = `https://github.com/KanjiVG/kanjivg/releases/download/${RELEASE}/kanjivg-${RELEASE.slice(1)}-main.zip`;
+const REVISION = "70a0b7ae0c18ceb5cb358274b029cce0234a43bc";
+const URL_OF_ZIP = `https://codeload.github.com/KanjiVG/kanjivg/zip/${REVISION}`;
 const OUT = "src/data/strokes";
 /** About this many bytes of paths to a piece. */
 const PIECE_BYTES = 48_000;
@@ -53,6 +53,8 @@ async function main() {
     writeFileSync(join(work, "kanjivg.zip"), bytes);
     const unzipped = spawnSync("unzip", ["-qo", join(work, "kanjivg.zip"), "-d", work]);
     if (unzipped.status !== 0) throw new Error(`unzip failed: ${unzipped.stderr}`);
+    const source = join(work, `kanjivg-${REVISION}`, "kanji");
+    if (!existsSync(source)) throw new Error(`Expected the KanjiVG archive for ${REVISION}`);
     const { KANJI } = await import(pathToFileURL("src/data/kanji.data.ts").href);
     const paths = {};
     const missing = [];
@@ -60,7 +62,7 @@ async function main() {
     for (const row of KANJI.rows) {
       const kanji = row[0];
       // A compatibility ideograph (神 as U+FA19) is drawn as the character it stands for.
-      const file = join(work, "kanji", `${kanji.normalize("NFKC").codePointAt(0).toString(16).padStart(5, "0")}.svg`);
+      const file = join(source, `${kanji.normalize("NFKC").codePointAt(0).toString(16).padStart(5, "0")}.svg`);
       if (!existsSync(file)) {
         missing.push(kanji);
         continue;
@@ -72,7 +74,7 @@ async function main() {
         if (strokes.length !== row[1]) counted.push(kanji);
       }
     }
-    writePieces(paths, RELEASE);
+    writePieces(paths);
     writeSource(sha256);
     console.log(
       `${Object.keys(paths).length} kanji, ${missing.length} without strokes${missing.length > 0 ? `: ${missing.join("")}` : ""}; ${counted.length} where KanjiVG and KANJIDIC2 count the strokes differently${counted.length > 0 ? `: ${counted.join("")}` : ""}`,
@@ -90,7 +92,7 @@ const LICENCE = ` * Made from KanjiVG (https://kanjivg.tagaini.net), copyright U
 const literal = (lines) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
 const file = ({ summary, imports, type, name, body }) => `${imports}
 /**
- * ${summary} Written by \`scripts/build-strokes.mjs\` from KanjiVG ${RELEASE}, never edited by hand.
+ * ${summary} Written by \`scripts/build-strokes.mjs\` from KanjiVG ${REVISION.slice(0, 7)}, never edited by hand.
  *
 ${LICENCE}
  */
@@ -99,7 +101,7 @@ export const ${name}: ${type} = ${body};
 const pad = (at, count) => String(at).padStart(String(count - 1).length, "0");
 
 /** Each kanji as one line, kanji then its paths apart by "|", cut into pieces by kanji. */
-function writePieces(paths, release) {
+function writePieces(paths) {
   const sorted = Object.entries(paths)
     .sort((a, b) => (a[0] < b[0] ? -1 : 1))
     .map(([kanji, strokes]) => [kanji, `${kanji}\t${strokes}`]);
@@ -127,7 +129,7 @@ function writePieces(paths, release) {
       name: "STROKES_MANIFEST",
       body: `{
   source: "KanjiVG",
-  release: ${JSON.stringify(release)},
+  release: ${JSON.stringify(REVISION)},
   entries: {
     starts: [${pieces.map((piece) => JSON.stringify(piece.start)).join(", ")}],
     load: [
@@ -147,7 +149,7 @@ function writeSource(sha256) {
     site: "https://kanjivg.tagaini.net",
     terms: "https://github.com/KanjiVG/kanjivg#readme",
     licence: "CC BY-SA 3.0",
-    release: RELEASE,
+    revision: REVISION,
     sha256,
     retrieved: new Date().toISOString().slice(0, 10),
   };

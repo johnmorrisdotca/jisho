@@ -1,7 +1,7 @@
 import type { EntryManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces of the strokes are: the first kanji of each, and how to fetch it. 56 pieces of 2,967 kanji. Written by `scripts/build-strokes.mjs` from KanjiVG r20260714, never edited by hand.
+ * Where the pieces of the strokes are: the first kanji of each, and how to fetch it. 57 pieces of 2,999 kanji. Written by `scripts/build-strokes.mjs` from KanjiVG 70a0b7a, never edited by hand.
  *
  * Made from KanjiVG (https://kanjivg.tagaini.net), copyright Ulrich Apel and its contributors, which is distributed under the Creative
  * Commons Attribution-Share Alike 3.0 licence (https://creativecommons.org/licenses/by-sa/3.0/). This table is derived from it and is under
@@ -10,9 +10,9 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const STROKES_MANIFEST: EntryManifest = {
   source: "KanjiVG",
-  release: "r20260714",
+  release: "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
   entries: {
-    starts: ["", "住", "傑", "冷", "勅", "叢", "喝", "城", "壞", "婆", "察", "崇", "広", "彰", "悦", "懇", "拡", "揺", "数", "晨", "杖", "梓", "様", "歩", "洛", "源", "瀧", "牒", "瑛", "痴", "石", "禪", "窪", "簿", "絡", "績", "耗", "膚", "茄", "蓑", "虞", "複", "詣", "謁", "貼", "軍", "逝", "部", "銃", "閑", "雁", "頁", "饗", "鯉", "黙", "穀"],
+    starts: ["", "住", "傍", "冶", "勃", "叡", "喜", "埋", "壕", "娠", "寓", "峰", "幹", "彦", "息", "憧", "拒", "提", "敍", "昼", "朗", "桂", "楽", "欠", "沢", "減", "潟", "燃", "率", "畝", "盾", "礁", "稼", "筑", "納", "総", "罰", "背", "舞", "萄", "薙", "行", "観", "語", "議", "賭", "轄", "過", "酸", "錠", "附", "雫", "頻", "駕", "鴨", "類", "贈"],
     load: [
       () => import("./t00.data.ts").then((one) => one.PIECE),
       () => import("./t01.data.ts").then((one) => one.PIECE),
@@ -70,6 +70,7 @@ export const STROKES_MANIFEST: EntryManifest = {
       () => import("./t53.data.ts").then((one) => one.PIECE),
       () => import("./t54.data.ts").then((one) => one.PIECE),
       () => import("./t55.data.ts").then((one) => one.PIECE),
+      () => import("./t56.data.ts").then((one) => one.PIECE),
     ],
   },
 };

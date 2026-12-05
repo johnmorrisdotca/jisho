@@ -19,11 +19,11 @@ A score is out of 100, and is a distance, not a judgement. Read here, each is ro
 
 This package keeps a pair at 60 or more by strokes, or 70 or more by parts: 7,211 pairs. `lookAlikes` answers from 70 unless asked for less, and at most six. Counted on 2026-10-31 over the raw files, strokes gave 1,842 pairs at 70 and 6,457 at 60. At 60 most kanji have a list rather than a warning, and it also brings pairs nobody would mistake; it also brings the right ones, 千 and 干 among them, so the choice is the caller's.
 
-The shape score is kept only for the pairs those two left out, 2,882 of them, and a pair of Yencken's has `shape` 0 whatever its strokes look like. A pair is kept at 75 or more by shape; where one of its kanji is one Yencken never scored, at 70 or more; and a kanji he never scored that still has no pair keeps its nearest at 62 or more, so that nearly every kanji added in 2010 has something to be warned about. The shape measure is rougher than his: it sees two strokes in different places as different strokes, and it knows nothing of parts, so a kanji with a part moved is not found. The pairs it adds are the ones a stroke or a part apart in the same place, 己 and 巳, 崎 and 埼.
+The shape score is kept only for the pairs those two left out, 3,025 of them, and a pair of Yencken's has `shape` 0 whatever its strokes look like. A pair is kept at 75 or more by shape; where one of its kanji is one Yencken never scored, at 70 or more; and a kanji he never scored that still has no pair keeps its nearest at 62 or more, so that nearly every kanji added in 2010 has something to be warned about. The shape measure is rougher than his: it sees two strokes in different places as different strokes, and it knows nothing of parts, so a kanji with a part moved is not found. The pairs it adds are the ones a stroke or a part apart in the same place, 己 and 巳, 崎 and 埼.
 
 ## What it misses
 
-- **A kanji nothing is near**: 9 of the 196 jōyō kanji added in 2010 (臼, 瓦, 乞, 嫉, 遡, 遜, 溺, 藤 and 鬱) and 64 of the 858 kanji for names have no pair. Each kanji keeps only its ten nearest.
+- **A kanji nothing is near**: 9 of the 196 jōyō kanji added in 2010 (臼, 瓦, 乞, 嫉, 遡, 遜, 溺, 藤 and 鬱) and 34 of the 858 kanji for names have no pair. Each kanji keeps only its ten nearest.
 - **A pair of two kanji Yencken scored that neither of his measures ranks, and the shape score does not either.** No pair has been added by hand, so that every row can be traced to a published file.
 - **A pair's scores can disagree**, and a score of 0 here means "not ranked", not "not alike".
 

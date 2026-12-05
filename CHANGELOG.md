@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Add stroke order for 32 traditional forms from KanjiVG revision `70a0b7a`, covering all 2,999 kanji. Recompute the shape scores from those paths, bringing the look-alike table to 10,236 pairs.
+- KanjiVGのリビジョン`70a0b7a`から旧字形32字の筆順を追加し、収録する2,999字すべてに対応。筆画データから形のスコアを再計算し、似た漢字の組は10,236組になりました。
+
 ## [2.11.1] - 2026-12-06
 
 A patch version: fixes and corrected documentation only; nothing that 2.11.0 gave is taken away.

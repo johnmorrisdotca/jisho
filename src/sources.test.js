@@ -54,6 +54,14 @@ describe("the data's sources", () => {
     }
   });
 
+  it("records the revision and SHA-256 of the KanjiVG archive", async () => {
+    const { kanjivg } = JSON.parse(readFileSync("data-sources/sources.json", "utf8"));
+    const { STROKES_MANIFEST } = await import("./data/strokes/stroke-manifest.data.ts");
+    expect(kanjivg.sha256).toMatch(/^[0-9a-f]{64}$/);
+    expect(kanjivg.revision).toBe(STROKES_MANIFEST.release);
+    expect(kanjivg.address).toContain(kanjivg.revision);
+  });
+
   it("record the JMdict file the words were made from, with its date and SHA-256", () => {
     const { jmdict } = JSON.parse(readFileSync("data-sources/sources.json", "utf8"));
     expect(jmdict.sha256).toMatch(/^[0-9a-f]{64}$/);

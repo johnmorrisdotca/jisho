@@ -30,12 +30,12 @@
       "gzip": 146044
     },
     "./look-alike": {
-      "minified": 230041,
-      "gzip": 50561
+      "minified": 233473,
+      "gzip": 51324
     },
     "./strokes": {
-      "minified": 2715496,
-      "gzip": 1087418
+      "minified": 2750015,
+      "gzip": 1098173
     },
     "./words": {
       "minified": 67758623,

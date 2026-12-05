@@ -9,7 +9,7 @@ import type { EntryManifest } from "./words.types.ts";
 import { indexed, once, pieceOf } from "./words-pieces.ts";
 
 /**
- * The table of the strokes as the data file holds it: where it was made from, the release, and for each kanji its paths, apart by "|".
+ * The table of the strokes as the data file holds it: the source, its release or revision, and each kanji's paths, apart by "|".
  *
  * @example
  * ```ts
@@ -75,7 +75,7 @@ export function loadStrokes(text: string): Promise<PackedStrokes> {
  * ```ts
  * import { loadAllStrokes } from "@johnmorrisdotca/jisho/strokes";
  *
- * console.log(Object.keys((await loadAllStrokes()).paths).length); // about 2,967
+ * console.log(Object.keys((await loadAllStrokes()).paths).length); // 2999
  * ```
  */
 export function loadAllStrokes(): Promise<PackedStrokes> {

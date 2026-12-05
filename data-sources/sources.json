@@ -98,20 +98,20 @@
     }
   },
   "kanjivg": {
-    "address": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714-main.zip",
+    "address": "https://codeload.github.com/KanjiVG/kanjivg/zip/70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
     "site": "https://kanjivg.tagaini.net",
     "terms": "https://github.com/KanjiVG/kanjivg#readme",
     "licence": "CC BY-SA 3.0",
-    "release": "r20260714",
-    "sha256": "b5df6cd2bc249dd49b8041eb99e38ba9f8dc6b9ea57962a80084b4a315d1a7fc",
-    "retrieved": "2026-11-03"
+    "revision": "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
+    "sha256": "d6a17d77902b863d7524e24d11c44ae628c5d5ba4f09cb3af90c1190bf78bcca",
+    "retrieved": "2026-12-05"
   },
   "lookAlikeShape": {
     "madeFrom": "kanjivg",
     "file": "data-sources/look-alike/shape-pairs.tsv",
     "script": "scripts/build-shapes.mjs",
     "licence": "CC BY-SA 3.0",
-    "note": "Pairs scored from the stroke paths of KanjiVG release r20260714 (the paths in src/data/strokes/); derived from it, so under its licence.",
-    "made": "2026-11-04"
+    "note": "Pairs scored from the stroke paths of KanjiVG revision 70a0b7a (the paths in src/data/strokes/), under the same licence.",
+    "made": "2026-12-05"
   }
 }

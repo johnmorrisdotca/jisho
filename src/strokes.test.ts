@@ -15,10 +15,9 @@ import {
 const STROKES = await loadAllStrokes();
 
 describe("the table of strokes", () => {
-  it("has the strokes of almost every kanji of the table, in the order they are written", () => {
+  it("has the strokes of every kanji of the table, in the order they are written", () => {
     const rows = KANJI.rows.map((row) => row[0] as string);
-    const has = rows.filter((kanji) => strokesOf(STROKES, kanji).length > 0);
-    expect(has.length).toBeGreaterThan(2_950);
+    expect(rows.filter((kanji) => strokesOf(STROKES, kanji).length === 0)).toEqual([]);
     expect(strokesOf(STROKES, "日")).toHaveLength(4);
     expect(strokesOf(STROKES, "山")).toHaveLength(3);
     expect(strokesOf(STROKES, "書")).toHaveLength(10);
@@ -41,7 +40,7 @@ describe("the table of strokes", () => {
 
   it("is named for its source and its licence at its head", () => {
     expect(STROKES.source).toBe("KanjiVG");
-    expect(STROKES.release).toMatch(/^r\d{8}$/);
+    expect(STROKES.release).toMatch(/^[0-9a-f]{40}$/);
   });
 });
 
@@ -56,7 +55,13 @@ describe("the strokes of some kanji only", () => {
   });
 
   it("are all the table has when all are asked for, in many small pieces", () => {
-    expect(Object.keys(STROKES.paths).length).toBeGreaterThan(2_950);
+    expect(Object.keys(STROKES.paths)).toHaveLength(KANJI.rows.length);
+  });
+
+  it("loads a traditional form and its modern form with their own paths", async () => {
+    const some = await loadStrokes("擊撃");
+    expect(strokesOf(some, "擊")).toHaveLength(17);
+    expect(strokesOf(some, "撃")).toHaveLength(15);
   });
 });
 

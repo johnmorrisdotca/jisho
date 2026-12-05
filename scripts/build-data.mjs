@@ -2,6 +2,7 @@
 //
 //   node scripts/build-data.mjs                         fetches KANJIDIC2 from the EDRDG
 //   node scripts/build-data.mjs kanjidic2.xml.gz        reads a copy already here
+//   node scripts/build-data.mjs --look-alike            updates only the pairs for the shipped kanji
 //
 // The other sources are kept in data-sources/, with the address, date and SHA-256 of each in data-sources/sources.json:
 // Jonathan Waller's JLPT lists, read once through scripts/extract-jlpt.mjs, Lars Yencken's two kanji distance files, and
@@ -42,47 +43,135 @@ const decode = (text) =>
     .replaceAll("&apos;", "'")
     .replaceAll("&amp;", "&");
 
-const zipped = await kanjidicBytes();
-const sha256 = createHash("sha256").update(zipped).digest("hex");
-const xml = gunzipSync(zipped).toString("utf8");
-const created = /<date_of_creation>(\d{4}-\d{2}-\d{2})<\/date_of_creation>/.exec(xml)?.[1];
-if (created === undefined) throw new Error("No date of creation in KANJIDIC2.");
+const EDRDG = ` * KANJIDIC2 is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
+ * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.`;
+const WALLER = ` * The JLPT levels are Jonathan Waller's lists, from his JLPT Resources at http://www.tanos.co.uk/jlpt/, under Creative Commons
+ * "BY" (http://www.tanos.co.uk/jlpt/sharing/). The JLPT itself has published no list of kanji since 2010: these are one person's.`;
+const YENCKEN = ` * The scores by strokes and by parts are Lars Yencken's, from https://lars.yencken.org/datasets/kanji-confusion/, under the Creative
+ * Commons Attribution 3.0 Unported licence: Yencken, Lars (2010) Orthographic support for passing the reading hurdle in Japanese.
+ * PhD Thesis, University of Melbourne, Melbourne, Australia. The scores by shape are this package's, made from the stroke paths of
+ * KanjiVG (https://kanjivg.tagaini.net, Ulrich Apel and its contributors, Creative Commons Attribution-Share Alike 3.0,
+ * https://creativecommons.org/licenses/by-sa/3.0/). The table is derived from both and is under CC BY-SA 3.0.`;
 
-const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
-const jlpt = Object.fromEntries(
-  LEVELS.map((level) => [level, readFileSync(`data-sources/jlpt/${level.toLowerCase()}.txt`, "utf8").trim()]),
-);
-const levelOf = new Map(LEVELS.flatMap((level) => [...jlpt[level]].map((kanji) => [kanji, level])));
+mkdirSync(OUT, { recursive: true });
+const example = (name, entry) => ` *
+ * @example
+ * \`\`\`ts
+ * import { ${name} } from "@johnmorrisdotca/jisho/${entry}";
+ *
+ * console.log(Object.keys(${name}));
+ * \`\`\`
+ */`;
 
-const rows = [];
-const grades = new Map([1, 2, 3, 4, 5, 6, 8, 9, 10].map((grade) => [grade, []]));
-const seenInKanjidic = new Set();
-for (const match of xml.matchAll(/<character>[\s\S]*?<\/character>/g)) {
-  const entry = match[0];
-  const literal = /<literal>([\s\S]*?)<\/literal>/.exec(entry)[1];
-  seenInKanjidic.add(literal);
-  const grade = Number(/<grade>(\d+)<\/grade>/.exec(entry)?.[1] ?? 0);
-  if (!grades.has(grade)) {
-    if (levelOf.has(literal))
-      throw new Error(`${literal} is on Waller's ${levelOf.get(literal)} and has no school grade.`);
-    continue;
+async function writeKanjiTables() {
+  const zipped = await kanjidicBytes();
+  const sha256 = createHash("sha256").update(zipped).digest("hex");
+  const xml = gunzipSync(zipped).toString("utf8");
+  const created = /<date_of_creation>(\d{4}-\d{2}-\d{2})<\/date_of_creation>/.exec(xml)?.[1];
+  if (created === undefined) throw new Error("No date of creation in KANJIDIC2.");
+
+  const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
+  const jlpt = Object.fromEntries(
+    LEVELS.map((level) => [level, readFileSync(`data-sources/jlpt/${level.toLowerCase()}.txt`, "utf8").trim()]),
+  );
+  const levelOf = new Map(LEVELS.flatMap((level) => [...jlpt[level]].map((kanji) => [kanji, level])));
+
+  const rows = [];
+  const grades = new Map([1, 2, 3, 4, 5, 6, 8, 9, 10].map((grade) => [grade, []]));
+  const seenInKanjidic = new Set();
+  for (const match of xml.matchAll(/<character>[\s\S]*?<\/character>/g)) {
+    const entry = match[0];
+    const literal = /<literal>([\s\S]*?)<\/literal>/.exec(entry)[1];
+    seenInKanjidic.add(literal);
+    const grade = Number(/<grade>(\d+)<\/grade>/.exec(entry)?.[1] ?? 0);
+    if (!grades.has(grade)) {
+      if (levelOf.has(literal))
+        throw new Error(`${literal} is on Waller's ${levelOf.get(literal)} and has no school grade.`);
+      continue;
+    }
+    grades.get(grade).push(literal);
+    const texts = (pattern) => [...entry.matchAll(pattern)].map((one) => decode(one[1].trim()));
+    rows.push([
+      literal,
+      Number(/<stroke_count>(\d+)<\/stroke_count>/.exec(entry)[1]),
+      grade,
+      levelOf.get(literal) ?? "",
+      Number(/<freq>(\d+)<\/freq>/.exec(entry)?.[1] ?? 0),
+      texts(/<reading r_type="ja_on"[^>]*>([\s\S]*?)<\/reading>/g),
+      texts(/<reading r_type="ja_kun"[^>]*>([\s\S]*?)<\/reading>/g),
+      texts(/<meaning>([\s\S]*?)<\/meaning>/g),
+      texts(/<meaning m_lang="fr">([\s\S]*?)<\/meaning>/g),
+    ]);
   }
-  grades.get(grade).push(literal);
-  const texts = (pattern) => [...entry.matchAll(pattern)].map((one) => decode(one[1].trim()));
-  rows.push([
-    literal,
-    Number(/<stroke_count>(\d+)<\/stroke_count>/.exec(entry)[1]),
-    grade,
-    levelOf.get(literal) ?? "",
-    Number(/<freq>(\d+)<\/freq>/.exec(entry)?.[1] ?? 0),
-    texts(/<reading r_type="ja_on"[^>]*>([\s\S]*?)<\/reading>/g),
-    texts(/<reading r_type="ja_kun"[^>]*>([\s\S]*?)<\/reading>/g),
-    texts(/<meaning>([\s\S]*?)<\/meaning>/g),
-    texts(/<meaning m_lang="fr">([\s\S]*?)<\/meaning>/g),
-  ]);
-}
-for (const kanji of levelOf.keys()) if (!seenInKanjidic.has(kanji)) throw new Error(`${kanji} is not in KANJIDIC2.`);
+  for (const kanji of levelOf.keys()) if (!seenInKanjidic.has(kanji)) throw new Error(`${kanji} is not in KANJIDIC2.`);
 
+  writeFileSync(
+    `${OUT}/grades.data.ts`,
+    `/**
+ * The school grades of ${rows.length} kanji, as a string of kanji a grade. Written by \`scripts/build-data.mjs\` from KANJIDIC2 of
+ * ${created}. Never edited by hand.
+ *
+${EDRDG}
+ * This table is derived from it and is under the same licence.
+${example("GRADES", "grades")}
+export const GRADES = {
+  source: "KANJIDIC2",
+  release: ${JSON.stringify(created)},
+  grades: ${JSON.stringify(Object.fromEntries([...grades].map(([grade, kanji]) => [grade, kanji.join("")])))},
+};
+`,
+  );
+
+  writeFileSync(
+    `${OUT}/jlpt.data.ts`,
+    `/**
+ * ${levelOf.size} kanji by JLPT level, each level a string of kanji in the order of Waller's list. Written by
+ * \`scripts/build-data.mjs\` from \`data-sources/jlpt/\`. Never edited by hand.
+ *
+${WALLER}
+${example("JLPT", "jlpt")}
+export const JLPT = {
+  source: "Jonathan Waller, JLPT Resources, tanos.co.uk",
+  levels: ${JSON.stringify(jlpt)},
+};
+`,
+  );
+
+  writeFileSync(
+    `${OUT}/kanji.data.ts`,
+    `import type { PackedKanji } from "../index.ts";
+
+/**
+ * ${rows.length} kanji: every one with a school grade in KANJIDIC2, which holds every one on the JLPT lists. Written by
+ * \`scripts/build-data.mjs\` from KANJIDIC2 of ${created} and \`data-sources/jlpt/\`. Never edited by hand.
+ * Each row: kanji, strokes, grade, JLPT level or "", newspaper frequency rank or 0, on readings, kun readings, English meanings,
+ * French meanings.
+ *
+${EDRDG}
+ * This table is derived from it and is under the same licence.
+${WALLER}
+${example("KANJI", "kanji")}
+export const KANJI: PackedKanji = {
+  source: "KANJIDIC2",
+  release: ${JSON.stringify(created)},
+  rows: ${JSON.stringify(rows)},
+};
+`,
+  );
+
+  console.log(`KANJIDIC2 ${created}, SHA-256 ${sha256}`);
+  console.log(
+    `${rows.length} kanji: ${[...grades].map(([grade, kanji]) => `grade ${grade}: ${kanji.length}`).join(", ")}`,
+  );
+  console.log(`JLPT: ${LEVELS.map((level) => `${level} ${[...jlpt[level]].length}`).join(", ")}`);
+
+  return rows;
+}
+
+const rows =
+  process.argv[2] === "--look-alike"
+    ? (await import("../src/data/kanji.data.ts")).KANJI.rows
+    : await writeKanjiTables();
 const inTable = new Set(rows.map((row) => row[0]));
 const read = (file) => {
   const scores = new Map();
@@ -123,80 +212,6 @@ for (const kanji of [...inTable].filter((one) => !scoredByYencken.has(one) && !k
 const shapes = [...keptByShape].map(([pair, shape]) => [pair, 0, 0, shape]);
 const pairs = [...yencken, ...shapes].sort((a, b) => (a[0] < b[0] ? -1 : 1));
 
-const EDRDG = ` * KANJIDIC2 is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
- * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.`;
-const WALLER = ` * The JLPT levels are Jonathan Waller's lists, from his JLPT Resources at http://www.tanos.co.uk/jlpt/, under Creative Commons
- * "BY" (http://www.tanos.co.uk/jlpt/sharing/). The JLPT itself has published no list of kanji since 2010: these are one person's.`;
-const YENCKEN = ` * The scores by strokes and by parts are Lars Yencken's, from https://lars.yencken.org/datasets/kanji-confusion/, under the Creative
- * Commons Attribution 3.0 Unported licence: Yencken, Lars (2010) Orthographic support for passing the reading hurdle in Japanese.
- * PhD Thesis, University of Melbourne, Melbourne, Australia. The scores by shape are this package's, made from the stroke paths of
- * KanjiVG (https://kanjivg.tagaini.net, Ulrich Apel and its contributors, Creative Commons Attribution-Share Alike 3.0,
- * https://creativecommons.org/licenses/by-sa/3.0/). The table is derived from both and is under CC BY-SA 3.0.`;
-
-mkdirSync(OUT, { recursive: true });
-const example = (name, entry) => ` *
- * @example
- * \`\`\`ts
- * import { ${name} } from "@johnmorrisdotca/jisho/${entry}";
- *
- * console.log(Object.keys(${name}));
- * \`\`\`
- */`;
-
-writeFileSync(
-  `${OUT}/grades.data.ts`,
-  `/**
- * The school grades of ${rows.length} kanji, as a string of kanji a grade. Written by \`scripts/build-data.mjs\` from KANJIDIC2 of
- * ${created}. Never edited by hand.
- *
-${EDRDG}
- * This table is derived from it and is under the same licence.
-${example("GRADES", "grades")}
-export const GRADES = {
-  source: "KANJIDIC2",
-  release: ${JSON.stringify(created)},
-  grades: ${JSON.stringify(Object.fromEntries([...grades].map(([grade, kanji]) => [grade, kanji.join("")])))},
-};
-`,
-);
-
-writeFileSync(
-  `${OUT}/jlpt.data.ts`,
-  `/**
- * ${levelOf.size} kanji by JLPT level, each level a string of kanji in the order of Waller's list. Written by
- * \`scripts/build-data.mjs\` from \`data-sources/jlpt/\`. Never edited by hand.
- *
-${WALLER}
-${example("JLPT", "jlpt")}
-export const JLPT = {
-  source: "Jonathan Waller, JLPT Resources, tanos.co.uk",
-  levels: ${JSON.stringify(jlpt)},
-};
-`,
-);
-
-writeFileSync(
-  `${OUT}/kanji.data.ts`,
-  `import type { PackedKanji } from "../index.ts";
-
-/**
- * ${rows.length} kanji: every one with a school grade in KANJIDIC2, which holds every one on the JLPT lists. Written by
- * \`scripts/build-data.mjs\` from KANJIDIC2 of ${created} and \`data-sources/jlpt/\`. Never edited by hand.
- * Each row: kanji, strokes, grade, JLPT level or "", newspaper frequency rank or 0, on readings, kun readings, English meanings,
- * French meanings.
- *
-${EDRDG}
- * This table is derived from it and is under the same licence.
-${WALLER}
-${example("KANJI", "kanji")}
-export const KANJI: PackedKanji = {
-  source: "KANJIDIC2",
-  release: ${JSON.stringify(created)},
-  rows: ${JSON.stringify(rows)},
-};
-`,
-);
-
 writeFileSync(
   `${OUT}/look-alike.data.ts`,
   `import type { PackedLookAlikes } from "../index.ts";
@@ -217,11 +232,6 @@ export const LOOK_ALIKE: PackedLookAlikes = {
 `,
 );
 
-console.log(`KANJIDIC2 ${created}, SHA-256 ${sha256}`);
-console.log(
-  `${rows.length} kanji: ${[...grades].map(([grade, kanji]) => `grade ${grade}: ${kanji.length}`).join(", ")}`,
-);
-console.log(`JLPT: ${LEVELS.map((level) => `${level} ${[...jlpt[level]].length}`).join(", ")}`);
 console.log(
   `${pairs.length} look-alike pairs (${yencken.length} Yencken's, ${shapes.length} by shape), ${new Set(pairs.flatMap(([pair]) => [...pair])).size} kanji in them`,
 );
