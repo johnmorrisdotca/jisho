@@ -56,7 +56,7 @@ console.log(wordsOf(everything,"ほもびでお").map((one)=>one.meaning));
 
 Unfiltered fetches, besides the piece a lookup needs, the piece of what safe mode leaves out for the same keys: about 19 kB gzipped more for a reading, once, and a small manifest. Words in safe mode and words unfiltered cannot be added together, so `previous` must be in the same mode as the new call.
 
-The marks safe mode uses are the same ones [Kotoba](https://github.com/johnmorrisdotca/kotoba) uses to keep what is not for everyone out of its word lists, and `SAFE_MARKS` exports them for reference. Safe mode also applies the English gloss rule to senses without those marks. The pieces that hold what safe mode leaves out are in the package and public like the rest of the data. Keeping them out of a safe lookup means a browser that did not ask for them never gets them; it does not hide the text from anybody who installs the package or requests the files.
+The marks safe mode uses are the same ones [Kotoba](https://github.com/johnmorrisdotca/kotoba) uses to keep what is not for everyone out of its word lists, and `SAFE_MARKS` exports them for reference. Safe mode also applies the English gloss rule to senses without those marks. They are JMdict's own and are not complete, and the gloss rule is narrow: a sense neither catches is in safe mode. The pieces that hold what safe mode leaves out are in the package and public like the rest of the data. Keeping them out of a safe lookup means a browser that did not ask for them never gets them; it does not hide the text from anybody who installs the package or requests the files.
 
 ## Your own lists
 

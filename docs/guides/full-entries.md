@@ -52,7 +52,7 @@ Look the `written` of a reference up with `loadWords` to follow it.
 
 ## Safe by default
 
-`loadEntry(word)` is in safe mode: a sense JMdict marks vulgar, X-rated, sensitive or derogatory, or whose gloss names a sex act, a sex organ or the sex trade, is not in the entry, nor the written forms and readings that only such a sense applies to, and an entry with no remaining senses is left out. Nothing that holds them is fetched. `loadEntry(word, { mode: "unfiltered" })` gives the entry whole, from one more piece. Use the mode the word was found in. The full entry can include senses that the short row omits. Safe mode applies the same marks and gloss rule to those senses.
+`loadEntry(word)` is in safe mode: a sense JMdict marks vulgar, X-rated, sensitive or derogatory, or whose gloss names a sex act, a sex organ or the sex trade, is not in the entry, nor the written forms and readings that only such a sense applies to, and an entry with no remaining senses is left out. Nothing that holds them is fetched. `loadEntry(word, { mode: "unfiltered" })` gives the entry whole, from one more piece. Use the mode the word was found in. JMdict's marks are its own and are not complete: a sense neither it nor the gloss rule catches is in the safe entry, and the whole entry shows senses that the short row of a word leaves out (猫 has a sense, marked only as slang, that a page for children should not show). A page that needs more than JMdict's marks checks the senses it shows, or leaves the entry out.
 
 ```ts
 import { loadEntry } from "@johnmorrisdotca/jisho/entries";
