@@ -103,9 +103,9 @@ async function lineIn(kind: WordsPieceKind, manifest: EntryManifest, key: string
 /**
  * The example sentences of a word, each with the number of the sense of the word it shows (`Entry.senses[].number`), its furigana, its English,
  * the JLPT level of its kanji, the word as the sentence has it, and its credit. An empty list for a word with no example. In safe mode, the
- * default, an example of a sense JMdict marks vulgar, X-rated, sensitive or derogatory is left out, and so is a sentence in which safe mode
- * does not find the words that unfiltered mode does, and nothing that holds them is fetched; `"unfiltered"` gives every example, from one more
- * piece. One piece of about 20 kB gzipped is fetched for a word.
+ * default, the example is left out if it links to any sense excluded by the safe-mode marks or gloss rule, or if safe and
+ * unfiltered lookups find different words in the sentence. Safe mode fetches only the remaining examples. One piece of about
+ * 20 kB gzipped is fetched for a word, and one more in unfiltered mode.
  *
  * @param word - A word a lookup gave, or the number of its entry.
  * @param options - `mode`, `"safe"` unless you say `"unfiltered"`, and `sense`, to keep the examples of one sense (the number of `Entry.senses[].number`).

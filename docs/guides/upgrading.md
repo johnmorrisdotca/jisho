@@ -5,6 +5,12 @@ order: 6
 description: "What changes between versions, and what a data refresh does."
 ---
 
+## From 2.7.0 to 2.11.0
+
+Version 2.9.0 adds a `shape` score to each look-alike result. The overall score is now the highest of the stroke, part and shape scores, so the first result can change. See [how the pairs are measured](look-alike.md).
+
+Versions 2.10.0 and 2.11.0 change which senses safe mode returns. Version 2.10.0 added an English gloss filter to the JMdict marks. Version 2.11.0 narrows that filter to senses whose gloss names a sex act, a sex organ or the sex trade, so ordinary senses such as 性別 “gender” are available again. The mode is used by lookups, full entries, examples and the reader.
+
 ## From 2.5.0 to 2.7.0
 
 Nothing you call changes, and everything 2.5.0 gave is kept. New, each in an entry point of its own that nothing fetches until it is called: `loadEntry`, `readEntry` and `referenceOf` (the whole entry of a word) at `@johnmorrisdotca/jisho/entries`; `loadExamples`, `exampleCredit` and `furiganaOfExample` (the example sentences of a word) at `@johnmorrisdotca/jisho/examples`; `loadStrokes`, `loadAllStrokes`, `strokesOf`, `strokeOrderSvg`, `pathPoints` and `findByDrawing` (stroke order, and a kanji found by drawing it) at `@johnmorrisdotca/jisho/strokes`; and `suggestWords` in `words`. A `Word` has `id`, the number JMdict gives its entry, and each row carries it: the rows are 318 pieces of the same size where they were 294, and the words entry is 1 MB larger gzipped as one bundle. The package is 14.8 MB larger to download (13.8 to 28.6 MB), all of it in the new entry points, whose data (the entries, the sentences and the strokes) has licences of its own: `NOTICE.md` names them, and a page that shows a sentence or a stroke has to credit it.

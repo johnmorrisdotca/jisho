@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Correct the README and the English and Japanese guides for safe mode, document all package entry points, and update the release and reduced-motion notes.
+
 ## [2.11.0] - 2026-11-04
 
 A minor version: nothing that 2.10.0 gave is taken away. In safe mode, ordinary words that 2.10.0 left out are back; unfiltered mode is as it was.

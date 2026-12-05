@@ -52,7 +52,7 @@ Look the `written` of a reference up with `loadWords` to follow it.
 
 ## Safe by default
 
-`loadEntry(word)` is in safe mode: a sense JMdict marks vulgar, X-rated, sensitive or derogatory, or whose gloss names a sex act, a sex organ or the sex trade, is not in the entry, nor the written forms and readings that only such a sense applies to, and an entry of which every sense is marked is not there at all. Nothing that holds them is fetched. `loadEntry(word, { mode: "unfiltered" })` gives the entry whole, from one more piece. Use the mode the word was found in. JMdict's marks are its own and are not complete: a sense it has not marked is in the safe entry, and the whole entry shows senses that the short row of a word leaves out (猫 has a sense, marked only as slang, that a page for children should not show). A page that needs more than JMdict's marks checks the senses it shows, or leaves the entry out.
+`loadEntry(word)` is in safe mode: a sense JMdict marks vulgar, X-rated, sensitive or derogatory, or whose gloss names a sex act, a sex organ or the sex trade, is not in the entry, nor the written forms and readings that only such a sense applies to, and an entry with no remaining senses is left out. Nothing that holds them is fetched. `loadEntry(word, { mode: "unfiltered" })` gives the entry whole, from one more piece. Use the mode the word was found in. The full entry can include senses that the short row omits. Safe mode applies the same marks and gloss rule to those senses.
 
 ```ts
 import { loadEntry } from "@johnmorrisdotca/jisho/entries";
@@ -64,7 +64,7 @@ console.log(safe?.senses.length, whole?.senses.length);
 
 ## What it costs
 
-The entries are 220 pieces of about 40 kB gzipped, and 3 more for the entries safe mode cuts, which only an unfiltered lookup fetches. Together they make the package 9.7 MB larger to download (13.8 to 23.6 MB; 26.4 MB with the [example sentences](example-sentences.md)). A page that imports `words` and never `entries` fetches and bundles nothing more than it did, except that every row now carries its entry's number: the rows are 24 pieces more (294 to 318) of the same size, 1 MB more gzipped in all.
+The entries are 219 pieces of about 40 kB gzipped, and six more for the entries safe mode cuts, which only an unfiltered lookup fetches. Together they make the package 9.7 MB larger to download (13.8 to 23.6 MB; 26.4 MB with the [example sentences](example-sentences.md)). The entry pieces are fetched only by `loadEntry`. The short word rows carry the entry number used to load them.
 
 ## Not here: other languages
 

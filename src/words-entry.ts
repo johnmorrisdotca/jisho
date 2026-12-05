@@ -156,13 +156,14 @@ async function lineIn(kind: WordsPieceKind, manifest: EntryManifest, key: string
 }
 
 /**
- * The whole entry of a word, or null when JMdict has no entry by that number. In safe mode, the default, the senses JMdict marks
- * vulgar, X-rated, sensitive or derogatory are not in it and nothing that holds them is fetched; `"unfiltered"` gives the entry
- * whole. One piece of about 40 kB gzipped is fetched for an entry, and one more in unfiltered mode, kept for the next entry in it.
+ * The whole entry of a word, or null when it has no entry in the selected mode. Safe mode, the default, leaves out senses with
+ * vulgar, X-rated, sensitive or derogatory JMdict marks or a gloss naming a sex act, a sex organ or the sex trade. It fetches
+ * only the pieces that hold the remaining senses. One piece of about 40 kB gzipped is fetched for an entry, and one more in
+ * unfiltered mode, kept for the next entry in it.
  *
  * @param word - A word a lookup gave, or the number of its entry.
  * @param options - `mode`, `"safe"` unless you say `"unfiltered"`; it must be the mode the word was found in.
- * @returns The entry, or null when JMdict has no entry by that number.
+ * @returns The entry, or null when the selected mode has no entry by that number.
  * @example
  * ```ts
  * import { loadEntry } from "@johnmorrisdotca/jisho/entries";

@@ -2,7 +2,7 @@
 title: "Where the data comes from"
 section: explanation
 order: 4
-description: "The four sources, their terms, and what you must credit."
+description: "The sources, their terms, and what you must credit."
 ---
 
 ## Each source has its own terms

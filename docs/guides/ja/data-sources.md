@@ -2,7 +2,7 @@
 title: "データの出どころ"
 section: explanation
 order: 4
-description: "四つの出典、その条件、示すべきこと。"
+description: "データの出典、利用条件、出典の表示。"
 ---
 
 ## 出典と、それぞれの条件

@@ -56,7 +56,7 @@ console.log(wordsOf(everything,"ほもびでお").map((one)=>one.meaning));
 
 Unfiltered fetches, besides the piece a lookup needs, the piece of what safe mode leaves out for the same keys: about 19 kB gzipped more for a reading, once, and a small manifest. Words in safe mode and words unfiltered cannot be added together, so `previous` must be in the same mode as the new call.
 
-The marks safe mode uses are the same ones [Kotoba](https://github.com/johnmorrisdotca/kotoba) uses to keep what is not for everyone out of its word lists, and `SAFE_MARKS` exports them for reference. They are JMdict's own and are not complete: a sense JMdict has not marked is in safe mode. The pieces that hold what safe mode leaves out are in the package and public like the rest of the data. Keeping them out of a safe lookup means a browser that did not ask for them never gets them; it does not hide the text from anybody who installs the package or requests the files.
+The marks safe mode uses are the same ones [Kotoba](https://github.com/johnmorrisdotca/kotoba) uses to keep what is not for everyone out of its word lists, and `SAFE_MARKS` exports them for reference. Safe mode also applies the English gloss rule to senses without those marks. The pieces that hold what safe mode leaves out are in the package and public like the rest of the data. Keeping them out of a safe lookup means a browser that did not ask for them never gets them; it does not hide the text from anybody who installs the package or requests the files.
 
 ## Your own lists
 
@@ -110,7 +110,7 @@ Each of these has a guide of its own:
 | Words with a kanji | `wordsWithKanji` | The same: the index piece for the kanji, and a piece for each word, about 190 kB gzipped for 10 words of 山 |
 | Romaji | `loadWords(…, { romaji: true })` | The same as the kana it reads as; a long vowel can read as more than one, so a few pieces more |
 
-The dictionary is 316 pieces of rows, cut by reading, and 70 pieces of an index from each written form to its readings, cut by form. `words` holds where each piece starts, and a lookup finds its piece by comparing the text with those starts. No piece is more than about 100 kB, and none is fetched until a lookup needs it.
+The dictionary is 316 pieces of rows, cut by reading, and 70 pieces of an index from each written form to its readings, cut by form. `words` holds where each piece starts, and a lookup finds its piece by comparing the text with those starts. A lookup fetches a piece only when it needs it.
 
 The common table holds the 26,014 words JMdict marks common that safe mode keeps (a form or reading in `news1`, `ichi1`, `spec1`, `spec2` or `gai1`). It answers for any text, and answers only with common words: a reading shared with a rare word finds the common ones alone. `scope` on the words says which kind you have. Unfiltered, `loadCommonWords({ mode: "unfiltered" })` fetches `common-extra.data` too, about 27 kB gzipped, which says what to add and change; with `readCommonWords` you pass it yourself as `extra`.
 
