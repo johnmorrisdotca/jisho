@@ -11,6 +11,7 @@ All notable changes to this project are written here. The format follows
 - Correct the README and the English and Japanese guides for safe mode, document all package entry points, and update the release and reduced-motion notes.
 - Return each entry and reading once from `allWords` and `searchMeanings` when both its reading and a written form were loaded.
 - Keep a newer dictionary piece request cached when an earlier, evicted request fails.
+- Reject invalid reader modes and lists before fetching data, including for empty text.
 
 ## [2.11.0] - 2026-11-04
 

@@ -100,6 +100,12 @@ describe("readText", () => {
     expect((await readText("私")).truncated).toBe(false);
   });
 
+  it("rejects invalid options even when there is no dictionary lookup", async () => {
+    await expect(readText("", { mode: "bogus" as never })).rejects.toThrow("Unknown mode");
+    await expect(readText("Tokyo", { allow: "東京" as never })).rejects.toThrow("allow must be a list of texts");
+    await expect(readText("。", { block: "犬" as never })).rejects.toThrow("block must be a list of texts");
+  });
+
   it("says the JMdict release, and takes the mode: safe leaves out what unfiltered gives", async () => {
     const safe = await readText("外人");
     expect(safe.release).toMatch(/^\d{4}-\d{2}-\d{2}$/);

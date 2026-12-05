@@ -3,6 +3,7 @@
 import { type FuriganaPart, furiganaOfSurface } from "./furigana.ts";
 import { gradeOf, JLPT_LEVELS, type JlptLevel, levelOf, type SchoolGrade } from "./index.ts";
 import type { Word, WordsOptions } from "./words.types.ts";
+import { checkLists, modeOf } from "./words-filter.ts";
 import { type InflectedWord, inflectedOf } from "./words-inflected.ts";
 import { loadWords } from "./words-load.ts";
 import { foldKana, INVISIBLE } from "./words-text.ts";
@@ -180,6 +181,8 @@ function merged(parts: readonly FuriganaPart[]): FuriganaPart[] {
  * ```
  */
 export async function readText(text: string, options: WordsOptions = {}): Promise<ReadResult> {
+  const mode = modeOf(options.mode);
+  checkLists(options);
   const plain = (typeof text === "string" ? text : "").normalize("NFKC").replace(INVISIBLE, "");
   const characters = [...plain];
   const truncated = characters.length > MAX_READ_LENGTH;
@@ -196,7 +199,7 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
   const look = async (spans: readonly string[]) => {
     const wanted = spans.filter((span) => !cache.has(span));
     if (wanted.length === 0) return;
-    const words = await loadWords(wanted, { ...options, inflected: true });
+    const words = await loadWords(wanted, { ...options, mode, inflected: true });
     release = words.release;
     for (const span of wanted) cache.set(span, inflectedOf(words, span));
   };
