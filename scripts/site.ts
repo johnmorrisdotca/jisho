@@ -62,7 +62,7 @@ const page = readFileSync("demo/index.html", "utf8").replace(
 );
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
-cpSync("demo", "site", { recursive: true });
+cpSync("demo", "site", { recursive: true, filter: (path) => !path.endsWith(".ts") });
 cpSync("dist", "site/dist", { recursive: true });
 writeFileSync("site/index.html", page);
 // The family's card, dark card and icon, at <site>/thumbnail.png, thumbnail-dark.png and icon.png.
@@ -82,13 +82,20 @@ await build({
 });
 // The panel for "Put it in your page" (the family's embed panel and the code it writes), bundled into one module beside the demo's script.
 await build({
-  entryPoints: ["demo/panel.js"],
+  entryPoints: ["demo/panel.ts"],
   outfile: "site/panel.js",
-  allowOverwrite: true,
   bundle: true,
   format: "esm",
   minify: true,
+  alias: { "@johnmorrisdotca/jisho": "./dist/index.js" },
   external: ["./dist/*"],
+  logLevel: "silent",
+});
+// Keep the code helper available as JavaScript at the same address.
+await build({
+  entryPoints: ["demo/embed-code.ts"],
+  outfile: "site/embed-code.js",
+  format: "esm",
   logLevel: "silent",
 });
 // The API reference, made from the source: every export of every entry point.

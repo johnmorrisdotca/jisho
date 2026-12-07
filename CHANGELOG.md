@@ -8,8 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
-- Run the package's build, data and documentation scripts in TypeScript with Node's built-in type stripping.
-- ビルド、データ生成、ドキュメント用のスクリプトをTypeScriptに移行し、Node標準の型除去機能で実行するようにしました。
+- Move the package scripts, tests and bundled demo panel to TypeScript. The development scripts use Node's built-in type stripping.
+- 開発用スクリプト、テスト、デモの埋め込みパネルをTypeScriptに移行しました。開発用スクリプトはNode標準の型除去機能で実行します。
 
 ## [2.12.0] - 2026-12-06
 

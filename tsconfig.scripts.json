@@ -2,7 +2,8 @@
   "extends": "./tsconfig.check.json",
   "compilerOptions": {
     "noUncheckedIndexedAccess": false,
-    "erasableSyntaxOnly": true
+    "erasableSyntaxOnly": true,
+    "paths": { "@johnmorrisdotca/jisho": ["./src/index.ts"] }
   },
-  "include": ["scripts/**/*.ts", "scripts/**/*.mts", "e2e/**/*.ts"]
+  "include": ["scripts/**/*.ts", "scripts/**/*.mts", "e2e/**/*.ts", "demo/**/*.ts"]
 }
