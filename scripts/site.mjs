@@ -70,7 +70,7 @@ publishThumbnails(".", "site");
 await build({
   stdin: {
     contents:
-      'import "@johnmorrisdotca/kazoku-ui/language-picker/define";\nimport "@johnmorrisdotca/kazoku-ui/theme-switch/define";\n',
+      'import "@johnmorrisdotca/kazoku-ui/language-picker/define";\nimport "@johnmorrisdotca/kazoku-ui/theme-switch/define";\nimport "@johnmorrisdotca/kazoku-ui/menu/define";\n',
     resolveDir: process.cwd(),
   },
   outfile: "site/kazoku-parts.js",

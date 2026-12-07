@@ -24,8 +24,8 @@ importers:
         specifier: 2.6.4
         version: 2.6.4
       '@johnmorrisdotca/kazoku-ui':
-        specifier: ^0.15.1
-        version: 0.15.1
+        specifier: ^1.1.0
+        version: 1.1.0
       '@playwright/test':
         specifier: ^1.63.0
         version: 1.64.1
@@ -370,9 +370,10 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@johnmorrisdotca/kazoku-ui@0.15.1':
-    resolution: {integrity: sha512-vRsEPyrvJEattAkumncfifHpGo0pd0/KnmJXo0F9RRgc1l0qzdmAYjZYLln7hQWgrlk1tft6B2Umw3Z0llLatA==}
+  '@johnmorrisdotca/kazoku-ui@1.1.0':
+    resolution: {integrity: sha512-ZIrvo2rz21+eGbAip0dgDsOqLYSPOS2YqHoEBOyWPTsTGqTJ+wvzU6UvjoPFiFUiqwhZ1/SkoRiZzo2USQPETQ==}
     engines: {node: '>=22'}
+    hasBin: true
     peerDependencies:
       three: '>=0.160.0'
     peerDependenciesMeta:
@@ -1506,7 +1507,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@johnmorrisdotca/kazoku-ui@0.15.1': {}
+  '@johnmorrisdotca/kazoku-ui@1.1.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

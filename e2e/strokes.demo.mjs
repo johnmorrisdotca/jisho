@@ -49,6 +49,7 @@ test("the card of a kanji writes its strokes out, in the language of the page", 
   await expect(page.locator('[data-testid="strokes-numbers"]')).toHaveAttribute("aria-pressed", "true");
   await page.locator('[data-testid="strokes-replay"]').click();
   await expect(picture.locator("path")).toHaveCount(4);
+  await page.locator("kazoku-menu.fam-menu button.opener").click();
   await page.locator('kazoku-language-picker [data-v="ja"]').click();
   await expect(page.locator('[data-testid="strokes"] h3')).toHaveText("筆順");
   expect(errors).toEqual([]);
