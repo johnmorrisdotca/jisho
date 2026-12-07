@@ -1,19 +1,27 @@
 // The code the demo's "Put it in your page" panel writes: every way writes the lookup that gives the rows, the lookup runs against the package, and the pieces of each way are there.
 import { describe, expect, it } from "vitest";
 
-import { DEFAULT_LIMIT, embedCode, frameCode, frameQuery, LOOKUPS, lookupOf, STARTS } from "../demo/embed-code.js";
+import { DEFAULT_LIMIT, embedCode, frameCode, frameQuery, LOOKUPS, lookupOf, STARTS } from "../demo/embed-code.ts";
 import { KANJI } from "../src/data/kanji.data.ts";
 import { readKanji } from "../src/index.ts";
 import { findByMeaning, loadWords, wordsOf } from "../src/words.ts";
 
 const KINDS = ["html", "module", "react", "vue", "angular", "svelte"];
-const AsyncFunction = Object.getPrototypeOf(async () => undefined).constructor;
+const AsyncFunction = Object.getPrototypeOf(async () => undefined).constructor as new (
+  ...parameters: string[]
+) => (
+  load: typeof loadWords,
+  lookup: typeof wordsOf,
+  meaning: typeof findByMeaning,
+  kanji: typeof readKanji,
+  data: typeof KANJI,
+) => Promise<readonly { written?: string }[]>;
 
 /** Runs the `lookup` a way's code defines, with the package's own functions in scope. */
-async function rowsOf(code, text) {
-  const line = code.split("\n").find((one) => /^\s*const lookup = /.test(one));
+async function rowsOf(code: string | undefined, text: string) {
+  const line = code!.split("\n").find((one) => /^\s*const lookup = /.test(one));
   expect(line, "the code defines lookup").toBeDefined();
-  const source = line.replace(/^\s*const lookup = /, "").replace(/;\s*$/, "");
+  const source = line!.replace(/^\s*const lookup = /, "").replace(/;\s*$/, "");
   return new AsyncFunction(
     "loadWords",
     "wordsOf",

@@ -1,9 +1,10 @@
 // "Put it in your page": the family's <kazoku-embed-panel>, filled with what a lookup needs. The reader chooses what to look up and for what; the panel writes the code for each way a page is
-// made, shows the embed page's own picture beside it, and keeps its tab and width in the address. The code is written by embed-code.js.
+// made, shows the embed page's own picture beside it, and keeps its tab and width in the address. The code is written by embed-code.ts.
 import "@johnmorrisdotca/kazoku-ui/embed-panel/define";
 
-import { VERSION } from "./dist/index.js";
-import { DEFAULT_LIMIT, embedCode, frameCode, frameQuery, LIMITS, LOOKUPS, STARTS } from "./embed-code.js";
+import { VERSION } from "@johnmorrisdotca/jisho";
+import type { EmbedPanelElement } from "@johnmorrisdotca/kazoku-ui/embed-panel/element";
+import { DEFAULT_LIMIT, embedCode, frameCode, frameQuery, LIMITS, LOOKUPS, type Lookup, STARTS } from "./embed-code.ts";
 
 const WORDS = {
   en: {
@@ -51,10 +52,10 @@ const WORDS = {
 };
 const KEYS = { what: "lookup", text: "for", limit: "count", unfiltered: "audience" };
 
-const panel = document.getElementById("embed-panel");
+const panel = document.getElementById("embed-panel") as EmbedPanelElement | null;
 if (panel !== null) {
   const query = new URLSearchParams(location.search);
-  const start = LOOKUPS.includes(query.get(KEYS.what)) ? query.get(KEYS.what) : "word";
+  const start = LOOKUPS.includes(query.get(KEYS.what) as Lookup) ? (query.get(KEYS.what) as Lookup) : "word";
   const count = Number(query.get(KEYS.limit));
   const choice = {
     what: start,
@@ -68,8 +69,13 @@ if (panel !== null) {
     const theme = document.documentElement.dataset.theme;
     return theme === "dark" || theme === "light" ? theme : undefined;
   };
-  const $ = (id) => document.getElementById(id);
-  const buttons = (id, items, chosen, on) => {
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const buttons = <T extends string | number>(
+    id: string,
+    items: readonly [T, string][],
+    chosen: T,
+    on: (value: T) => void,
+  ) => {
     $(id).replaceChildren(
       ...items.map(([value, label]) => {
         const button = document.createElement("button");
@@ -84,7 +90,8 @@ if (panel !== null) {
   };
   const remember = () => {
     const next = new URLSearchParams(location.search);
-    const set = (key, value, byDefault) => (value === byDefault ? next.delete(key) : next.set(key, String(value)));
+    const set = (key: string, value: string | number, byDefault: string | number) =>
+      value === byDefault ? next.delete(key) : next.set(key, String(value));
     set(KEYS.what, choice.what, "word");
     set(KEYS.text, choice.text, STARTS[choice.what]);
     set(KEYS.limit, choice.limit, DEFAULT_LIMIT);
@@ -106,7 +113,7 @@ if (panel !== null) {
       (value) => {
         choice.what = value;
         choice.text = STARTS[value];
-        $("embed-text").value = choice.text;
+        $<HTMLInputElement>("embed-text").value = choice.text;
         changed();
       },
     );
@@ -131,37 +138,38 @@ if (panel !== null) {
         changed();
       },
     );
-    for (const row of document.querySelectorAll("[data-embed-words]")) row.hidden = choice.what === "kanji";
+    for (const row of document.querySelectorAll<HTMLElement>("[data-embed-words]"))
+      row.hidden = choice.what === "kanji";
     $("embed-text").lang = choice.what === "meaning" ? "en" : "ja";
   };
-  const frame = (width, preview) =>
+  const frame = (width: number, preview: boolean) =>
     frameCode(frameQuery(choice, lang(), preview ? forced() : undefined), say().title, width, preview);
   function changed() {
     drawChoices();
-    panel.openHref = `embed.html?${frameQuery(choice, lang(), forced())}`;
-    panel.update();
+    panel!.openHref = `embed.html?${frameQuery(choice, lang(), forced())}`;
+    panel!.update();
     remember();
   }
 
   // The picture is the embed page, which fetches the dictionary's pieces: it waits until the panel is on screen.
   let seen = false;
-  const waiting = new Set();
-  const show = (frame) => frame.setAttribute("src", frame.dataset.src);
+  const waiting = new Set<HTMLIFrameElement>();
+  const show = (frame: HTMLIFrameElement) => frame.setAttribute("src", frame.dataset.src!);
   new IntersectionObserver((entries) => {
     if (seen || !entries.some((entry) => entry.isIntersecting)) return;
     seen = true;
     for (const frame of waiting) show(frame);
     waiting.clear();
   }).observe(panel);
-  const picture = (size) => {
+  const picture = (size: number) => {
     const holder = document.createElement("div");
     holder.innerHTML = frame(size, true);
     const found = holder.querySelector("iframe");
     if (found === null) return undefined;
     const made = document.createElement("iframe");
     for (const name of found.getAttributeNames())
-      if (name !== "src" && name !== "style") made.setAttribute(name, found.getAttribute(name));
-    made.dataset.src = found.getAttribute("src");
+      if (name !== "src" && name !== "style") made.setAttribute(name, found.getAttribute(name)!);
+    made.dataset.src = found.getAttribute("src")!;
     if (seen) show(made);
     else waiting.add(made);
     return made;
@@ -174,9 +182,12 @@ if (panel !== null) {
   panel.credits = () => say().credit[choice.what === "kanji" ? "kanji" : "words"];
   panel.docsHref = lang() === "ja" ? "docs/ja/index.html" : "docs/index.html";
 
-  $("embed-text").value = choice.text;
+  $<HTMLInputElement>("embed-text").value = choice.text;
   $("embed-text").addEventListener("input", (event) => {
-    choice.text = event.target.value.trim() === "" ? STARTS[choice.what] : event.target.value.trim();
+    choice.text =
+      (event.target as HTMLInputElement).value.trim() === ""
+        ? STARTS[choice.what]
+        : (event.target as HTMLInputElement).value.trim();
     panel.openHref = `embed.html?${frameQuery(choice, lang(), forced())}`;
     panel.update();
     remember();

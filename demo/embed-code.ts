@@ -1,12 +1,17 @@
 // The text that puts a lookup in a page, for each way a page is made. Jisho has no element: a page asks for the rows (`loadWords`, `findByMeaning` or `readKanji`) and writes them, so each way is
 // the same lookup in that way's own shape, and the embed page does it with no script at all. The demo's "Put it in your page" panel is filled from here, and
-// scripts/embed-code.test.mjs runs the lookup of every way against the package.
+// scripts/embed-code.test.ts runs the lookup of every way against the package.
 import { embedSnippet } from "@johnmorrisdotca/kazoku-ui/embed-panel";
 
 export const PACKAGE = "@johnmorrisdotca/jisho";
 export const SITE = "https://johnmorrisdotca.github.io/jisho/";
 /** What can be looked up, in the order the demo shows them. */
-export const LOOKUPS = ["word", "meaning", "kanji"];
+export const LOOKUPS = ["word", "meaning", "kanji"] as const;
+
+export type Lookup = (typeof LOOKUPS)[number];
+
+type Choice = { what: Lookup; text: string; limit?: number; unfiltered?: boolean };
+type SnippetImport = { names: readonly string[]; file: string; from?: string };
 /** What each lookup starts with. */
 export const STARTS = { word: "かみ", meaning: "water", kanji: "山" };
 /** The numbers of rows the embed page and the code offer, and the one the package uses when none is said. */
@@ -16,9 +21,9 @@ export const DEFAULT_LIMIT = 5;
 /**
  * What a lookup needs: the names it imports (and from which file of the package), the arrow function that answers `text` with rows, and what is written for each row.
  *
- * @param {{ what: string, text: string, limit?: number, unfiltered?: boolean }} choice
+ * @param choice The lookup and the text to find.
  */
-export function lookupOf(choice) {
+export function lookupOf(choice: Choice) {
   const limit = choice.limit ?? DEFAULT_LIMIT;
   const mode = choice.unfiltered === true ? ', { mode: "unfiltered" }' : "";
   const modeOnly = choice.unfiltered === true ? ', mode: "unfiltered"' : "";
@@ -49,22 +54,25 @@ export function lookupOf(choice) {
   };
 }
 
-const importLine = (imports, where) =>
+const importLine = (imports: readonly SnippetImport[], where: (one: SnippetImport) => string) =>
   imports.map((one) => `import { ${one.names.join(", ")} } from "${where(one)}";`).join("\n");
-const fromPackage = (one) => `${PACKAGE}${one.from === undefined || one.from === "index" ? "" : `/${one.from}`}`;
-const fromCdn = (version) => (one) => `https://cdn.jsdelivr.net/npm/${PACKAGE}@${version}/dist/${one.file}.js`;
-const words = (look, open, close, between = " ") => look.fields.map((field) => `${open}${field}${close}`).join(between);
-const quoted = (text) => JSON.stringify(text);
+const fromPackage = (one: SnippetImport) =>
+  `${PACKAGE}${one.from === undefined || one.from === "index" ? "" : `/${one.from}`}`;
+const fromCdn = (version: string) => (one: SnippetImport) =>
+  `https://cdn.jsdelivr.net/npm/${PACKAGE}@${version}/dist/${one.file}.js`;
+const words = (look: ReturnType<typeof lookupOf>, open: string, close: string, between = " ") =>
+  look.fields.map((field) => `${open}${field}${close}`).join(between);
+const quoted = (text: string) => JSON.stringify(text);
 
 /**
  * The code for one of the ways a page is made that write the rows: `html`, `module`, `react`, `vue`, `angular` or `svelte`.
  *
  * @param {string} kind
- * @param {{ what: string, text: string, limit?: number, unfiltered?: boolean }} choice
+ * @param choice The lookup and the text to find.
  * @param {string} version The package's version, for the CDN.
  * @returns {string | undefined}
  */
-export function embedCode(kind, choice, version) {
+export function embedCode(kind: string, choice: Choice, version: string) {
   const look = lookupOf(choice);
   const text = quoted(choice.text);
   const lookup = `const lookup = ${look.call};`;
@@ -98,7 +106,7 @@ export function embedCode(kind, choice, version) {
 }
 
 /** What the embed page's address says for a choice (`limit` and `mode` are left out when they are the page's own). */
-export function frameQuery(choice, language, theme) {
+export function frameQuery(choice: Choice, language: "en" | "ja", theme?: "light" | "dark") {
   const query = new URLSearchParams({ [choice.what]: choice.text });
   if (choice.what !== "kanji" && (choice.limit ?? DEFAULT_LIMIT) !== DEFAULT_LIMIT)
     query.set("limit", String(choice.limit));
@@ -109,7 +117,7 @@ export function frameQuery(choice, language, theme) {
 }
 
 /** The `iframe` way: the embed page at a width. `root` is the way to the demo for the picture beside the code; the copied code names the published demo. */
-export function frameCode(query, title, width, preview) {
+export function frameCode(query: string, title: string, width: number, preview: boolean) {
   return embedSnippet("iframe", {
     package: PACKAGE,
     cdn: "",
