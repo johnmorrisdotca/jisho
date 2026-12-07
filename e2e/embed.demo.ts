@@ -3,13 +3,18 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png" };
+const TYPES: Partial<Record<string, string>> = {
+  ".html": "text/html",
+  ".js": "text/javascript",
+  ".css": "text/css",
+  ".png": "image/png",
+};
 
-async function open(page, address) {
-  const errors = [];
+async function open(page: Page, address: string) {
+  const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await page.route("http://jisho.test/**", (route) => {
     const { pathname } = new URL(route.request().url());
@@ -65,7 +70,7 @@ test("an address with nothing to look up says what to add, and an unknown word s
 });
 
 test("safe mode is the default and unfiltered has to be asked for", async ({ page }) => {
-  const requests = [];
+  const requests: string[] = [];
   page.on("request", (request) => requests.push(request.url()));
   await open(page, "word=%E3%81%8B%E3%81%BF");
   expect(requests.filter((url) => /\/data\/words\/x[a-z]\d+/.test(url))).toEqual([]);

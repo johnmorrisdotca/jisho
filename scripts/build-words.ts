@@ -342,7 +342,12 @@ ${loaders(one.prefix, one.pieces)}
 }`,
       }),
     );
-  const [meanings, extraMeanings, kanji, extraKanji] = indexSets;
+  const [meanings, extraMeanings, kanji, extraKanji] = indexSets as [
+    (typeof indexSets)[number],
+    (typeof indexSets)[number],
+    (typeof indexSets)[number],
+    (typeof indexSets)[number],
+  ];
   manifestOf(
     "index-manifest.data.ts",
     "INDEX_MANIFEST",

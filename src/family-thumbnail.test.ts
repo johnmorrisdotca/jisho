@@ -8,6 +8,8 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
+import manifest from "../package.json" with { type: "json" };
+
 import {
   FAMILY_THUMBNAIL_VERSION,
   pngSize,
@@ -16,7 +18,7 @@ import {
   thumbnailReadmeBlock,
 } from "../scripts/family-thumbnail.mjs";
 
-const sha = (path) => createHash("sha256").update(readFileSync(path)).digest("hex");
+const sha = (path: string) => createHash("sha256").update(readFileSync(path)).digest("hex");
 /** The hash of scripts/family-thumbnail.mjs, recorded each time the family changes it. */
 const HASH = "b8f703fb7fe0da75cfd6b45e1b152f0ae1ecfa297c06eb2caac023fad1795f47";
 
@@ -25,19 +27,19 @@ const HASH = "b8f703fb7fe0da75cfd6b45e1b152f0ae1ecfa297c06eb2caac023fad1795f47";
  * stylesheet, preload, manifest), and the src and srcset of an img, script, source, iframe, video or audio. A meta tag's
  * content is not among them: og:image and twitter:image are read by link previews, never by the browser.
  */
-const fetchedAddresses = (html) =>
+const fetchedAddresses = (html: string) =>
   [...html.matchAll(/<(link|img|script|source|iframe|video|audio)\b[^>]*>/gi)].flatMap(([tag, name]) =>
     [...tag.matchAll(/\s(href|src|srcset)\s*=\s*"([^"]*)"/gi)]
-      .filter(([, attribute]) => name.toLowerCase() === "link" || attribute.toLowerCase() !== "href")
+      .filter(([, attribute]) => name!.toLowerCase() === "link" || attribute!.toLowerCase() !== "href")
       .flatMap(([, attribute, value]) =>
-        attribute.toLowerCase() === "srcset" ? value.split(",").map((one) => one.trim().split(/\s+/)[0]) : [value],
+        attribute!.toLowerCase() === "srcset" ? value!.split(",").map((one) => one.trim().split(/\s+/)[0]!) : [value!],
       ),
   );
 /** An address that leaves the page's own site, or names it from the server's root: a scheme, `//host` or `/path`. */
-const offSite = (address) => /^(?:[a-z][a-z0-9+.-]*:|\/)/i.test(address.trim());
+const offSite = (address: string) => /^(?:[a-z][a-z0-9+.-]*:|\/)/i.test(address.trim());
 
 /** The bytes of a PNG header saying a size: enough for pngSize, not a picture. */
-const header = (width, height) => {
+const header = (width: number, height: number) => {
   const bytes = Buffer.alloc(33);
   Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]).copy(bytes, 0);
   bytes.write("IHDR", 12, "ascii");
@@ -51,6 +53,10 @@ const sample = ({
   sizes = { "thumbnail.png": [1200, 630], "thumbnail-dark.png": [1200, 630], "icon.png": [512, 512] },
   readme,
   site = "thumbnailHead(pkg); publishThumbnails(root, out);",
+}: {
+  sizes?: Record<string, readonly [number, number]>;
+  readme?: string;
+  site?: string;
 } = {}) => {
   const root = mkdtempSync(join(tmpdir(), "thumbnail-"));
   const pkg = {
@@ -131,9 +137,7 @@ describe("the thumbnail checks catch what they are for", () => {
       expect(fetchedAddresses(head).filter(offSite)).toEqual([]);
       expect(head).toContain('<meta property="og:image" content="https://spxis.github.io/sample/thumbnail.png" />');
     }
-    expect(fetchedAddresses(thumbnailHead(JSON.parse(readFileSync("package.json", "utf8")))).filter(offSite)).toEqual(
-      [],
-    );
+    expect(fetchedAddresses(thumbnailHead(manifest)).filter(offSite)).toEqual([]);
     expect(thumbnailHead(pkg, { icon: false })).not.toMatch(/apple-touch-icon/);
     for (const base of [
       "/",

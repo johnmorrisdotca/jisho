@@ -1,11 +1,11 @@
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-async function serve(page) {
-  const errors = [];
+async function serve(page: Page) {
+  const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.route("http://jisho.test/**", (route) => {
     const { pathname } = new URL(route.request().url());

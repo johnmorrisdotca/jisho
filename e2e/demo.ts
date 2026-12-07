@@ -3,13 +3,18 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { expect, test } from "@playwright/test";
+import { expect, type Locator, type Page, test } from "@playwright/test";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json" };
+const TYPES: Partial<Record<string, string>> = {
+  ".html": "text/html",
+  ".js": "text/javascript",
+  ".css": "text/css",
+  ".json": "application/json",
+};
 
-async function open(page, address = "?lang=en") {
-  const errors = [];
+async function open(page: Page, address = "?lang=en") {
+  const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await page.route("http://jisho.test/**", (route) => {
     const { pathname } = new URL(route.request().url());
@@ -25,13 +30,13 @@ async function open(page, address = "?lang=en") {
   return errors;
 }
 
-async function tap(target) {
+async function tap(target: Locator) {
   await target.scrollIntoViewIfNeeded();
   if (test.info().project.use.hasTouch === true) await target.tap();
   else await target.click();
 }
 
-async function sound(page, errors) {
+async function sound(page: Page, errors: readonly string[]) {
   const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(over, "the page scrolls sideways").toBeLessThanOrEqual(0);
   const small = await page.evaluate(() =>
@@ -115,13 +120,13 @@ test("speaks Japanese when asked, and back", async ({ page }) => {
 });
 
 /** Opens the words, types something and presses Enter, as a person does. */
-async function lookUp(page, text) {
+async function lookUp(page: Page, text: string) {
   const box = page.getByTestId("word");
   await box.fill(text);
   await box.press("Enter");
 }
 
-const first = (page) => page.getByTestId("word-item").first();
+const first = (page: Page) => page.getByTestId("word-item").first();
 
 test("a reading finds its words, the commonest first: かみ is paper, god and hair", async ({ page }) => {
   const errors = await open(page);
@@ -219,8 +224,8 @@ test("says so, and does not make a word up, when there is nothing to show", asyn
 });
 
 /** The addresses of every piece of the words a page asks for, as they are asked. */
-function watch(page) {
-  const asked = [];
+function watch(page: Page) {
+  const asked: string[] = [];
   page.on("request", (request) => {
     // The picture in "Put it in your page" is a framed page that asks for its own pieces: only the demo's own requests count.
     if (request.frame() !== page.mainFrame()) return;
@@ -230,10 +235,10 @@ function watch(page) {
   return asked;
 }
 /** The files that hold what safe mode leaves out: their manifest, their pieces, and the common words' patch. */
-const isExtra = (name) =>
+const isExtra = (name: string) =>
   /^(?:extra-manifest|index-extra-manifest|common-extra)\.data\./.test(name) || /^x[rfmk]\d+\.data\./.test(name);
 /** The files of the indexes by meaning and by kanji: only a lookup by meaning or by kanji asks for them. */
-const isIndex = (name) =>
+const isIndex = (name: string) =>
   /^(?:index-manifest|index-extra-manifest)\.data\./.test(name) || /^x?[mk]\d+\.data\./.test(name);
 
 test("a safe lookup asks for none of the files that hold what safe mode leaves out, and Unfiltered asks for them", async ({
@@ -283,7 +288,7 @@ test("the words speak Japanese when asked, and the way back to the kanji works",
   await sound(page, errors);
 });
 
-const by = (page, name) => tap(page.getByTestId("by").getByRole("button", { name }));
+const by = (page: Page, name: string) => tap(page.getByTestId("by").getByRole("button", { name }));
 
 test("an English meaning finds the commonest words that hold it: water is 水", async ({ page }) => {
   const asked = watch(page);

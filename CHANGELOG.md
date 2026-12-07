@@ -42,7 +42,7 @@ A minor version: nothing that 2.10.0 gave is taken away. In safe mode, ordinary 
   - Senses left out by the gloss rule: 1,413 in 1,387 entries to 1,276 in 1,256 (137 senses back); 109 entries that had nothing else to say are found again.
   - Rows of safe mode 263,857 to 263,987 (of 265,958; 1,971 rows left out whole, from 2,097); the common words 25,999 to 26,014.
   - The package is smaller, not bigger: 86.77 to 86.71 MB unpacked (the build as `npm pack` sees it) and 27.71 to 27.69 MB to download.
-- Tests hold the narrowed rule to small entries (`src/words-build.test.js`: more than twenty ordinary glosses that stay, and the acts and organs that go) and to the real data (`src/words.test.ts`).
+- Tests hold the narrowed rule to small entries (`src/words-build.test.ts`: more than twenty ordinary glosses that stay, and the acts and organs that go) and to the real data (`src/words.test.ts`).
 
 ## [2.10.0] - 2026-11-04
 
@@ -56,7 +56,7 @@ A minor version: nothing that 2.9.0 gave is taken away except, in safe mode, wha
   - Examples of safe mode: 32,299 to 32,196 (103 fewer), for 28,730 words (from 28,813).
   - Like the rule it is copied from, it also takes out a few ordinary senses whose gloss uses one of the words: 性別 "gender, (distinction of) sex", 異性 "the opposite sex", 共学 "coeducation, mixed-sex education", 建立 "erection (of a building)", 混ぜ物 "adulteration". Unfiltered mode has them all.
   - The package is 70 kB smaller unpacked (88.00 to 87.93 MB with the build as `npm pack` sees it) and 45 kB smaller to download: the safe pieces shrank by about what the extra pieces grew.
-- A test holds the rule to small entries (`src/words-build.test.js`), and others hold the real data: the words, the whole entries and the reader (`src/words.test.ts`, `src/words-entry.test.ts`, `src/reader.test.ts`) and the bytes of the files a safe lookup fetches (`src/words-files.test.js`). The guides, the README and NOTICE.md say what safe mode leaves out, in English and in Japanese.
+- A test holds the rule to small entries (`src/words-build.test.ts`), and others hold the real data: the words, the whole entries and the reader (`src/words.test.ts`, `src/words-entry.test.ts`, `src/reader.test.ts`) and the bytes of the files a safe lookup fetches (`src/words-files.test.ts`). The guides, the README and NOTICE.md say what safe mode leaves out, in English and in Japanese.
 
 ## [2.9.0] - 2026-11-04
 
@@ -78,7 +78,7 @@ A minor version: nothing that 2.7.0 gave is taken away. The package itself is un
 
 ### Added
 
-- **The demo's "Put it in your page"**: the family's `<kazoku-embed-panel>` (kazoku-ui ^0.15.1; MODULES-359). Choose what to look up (a reading or a word, an English meaning or a kanji), the text, how many rows (3, 5 or 10) and the audience (safe or unfiltered); the panel writes the code for each way a page is made (plain HTML from jsDelivr, an ES module, React, Vue, Angular, Svelte and an iframe of the embed page) at three widths (280, 360 and 480), shows the embed page itself beside the code, and has Copy code, Open the embed page, Read the docs and the credit line (JMdict, KANJIDIC2). The tab, the width and the choices stay in the address (`embed`, `size`, `lookup`, `for`, `count`, `audience`). It is in English and Japanese. The code is written by `demo/embed-code.js`; `scripts/embed-code.test.mjs` runs the lookup of every way against the package and checks the pieces of each. The embed page itself is unchanged.
+- **The demo's "Put it in your page"**: the family's `<kazoku-embed-panel>` (kazoku-ui ^0.15.1; MODULES-359). Choose what to look up (a reading or a word, an English meaning or a kanji), the text, how many rows (3, 5 or 10) and the audience (safe or unfiltered); the panel writes the code for each way a page is made (plain HTML from jsDelivr, an ES module, React, Vue, Angular, Svelte and an iframe of the embed page) at three widths (280, 360 and 480), shows the embed page itself beside the code, and has Copy code, Open the embed page, Read the docs and the credit line (JMdict, KANJIDIC2). The tab, the width and the choices stay in the address (`embed`, `size`, `lookup`, `for`, `count`, `audience`). It is in English and Japanese. The code is written by `demo/embed-code.js`; `scripts/embed-code.test.ts` runs the lookup of every way against the package and checks the pieces of each. The embed page itself is unchanged.
 
 ### Changed
 

@@ -8,7 +8,7 @@ const ENTITIES = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&apos
 const decode = (text: string) =>
   text.replace(/&(?:amp|lt|gt|quot|apos);/g, (entity) => ENTITIES[entity as keyof typeof ENTITIES]);
 const tags = (body: string, name: string) =>
-  [...body.matchAll(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "g"))].map((match) => match[1]);
+  [...body.matchAll(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "g"))].map((match) => match[1]!);
 const code = (text: string) => text.replace(/^&|;$/g, "");
 
 /** Between the fields of an entry's line; the fields of a sense; a list in a field; the parts of an item of a list. Characters no JMdict text holds. */
@@ -28,7 +28,7 @@ export function idOf(entry: string) {
 /** One sense of an entry, whole. */
 function senseOf(body: string) {
   const glosses = [...body.matchAll(/<gloss(\s[^>]*)?>([\s\S]*?)<\/gloss>/g)].map((match) => ({
-    text: decode(match[2].trim()),
+    text: decode(match[2]!.trim()),
     type: TYPES[/g_type="(\w+)"/.exec(match[1] ?? "")?.[1] as keyof typeof TYPES] ?? "",
   }));
   const marks = [...new Set(["misc", "field", "dial"].flatMap((name) => tags(body, name).map(code)))];

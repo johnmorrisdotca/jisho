@@ -4,11 +4,16 @@ import { resolve } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
+import pkg from "../package.json" with { type: "json" };
 import { apiBody, apiOf } from "../scripts/api.ts";
 
-const pkg = JSON.parse(readFileSync("package.json", "utf8"));
-const entries = Object.entries(pkg.exports).filter(([key, entry]) => !key.includes("*") && String(entry.default).startsWith("./dist/"));
-const source = (entry) => ["ts", "tsx"].map((ext) => resolve(entry.default.replace("./dist/", "src/").replace(/\.js$/, `.${ext}`))).find((file) => existsSync(file));
+const entries = Object.entries(pkg.exports).filter(
+  ([key, entry]) => !key.includes("*") && String(entry.default).startsWith("./dist/"),
+);
+const source = (entry: { default: string }) =>
+  ["ts", "tsx"]
+    .map((ext) => resolve(entry.default.replace("./dist/", "src/").replace(/\.js$/, `.${ext}`)))
+    .find((file) => existsSync(file));
 
 describe("the API reference", () => {
   const api = apiOf();
@@ -19,17 +24,18 @@ describe("the API reference", () => {
 
   it("lists every name each entry point really exports", async () => {
     for (const [key, entry] of entries) {
-      const module = await import(/* @vite-ignore */ source(entry));
-      const listed = api.find((one) => one.entry === key).exports.map((one) => one.name);
+      const module = await import(/* @vite-ignore */ source(entry)!);
+      const listed = api.find((one) => one.entry === key)!.exports.map((one) => one.name);
       for (const name of Object.keys(module)) expect(listed, `${key} exports ${name}`).toContain(name);
     }
   });
 
   it("gives every export a kind and a signature", () => {
-    for (const entry of api) for (const one of entry.exports) {
-      expect(["function", "type", "const", "namespace"], `${entry.entry} ${one.name}`).toContain(one.kind);
-      expect(one.signature.length, `${entry.entry} ${one.name}`).toBeGreaterThan(0);
-    }
+    for (const entry of api)
+      for (const one of entry.exports) {
+        expect(["function", "type", "const", "namespace"], `${entry.entry} ${one.name}`).toContain(one.kind);
+        expect(one.signature.length, `${entry.entry} ${one.name}`).toBeGreaterThan(0);
+      }
   });
 
   it("is one page with a heading for each export, which is what api.html serves", () => {
@@ -39,6 +45,8 @@ describe("the API reference", () => {
   });
 
   it("is linked from the README", () => {
-    expect(readFileSync("README.md", "utf8")).toContain(`https://johnmorrisdotca.github.io/${pkg.name.split("/")[1]}/api.html`);
+    expect(readFileSync("README.md", "utf8")).toContain(
+      `https://johnmorrisdotca.github.io/${pkg.name.split("/")[1]}/api.html`,
+    );
   });
 });

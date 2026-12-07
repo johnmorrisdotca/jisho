@@ -40,8 +40,9 @@ import {
   withoutAsides as tsWithoutAsides,
 } from "./words-text.ts";
 
-const entry = (body) => `\n<ent_seq>1</ent_seq>\n${body}\n`;
-const sense = (pos, misc, glosses) =>
+const entry = (body: string) => `\n<ent_seq>1</ent_seq>\n${body}\n`;
+type Gloss = string | readonly [kind: string, text: string];
+const sense = (pos: readonly string[], misc: readonly string[], glosses: readonly Gloss[]) =>
   `<sense>${pos.map((one) => `<pos>&${one};</pos>`).join("")}${misc.map((one) => `<misc>&${one};</misc>`).join("")}${glosses
     .map((one) => (typeof one === "string" ? `<gloss>${one}</gloss>` : `<gloss g_type="${one[0]}">${one[1]}</gloss>`))
     .join("")}</sense>`;
@@ -105,7 +106,7 @@ describe("an entry becomes a row for each reading", () => {
   });
 
   it("is common when any form or reading carries one of the five marks, and ranks by the newspaper band first", () => {
-    const common = (mark) =>
+    const common = (mark: string) =>
       rowsOfEntry(
         entry(
           `<k_ele><keb>字</keb><ke_pri>${mark}</ke_pri></k_ele><r_ele><reb>じ</reb></r_ele>${sense(["n"], [], ["letter"])}`,
@@ -170,13 +171,13 @@ describe("the senses", () => {
 });
 
 describe("what safe mode leaves out", () => {
-  const rows = (misc) =>
+  const rows = (misc: readonly string[]) =>
     rowsOfEntry(
       entry(
         `<r_ele><reb>ほも</reb></r_ele>${sense(["n"], [], ["polite word"])}${sense(["n"], misc, ["rude word"])}${sense(["n"], [], ["another"])}`,
       ),
     );
-  const glosses = (list) => list.map((one) => one.glosses[0]);
+  const glosses = (list: readonly { glosses: readonly string[] }[]) => list.map((one) => one.glosses[0]);
 
   for (const mark of ["vulg", "X", "sens", "derog"]) {
     it(`leaves out a sense marked ${mark} from the clean row, and keeps the whole row with its marks`, () => {
@@ -190,7 +191,7 @@ describe("what safe mode leaves out", () => {
   it("keeps a sense with any other mark", () => {
     const [row] = rows(["col"]);
     expect(row?.clean?.senses).toEqual(row?.senses);
-    expect(packClean(row ?? {})).toBe(packRow(row ?? {}));
+    expect(packClean(row!)).toBe(packRow(row!));
   });
 
   it("has no clean row when every sense is marked", () => {
@@ -198,8 +199,8 @@ describe("what safe mode leaves out", () => {
       entry(`<r_ele><reb>ホモビデオ</reb></r_ele>${sense(["n"], ["sens"], ["gay porn video"])}`),
     );
     expect(row?.clean).toBeNull();
-    expect(packClean(row ?? {})).toBeNull();
-    expect(packRow(row ?? {})).toBe("ホモビデオ\t\t#1\tsens¦gay porn video");
+    expect(packClean(row!)).toBeNull();
+    expect(packRow(row!)).toBe("ホモビデオ\t\t#1\tsens¦gay porn video");
   });
 
   it("leaves out a written form that only a marked sense applies to, and a reading that only one does", () => {
@@ -278,11 +279,11 @@ describe("the stored row", () => {
         `<k_ele><keb>紙</keb><ke_pri>ichi1</ke_pri></k_ele><r_ele><reb>かみ</reb></r_ele>${sense(["n"], ["col"], ["paper", "sheet"])}${sense(["n"], [], ["one"])}`,
       ),
     );
-    expect(packRow(row ?? {})).toBe("かみ\t紙\tC~i#1\tcol¦paper¦sheet\t¦one");
+    expect(packRow(row!)).toBe("かみ\t紙\tC~i#1\tcol¦paper¦sheet\t¦one");
   });
 
   it("refuses a field with a tab, a line break or the sense break in it, which would be two fields", () => {
-    const row = (gloss, form = "b") => ({
+    const row = (gloss: string, form = "b") => ({
       reading: "a",
       forms: [form],
       senses: [{ marks: [], glosses: [gloss] }],
@@ -309,7 +310,7 @@ describe("the stored row", () => {
 });
 
 describe("cutting into pieces", () => {
-  const sorted = ["a", "a", "b", "c", "c", "c", "d", "e"].map((key, at) => [key, `${key}${at}`]);
+  const sorted = ["a", "a", "b", "c", "c", "c", "d", "e"].map((key, at) => [key, `${key}${at}`] as const);
 
   it("never splits a key across two pieces, and starts the first piece at nothing", () => {
     const pieces = cut(sorted, 5);
@@ -337,7 +338,7 @@ describe("cutting into pieces", () => {
 });
 
 describe("the priority a row keeps", () => {
-  const priorities = (...tags) =>
+  const priorities = (...tags: string[]) =>
     rowsOfEntry(
       entry(
         `<k_ele><keb>紙</keb>${tags.map((one) => `<ke_pri>${one}</ke_pri>`).join("")}</k_ele><r_ele><reb>かみ</reb></r_ele>${sense(["n"], [], ["paper"])}`,
@@ -349,15 +350,15 @@ describe("the priority a row keeps", () => {
     expect(priorityOf(["gai2", "spec1", "ichi2"])).toBe("jsh");
     expect(priorityOf(["nf12", "nf04"])).toBe("04");
     expect(priorityOf([])).toBe("");
-    expect(packRow(priorities("ichi1", "news1", "nf03") ?? {})).toBe("かみ\t紙\tC~ni03#1\t¦paper");
-    expect(packRow(priorities() ?? {})).toBe("かみ\t紙\t#1\t¦paper");
+    expect(packRow(priorities("ichi1", "news1", "nf03")!)).toBe("かみ\t紙\tC~ni03#1\t¦paper");
+    expect(packRow(priorities()!)).toBe("かみ\t紙\t#1\t¦paper");
   });
 
   it("is read back as the tags, and makes the rank the build makes", () => {
     for (const tags of [["ichi1", "news1", "nf03"], ["spec2"], ["gai2", "ichi2"], ["nf48"], ["news2", "gai1"], []]) {
       const row = priorities(...tags);
       expect(rankOfTags(priorityTags(row?.priority ?? "")), tags.join()).toBe(rankOf(tags));
-      expect(readRow(packRow(row ?? {})).priority).toBe(row?.priority);
+      expect(readRow(packRow(row!)).priority).toBe(row?.priority);
     }
     expect(priorityTags("ni03")).toEqual(["news1", "ichi1", "nf03"]);
   });
@@ -407,7 +408,8 @@ describe("the indexes by meaning and by kanji", () => {
       .join(""),
   );
   const index = indexesOf(dictionary);
-  const lineOf = (pairs, key) => pairs.find(([one]) => one === key)?.[1];
+  const lineOf = (pairs: readonly (readonly [string, string])[], key: string) =>
+    pairs.find(([one]) => one === key)?.[1];
 
   it("have a line for each term, with the readings of the words that have it, the commonest first", () => {
     expect(lineOf(index.meanings, "water")).toBe("water\tみず");
@@ -459,7 +461,7 @@ describe("the indexes by meaning and by kanji", () => {
   });
 
   it("put the words whose gloss is exactly the term first, the commonest of them, then the commonest that merely hold it", () => {
-    const word = (writing, priority, glosses) =>
+    const word = (writing: readonly [string, string], priority: string, glosses: readonly (readonly Gloss[])[]) =>
       `<entry>${entry(`<k_ele><keb>${writing[0]}</keb>${priority}</k_ele><r_ele><reb>${writing[1]}</reb></r_ele>${glosses.map((one) => sense(["n"], [], one)).join("")}`)}`;
     const drinks = rowsOfDictionary(
       [
@@ -517,8 +519,8 @@ describe("the indexes by meaning and by kanji", () => {
 });
 
 describe("a sense is left out in safe mode for a mark or for a gloss that names sex or the sex trade", () => {
-  const body = (misc, ...glosses) => sense(["n"], misc, glosses);
-  const unfit = (misc, ...glosses) => unfitSense(misc, body(misc, ...glosses));
+  const body = (misc: readonly string[], ...glosses: string[]) => sense(["n"], misc, glosses);
+  const unfit = (misc: readonly string[], ...glosses: string[]) => unfitSense(misc, body(misc, ...glosses));
 
   it("leaves out a marked sense, and a sense whose gloss names sex or the sex trade though JMdict marks nothing", () => {
     for (const mark of ["vulg", "X", "sens", "derog"]) expect(unfit([mark], "a"), mark).toBe(true);
@@ -597,10 +599,10 @@ describe("a sense is left out in safe mode for a mark or for a gloss that names 
     const rows = rowsOfEntry(
       entry(`<k_ele><keb>倅</keb></k_ele><r_ele><reb>せがれ</reb></r_ele>${body([], "my son")}${body([], "penis")}`),
     );
-    expect(rows[0].senses).toHaveLength(2);
-    expect(rows[0].clean.senses.map((one) => one.glosses[0])).toEqual(["my son"]);
+    expect(rows[0]!.senses).toHaveLength(2);
+    expect(rows[0]!.clean!.senses.map((one) => one.glosses[0])).toEqual(["my son"]);
     const only = rowsOfEntry(entry(`<r_ele><reb>ほるの</reb></r_ele>${body([], "pornography")}`));
-    expect(only[0].clean).toBeNull();
-    expect(packClean(only[0])).toBeNull();
+    expect(only[0]!.clean).toBeNull();
+    expect(packClean(only[0]!)).toBeNull();
   });
 });

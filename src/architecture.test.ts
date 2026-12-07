@@ -11,7 +11,7 @@ describe("the preserved architecture guide", () => {
     const tree = section.slice(section.indexOf("```text"), section.indexOf("```", section.indexOf("```text") + 7));
     const piece = /^x?[rfmkest]\d+\.data\.ts$/;
     const named = [...tree.matchAll(/[├└]── ([\w.-]+\.ts)\b/g)]
-      .map((match) => match[1])
+      .map((match) => match[1]!)
       .filter((name) => !piece.test(name))
       .sort();
     // The pieces of the words are written by scripts/build-words.ts, hundreds of them: the guide names the two that are not
@@ -26,7 +26,7 @@ describe("the preserved architecture guide", () => {
     expect(guide).toContain("s000.data.ts");
     expect(guide).toContain("xs0.data.ts");
     expect(guide).toContain("t00.data.ts");
-    const files = readdirSync("src", { recursive: true })
+    const files = readdirSync("src", { recursive: true, encoding: "utf8" })
       .filter(
         (path) =>
           path.endsWith(".ts") && !/\.(test|fixture)\./.test(path) && !/(^|[\\/])x?[rfmkest]\d+\.data\.ts$/.test(path),
