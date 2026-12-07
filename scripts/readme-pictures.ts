@@ -4,9 +4,10 @@
 import { takePictures } from "./readme-pictures-lib.mjs";
 
 const READY = 'html[data-ready="true"]';
-const address = (list, kanji, lang = "en") => `/?lang=${lang}&help=off&list=${list}&kanji=${encodeURIComponent(kanji)}`;
+const address = (list: string, kanji: string, lang = "en") =>
+  `/?lang=${lang}&help=off&list=${list}&kanji=${encodeURIComponent(kanji)}`;
 
-// `node scripts/readme-pictures.mjs words-conjugated` takes only the subjects named; the other pictures are left as they are.
+// `node scripts/readme-pictures.ts words-conjugated` takes only the subjects named; the other pictures are left as they are.
 const only = process.argv.length > 2 ? process.argv.slice(2) : undefined;
 
 await takePictures({
@@ -27,7 +28,7 @@ await takePictures({
           const buttons = [...grid.querySelectorAll("button")];
           const first = buttons[0].getBoundingClientRect().top;
           const second = buttons
-            .find((button) => button.getBoundingClientRect().top > first + 1)
+            .find((button) => button.getBoundingClientRect().top > first + 1)!
             .getBoundingClientRect().top;
           grid.style.maxHeight = `${(second - first) * 10}px`;
         });
@@ -118,8 +119,8 @@ await takePictures({
       target: ".setup",
       async prepare(page) {
         await page.locator('[data-testid="draw-toggle"]').click();
-        const box = await page.locator('[data-testid="draw-canvas"]').boundingBox();
-        const at = (x, y) => [box.x + box.width * x, box.y + box.height * y];
+        const box = (await page.locator('[data-testid="draw-canvas"]').boundingBox())!;
+        const at = (x: number, y: number): [number, number] => [box.x + box.width * x, box.y + box.height * y];
         // 日, in the order it is written: the left side, the top and right side with the middle bar, then the bottom.
         for (const stroke of [
           [
@@ -183,7 +184,8 @@ await takePictures({
         for (const item of [...list.children].slice(3)) item.remove();
         list.style.setProperty("display", "flex", "important");
         list.style.setProperty("width", "max-content", "important");
-        for (const item of list.children) item.style.setProperty("width", "236px", "important");
+        for (const item of list.querySelectorAll<HTMLElement>(":scope > *"))
+          item.style.setProperty("width", "236px", "important");
       });
     },
     icon: {

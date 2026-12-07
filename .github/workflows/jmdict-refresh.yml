@@ -3,7 +3,7 @@ name: JMdict refresh
 # THE WORDS, KEPT CURRENT. EDRDG's licence (clause 4, https://www.edrdg.org/edrdg/licence.html, read 2026-11-02) asks a
 # package that uses its files for "a procedure for regular updating… at least once a month".
 #
-# On the 1st of each month this fetches the newest JMdict and writes src/data/words/ again (scripts/build-words.mjs). If it
+# On the 1st of each month this fetches the newest JMdict and writes src/data/words/ again (scripts/build-words.ts). If it
 # changed, it pushes the new data to a branch, data/jmdict-YYYY-MM, and opens a pull request from it (or, when one is already
 # open for that branch, updates it), titled with the month and saying what to do: land it on main with a patch version in
 # CHANGELOG.md, then tag it. The run then ENDS GREEN: the pull request is the reminder. It used to fail on purpose, and every
@@ -33,9 +33,9 @@ jobs:
         with:
           node-version: 24
       - name: Fetch the newest JMdict and write the words again
-        run: node scripts/build-words.mjs
+        run: node scripts/build-words.ts
       - name: Fetch the newest JMdict_e_examp and Tatoeba's authors and write the examples again
-        run: node scripts/build-examples.mjs
+        run: node scripts/build-examples.ts
       - name: Leave the new words on a branch, with a pull request to land it
         env:
           GH_TOKEN: ${{ github.token }}
@@ -47,7 +47,7 @@ jobs:
           month="$(date -u +%Y-%m)"
           branch="data/jmdict-$month"
           title="The words from JMdict's newest release, $month"
-          body="JMdict changed the words. This branch is what scripts/build-words.mjs and scripts/build-examples.mjs write from its newest release.
+          body="JMdict changed the words. This branch is what scripts/build-words.ts and scripts/build-examples.ts write from its newest release.
 
           To land it: check the changes, add a patch version to CHANGELOG.md under Unreleased, merge it to main, and tag the version. Then delete the branch."
           git config user.name "$GITHUB_ACTOR"

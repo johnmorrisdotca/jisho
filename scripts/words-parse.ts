@@ -1,5 +1,5 @@
 // Reads JMdict into the rows of the words tables. Pure functions over the dictionary's text, so a test can hold them to real entries
-// and `scripts/build-words.mjs` only has to fetch the file and write what these return. Nothing here reads a file or a network.
+// and `scripts/build-words.ts` only has to fetch the file and write what these return. Nothing here reads a file or a network.
 //
 // One row is one reading of one entry: the reading, the written forms that go with it, flags, and its senses, each with the marks
 // JMdict gives it. A row also has the form it takes for children: the same without what carries one of four marks or a gloss that names sex or the sex trade. See
@@ -43,7 +43,7 @@ const BUILDING_WORDS =
  * first: sex as gender or as the other sex, "sexual selection", an "erection" of a monument, "rape" the plant, an
  * "adulteration", a "(sexual)" in brackets after "insertion".
  */
-export function adultGloss(text) {
+export function adultGloss(text: string) {
   const plain = text.replace(NEUTRAL_SEX, " ");
   return ADULT_GLOSS.test(BUILDING_WORDS.test(plain) ? plain.replace(/\berection\b/gi, " ") : plain);
 }
@@ -81,18 +81,19 @@ export const PRIORITY_LETTERS = {
 export const KIND_LETTERS = { g: "godan", i: "ichidan", a: "i-adjective", n: "na-adjective", s: "suru", k: "kuru" };
 
 const ENTITIES = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&apos;": "'" };
-const decode = (text) => text.replace(/&(?:amp|lt|gt|quot|apos);/g, (entity) => ENTITIES[entity]);
-const tags = (body, name) =>
+const decode = (text: string) =>
+  text.replace(/&(?:amp|lt|gt|quot|apos);/g, (entity) => ENTITIES[entity as keyof typeof ENTITIES]);
+const tags = (body: string, name: string) =>
   [...body.matchAll(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "g"))].map((match) => match[1]);
-const code = (text) => text.replace(/^&|;$/g, "");
+const code = (text: string) => text.replace(/^&|;$/g, "");
 
 /** The date of a JMdict file ("2026-11-02"), from its first comment, or null. */
-export function releaseOf(xml) {
+export function releaseOf(xml: string) {
   return /<!-- JMdict created: (\d{4}-\d{2}-\d{2}) -->/.exec(xml)?.[1] ?? null;
 }
 
 /** JMdict's part-of-speech codes as the letters of the kinds a conjugation reads. */
-export function kindLetters(codes) {
+export function kindLetters(codes: readonly string[]) {
   const letters = new Set();
   for (const one of codes) {
     if (/^v5/.test(one)) letters.add("g");
@@ -106,7 +107,7 @@ export function kindLetters(codes) {
 }
 
 /** One rank from JMdict's priority tags, lower being commoner: the newspaper band if there is one, else the lists' own two grades. */
-export function rankOf(priorities) {
+export function rankOf(priorities: readonly string[]) {
   const band = priorities.map((one) => /^nf(\d\d)$/.exec(one)).find(Boolean);
   if (band) return (Number(band[1]) - 1) * BAND_SIZE + BAND_SIZE / 2;
   if (priorities.some((one) => ["news1", "ichi1", "spec1", "gai1"].includes(one))) return 12_000;
@@ -115,7 +116,7 @@ export function rankOf(priorities) {
 }
 
 /** The priority tags of an entry as a row stores them: their letters in one fixed order, then the newspaper band's two digits. */
-export function priorityOf(priorities) {
+export function priorityOf(priorities: readonly string[]) {
   const letters = Object.entries(PRIORITY_LETTERS)
     .filter(([tag]) => priorities.includes(tag))
     .map(([, letter]) => letter)
@@ -128,7 +129,7 @@ export function priorityOf(priorities) {
  * The glosses of a sense, the one to show first first: a literal rendering, an explanation, a figurative sense or a trademark is
  * kept behind the plain ones, and a gloss that opens with a bracketed note is kept behind one that does not.
  */
-export function glossesOf(sense) {
+export function glossesOf(sense: string) {
   const glosses = [...sense.matchAll(/<gloss(\s[^>]*)?>([\s\S]*?)<\/gloss>/g)].map((match) => ({
     typed: match[1] !== undefined && /g_type="(lit|expl|fig|tm)"/.test(match[1]),
     text: decode(match[2].trim()),
@@ -140,14 +141,14 @@ export function glossesOf(sense) {
 }
 
 /** Whether a sense is left out in safe mode: it carries one of the marks, or a gloss (any of them, kept or not) names a sex act, a sex organ or the sex trade. */
-export function unfitSense(marks, body) {
+export function unfitSense(marks: readonly string[], body: string) {
   if (marks.some((one) => OUT_IN_SAFE_MODE.has(one))) return true;
   const glosses = tags(body, "gloss").map((gloss) => decode(gloss.trim()));
   return adultGloss(glosses.join(" ; ")) || ADULT_FIRST_GLOSS.test(glosses[0] ?? "");
 }
 
 /** Every `<entry>` of a JMdict file, as text. */
-export function entriesOf(xml) {
+export function entriesOf(xml: string) {
   return xml.split("<entry>").slice(1);
 }
 
@@ -164,7 +165,7 @@ export function entriesOf(xml) {
  *
  * @returns The rows, or none for an entry with no reading or no sense with a gloss.
  */
-export function rowsOfEntry(entry) {
+export function rowsOfEntry(entry: string) {
   const seq = /<ent_seq>(\d+)<\/ent_seq>/.exec(entry)?.[1];
   const id = seq === undefined ? undefined : Number(seq);
   const forms = tags(entry, "k_ele")
@@ -201,7 +202,7 @@ export function rowsOfEntry(entry) {
     })
     .filter((sense) => sense.glosses.length > 0);
   if (senses.length === 0) return [];
-  const shown = (list) => list.slice(0, SENSES_KEPT).map(({ marks, glosses }) => ({ marks, glosses }));
+  const shown = (list: typeof senses) => list.slice(0, SENSES_KEPT).map(({ marks, glosses }) => ({ marks, glosses }));
 
   const priorities = [
     ...forms.flatMap((form) => form.priorities),
@@ -253,13 +254,13 @@ export function rowsOfEntry(entry) {
 }
 
 /** Every row of a JMdict file, the commonest first and in the dictionary's order among equals. */
-export function rowsOfDictionary(xml) {
+export function rowsOfDictionary(xml: string) {
   const rows = entriesOf(xml).flatMap((entry, at) => rowsOfEntry(entry).map((row) => ({ ...row, at })));
   return rows.sort((a, b) => a.rank - b.rank || a.at - b.at);
 }
 
 /** A kana folded to hiragana: the katakana block moves down, ー and everything else stays. */
-export function foldKana(text) {
+export function foldKana(text: string) {
   return text.replace(/[ァ-ヶ]/g, (one) => String.fromCharCode(one.charCodeAt(0) - 0x60));
 }
 
@@ -267,23 +268,25 @@ export function foldKana(text) {
  * What a table is looked up by. A written form is looked up as NFKC makes it, so that １人 and 1人, ＣＤ and CD, ﾀﾋ and タヒ are
  * one key; a reading is that, folded to hiragana. The lookup (src/words-text.ts) makes the same keys of what it is asked.
  */
-export const formKey = (text) => text.normalize("NFKC");
-export const readingKey = (text) => foldKana(formKey(text));
+export const formKey = (text: string) => text.normalize("NFKC");
+export const readingKey = (text: string) => foldKana(formKey(text));
 
 const FIELD_BREAK = /[\t\n]/;
 const LIST_BREAK = /[\t\n|]/;
 
 /** A sense as one field: its marks joined by commas, then its glosses, apart by SENSE_BREAK. */
-function packSense(sense, reading) {
+function packSense(sense: WordRow["senses"][number], reading: string) {
   for (const part of [...sense.marks, ...sense.glosses])
     if (FIELD_BREAK.test(part) || part.includes(SENSE_BREAK) || (/,/.test(part) && sense.marks.includes(part)))
       throw new Error(`A separator in the row for ${reading}: ${part}`);
   return [sense.marks.join(","), ...sense.glosses].join(SENSE_BREAK);
 }
 
+export type WordRow = ReturnType<typeof rowsOfEntry>[number];
+
 /** A row as one line: reading, forms joined by "|", flags (the kinds, C and U, "~" and the priority, "#" and the entry's number in base 36), then one field for each sense. */
-export function packRow(row) {
-  const flags = `${row.kinds}${row.common ? "C" : ""}${row.usuallyKana ? "U" : ""}${row.priority ? `~${row.priority}` : ""}${Number.isFinite(row.id) ? `#${row.id.toString(36)}` : ""}`;
+export function packRow(row: WordRow) {
+  const flags = `${row.kinds}${row.common ? "C" : ""}${row.usuallyKana ? "U" : ""}${row.priority ? `~${row.priority}` : ""}${Number.isFinite(row.id) ? `#${row.id!.toString(36)}` : ""}`;
   for (const part of [row.reading, ...row.forms])
     if (LIST_BREAK.test(part)) throw new Error(`A separator in the row for ${row.reading}: ${part}`);
   return [row.reading, row.forms.join("|"), flags, ...row.senses.map((sense) => packSense(sense, row.reading))].join(
@@ -292,6 +295,6 @@ export function packRow(row) {
 }
 
 /** The line of the row as safe mode has it, or null when nothing of it is left: the same line as `packRow` where nothing was left out. */
-export function packClean(row) {
+export function packClean(row: WordRow) {
   return row.clean === null ? null : packRow({ ...row, ...row.clean });
 }

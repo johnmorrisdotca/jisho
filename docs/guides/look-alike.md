@@ -11,7 +11,7 @@ The pairs come from three scores. Two are Lars Yencken's, from his kanji confusi
 
 - **Strokes**, his stroke edit distance: how few stroke edits turn one into the other. It finds the pairs a stroke apart, 田 and 由, 土 and 士, which share no part a dictionary would name.
 - **Parts**, the radical measure of Yeh and Li: how much of their parts two kanji share. It finds 読 and 続, and 暑 and 署.
-- **Shape**, made here from the stroke paths of KanjiVG (CC BY-SA 3.0) by `scripts/build-shapes.mjs`, in the manner of the strokes measure: each kanji is its strokes in the order they are written, each stroke eight points along its path. Two kanji are lined up stroke to stroke; a stroke that matches costs how far its points are from its partner's, up to 1, and a stroke with no partner costs 1. The score is 100 less that cost as a share of the longer kanji's strokes. A kanji keeps its ten nearest, and a pair is kept when either is among the other's.
+- **Shape**, made here from the stroke paths of KanjiVG (CC BY-SA 3.0) by `scripts/build-shapes.ts`, in the manner of the strokes measure: each kanji is its strokes in the order they are written, each stroke eight points along its path. Two kanji are lined up stroke to stroke; a stroke that matches costs how far its points are from its partner's, up to 1, and a stroke with no partner costs 1. The score is 100 less that cost as a share of the longer kanji's strokes. A kanji keeps its ten nearest, and a pair is kept when either is among the other's.
 
 ## What a score means
 

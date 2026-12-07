@@ -1,8 +1,8 @@
 // Writes src/data/examples/ from JMdict_e_examp (the examples EDRDG attaches to the senses of JMdict) and the Tatoeba project's exports (the authors
 // of the sentences), so that every example is machine output anybody can make again and none is typed by hand.
 //
-//   node scripts/build-examples.mjs                     fetches the four files
-//   node scripts/build-examples.mjs <folder>            reads copies already in <folder>: JMdict_e.gz, JMdict_e_examp.gz,
+//   node scripts/build-examples.ts                     fetches the four files
+//   node scripts/build-examples.ts <folder>            reads copies already in <folder>: JMdict_e.gz, JMdict_e_examp.gz,
 //                                                       jpn_sentences_detailed.tsv.bz2, eng_sentences_detailed.tsv.bz2, links.tar.bz2
 //
 // Each sentence is read with Jisho's own `readText` (from src/, which Node 22.18 and later runs as it is), for its furigana, its level, and to see
@@ -19,18 +19,19 @@ import { createInterface } from "node:readline";
 import { pathToFileURL } from "node:url";
 import { gunzipSync } from "node:zlib";
 
-import { cut } from "./build-words.mjs";
+import { cut } from "./build-words.ts";
 import {
   examplesOfEntry,
   levelOfText,
+  type packExample,
   packExamples,
   RUBY_CLOSE,
   RUBY_OPEN,
   RUBY_START,
   rubyText,
-} from "./examples-parse.mjs";
-import { entriesOfDictionary, entryKey } from "./words-entries.mjs";
-import { entriesOf } from "./words-parse.mjs";
+} from "./examples-parse.ts";
+import { entriesOfDictionary, entryKey } from "./words-entries.ts";
+import { entriesOf } from "./words-parse.ts";
 
 const OUT = "src/data/examples";
 const FILES = {
@@ -50,7 +51,7 @@ const FILES = {
 const PIECE_BYTES = 48_000;
 
 /** The file of that name in `folder`, or fetched from its address into `folder` when there is no folder. */
-async function fileOf(key, folder) {
+async function fileOf(key: keyof typeof FILES, folder: string | undefined) {
   const [name, address] = FILES[key];
   if (folder !== undefined) {
     const path = join(folder, name);
@@ -69,10 +70,10 @@ async function fileOf(key, folder) {
   return path;
 }
 
-const sha256 = (path) => createHash("sha256").update(readFileSync(path)).digest("hex");
+const sha256 = (path: string) => createHash("sha256").update(readFileSync(path)).digest("hex");
 
 /** The lines of a bz2 file (or of the one file in a tar.bz2), read as the program decompresses them. */
-async function* linesOf(path) {
+async function* linesOf(path: string): AsyncGenerator<string> {
   const child = path.endsWith(".tar.bz2")
     ? spawn("tar", ["-xjOf", path], { stdio: ["ignore", "pipe", "inherit"] })
     : spawn("bzip2", ["-dc", path], { stdio: ["ignore", "pipe", "inherit"] });
@@ -80,8 +81,8 @@ async function* linesOf(path) {
 }
 
 /** The author of each wanted Japanese sentence, from the detailed export: sentence, language, text, user, added, changed. */
-async function japaneseAuthors(path, wanted) {
-  const authors = new Map();
+async function japaneseAuthors(path: string, wanted: ReadonlySet<number>) {
+  const authors = new Map<number, string>();
   for await (const line of linesOf(path)) {
     const [id, , , user] = line.split("\t");
     if (wanted.has(Number(id)) && user !== undefined && user !== "\\N") authors.set(Number(id), user);
@@ -90,8 +91,8 @@ async function japaneseAuthors(path, wanted) {
 }
 
 /** The translations of each wanted Japanese sentence, from the links export: sentence, translation. */
-async function translationsOf(path, wanted) {
-  const found = new Map();
+async function translationsOf(path: string, wanted: ReadonlySet<number>) {
+  const found = new Map<number, number[]>();
   for await (const line of linesOf(path)) {
     const [from, to] = line.split("\t");
     if (!wanted.has(Number(from))) continue;
@@ -101,8 +102,8 @@ async function translationsOf(path, wanted) {
 }
 
 /** The text and author of each wanted English sentence. */
-async function englishSentences(path, wanted) {
-  const found = new Map();
+async function englishSentences(path: string, wanted: ReadonlySet<number>) {
+  const found = new Map<number, { text: string; user: string | undefined }>();
   for await (const line of linesOf(path)) {
     const [id, , text, user] = line.split("\t");
     if (wanted.has(Number(id))) found.set(Number(id), { text, user: user === "\\N" ? undefined : user });
@@ -115,8 +116,14 @@ const LICENCE = ` * The sentences are from the Tatoeba project (https://tatoeba.
  * JMdict_e_examp's, of the Electronic Dictionary Research and Development Group, under the Creative Commons Attribution-ShareAlike 4.0 licence
  * and the Group's conditions: https://www.edrdg.org/edrdg/licence.html. This table is derived from them.`;
 
-const literal = (lines) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
-const dataFile = ({ summary, imports, type, name, body }) => `${imports}
+const literal = (lines: readonly string[]) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
+const dataFile = ({
+  summary,
+  imports,
+  type,
+  name,
+  body,
+}: Record<"summary" | "imports" | "type" | "name" | "body", string>) => `${imports}
 /**
  * ${summary} Written by \`scripts/build-examples.mjs\`, never edited by hand.
  *
@@ -124,9 +131,25 @@ ${LICENCE}
  */
 export const ${name}: ${type} = ${body};
 `;
-const pad = (at, count) => String(at).padStart(String(count - 1).length, "0");
+const pad = (at: number, count: number) => String(at).padStart(String(count - 1).length, "0");
 
-function writeSet({ prefix, pieces, summary, manifestFile, manifestName, manifestSummary, release }) {
+function writeSet({
+  prefix,
+  pieces,
+  summary,
+  manifestFile,
+  manifestName,
+  manifestSummary,
+  release,
+}: {
+  prefix: string;
+  pieces: ReturnType<typeof cut>;
+  summary: string;
+  manifestFile: string;
+  manifestName: string;
+  manifestSummary: string;
+  release: string;
+}) {
   for (const [at, piece] of pieces.entries()) {
     writeFileSync(
       `${OUT}/${prefix}${pad(at, pieces.length)}.data.ts`,
@@ -163,14 +186,16 @@ ${pieces.map((_piece, at) => `      () => import("./${prefix}${pad(at, pieces.le
 async function main() {
   const folder = process.argv[2];
   const paths = Object.fromEntries(
-    await Promise.all(Object.keys(FILES).map(async (key) => [key, await fileOf(key, folder)])),
+    await Promise.all(
+      (Object.keys(FILES) as (keyof typeof FILES)[]).map(async (key) => [key, await fileOf(key, folder)]),
+    ),
   );
   const sourceXml = gunzipSync(readFileSync(paths.examples)).toString("utf8");
   const release = /<!-- JMdict created: (\d{4}-\d{2}-\d{2}) -->/.exec(sourceXml)?.[1];
   if (release === undefined) throw new Error("No release date in JMdict_e_examp.");
 
   // Which senses of which entries safe mode leaves out, from the English file the words were made from.
-  const unfit = new Map();
+  const unfit = new Map<number, Set<number>>();
   for (const one of entriesOfDictionary(entriesOf(gunzipSync(readFileSync(paths.words)).toString("utf8")))) {
     unfit.set(one.id, new Set(one.senses.filter((sense) => sense.unfit).map((sense) => sense.number)));
   }
@@ -184,14 +209,18 @@ async function main() {
   const translations = await translationsOf(paths.links, sentences);
   const english = await englishSentences(paths.eng, new Set([...translations.values()].flat()));
 
-  const { readText } = await import(pathToFileURL("src/words.ts").href);
-  const { cacheLimit } = await import(pathToFileURL("src/words-pieces.ts").href);
-  const { levelOf } = await import(pathToFileURL("src/index.ts").href);
-  const { JLPT } = await import(pathToFileURL("src/data/jlpt.data.ts").href);
+  const { readText } = (await import(pathToFileURL("src/words.ts").href)) as typeof import("../src/words.ts");
+  const { cacheLimit } = (await import(
+    pathToFileURL("src/words-pieces.ts").href
+  )) as typeof import("../src/words-pieces.ts");
+  const { levelOf } = (await import(pathToFileURL("src/index.ts").href)) as typeof import("../src/index.ts");
+  const { JLPT } = (await import(
+    pathToFileURL("src/data/jlpt.data.ts").href
+  )) as typeof import("../src/data/jlpt.data.ts");
   cacheLimit.pieces = 600;
 
   // Each sentence once: its ruby, its level, and whether safe mode reads it as unfiltered mode does.
-  const made = new Map();
+  const made = new Map<string, { ruby: string; level: number | null; safe: boolean }>();
   for (const one of examples) {
     if (made.has(one.japanese)) continue;
     const text = one.japanese;
@@ -210,15 +239,15 @@ async function main() {
     });
   }
 
-  const full = new Map();
-  const kept = new Map();
+  const full = new Map<number, Parameters<typeof packExample>[0][]>();
+  const kept = new Map<number, Parameters<typeof packExample>[0][]>();
   const seen = new Set();
   let withAuthor = 0;
   for (const one of examples) {
     const key = `${one.id}:${one.sense}:${one.source}`;
     if (seen.has(key)) continue;
     seen.add(key);
-    const reading = made.get(one.japanese);
+    const reading = made.get(one.japanese)!;
     const wanted = (translations.get(one.source) ?? [])
       .map((id) => english.get(id))
       .find((sentence) => sentence?.text === one.english);
@@ -231,7 +260,7 @@ async function main() {
     };
     if (example.japaneseAuthor !== undefined && example.englishAuthor !== undefined) withAuthor++;
     full.set(one.id, [...(full.get(one.id) ?? []), example]);
-    if (reading.safe && !showsUnfit.has(one.source) && unfit.has(one.id) && !unfit.get(one.id).has(one.sense))
+    if (reading.safe && !showsUnfit.has(one.source) && unfit.has(one.id) && !unfit.get(one.id)!.has(one.sense))
       kept.set(one.id, [...(kept.get(one.id) ?? []), example]);
   }
   console.log(
@@ -239,9 +268,9 @@ async function main() {
   );
 
   const ids = [...full.keys()].sort((a, b) => a - b);
-  const lines = (map, which) =>
-    which.filter((id) => map.has(id)).map((id) => [entryKey(id), packExamples(id, map.get(id))]);
-  const same = (id) => JSON.stringify(full.get(id)) === JSON.stringify(kept.get(id));
+  const lines = (map: typeof full, which: readonly number[]) =>
+    which.filter((id) => map.has(id)).map((id) => [entryKey(id), packExamples(id, map.get(id)!)] as const);
+  const same = (id: number) => JSON.stringify(full.get(id)) === JSON.stringify(kept.get(id));
   const defaultPieces = cut(lines(kept, ids), PIECE_BYTES);
   const extraPieces = cut(
     lines(
@@ -274,7 +303,7 @@ async function main() {
     release,
   });
   recordSources(paths, release);
-  const kb = (pieces) =>
+  const kb = (pieces: ReturnType<typeof cut>) =>
     `${(Math.max(...pieces.map((piece) => Buffer.byteLength(piece.lines.join("\n")))) / 1e3).toFixed(0)} kB`;
   console.log(
     `${defaultPieces.length} pieces, the largest ${kb(defaultPieces)}; ${extraPieces.length} extra, the largest ${kb(extraPieces)}`,
@@ -282,7 +311,7 @@ async function main() {
 }
 
 /** Notes the files used in data-sources/sources.json: each one's address and SHA-256. */
-function recordSources(paths, release) {
+function recordSources(paths: Record<string, string>, release: string) {
   const file = "data-sources/sources.json";
   const sources = JSON.parse(readFileSync(file, "utf8"));
   const date = new Date().toISOString().slice(0, 10);
@@ -301,10 +330,13 @@ function recordSources(paths, release) {
     note: "Read for the authors of the sentences; the sentences themselves are those JMdict_e_examp holds.",
     retrieved: date,
     files: Object.fromEntries(
-      ["jpn", "eng", "links"].map((key) => [FILES[key][0], { address: FILES[key][1], sha256: sha256(paths[key]) }]),
+      (["jpn", "eng", "links"] as const).map((key) => [
+        FILES[key][0],
+        { address: FILES[key][1], sha256: sha256(paths[key]) },
+      ]),
     ),
   };
   writeFileSync(file, `${JSON.stringify(sources, null, 2)}\n`);
 }
 
-if (process.argv[1]?.endsWith("build-examples.mjs")) await main();
+if (process.argv[1]?.endsWith("build-examples.ts")) await main();

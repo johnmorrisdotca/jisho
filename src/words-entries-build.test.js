@@ -1,8 +1,8 @@
-// The whole entries are made by scripts/words-entries.mjs. These hold its rules to small entries written in JMdict's own shape.
+// The whole entries are made by scripts/words-entries.ts. These hold its rules to small entries written in JMdict's own shape.
 import { describe, expect, it } from "vitest";
 
-import { cleanEntry, entriesOfDictionary, entryKey, entryOf, idOf, packEntry } from "../scripts/words-entries.mjs";
-import { rowsOfEntry } from "../scripts/words-parse.mjs";
+import { cleanEntry, entriesOfDictionary, entryKey, entryOf, idOf, packEntry } from "../scripts/words-entries.ts";
+import { rowsOfEntry } from "../scripts/words-parse.ts";
 import { readEntry } from "./words-entry.ts";
 
 const entry = (body, id = 1_000_123) => `\n<ent_seq>${id}</ent_seq>\n${body}\n`;

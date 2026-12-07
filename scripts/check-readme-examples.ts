@@ -9,10 +9,10 @@ import { dirname, join } from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 
+import pkg from "../package.json" with { type: "json" };
 import { parts } from "./readme-lint.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
 const readme = readFileSync(join(root, "README.md"), "utf8").replace(/\r\n/g, "\n");
 const work = join(root, ".readme-examples");
 rmSync(work, { recursive: true, force: true });
@@ -40,14 +40,33 @@ if (typed.length) {
   writeFileSync(
     join(work, "tsconfig.json"),
     JSON.stringify({
-      compilerOptions: { target: "ES2022", lib: ["dom", "dom.iterable", "es2023"], module: "esnext", moduleResolution: "bundler", strict: true, noEmit: true, skipLibCheck: true, jsx: "react-jsx", types: [] },
+      compilerOptions: {
+        target: "ES2022",
+        lib: ["dom", "dom.iterable", "es2023"],
+        module: "esnext",
+        moduleResolution: "bundler",
+        strict: true,
+        noEmit: true,
+        skipLibCheck: true,
+        jsx: "react-jsx",
+        types: [],
+      },
       include: typed.map((block) => block.file.slice(work.length + 1)),
     }),
   );
-  const checked = spawnSync(process.execPath, [join(root, "node_modules", "typescript", "bin", "tsc"), "-p", join(work, "tsconfig.json")], { cwd: root, encoding: "utf8" });
+  const checked = spawnSync(
+    process.execPath,
+    [join(root, "node_modules", "typescript", "bin", "tsc"), "-p", join(work, "tsconfig.json")],
+    { cwd: root, encoding: "utf8" },
+  );
   if (checked.status !== 0) {
     failed += 1;
-    const lineOf = (text) => text.replace(/\.readme-examples\/line-(\d+)\.ts\((\d+),(\d+)\)/g, (_, block, row, column) => `README.md:${Number(block) + Number(row)}:${column} (block at line ${block})`);
+    const lineOf = (text: string) =>
+      text.replace(
+        /\.readme-examples\/line-(\d+)\.ts\((\d+),(\d+)\)/g,
+        (_, block: string, row: string, column: string) =>
+          `README.md:${Number(block) + Number(row)}:${column} (block at line ${block})`,
+      );
     console.error(`FAIL type check of the README's TypeScript blocks:\n${lineOf(checked.stdout + checked.stderr)}`);
   } else console.log(`ok   ${typed.length} TypeScript block${typed.length === 1 ? "" : "s"} type-check`);
 }
@@ -56,8 +75,13 @@ for (const block of blocks) {
   const ran = spawnSync(process.execPath, [block.file], { cwd: root, encoding: "utf8", timeout: 60_000 });
   if (ran.status !== 0) {
     failed += 1;
-    console.error(`FAIL README.md line ${block.line}: the block did not run\n${(ran.stderr || ran.stdout).trim().split("\n").slice(0, 12).join("\n")}`);
-  } else console.log(`ok   README.md line ${block.line} ran${ran.stdout.trim() ? `: ${ran.stdout.trim().split("\n").slice(0, 4).join(" | ").slice(0, 110)}` : ""}`);
+    console.error(
+      `FAIL README.md line ${block.line}: the block did not run\n${(ran.stderr || ran.stdout).trim().split("\n").slice(0, 12).join("\n")}`,
+    );
+  } else
+    console.log(
+      `ok   README.md line ${block.line} ran${ran.stdout.trim() ? `: ${ran.stdout.trim().split("\n").slice(0, 4).join(" | ").slice(0, 110)}` : ""}`,
+    );
 }
 rmSync(work, { recursive: true, force: true });
 if (failed) {

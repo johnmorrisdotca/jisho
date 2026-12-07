@@ -768,7 +768,7 @@ Jisho (辞書, *jisho*) is Japanese for a dictionary. This one holds Japanese wo
 
 ## Where it comes from, and where it is used
 
-Made from public sources by `scripts/build-data.mjs` and `scripts/build-words.mjs`, with the address, date and SHA-256 of each in [data-sources/sources.json](data-sources/sources.json):
+Made from public sources by `scripts/build-data.ts` and `scripts/build-words.ts`, with the address, date and SHA-256 of each in [data-sources/sources.json](data-sources/sources.json):
 
 - **KANJIDIC2** and **JMdict**, the property of the Electronic Dictionary Research and Development Group: CC BY-SA 4.0 and the Group's conditions. Each is fetched again every month, KANJIDIC2 by `edrdg-refresh.yml` and JMdict by `jmdict-refresh.yml`.
 - **Jonathan Waller's JLPT lists**, [tanos.co.uk](http://www.tanos.co.uk/jlpt/): CC BY. Read on 2026-10-31 from the Internet Archive's copies of 2020, because the site did not answer.

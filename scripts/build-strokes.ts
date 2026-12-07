@@ -1,8 +1,8 @@
 // Writes src/data/strokes/ from KanjiVG, so that the stroke order of every kanji is machine output anybody can make again,
 // in pieces of about 48 kB (20 kB gzipped), each holding some kanji, so that the stroke order of one kanji is one small fetch.
 //
-//   node scripts/build-strokes.mjs                    fetches KanjiVG's release
-//   node scripts/build-strokes.mjs kanjivg-main.zip   reads a copy already here
+//   node scripts/build-strokes.ts                    fetches KanjiVG's release
+//   node scripts/build-strokes.ts kanjivg-main.zip   reads a copy already here
 //
 // KanjiVG (https://kanjivg.tagaini.net, Ulrich Apel and its contributors) draws each kanji as one SVG path for each stroke, in the order the strokes
 // are written. It is under the Creative Commons Attribution-Share Alike 3.0 licence, which asks every file made from it to say so in its own header and
@@ -15,7 +15,7 @@ import { join } from "node:path";
 import process from "node:process";
 import { pathToFileURL } from "node:url";
 
-import { cut } from "./build-words.mjs";
+import { cut } from "./build-words.ts";
 
 const RELEASE = "r20260714";
 const URL_OF_ZIP = `https://github.com/KanjiVG/kanjivg/releases/download/${RELEASE}/kanjivg-${RELEASE.slice(1)}-main.zip`;
@@ -37,7 +37,7 @@ async function zipBytes() {
 }
 
 /** The paths of a KanjiVG file, the strokes in the order they are written (the ids end in -s1, -s2…). */
-export function pathsOfSvg(svg) {
+export function pathsOfSvg(svg: string) {
   return [...svg.matchAll(/<path id="kvg:[0-9a-f]+-s(\d+)"[^>]* d="([^"]*)"/g)]
     .map((match) => ({ at: Number(match[1]), d: match[2] }))
     .sort((a, b) => a.at - b.at)
@@ -53,14 +53,16 @@ async function main() {
     writeFileSync(join(work, "kanjivg.zip"), bytes);
     const unzipped = spawnSync("unzip", ["-qo", join(work, "kanjivg.zip"), "-d", work]);
     if (unzipped.status !== 0) throw new Error(`unzip failed: ${unzipped.stderr}`);
-    const { KANJI } = await import(pathToFileURL("src/data/kanji.data.ts").href);
-    const paths = {};
+    const { KANJI } = (await import(
+      pathToFileURL("src/data/kanji.data.ts").href
+    )) as typeof import("../src/data/kanji.data.ts");
+    const paths: Record<string, string> = {};
     const missing = [];
     const counted = [];
     for (const row of KANJI.rows) {
       const kanji = row[0];
       // A compatibility ideograph (神 as U+FA19) is drawn as the character it stands for.
-      const file = join(work, "kanji", `${kanji.normalize("NFKC").codePointAt(0).toString(16).padStart(5, "0")}.svg`);
+      const file = join(work, "kanji", `${kanji.normalize("NFKC").codePointAt(0)!.toString(16).padStart(5, "0")}.svg`);
       if (!existsSync(file)) {
         missing.push(kanji);
         continue;
@@ -87,8 +89,14 @@ const LICENCE = ` * Made from KanjiVG (https://kanjivg.tagaini.net), copyright U
  * the same licence: you are free to share and adapt it, with attribution to KanjiVG and a link to its website, and any work you make from it
  * may be distributed only under the same or a similar licence.`;
 
-const literal = (lines) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
-const file = ({ summary, imports, type, name, body }) => `${imports}
+const literal = (lines: readonly string[]) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
+const file = ({
+  summary,
+  imports,
+  type,
+  name,
+  body,
+}: Record<"summary" | "imports" | "type" | "name" | "body", string>) => `${imports}
 /**
  * ${summary} Written by \`scripts/build-strokes.mjs\` from KanjiVG ${RELEASE}, never edited by hand.
  *
@@ -96,13 +104,13 @@ ${LICENCE}
  */
 export const ${name}: ${type} = ${body};
 `;
-const pad = (at, count) => String(at).padStart(String(count - 1).length, "0");
+const pad = (at: number, count: number) => String(at).padStart(String(count - 1).length, "0");
 
 /** Each kanji as one line, kanji then its paths apart by "|", cut into pieces by kanji. */
-function writePieces(paths, release) {
+function writePieces(paths: Readonly<Record<string, string>>, release: string) {
   const sorted = Object.entries(paths)
     .sort((a, b) => (a[0] < b[0] ? -1 : 1))
-    .map(([kanji, strokes]) => [kanji, `${kanji}\t${strokes}`]);
+    .map(([kanji, strokes]) => [kanji, `${kanji}\t${strokes}`] as const);
   const pieces = cut(sorted, PIECE_BYTES);
   rmSync(OUT, { recursive: true, force: true });
   mkdirSync(OUT, { recursive: true });
@@ -139,7 +147,7 @@ ${pieces.map((_piece, at) => `      () => import("./t${pad(at, pieces.length)}.d
   );
 }
 
-function writeSource(sha256) {
+function writeSource(sha256: string) {
   const file = "data-sources/sources.json";
   const sources = JSON.parse(readFileSync(file, "utf8"));
   sources.kanjivg = {
@@ -154,4 +162,4 @@ function writeSource(sha256) {
   writeFileSync(file, `${JSON.stringify(sources, null, 2)}\n`);
 }
 
-if (process.argv[1]?.endsWith("build-strokes.mjs")) await main();
+if (process.argv[1]?.endsWith("build-strokes.ts")) await main();

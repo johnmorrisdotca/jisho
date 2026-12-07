@@ -1,4 +1,4 @@
-// The example sentences are made by scripts/examples-parse.mjs and scripts/build-examples.mjs. These hold the rules to small inputs.
+// The example sentences are made by scripts/examples-parse.ts and scripts/build-examples.ts. These hold the rules to small inputs.
 import { describe, expect, it } from "vitest";
 
 import {
@@ -9,7 +9,7 @@ import {
   RUBY_CLOSE,
   RUBY_OPEN,
   rubyText,
-} from "../scripts/examples-parse.mjs";
+} from "../scripts/examples-parse.ts";
 import { readExamples } from "./words-examples.ts";
 
 const entry = `<ent_seq>1234</ent_seq><sense><gloss>a</gloss></sense><sense><gloss>b</gloss>
