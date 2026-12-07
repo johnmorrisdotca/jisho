@@ -1,16 +1,18 @@
 // Writes src/data/ from public sources, so that every row is machine output anybody can make again and none is typed by hand.
 //
-//   node scripts/build-data.mjs                         fetches KANJIDIC2 from the EDRDG
-//   node scripts/build-data.mjs kanjidic2.xml.gz        reads a copy already here
+//   node scripts/build-data.ts                         fetches KANJIDIC2 from the EDRDG
+//   node scripts/build-data.ts kanjidic2.xml.gz        reads a copy already here
 //
 // The other sources are kept in data-sources/, with the address, date and SHA-256 of each in data-sources/sources.json:
-// Jonathan Waller's JLPT lists, read once through scripts/extract-jlpt.mjs, Lars Yencken's two kanji distance files, and
-// shape-pairs.tsv, which scripts/build-shapes.mjs makes from the stroke paths of KanjiVG.
+// Jonathan Waller's JLPT lists, read once through scripts/extract-jlpt.ts, Lars Yencken's two kanji distance files, and
+// shape-pairs.tsv, which scripts/build-shapes.ts makes from the stroke paths of KanjiVG.
 // Nothing here reads any other project's files, and no list of any kind from a commercial study service goes in.
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import process from "node:process";
 import { gunzipSync } from "node:zlib";
+
+import type { PackedKanji, PackedLookAlikes } from "../src/index.ts";
 
 const KANJIDIC2_URL = "http://ftp.edrdg.org/pub/Nihongo/kanjidic2.xml.gz";
 const OUT = "src/data";
@@ -34,7 +36,7 @@ async function kanjidicBytes() {
   return Buffer.from(await response.arrayBuffer());
 }
 
-const decode = (text) =>
+const decode = (text: string) =>
   text
     .replaceAll("&lt;", "<")
     .replaceAll("&gt;", ">")
@@ -54,12 +56,12 @@ const jlpt = Object.fromEntries(
 );
 const levelOf = new Map(LEVELS.flatMap((level) => [...jlpt[level]].map((kanji) => [kanji, level])));
 
-const rows = [];
-const grades = new Map([1, 2, 3, 4, 5, 6, 8, 9, 10].map((grade) => [grade, []]));
+const rows: PackedKanji["rows"][number][] = [];
+const grades = new Map<number, string[]>([1, 2, 3, 4, 5, 6, 8, 9, 10].map((grade) => [grade, []]));
 const seenInKanjidic = new Set();
 for (const match of xml.matchAll(/<character>[\s\S]*?<\/character>/g)) {
   const entry = match[0];
-  const literal = /<literal>([\s\S]*?)<\/literal>/.exec(entry)[1];
+  const literal = /<literal>([\s\S]*?)<\/literal>/.exec(entry)![1];
   seenInKanjidic.add(literal);
   const grade = Number(/<grade>(\d+)<\/grade>/.exec(entry)?.[1] ?? 0);
   if (!grades.has(grade)) {
@@ -67,11 +69,11 @@ for (const match of xml.matchAll(/<character>[\s\S]*?<\/character>/g)) {
       throw new Error(`${literal} is on Waller's ${levelOf.get(literal)} and has no school grade.`);
     continue;
   }
-  grades.get(grade).push(literal);
-  const texts = (pattern) => [...entry.matchAll(pattern)].map((one) => decode(one[1].trim()));
+  grades.get(grade)!.push(literal);
+  const texts = (pattern: RegExp) => [...entry.matchAll(pattern)].map((one) => decode(one[1].trim()));
   rows.push([
     literal,
-    Number(/<stroke_count>(\d+)<\/stroke_count>/.exec(entry)[1]),
+    Number(/<stroke_count>(\d+)<\/stroke_count>/.exec(entry)![1]),
     grade,
     levelOf.get(literal) ?? "",
     Number(/<freq>(\d+)<\/freq>/.exec(entry)?.[1] ?? 0),
@@ -84,8 +86,8 @@ for (const match of xml.matchAll(/<character>[\s\S]*?<\/character>/g)) {
 for (const kanji of levelOf.keys()) if (!seenInKanjidic.has(kanji)) throw new Error(`${kanji} is not in KANJIDIC2.`);
 
 const inTable = new Set(rows.map((row) => row[0]));
-const read = (file) => {
-  const scores = new Map();
+const read = (file: string) => {
+  const scores = new Map<string, number>();
   for (const line of readFileSync(`data-sources/look-alike/${file}`, "utf8").split("\n")) {
     const [kanji, ...rest] = line.trim().split(/\s+/);
     for (let at = 0; at + 1 < rest.length; at += 2) {
@@ -97,9 +99,9 @@ const read = (file) => {
 };
 const strokes = read("jyouyou__strokeEditDistance.csv");
 const parts = read("jyouyou__yehAndLiRadical.csv");
-const percent = (score) => Math.round(score * 100);
+const percent = (score: number) => Math.round(score * 100);
 const scoredByYencken = new Set([...strokes.keys(), ...parts.keys()].flatMap((pair) => [...pair]));
-const yencken = [...new Set([...strokes.keys(), ...parts.keys()])]
+const yencken: PackedLookAlikes["pairs"][number][] = [...new Set([...strokes.keys(), ...parts.keys()])]
   .filter((pair) => [...pair].every((kanji) => inTable.has(kanji)))
   .filter((pair) => (strokes.get(pair) ?? 0) >= KEEP_STROKES || (parts.get(pair) ?? 0) >= KEEP_PARTS)
   .map((pair) => [pair, percent(strokes.get(pair) ?? 0), percent(parts.get(pair) ?? 0)]);
@@ -107,9 +109,9 @@ const held = new Set(yencken.map(([pair]) => pair));
 const shapeCandidates = readFileSync("data-sources/look-alike/shape-pairs.tsv", "utf8")
   .split("\n")
   .filter((line) => line !== "")
-  .map((line) => [line.split("\t")[0], Number(line.split("\t")[1])])
+  .map((line) => [line.split("\t")[0], Number(line.split("\t")[1])] as const)
   .filter(([pair]) => !held.has(pair) && [...pair].every((kanji) => inTable.has(kanji)));
-const unscored = (pair) => [...pair].some((kanji) => !scoredByYencken.has(kanji));
+const unscored = (pair: string) => [...pair].some((kanji) => !scoredByYencken.has(kanji));
 const keptByShape = new Map(
   shapeCandidates.filter(([pair, shape]) => shape >= KEEP_SHAPE || (unscored(pair) && shape >= KEEP_SHAPE_NEW)),
 );
@@ -120,7 +122,7 @@ for (const kanji of [...inTable].filter((one) => !scoredByYencken.has(one) && !k
     .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))[0];
   if (nearest !== undefined) keptByShape.set(nearest[0], nearest[1]);
 }
-const shapes = [...keptByShape].map(([pair, shape]) => [pair, 0, 0, shape]);
+const shapes = [...keptByShape].map(([pair, shape]) => [pair, 0, 0, shape] as const);
 const pairs = [...yencken, ...shapes].sort((a, b) => (a[0] < b[0] ? -1 : 1));
 
 const EDRDG = ` * KANJIDIC2 is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
@@ -134,7 +136,7 @@ const YENCKEN = ` * The scores by strokes and by parts are Lars Yencken's, from 
  * https://creativecommons.org/licenses/by-sa/3.0/). The table is derived from both and is under CC BY-SA 3.0.`;
 
 mkdirSync(OUT, { recursive: true });
-const example = (name, entry) => ` *
+const example = (name: string, entry: string) => ` *
  * @example
  * \`\`\`ts
  * import { ${name} } from "@johnmorrisdotca/jisho/${entry}";

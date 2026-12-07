@@ -7,7 +7,7 @@ description: "How the source is laid out, and why."
 
 ## Architecture
 
-The main entry holds types and plain functions and no data. Each table is an entry point of its own, so a page pays only for what it imports. `src/data/` is machine output, written by `scripts/build-data.mjs`, and `src/data/words/` by `scripts/build-words.mjs`. The words are the one table cut into pieces: `words-load.ts` finds the piece a lookup needs and `words-pieces.ts` fetches it, once however many lookups ask at the same moment, with one retry and a typed error. The indexes that find words by meaning and by kanji are pieces of their own, which `words-search.ts` fetches only when one of those lookups is made.
+The main entry holds types and plain functions and no data. Each table is an entry point of its own, so a page pays only for what it imports. `src/data/` is machine output, written by `scripts/build-data.ts`, and `src/data/words/` by `scripts/build-words.ts`. The words are the one table cut into pieces: `words-load.ts` finds the piece a lookup needs and `words-pieces.ts` fetches it, once however many lookups ask at the same moment, with one retry and a typed error. The indexes that find words by meaning and by kanji are pieces of their own, which `words-search.ts` fetches only when one of those lookups is made.
 
 ```text
 src/

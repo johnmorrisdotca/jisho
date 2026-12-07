@@ -2,7 +2,7 @@
 // Run only when a list is taken again: the lists in the repository are what the build reads, so that the build needs no
 // network for them. Each row of a page's table starts with its kanji; the order on the page is kept.
 //
-//   node scripts/extract-jlpt.mjs <folder holding n1.html … n5.html>
+//   node scripts/extract-jlpt.ts <folder holding n1.html … n5.html>
 //
 // Waller's site says everything on it that he is not selling is under Creative Commons "BY", and asks for a credit:
 // http://www.tanos.co.uk/jlpt/sharing/. data-sources/sources.json says which copy of each page was read.
@@ -13,7 +13,7 @@ import process from "node:process";
 
 const folder = process.argv[2];
 if (folder === undefined) {
-  console.error("Usage: node scripts/extract-jlpt.mjs <folder holding n1.html … n5.html>");
+  console.error("Usage: node scripts/extract-jlpt.ts <folder holding n1.html … n5.html>");
   process.exit(1);
 }
 for (const level of [1, 2, 3, 4, 5]) {

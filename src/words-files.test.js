@@ -48,7 +48,7 @@ describe("the files a default lookup fetches", () => {
 
   it("hold no sense JMdict marks vulgar, derogatory or sensitive, in the row of the word that has it", () => {
     // [the word's reading, the text of the marked sense]. JMdict's marks are its own and are not complete: a sense it has not marked
-    // is left out by its gloss (scripts/words-parse.mjs), and the next test holds that.
+    // is left out by its gloss (scripts/words-parse.ts), and the next test holds that.
     const unfit = [
       ["ハーモニカ", "cunnilingus"], // vulgar
       ["しゃくはち", "blow job"],

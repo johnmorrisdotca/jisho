@@ -4,7 +4,7 @@ name: EDRDG refresh
 # https://www.edrdg.org/edrdg/licence.html, read 2026-10-31) asks a package that uses its
 # files for "a procedure for regular updating… at least once a month".
 #
-# On the 1st of each month this fetches the newest KANJIDIC2 and writes src/data/ again (scripts/build-data.mjs). If it changed,
+# On the 1st of each month this fetches the newest KANJIDIC2 and writes src/data/ again (scripts/build-data.ts). If it changed,
 # it pushes the new data to a branch, data/edrdg-YYYY-MM, and opens a pull request from it (or, when one is already open for
 # that branch, updates it), titled with the month and saying what to do: land it on main with a patch version in CHANGELOG.md,
 # then tag it. The run then ENDS GREEN: the pull request is the reminder. It used to fail on purpose, and every month with new
@@ -34,7 +34,7 @@ jobs:
         with:
           node-version: 24
       - name: Fetch the newest files and write the data again
-        run: node scripts/build-data.mjs
+        run: node scripts/build-data.ts
       - name: Leave the new data on a branch, with a pull request to land it
         env:
           GH_TOKEN: ${{ github.token }}
@@ -46,7 +46,7 @@ jobs:
           month="$(date -u +%Y-%m)"
           branch="data/edrdg-$month"
           title="The grades, readings and meanings from EDRDG's newest KANJIDIC2, $month"
-          body="EDRDG's KANJIDIC2 changed the data. This branch is what scripts/build-data.mjs writes from its newest release.
+          body="EDRDG's KANJIDIC2 changed the data. This branch is what scripts/build-data.ts writes from its newest release.
 
           To land it: check the changes, add a patch version to CHANGELOG.md under Unreleased, merge it to main, and tag the version. Then delete the branch."
           git config user.name "$GITHUB_ACTOR"

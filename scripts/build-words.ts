@@ -1,8 +1,8 @@
 // Writes src/data/words/ from JMdict, so that every row of the words is machine output anybody can make again and none is typed
 // by hand.
 //
-//   node scripts/build-words.mjs                  fetches JMdict_e from the EDRDG
-//   node scripts/build-words.mjs JMdict_e.gz      reads a copy already here
+//   node scripts/build-words.ts                  fetches JMdict_e from the EDRDG
+//   node scripts/build-words.ts JMdict_e.gz      reads a copy already here
 //
 // It writes the default words, which hold only what safe mode keeps: the common words (about 26,000 rows, one file), then the
 // whole dictionary twice over, in pieces small enough for one lookup to fetch one: the rows by reading, and an index from each
@@ -13,9 +13,9 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import process from "node:process";
 import { gunzipSync } from "node:zlib";
-import { cleanEntry, entriesOfDictionary, entryKey, packEntry } from "./words-entries.mjs";
-import { entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.mjs";
-import { indexesOf, patched, tablesOf } from "./words-tables.mjs";
+import { cleanEntry, entriesOfDictionary, entryKey, packEntry } from "./words-entries.ts";
+import { entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.ts";
+import { indexesOf, patched, tablesOf } from "./words-tables.ts";
 
 const JMDICT_URL = "http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz";
 const OUT = "src/data/words";
@@ -48,18 +48,18 @@ async function jmdictBytes() {
  * where `start` is the shortest text that sorts after the last key of the piece before and not after the first key of this one:
  * a lookup finds a key's piece by comparing it with the starts, and the manifest stays small.
  */
-export function cut(sorted, bytes) {
+export function cut(sorted: readonly (readonly [key: string, line: string])[], bytes: number) {
   const pieces = [];
-  let current = null;
+  let current: { start: string; lines: string[] } | null = null;
   let size = 0;
-  let last = null;
+  let last: string | null = null;
   for (const [key, line] of sorted) {
     if (current === null || (size >= bytes && key !== last)) {
       let start = "";
       if (current !== null) {
         const characters = [...key];
         let length = 1;
-        while (characters.slice(0, length).join("") <= last) length++;
+        while (characters.slice(0, length).join("") <= last!) length++;
         start = characters.slice(0, length).join("");
       }
       current = { start, lines: [] };
@@ -77,10 +77,24 @@ const EDRDG = ` * JMdict is the property of the Electronic Dictionary Research a
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
  * This table is derived from it and is under the same licence.`;
 
-const rowsLiteral = (lines) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
+const rowsLiteral = (lines: readonly string[]) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
 
 /** The text of a data file: its licence first, then the rows, one to a line so that a month's change reads row by row. */
-function dataFile({ summary, type, name, entry, body, imports }) {
+function dataFile({
+  summary,
+  type,
+  name,
+  entry,
+  body,
+  imports,
+}: {
+  summary: string;
+  type: string;
+  name: string;
+  entry?: string;
+  body: string;
+  imports: string;
+}) {
   const example =
     entry === undefined
       ? ""
@@ -102,7 +116,7 @@ export const ${name}: ${type} = ${body};
 `;
 }
 
-function main(zipped) {
+function main(zipped: Buffer) {
   const sha256 = createHash("sha256").update(zipped).digest("hex");
   const xml = gunzipSync(zipped).toString("utf8");
   const release = releaseOf(xml);
@@ -121,7 +135,8 @@ function main(zipped) {
 
   rmSync(OUT, { recursive: true, force: true });
   mkdirSync(OUT, { recursive: true });
-  const pieceName = (prefix, at, count) => `${prefix}${String(at).padStart(String(count - 1).length, "0")}`;
+  const pieceName = (prefix: string, at: number, count: number) =>
+    `${prefix}${String(at).padStart(String(count - 1).length, "0")}`;
 
   writeFileSync(
     `${OUT}/common.data.ts`,
@@ -159,15 +174,15 @@ ${rowsLiteral(commonPatch)}
     }),
   );
 
-  const loaders = (prefix, pieces) =>
+  const loaders = (prefix: string, pieces: ReturnType<typeof cut>) =>
     pieces
       .map(
         (_piece, at) =>
           `      () => import("./${pieceName(prefix, at, pieces.length)}.data.ts").then((one) => one.PIECE),`,
       )
       .join("\n");
-  const starts = (pieces) => pieces.map((piece) => JSON.stringify(piece.start)).join(", ");
-  const writePieces = (prefix, pieces, summary) => {
+  const starts = (pieces: ReturnType<typeof cut>) => pieces.map((piece) => JSON.stringify(piece.start)).join(", ");
+  const writePieces = (prefix: string, pieces: ReturnType<typeof cut>, summary: string) => {
     for (const [at, piece] of pieces.entries()) {
       writeFileSync(
         `${OUT}/${pieceName(prefix, at, pieces.length)}.data.ts`,
@@ -266,7 +281,7 @@ ${loaders("xf", extraFormPieces)}
   // The indexes that find words by meaning and by kanji, in pieces of their own with a manifest of their own, so that a lookup by
   // reading never fetches or names them. Each line says which readings to fetch, and the lookup then reads those rows as usual.
   const indexes = indexesOf(rows);
-  const indexSets = [
+  const indexSources = [
     [
       "meanings",
       "m",
@@ -289,7 +304,8 @@ ${loaders("xf", extraFormPieces)}
       indexes.extraKanji,
       "Kanji in the written forms, whole as JMdict has them, for each kanji whose words are not the same in safe mode. Only for a lookup that asks for everything",
     ],
-  ].map(([name, prefix, bytes, pairs, summary]) => ({
+  ] as const;
+  const indexSets = indexSources.map(([name, prefix, bytes, pairs, summary]) => ({
     name,
     prefix,
     pieces: cut(pairs, bytes),
@@ -302,7 +318,7 @@ ${loaders("xf", extraFormPieces)}
       pieces,
       `${summary}, each: the key, then the readings of the words that have it joined by "|", the commonest first.`,
     );
-  const manifestOf = (file, name, sets, summary) =>
+  const manifestOf = (file: string, name: string, sets: typeof indexSets, summary: string) =>
     writeFileSync(
       `${OUT}/${file}`,
       dataFile({
@@ -371,7 +387,7 @@ ${loaders(one.prefix, one.pieces)}
     extraEntryPieces,
     "The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything.",
   );
-  const entryManifest = (file, name, pieces, prefix, summary) =>
+  const entryManifest = (file: string, name: string, pieces: ReturnType<typeof cut>, prefix: string, summary: string) =>
     writeFileSync(
       `${OUT}/${file}`,
       dataFile({
@@ -407,9 +423,9 @@ ${loaders(prefix, pieces)}
   );
 
   recordSource({ release, sha256 });
-  const kb = (n) => `${(n / 1e3).toFixed(0)} kB`;
-  const size = (pieces) => pieces.map((piece) => Buffer.byteLength(piece.lines.join("\n")));
-  const bytes = (lines) => Buffer.byteLength(lines.join("\n"));
+  const kb = (n: number) => `${(n / 1e3).toFixed(0)} kB`;
+  const size = (pieces: ReturnType<typeof cut>) => pieces.map((piece) => Buffer.byteLength(piece.lines.join("\n")));
+  const bytes = (lines: readonly string[]) => Buffer.byteLength(lines.join("\n"));
   console.log(`JMdict ${release}, SHA-256 ${sha256}`);
   for (const one of indexSets)
     console.log(
@@ -429,7 +445,7 @@ ${loaders(prefix, pieces)}
 }
 
 /** Notes the file used in data-sources/sources.json, beside the other sources: its address, date and SHA-256. */
-function recordSource({ release, sha256 }) {
+function recordSource({ release, sha256 }: { release: string; sha256: string }) {
   const file = "data-sources/sources.json";
   const sources = JSON.parse(readFileSync(file, "utf8"));
   sources.jmdict = {
@@ -443,4 +459,4 @@ function recordSource({ release, sha256 }) {
   writeFileSync(file, `${JSON.stringify(sources, null, 2)}\n`);
 }
 
-if (process.argv[1]?.endsWith("build-words.mjs")) main(await jmdictBytes());
+if (process.argv[1]?.endsWith("build-words.ts")) main(await jmdictBytes());

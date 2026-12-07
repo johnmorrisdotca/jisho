@@ -109,7 +109,7 @@
   "lookAlikeShape": {
     "madeFrom": "kanjivg",
     "file": "data-sources/look-alike/shape-pairs.tsv",
-    "script": "scripts/build-shapes.mjs",
+    "script": "scripts/build-shapes.ts",
     "licence": "CC BY-SA 3.0",
     "note": "Pairs scored from the stroke paths of KanjiVG release r20260714 (the paths in src/data/strokes/); derived from it, so under its licence.",
     "made": "2026-11-04"

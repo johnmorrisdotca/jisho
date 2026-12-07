@@ -1,19 +1,19 @@
 // What the rows of the dictionary are sorted into: the default tables, which hold only what safe mode keeps, and the extra
-// ones, which hold everything those leave out. Pure functions over the rows `words-parse.mjs` makes, so a test can hold them to
-// small dictionaries and `build-words.mjs` only has to cut them into files.
+// ones, which hold everything those leave out. Pure functions over the rows `words-parse.ts` makes, so a test can hold them to
+// small dictionaries and `build-words.ts` only has to cut them into files.
 //
 // The rule that decides everything here: nothing that safe mode leaves out is in a default table. A word of which every sense is
 // marked is not in one at all; a sense, a written form or a reading that is marked is not either. What is left out goes in the
 // extra tables, which a host fetches only in unfiltered mode.
-import { formKey, packClean, packRow, readingKey, UNRANKED } from "./words-parse.mjs";
+import { formKey, packClean, packRow, readingKey, UNRANKED, type WordRow } from "./words-parse.ts";
 
 /** Readings that are not all kana (a middle dot is kana here, as it is in loanwords): they are looked up like a written form. */
 export const KANA_TEXT = /^[ぁ-ゖゝ-ゟァ-ヺ・-ヿ]+$/;
 
 /** For each written form (and each reading that is not kana alone, which is asked for like one), its readings, the commonest word's first. */
-function formIndex(pairs) {
-  const readingsOf = new Map();
-  const add = (form, reading) => {
+function formIndex(pairs: readonly (readonly [string, readonly string[]])[]) {
+  const readingsOf = new Map<string, string[]>();
+  const add = (form: string, reading: string) => {
     const held = readingsOf.get(form) ?? [];
     if (!held.includes(reading)) held.push(reading);
     readingsOf.set(form, held);
@@ -26,13 +26,14 @@ function formIndex(pairs) {
 }
 
 /** The lines of each key, in the order the lines come in. */
-function byKey(entries) {
-  const held = new Map();
+function byKey(entries: readonly (readonly [string, string])[]) {
+  const held = new Map<string, string[]>();
   for (const [key, line] of entries) held.set(key, [...(held.get(key) ?? []), line]);
   return held;
 }
 
-const same = (a, b) => a.length === b.length && a.every((one, at) => one === b[at]);
+const same = (a: readonly string[], b: readonly string[]) =>
+  a.length === b.length && a.every((one, at) => one === b[at]);
 
 /**
  * The tables of a list of rows, commonest first.
@@ -44,7 +45,7 @@ const same = (a, b) => a.length === b.length && a.every((one, at) => one === b[a
  *   `forms`: the default index as [form, line] sorted by form, and `extraForms` the same for each form whose readings differ;
  *   `counts`.
  */
-export function tablesOf(rows) {
+export function tablesOf(rows: readonly WordRow[]) {
   const full = rows.map(packRow);
   const clean = rows.map(packClean);
 
@@ -67,17 +68,19 @@ export function tablesOf(rows) {
       const [x, y] = [readingKey(rows[a].reading), readingKey(rows[b].reading)];
       return x < y ? -1 : x > y ? 1 : a - b;
     });
-  const readings = order.filter((at) => clean[at] !== null).map((at) => [readingKey(rows[at].reading), clean[at]]);
+  const readings = order
+    .filter((at) => clean[at] !== null)
+    .map((at) => [readingKey(rows[at].reading), clean[at]!] as const);
   const fullByReading = byKey(order.map((at) => [readingKey(rows[at].reading), full[at]]));
   const cleanByReading = byKey(readings);
   const extraReadings = [...fullByReading]
     .filter(([key, lines]) => !same(lines, cleanByReading.get(key) ?? []))
-    .flatMap(([key, lines]) => lines.map((line) => [key, line]));
+    .flatMap(([key, lines]) => lines.map((line) => [key, line] as const));
 
   // The index of written forms.
   const fullIndex = formIndex(rows.map((row) => [row.reading, row.forms]));
-  const cleanIndex = formIndex(rows.filter((row) => row.clean !== null).map((row) => [row.reading, row.clean.forms]));
-  const lineOf = (form, held) => [form, `${form}\t${held.join("|")}`];
+  const cleanIndex = formIndex(rows.filter((row) => row.clean !== null).map((row) => [row.reading, row.clean!.forms]));
+  const lineOf = (form: string, held: readonly string[]) => [form, `${form}\t${held.join("|")}`] as const;
   const forms = [...cleanIndex].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([form, held]) => lineOf(form, held));
   const extraForms = [...fullIndex]
     .filter(([form, held]) => !same(held, cleanIndex.get(form) ?? []))
@@ -101,7 +104,7 @@ export function tablesOf(rows) {
 }
 
 /** What a patch makes of the default common rows: every common row as JMdict has it. Mirrors the reader in src/words.ts. */
-export function patched(common, patch) {
+export function patched(common: readonly string[], patch: readonly string[]) {
   const insertions = patch.filter((one) => one.split("\t")[1] === "i").length;
   const edits = new Map(
     patch.map((one) => {
@@ -166,7 +169,7 @@ export const MEANING_EXACT = 10;
 export const KANJI_CAP = 60;
 
 /** The terms of a text in order, as they follow each other: the same rule as `termsInOrder` in src/words-text.ts. */
-export function termsInOrder(text) {
+export function termsInOrder(text: string) {
   const found =
     text
       .normalize("NFKC")
@@ -177,22 +180,22 @@ export function termsInOrder(text) {
 }
 
 /** The terms of a text, once each: the same rule as `termsOf` in src/words-text.ts. */
-export function termsOf(text) {
+export function termsOf(text: string) {
   return [...new Set(termsInOrder(text))];
 }
 
 /** Two terms that follow each other, as the index keys them. */
-export const pairKey = (first, second) => `${first} ${second}`;
+export const pairKey = (first: string, second: string) => `${first} ${second}`;
 
 const HAN = /\p{Script=Han}/u;
 /** The kanji in some written forms, once each: the iteration mark is not one. */
-export function kanjiOfForms(forms) {
+export function kanjiOfForms(forms: readonly string[]) {
   return [...new Set(forms.flatMap((form) => [...formKey(form)]).filter((one) => HAN.test(one) && one !== "々"))];
 }
 
 /** For each key, the readings of the rows that have it, the commonest word's first, at most `cap` of them. `keysOf` says the keys of a row. */
-function refsByKey(rows, keysOf, cap) {
-  const index = new Map();
+function refsByKey(rows: readonly WordRow[], keysOf: (row: WordRow) => string[], cap: number) {
+  const index = new Map<string, string[]>();
   for (const row of rows) {
     for (const key of keysOf(row)) {
       const held = index.get(key);
@@ -204,7 +207,7 @@ function refsByKey(rows, keysOf, cap) {
 }
 
 /** A gloss without its asides: "water (esp. cool or cold)" is "water". The same rule as `withoutAsides` in src/words-text.ts. */
-export function withoutAsides(gloss) {
+export function withoutAsides(gloss: string) {
   let text = gloss;
   for (let before = ""; before !== text; ) {
     before = text;
@@ -226,12 +229,12 @@ export const EXACT_PENALTY = 20_000;
  * as its second sense's second gloss). A word JMdict ranks has every term of every gloss it keeps; a word it does not rank, which
  * is most of the dictionary, has the terms of its first gloss alone, so that the index is a few megabytes and not thirty.
  */
-export function meaningKeys(row, senses) {
+export function meaningKeys(row: Pick<WordRow, "rank">, senses: readonly Pick<WordRow["senses"][number], "glosses">[]) {
   const ranked = row.rank < UNRANKED;
   const glosses = senses.flatMap((sense) => sense.glosses);
-  const keys = new Map();
-  const add = (key, tier) => keys.set(key, Math.min(keys.get(key) ?? HOLDS, tier));
-  const tierOf = (at) => (at === 0 ? HEADLINE : EXACT);
+  const keys = new Map<string, number>();
+  const add = (key: string, tier: number) => keys.set(key, Math.min(keys.get(key) ?? HOLDS, tier));
+  const tierOf = (at: number) => (at === 0 ? HEADLINE : EXACT);
   for (const [at, gloss] of (ranked ? glosses : glosses.slice(0, 1)).entries()) {
     // A gloss that is one term once its asides are left out and the words every gloss has ("go (board game)", "to go") is exactly
     // that term; the terms of its asides only hold it.
@@ -257,11 +260,11 @@ export function meaningKeys(row, senses) {
  * in all. `rows` come commonest first. This is what makes `drink` give 飲む: the commonest twenty words that merely hold the term
  * would not.
  */
-function refsByMeaning(rows, cap, exactMost) {
-  const index = new Map();
+function refsByMeaning(rows: readonly WordRow[], cap: number, exactMost: number) {
+  const index = new Map<string, Map<string, { tier: number; score: number }>>();
   for (const row of rows) {
     for (const [key, tier] of meaningKeys(row, row.senses)) {
-      const held = index.get(key) ?? new Map();
+      const held = index.get(key) ?? new Map<string, { tier: number; score: number }>();
       index.set(key, held);
       const was = held.get(row.reading);
       const score = row.rank + (tier === EXACT ? EXACT_PENALTY : 0);
@@ -275,16 +278,17 @@ function refsByMeaning(rows, cap, exactMost) {
     [...index].map(([key, held]) => {
       const readings = [...held.keys()];
       const first = readings
-        .filter((reading) => held.get(reading).tier !== HOLDS)
-        .sort((a, b) => held.get(a).score - held.get(b).score)
+        .filter((reading) => held.get(reading)!.tier !== HOLDS)
+        .sort((a, b) => held.get(a)!.score - held.get(b)!.score)
         .slice(0, exactMost);
       return [key, [...first, ...readings.filter((reading) => !first.includes(reading)).slice(0, cap - first.length)]];
     }),
   );
 }
 
-const lineOf = ([key, readings]) => [key, `${key}\t${readings.join("|")}`];
-const sortedLines = (index) => [...index].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(lineOf);
+const lineOf = ([key, readings]: [string, string[]]) => [key, `${key}\t${readings.join("|")}`] as const;
+const sortedLines = (index: ReadonlyMap<string, string[]>) =>
+  [...index].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(lineOf);
 
 /**
  * The indexes that find words by what they mean and by the kanji in them, as [key, line] sorted by key, each line the key and the
@@ -294,13 +298,14 @@ const sortedLines = (index) => [...index].sort((a, b) => (a[0] < b[0] ? -1 : 1))
  *
  * @returns `meanings`, `extraMeanings`, `kanji` and `extraKanji`.
  */
-export function indexesOf(rows) {
+export function indexesOf(rows: readonly WordRow[]) {
   const clean = rows.filter((row) => row.clean !== null).map((row) => ({ ...row, ...row.clean }));
-  const sets = [
+  type Index = "meanings" | "extraMeanings" | "kanji" | "extraKanji";
+  const sets: [Index, Index, (rows: readonly WordRow[]) => Map<string, string[]>][] = [
     ["meanings", "extraMeanings", (some) => refsByMeaning(some, MEANING_CAP, MEANING_EXACT)],
     ["kanji", "extraKanji", (some) => refsByKey(some, (row) => kanjiOfForms(row.forms), KANJI_CAP)],
   ];
-  const out = {};
+  const out = {} as Record<Index, ReturnType<typeof sortedLines>>;
   for (const [name, extraName, refsOf] of sets) {
     const safe = refsOf(clean);
     const everything = refsOf(rows);

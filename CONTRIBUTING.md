@@ -88,6 +88,9 @@ not published again.
 
 ## Particular to Jisho
 
+Development scripts use Node's built-in TypeScript type stripping and require Node 22.18 or later.
+開発用スクリプトはNode標準のTypeScript型除去機能を使うため、Node 22.18以降が必要です。
+
 Bug reports and ideas go in the [issues](https://github.com/johnmorrisdotca/jisho/issues).
 
 The data in `src/data/` is machine output: `pnpm data` writes it from KANJIDIC2 and from `data-sources/`, `pnpm words` writes `src/data/words/` from JMdict, `pnpm shapes` scores look-alike pairs from the stroke paths (run it before `pnpm data` when the strokes change), and a row is never edited by hand. A wrong grade or reading belongs with the source, and the [NOTICE](NOTICE.md) says where each one is kept. Nothing goes in from a commercial study service, or from any source whose terms do not clearly allow it.

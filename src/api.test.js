@@ -1,10 +1,10 @@
-// The API reference (made by scripts/api.mjs, published as api.html) checked against the source it is made from.
+// The API reference (made by scripts/api.ts, published as api.html) checked against the source it is made from.
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 import { describe, expect, it } from "vitest";
 
-import { apiBody, apiOf } from "../scripts/api.mjs";
+import { apiBody, apiOf } from "../scripts/api.ts";
 
 const pkg = JSON.parse(readFileSync("package.json", "utf8"));
 const entries = Object.entries(pkg.exports).filter(([key, entry]) => !key.includes("*") && String(entry.default).startsWith("./dist/"));

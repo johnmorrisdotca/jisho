@@ -4,7 +4,8 @@ import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 
 import { build } from "esbuild";
 
-import { API_CSS, apiPage } from "./api.mjs";
+import pkg from "../package.json" with { type: "json" };
+import { API_CSS, apiPage } from "./api.ts";
 import { FAMILY_SCRIPT, familyFooter, familyHead, familyHeader, familyUnreviewed } from "./family-template.mjs";
 import { publishThumbnails, thumbnailHead } from "./family-thumbnail.mjs";
 
@@ -25,7 +26,7 @@ const uses = [
   `readKanji(KANJI)  // 2,999 rows, with KANJI from "@johnmorrisdotca/jisho/kanji"`,
   `lookAlikes(LOOK_ALIKE, "土")  // 士 and the rest, with LOOK_ALIKE from "@johnmorrisdotca/jisho/look-alike"`,
 ];
-const escapeHtml = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const escapeHtml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /** What the family's card shows, for a reader who cannot see it (the README's top picture says the same). */
 const ALT = "Jisho: the word cards for かみ, which is 紙 paper, 神 god and 髪 hair.";
@@ -41,7 +42,7 @@ const pageParts = {
     ogDescription:
       "Type a reading or a word and see what it means, or choose a school grade or a JLPT level and read each kanji.",
   }),
-  thumbnail: thumbnailHead(JSON.parse(readFileSync("package.json", "utf8")), { alt: ALT }),
+  thumbnail: thumbnailHead(pkg, { alt: ALT }),
   icon: ICON,
   header: familyHeader({
     id,
@@ -57,7 +58,7 @@ const pageParts = {
 };
 const page = readFileSync("demo/index.html", "utf8").replace(
   /<!-- family:([A-Za-z]+) -->/g,
-  (_match, key) => pageParts[key],
+  (_match, key: keyof typeof pageParts) => pageParts[key],
 );
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });

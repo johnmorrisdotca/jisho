@@ -14,7 +14,7 @@ describe("the preserved architecture guide", () => {
       .map((match) => match[1])
       .filter((name) => !piece.test(name))
       .sort();
-    // The pieces of the words are written by scripts/build-words.mjs, hundreds of them: the guide names the two that are not
+    // The pieces of the words are written by scripts/build-words.ts, hundreds of them: the guide names the two that are not
     // pieces and says what the rest are, and the test holds it to that.
     expect(guide).toContain("r000.data.ts");
     expect(guide).toContain("f00.data.ts");

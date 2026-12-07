@@ -5,19 +5,21 @@
 // file that is not in the tarball fails here, before it can be published.
 // `pnpm test:package` builds first.
 import { spawnSync } from "node:child_process";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 
+import manifest from "../package.json" with { type: "json" };
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
+const pkg: typeof manifest & { bin?: Record<string, string> } = manifest;
 const windows = process.platform === "win32";
 const scratch = mkdtempSync(join(tmpdir(), "jisho-package-"));
 
 /** Run a command and hand back what it printed. On Windows, npm and the installed commands are .cmd files, which only a shell runs; node itself is run directly. */
-function run(command, args, cwd, viaShell = false) {
+function run(command: string, args: readonly string[], cwd: string, viaShell = false) {
   const shell = viaShell && windows;
   // A path is quoted for the shell; a bare name such as npm is left for the shell to find.
   const ran = spawnSync(shell && /[\\/]/.test(command) ? `"${command}"` : command, args, {
@@ -33,12 +35,28 @@ function run(command, args, cwd, viaShell = false) {
 }
 
 // 1. Pack, with npm.
-const packed = JSON.parse(
+const packed: unknown = JSON.parse(
   run("npm", ["pack", "--json", "--ignore-scripts", "--pack-destination", scratch], root, true),
 );
-const tarball = join(scratch, packed[0].filename);
-const inTarball = new Set(packed[0].files.map((file) => file.path));
-console.log(`ok   npm pack: ${packed[0].filename}, ${packed[0].files.length} files`);
+const [archive]: unknown[] = Array.isArray(packed) ? packed : [];
+if (
+  !archive ||
+  typeof archive !== "object" ||
+  !("filename" in archive) ||
+  typeof archive.filename !== "string" ||
+  !("files" in archive) ||
+  !Array.isArray(archive.files)
+)
+  throw new Error("npm pack did not report the archive and its files.");
+const tarball = join(scratch, archive.filename);
+const inTarball = new Set(
+  archive.files.map((file: unknown) => {
+    if (!file || typeof file !== "object" || !("path" in file) || typeof file.path !== "string")
+      throw new Error("npm pack reported a file without a path.");
+    return file.path;
+  }),
+);
+console.log(`ok   npm pack: ${archive.filename}, ${archive.files.length} files`);
 // The README's pictures are in docs/images, for GitHub and npm to show by address, and are never in what is installed.
 const shipped = [...inTarball].filter((file) => file.startsWith("docs/") || /\.(webp|png|jpe?g|gif)$/.test(file));
 if (shipped.length > 0) {

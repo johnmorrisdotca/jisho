@@ -64,7 +64,7 @@ const sample = ({
     writeFileSync(join(root, "docs", "images", file), header(width, height));
   writeFileSync(join(root, "README.md"), readme ?? `${thumbnailReadmeBlock(pkg)}\n\n# Sample\n`);
   mkdirSync(join(root, "scripts"));
-  writeFileSync(join(root, "scripts", "site.mjs"), site);
+  writeFileSync(join(root, "scripts", "site.ts"), site);
   return root;
 };
 

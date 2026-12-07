@@ -66,7 +66,7 @@ describe("the data's sources", () => {
       "src/data/look-alike.data.ts",
       "README.md",
       "NOTICE.md",
-      "scripts/build-data.mjs",
+      "scripts/build-data.ts",
     ]
       .map((file) => readFileSync(file, "utf8"))
       .join("\n");

@@ -10,6 +10,6 @@ Japanese word and kanji data for JavaScript (`@johnmorrisdotca/jisho`, GitHub jo
 - **Checks before every push:** `pnpm check`, `pnpm build`, `pnpm test:package`, `pnpm test:readme`, and `pnpm test:demo` when
   the demo changes. Browsers run headless in software GL, one at a time with one worker.
 - **Commits:** Conventional Commits, subject 50 characters or less, files added by name, no AI attribution anywhere.
-- **Data:** `src/data/words/` is machine output of `scripts/build-words.mjs`; change the script, never the files.
+- **Data:** `src/data/words/` is machine output of `scripts/build-words.ts`; change the script, never the files.
 - **Releases:** the commit that bumps the version and the CHANGELOG is pushed, CI and Pages must be green on that sha, and the
   coordinating session tags it.

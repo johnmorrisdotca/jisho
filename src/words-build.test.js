@@ -1,8 +1,8 @@
-// The word tables are made by scripts/words-parse.mjs and scripts/build-words.mjs. These hold the rules to small entries written
+// The word tables are made by scripts/words-parse.ts and scripts/build-words.ts. These hold the rules to small entries written
 // in JMdict's own shape, so they run with no dictionary here: the real one is held by words.test.ts, over the tables it made.
 import { describe, expect, it } from "vitest";
 
-import { cut } from "../scripts/build-words.mjs";
+import { cut } from "../scripts/build-words.ts";
 import {
   foldKana,
   formKey,
@@ -17,7 +17,7 @@ import {
   rowsOfDictionary,
   rowsOfEntry,
   unfitSense,
-} from "../scripts/words-parse.mjs";
+} from "../scripts/words-parse.ts";
 import {
   indexesOf,
   KANJI_CAP,
@@ -29,7 +29,7 @@ import {
   termsInOrder,
   termsOf,
   withoutAsides,
-} from "../scripts/words-tables.mjs";
+} from "../scripts/words-tables.ts";
 import { priorityTags, rankOfTags, readRow } from "./words-rows.ts";
 import {
   STOP_WORDS as TS_STOP_WORDS,
