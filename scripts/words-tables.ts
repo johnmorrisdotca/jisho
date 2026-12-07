@@ -55,7 +55,7 @@ export function tablesOf(rows: readonly WordRow[]) {
   let n = 0;
   for (const [at, row] of rows.entries()) {
     if (!row.common) continue;
-    const line = clean[at];
+    const line = clean[at] as string | null;
     if (line !== null) common.push(line);
     if (line !== full[at]) commonPatch.push(`${n}\t${line === null ? "i" : "r"}\t${full[at]}`);
     n++;
@@ -65,13 +65,13 @@ export function tablesOf(rows: readonly WordRow[]) {
   const order = rows
     .map((_row, at) => at)
     .sort((a, b) => {
-      const [x, y] = [readingKey(rows[a].reading), readingKey(rows[b].reading)];
+      const [x, y] = [readingKey(rows[a]!.reading), readingKey(rows[b]!.reading)];
       return x < y ? -1 : x > y ? 1 : a - b;
     });
   const readings = order
     .filter((at) => clean[at] !== null)
-    .map((at) => [readingKey(rows[at].reading), clean[at]!] as const);
-  const fullByReading = byKey(order.map((at) => [readingKey(rows[at].reading), full[at]]));
+    .map((at) => [readingKey(rows[at]!.reading), clean[at]!] as const);
+  const fullByReading = byKey(order.map((at) => [readingKey(rows[at]!.reading), full[at]!]));
   const cleanByReading = byKey(readings);
   const extraReadings = [...fullByReading]
     .filter(([key, lines]) => !same(lines, cleanByReading.get(key) ?? []))
@@ -116,7 +116,7 @@ export function patched(common: readonly string[], patch: readonly string[]) {
   let from = 0;
   for (let at = 0; at < common.length + insertions; at++) {
     const edit = edits.get(at);
-    if (edit === undefined) out.push(common[from++]);
+    if (edit === undefined) out.push(common[from++]!);
     else {
       out.push(edit[1]);
       if (edit[0] === "r") from++;
@@ -247,8 +247,8 @@ export function meaningKeys(row: Pick<WordRow, "rank">, senses: readonly Pick<Wo
       const found = termsInOrder(gloss);
       const whole = termsInOrder(withoutAsides(gloss));
       for (const [next, term] of found.slice(1).entries()) {
-        const key = pairKey(found[next], term);
-        add(key, whole.length === 2 && pairKey(whole[0], whole[1]) === key ? tierOf(at) : HOLDS);
+        const key = pairKey(found[next]!, term);
+        add(key, whole.length === 2 && pairKey(whole[0]!, whole[1]!) === key ? tierOf(at) : HOLDS);
       }
     }
   return [...keys];

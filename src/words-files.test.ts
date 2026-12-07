@@ -24,7 +24,7 @@ const EXTRA = files.filter(
     name === "entry-extra-manifest.data.ts" ||
     /^x[rfmke]\d+\.data\.ts$/.test(name),
 );
-const text = (names) => names.map((name) => readFileSync(`${FOLDER}/${name}`, "utf8")).join("\n");
+const text = (names: readonly string[]) => names.map((name) => readFileSync(`${FOLDER}/${name}`, "utf8")).join("\n");
 
 describe("the files a default lookup fetches", () => {
   const everyDefaultFile = text(DEFAULT);
@@ -62,7 +62,7 @@ describe("the files a default lookup fetches", () => {
       ["ちび", "pipsqueak"],
     ];
     for (const [reading, left] of unfit) {
-      const row = new RegExp(`"${reading}\\\\t[^"]*${left.replace(/[()]/g, "\\$&")}`);
+      const row = new RegExp(`"${reading}\\\\t[^"]*${left!.replace(/[()]/g, "\\$&")}`);
       expect(everyDefaultFile, `${reading} ${left}`).not.toMatch(row);
       expect(everyExtraFile, `${reading} ${left}`).toMatch(row);
     }
@@ -83,15 +83,16 @@ describe("the files a default lookup fetches", () => {
   });
 
   it("hold no sense JMdict marks vulgar, derogatory or sensitive in the whole entries either, and keep the plain ones", () => {
-    const lines = (names) =>
+    const lines = (names: readonly string[]) =>
       names.flatMap((name) =>
-        [...readFileSync(`${FOLDER}/${name}`, "utf8").matchAll(/^ {4}"((?:[^"\\]|\\.)*)",$/gm)].map((match) =>
-          JSON.parse(`"${match[1]}"`),
+        [...readFileSync(`${FOLDER}/${name}`, "utf8").matchAll(/^ {4}"((?:[^"\\]|\\.)*)",$/gm)].map(
+          (match) => JSON.parse(`"${match[1]}"`) as string,
         ),
       );
     const kept = lines(DEFAULT.filter((name) => /^e\d+\.data\.ts$/.test(name)));
     const cut = lines(EXTRA.filter((name) => /^xe\d+\.data\.ts$/.test(name)));
-    const harmonica = (list) => list.find((line) => line.split("\t")[2]?.split("|").includes("ハーモニカ"));
+    const harmonica = (list: readonly string[]) =>
+      list.find((line) => line.split("\t")[2]?.split("|").includes("ハーモニカ"));
     expect(harmonica(kept), "the harmonica is kept").toContain("harmonica");
     expect(harmonica(kept)).not.toContain("cunnilingus");
     expect(harmonica(cut)).toContain("cunnilingus");
@@ -106,12 +107,12 @@ describe("the files a default lookup fetches", () => {
   it("hold no example that safe mode leaves out, and the extra pieces hold the whole list of each entry that differs", () => {
     const folder = "src/data/examples";
     const names = readdirSync(folder);
-    const lines = (pattern) =>
+    const lines = (pattern: RegExp) =>
       names
         .filter((name) => pattern.test(name))
         .flatMap((name) =>
-          [...readFileSync(`${folder}/${name}`, "utf8").matchAll(/^ {4}"((?:[^"\\]|\\.)*)",$/gm)].map((match) =>
-            JSON.parse(`"${match[1]}"`),
+          [...readFileSync(`${folder}/${name}`, "utf8").matchAll(/^ {4}"((?:[^"\\]|\\.)*)",$/gm)].map(
+            (match) => JSON.parse(`"${match[1]}"`) as string,
           ),
         );
     const kept = new Map(lines(/^s\d+\.data\.ts$/).map((line) => [line.slice(0, line.indexOf("\t")), line]));
@@ -121,7 +122,7 @@ describe("the files a default lookup fetches", () => {
     let cut = 0;
     for (const line of whole) {
       const [key, ...examples] = line.split("\t");
-      const keptLine = kept.get(key) ?? "";
+      const keptLine = kept.get(key!) ?? "";
       for (const example of examples) {
         if (keptLine.includes(example)) continue;
         cut++;
@@ -154,7 +155,7 @@ describe("the files a default lookup fetches", () => {
   });
 
   it("hold the keys of no extra row: every reading left out whole is in none of the pieces", () => {
-    const readings = (names) =>
+    const readings = (names: readonly string[]) =>
       names.flatMap((name) =>
         [...readFileSync(`${FOLDER}/${name}`, "utf8").matchAll(/^ {4}"([^\\"]*)\\t/gm)].map((match) => match[1]),
       );
@@ -168,7 +169,8 @@ describe("the files a default lookup fetches", () => {
   });
 
   it("are small: the default pieces and the common words are the same files as before, and the extra ones are small beside them", () => {
-    const size = (names) => names.reduce((sum, name) => sum + readFileSync(`${FOLDER}/${name}`).length, 0);
+    const size = (names: readonly string[]) =>
+      names.reduce((sum, name) => sum + readFileSync(`${FOLDER}/${name}`).length, 0);
     expect(size(EXTRA)).toBeLessThan(size(DEFAULT) / 30);
   });
 });

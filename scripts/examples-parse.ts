@@ -11,7 +11,7 @@ const decode = (text: string) =>
   text.replace(/&(?:amp|lt|gt|quot|apos);/g, (entity) => ENTITIES[entity as keyof typeof ENTITIES]);
 const tag = (body: string, name: string, extra = "") =>
   [...body.matchAll(new RegExp(`<${name}${extra}[^>]*>([\\s\\S]*?)</${name}>`, "g"))].map((match) =>
-    decode(match[1].trim()),
+    decode(match[1]!.trim()),
   );
 
 /** Between the examples of an entry, the fields of an example, and around the kana that read a kanji. Characters Tatoeba's text does not hold. */

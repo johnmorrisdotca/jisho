@@ -1,10 +1,8 @@
 {
   "extends": "./tsconfig.check.json",
   "compilerOptions": {
-    "rootDir": ".",
-    "allowJs": true,
     "noUncheckedIndexedAccess": false,
     "erasableSyntaxOnly": true
   },
-  "include": ["scripts/**/*.ts", "scripts/**/*.mts"]
+  "include": ["scripts/**/*.ts", "scripts/**/*.mts", "e2e/**/*.ts"]
 }

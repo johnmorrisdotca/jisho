@@ -84,7 +84,7 @@ const ENTITIES = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&apos
 const decode = (text: string) =>
   text.replace(/&(?:amp|lt|gt|quot|apos);/g, (entity) => ENTITIES[entity as keyof typeof ENTITIES]);
 const tags = (body: string, name: string) =>
-  [...body.matchAll(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "g"))].map((match) => match[1]);
+  [...body.matchAll(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "g"))].map((match) => match[1]!);
 const code = (text: string) => text.replace(/^&|;$/g, "");
 
 /** The date of a JMdict file ("2026-11-02"), from its first comment, or null. */
@@ -132,7 +132,7 @@ export function priorityOf(priorities: readonly string[]) {
 export function glossesOf(sense: string) {
   const glosses = [...sense.matchAll(/<gloss(\s[^>]*)?>([\s\S]*?)<\/gloss>/g)].map((match) => ({
     typed: match[1] !== undefined && /g_type="(lit|expl|fig|tm)"/.test(match[1]),
-    text: decode(match[2].trim()),
+    text: decode(match[2]!.trim()),
   }));
   const plain = glosses.filter((gloss) => !gloss.typed && gloss.text !== "");
   const kept = (plain.length > 0 ? plain : glosses).map((gloss) => gloss.text).filter((text) => text !== "");
@@ -285,7 +285,10 @@ function packSense(sense: WordRow["senses"][number], reading: string) {
 export type WordRow = ReturnType<typeof rowsOfEntry>[number];
 
 /** A row as one line: reading, forms joined by "|", flags (the kinds, C and U, "~" and the priority, "#" and the entry's number in base 36), then one field for each sense. */
-export function packRow(row: WordRow) {
+export function packRow(
+  row: Pick<WordRow, "reading" | "forms" | "senses" | "kinds" | "common" | "usuallyKana"> &
+    Partial<Pick<WordRow, "priority" | "id">>,
+) {
   const flags = `${row.kinds}${row.common ? "C" : ""}${row.usuallyKana ? "U" : ""}${row.priority ? `~${row.priority}` : ""}${Number.isFinite(row.id) ? `#${row.id!.toString(36)}` : ""}`;
   for (const part of [row.reading, ...row.forms])
     if (LIST_BREAK.test(part)) throw new Error(`A separator in the row for ${row.reading}: ${part}`);

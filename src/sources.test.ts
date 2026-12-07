@@ -1,6 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
+import { jmdict } from "../data-sources/sources.json" with { type: "json" };
+
 describe("the data's sources", () => {
   const notice = readFileSync("NOTICE.md", "utf8");
 
@@ -55,7 +57,6 @@ describe("the data's sources", () => {
   });
 
   it("record the JMdict file the words were made from, with its date and SHA-256", () => {
-    const { jmdict } = JSON.parse(readFileSync("data-sources/sources.json", "utf8"));
     expect(jmdict.sha256).toMatch(/^[0-9a-f]{64}$/);
     expect(readFileSync("src/data/words/manifest.data.ts", "utf8")).toContain(`release: "${jmdict.dateOfCreation}"`);
   });
@@ -84,7 +85,7 @@ describe("the README's numbers", () => {
     const { GRADES } = await import("./data/grades.data.ts");
     const { COMMON_WORDS } = await import("./data/words/common.data.ts");
     const { MANIFEST } = await import("./data/words/manifest.data.ts");
-    const words = (n) => n.toLocaleString("en-US");
+    const words = (n: number) => n.toLocaleString("en-US");
     expect(readme).toContain(`${words(COMMON_WORDS.rows.length)} common`);
     expect(readme).toContain(`${words(MANIFEST.rowCount)} rows`);
     expect(readme).toContain(`${words(MANIFEST.readings.starts.length)} pieces`);

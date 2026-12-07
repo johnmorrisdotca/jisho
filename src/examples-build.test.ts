@@ -10,6 +10,7 @@ import {
   RUBY_OPEN,
   rubyText,
 } from "../scripts/examples-parse.ts";
+import type { JlptLevel } from "./index.ts";
 import { readExamples } from "./words-examples.ts";
 
 const entry = `<ent_seq>1234</ent_seq><sense><gloss>a</gloss></sense><sense><gloss>b</gloss>
@@ -27,8 +28,8 @@ describe("the examples of an entry", () => {
 });
 
 describe("a sentence's level", () => {
-  const levels = { 私: "N5", 走: "N4", 憂: "N1" };
-  const level = (kanji) => levels[kanji] ?? null;
+  const levels: Partial<Record<string, JlptLevel>> = { 私: "N5", 走: "N4", 憂: "N1" };
+  const level = (kanji: string) => levels[kanji] ?? null;
 
   it("is the hardest of its kanji, N5 with none, and nothing when a kanji is on no list", () => {
     expect(levelOfText("私は走る", level)).toBe(4);

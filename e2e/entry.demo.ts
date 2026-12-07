@@ -3,13 +3,18 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png" };
+const TYPES: Partial<Record<string, string>> = {
+  ".html": "text/html",
+  ".js": "text/javascript",
+  ".css": "text/css",
+  ".png": "image/png",
+};
 
-async function open(page, address) {
-  const errors = [];
+async function open(page: Page, address: string) {
+  const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await page.route("http://jisho.test/**", (route) => {
     const { pathname } = new URL(route.request().url());

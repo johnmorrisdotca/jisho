@@ -3,10 +3,10 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES = {
+const TYPES: Partial<Record<string, string>> = {
   ".html": "text/html",
   ".js": "text/javascript",
   ".css": "text/css",
@@ -14,8 +14,8 @@ const TYPES = {
   ".png": "image/png",
 };
 
-async function open(page, address = "?lang=en") {
-  const errors = [];
+async function open(page: Page, address = "?lang=en") {
+  const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await page.route("http://jisho.test/**", (route) => {
     const { pathname } = new URL(route.request().url());
@@ -120,7 +120,7 @@ test("the Japanese page says it in Japanese, and the picture is the embed page i
 });
 
 test("the picture, which asks for the dictionary's pieces, waits until the panel is on screen", async ({ page }) => {
-  const asked = [];
+  const asked: string[] = [];
   page.on("request", (request) => {
     if (request.frame() !== page.mainFrame() && /embed\.html/.test(request.url())) asked.push(request.url());
   });

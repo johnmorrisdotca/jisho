@@ -3,13 +3,18 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png" };
+const TYPES: Partial<Record<string, string>> = {
+  ".html": "text/html",
+  ".js": "text/javascript",
+  ".css": "text/css",
+  ".png": "image/png",
+};
 
-async function open(page, address) {
-  const errors = [];
+async function open(page: Page, address: string) {
+  const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await page.route("http://jisho.test/**", (route) => {
     const { pathname } = new URL(route.request().url());
@@ -26,9 +31,9 @@ async function open(page, address) {
 }
 
 /** Draws strokes on the pad with the pointer: each a list of [x, y] as fractions of the pad. */
-async function draw(page, strokes) {
+async function draw(page: Page, strokes: readonly (readonly (readonly [x: number, y: number])[])[]) {
   await page.locator('[data-testid="draw-canvas"]').scrollIntoViewIfNeeded();
-  const box = await page.locator('[data-testid="draw-canvas"]').boundingBox();
+  const box = (await page.locator('[data-testid="draw-canvas"]').boundingBox())!;
   for (const stroke of strokes) {
     const [first, ...rest] = stroke.map(([x, y]) => [box.x + box.width * x, box.y + box.height * y]);
     await page.mouse.move(first[0], first[1]);
