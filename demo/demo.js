@@ -14,9 +14,18 @@ import {
   SCHOOL_GRADES,
   searchKanji,
 } from "./dist/index.js";
-import { findByMeaning, inflectedOf, kanjiOfWord, loadWords, suggestWords, wordsWithKanji } from "./dist/words.js";
+import {
+  findByMeaning,
+  furiganaOf,
+  inflectedOf,
+  kanjiOfWord,
+  loadWords,
+  suggestWords,
+  wordsWithKanji,
+} from "./dist/words.js";
 import { createEntryCard, ENTRY_WORDS } from "./entry.js";
 import { createReader, READER_WORDS } from "./reader.js";
+import { ruby } from "./ruby.js";
 import { createDrawPad, STROKE_WORDS, strokeOrderBox } from "./strokes.js";
 
 const $ = (id) => document.getElementById(id);
@@ -474,7 +483,7 @@ function wordItem(word) {
   const written = document.createElement("p");
   written.className = "jisho-written";
   written.lang = "ja";
-  written.textContent = word.written;
+  written.innerHTML = ruby(furiganaOf(word.written, word.reading));
   const reading = document.createElement("p");
   reading.className = "jisho-reading";
   reading.lang = "ja";

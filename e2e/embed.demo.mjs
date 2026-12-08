@@ -29,6 +29,7 @@ test("a reading gives its words, and the page holds nothing else", async ({ page
   const errors = await open(page, "word=%E3%81%8B%E3%81%BF&limit=4");
   await expect(page.locator("#embed li")).toHaveCount(4);
   await expect(page.locator("#embed")).toContainText("紙");
+  await expect(page.locator("#embed .e-written rt").first()).toHaveText("かみ");
   await expect(page.locator("#embed")).toContainText("paper");
   expect(await page.locator("header, nav, footer, button, input, select, a").count()).toBe(0);
   const wide = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
@@ -39,6 +40,7 @@ test("a reading gives its words, and the page holds nothing else", async ({ page
 test("a meaning, a kanji and the words written with it", async ({ page }) => {
   const errors = await open(page, "meaning=water&kanji=%E5%B1%B1&with=%E5%B1%B1&limit=3");
   await expect(page.locator("#embed .e-card")).toContainText("mountain");
+  await expect(page.locator("#embed .e-big ruby")).toHaveCount(0);
   await expect(page.locator("#embed .e-card")).toContainText("3");
   await expect(page.locator("#embed ul")).toHaveCount(2);
   await expect(page.locator("#embed")).toContainText("水");

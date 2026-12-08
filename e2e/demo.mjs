@@ -141,6 +141,7 @@ test("a reading finds its words, the commonest first: かみ is paper, god and h
   await expect(page.getByTestId("word-count")).toContainText("words for かみ.");
   const items = page.getByTestId("word-item");
   await expect(items.nth(0)).toContainText("紙");
+  await expect(items.nth(0).locator(".jisho-written ruby rt")).toHaveText("かみ");
   await expect(items.nth(0)).toContainText("paper");
   await expect(items.nth(0)).toContainText("common");
   await expect(items.nth(1)).toContainText("神");
@@ -169,16 +170,17 @@ test("a conjugated word finds its dictionary form and the path: 食べなかっ�
 }) => {
   const errors = await open(page, "?lang=en&view=words");
   await lookUp(page, "食べなかった");
-  await expect(first(page)).toContainText("食べる");
+  await expect(first(page).locator(".jisho-written ruby rt")).toHaveText("た");
   await expect(first(page)).toContainText("eat");
   await expect(first(page).getByTestId("word-path")).toHaveText("from 食べる: negative, past");
   await lookUp(page, "高くなかったです");
-  await expect(first(page)).toContainText("高い");
+  await expect(first(page).locator(".jisho-written ruby rt")).toHaveText("たか");
   await expect(first(page).getByTestId("word-path")).toHaveText("from 高い: negative, past, polite");
   await lookUp(page, "紙");
   await expect(page.getByTestId("word-path")).toHaveCount(0);
   await tapLanguage(page, "ja");
   await lookUp(page, "食べなかった");
+  await expect(first(page).locator(".jisho-written ruby rt")).toHaveText("た");
   await expect(first(page).getByTestId("word-path")).toHaveText("食べるから：否定、過去");
   await tapLanguage(page, "en");
   await sound(page, errors);
@@ -380,12 +382,14 @@ test("the Reader cuts a text into words with furigana, and a tap on a word opens
   await expect(page.getByTestId("reader-text")).toHaveValue("昨日、友達と学校に行きました。");
   await expect(page.getByTestId("token")).toHaveCount(6);
   await expect(page.getByTestId("reader-out").locator("rt").first()).toHaveText("きのう");
+  await expect(page.getByTestId("token").nth(5)).toHaveAccessibleName("行きました");
   await tap(page.getByTestId("token").nth(5));
   const card = page.getByTestId("reader-card");
   await expect(card).toContainText("to go");
   await expect(card).toContainText("from 行く: polite, past");
   await expect(card).toContainText("N5");
-  await expect(card.locator("rt")).toHaveText(["い"]);
+  await expect(card.locator(".jisho-big rt")).toHaveText("い");
+  await expect(card.locator("dt rt")).toHaveText("い");
   await expect(page).toHaveURL(/view=reader/);
   expect(asked.filter(isExtra), "safe mode asked for what it leaves out").toEqual([]);
   expect(asked.length, "the pieces a sentence needs").toBeLessThan(60);
@@ -420,7 +424,7 @@ test("the study list holds each word once, copies as text, and saves as CSV", as
   await page.getByTestId("reader-text").fill("私は食べなかった。私は食べた。");
   await tap(page.getByTestId("reader-go"));
   await expect(page.getByTestId("study-item")).toHaveCount(3);
-  await expect(page.getByTestId("study-item").nth(2)).toContainText("食べる");
+  await expect(page.getByTestId("study-item").nth(2).locator(".jisho-written rt")).toHaveText("た");
   await expect(page.getByTestId("study-item").nth(2)).toContainText("×2");
   await tap(page.getByTestId("reader-kanji-only"));
   await expect(page.getByTestId("study-item")).toHaveCount(2);

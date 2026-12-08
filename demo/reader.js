@@ -1,6 +1,7 @@
 // The Reader view: paste Japanese, see it cut into words with their furigana, tap a word for its meaning, dictionary form, levels and kanji, and take
 // the words away as a study list. The words are fetched in pieces about 25 kB gzipped, as the text needs them.
-import { readText, studyList, studyListText } from "./dist/words.js";
+import { furiganaOf, readText, studyList, studyListText } from "./dist/words.js";
+import { ruby } from "./ruby.js";
 
 export const READER_WORDS = {
   en: {
@@ -63,23 +64,6 @@ export const READER_WORDS = {
   },
 };
 
-/** The kanji pieces carry their reading above them; the kana pieces are text. */
-function ruby(parts) {
-  const holder = document.createDocumentFragment();
-  for (const part of parts) {
-    if (part.reading === undefined) holder.append(part.text);
-    else {
-      const el = document.createElement("ruby");
-      el.append(part.text);
-      const rt = document.createElement("rt");
-      rt.textContent = part.reading;
-      el.append(rt);
-      holder.append(el);
-    }
-  }
-  return holder;
-}
-
 export function createReader({ t, state, pathText, writeAddress }) {
   const $ = (id) => document.getElementById(id);
   let result = null;
@@ -117,7 +101,7 @@ export function createReader({ t, state, pathText, writeAddress }) {
 
   function fact(list, term, value) {
     const dt = document.createElement("dt");
-    dt.textContent = term;
+    dt.append(term);
     const dd = document.createElement("dd");
     if (typeof value === "string") dd.textContent = value;
     else dd.append(value);
@@ -135,9 +119,12 @@ export function createReader({ t, state, pathText, writeAddress }) {
     const big = document.createElement("p");
     big.className = "jisho-big";
     big.lang = "ja";
-    big.append(ruby(token.furigana));
+    big.innerHTML = ruby(token.furigana);
     const facts = document.createElement("dl");
-    fact(facts, token.word.written, token.meaning);
+    const headword = document.createElement("span");
+    headword.lang = "ja";
+    headword.innerHTML = ruby(furiganaOf(token.word.written, token.word.reading));
+    fact(facts, headword, token.meaning);
     if (token.path.length > 0)
       fact(facts, "→", t("readerFrom", { form: token.word.written, path: pathText(token.path) }));
     fact(facts, t("readerLevel"), token.level ?? t("readerNoLevel"));
@@ -156,9 +143,12 @@ export function createReader({ t, state, pathText, writeAddress }) {
     if (token.alternatives.length > 0) {
       const row = document.createElement("p");
       row.lang = "ja";
-      row.textContent = token.alternatives
-        .map((one) => `${one.word.written}（${one.word.reading}）${one.word.meaning.split(";")[0]}`)
-        .join(" / ");
+      token.alternatives.forEach(({ word }, index) => {
+        if (index > 0) row.append(" / ");
+        const written = document.createElement("span");
+        written.innerHTML = ruby(furiganaOf(word.written, word.reading));
+        row.append(written, `（${word.reading}）${word.meaning.split(";")[0]}`);
+      });
       fact(facts, t("readerOthers"), row);
     }
     card.replaceChildren(big, facts);
@@ -174,7 +164,7 @@ export function createReader({ t, state, pathText, writeAddress }) {
         const written = document.createElement("p");
         written.className = "jisho-written";
         written.lang = "ja";
-        written.textContent = row.written;
+        written.innerHTML = ruby(furiganaOf(row.written, row.reading));
         const reading = document.createElement("p");
         reading.className = "jisho-reading";
         reading.lang = "ja";
@@ -232,7 +222,8 @@ export function createReader({ t, state, pathText, writeAddress }) {
             button.className = "jisho-token";
             button.dataset.testid = "token";
             button.setAttribute("aria-pressed", String(at === chosen));
-            button.append(ruby(token.furigana));
+            button.setAttribute("aria-label", token.text);
+            button.innerHTML = ruby(token.furigana);
             button.addEventListener("click", () => {
               chosen = at;
               draw();

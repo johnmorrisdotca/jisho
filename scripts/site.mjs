@@ -79,10 +79,10 @@ await build({
   minify: true,
   logLevel: "silent",
 });
-// The panel for "Put it in your page" (the family's embed panel and the code it writes), bundled into one module beside the demo's script.
+// Bundle the embed panel and the shared ruby renderer beside the demo's scripts.
 await build({
-  entryPoints: ["demo/panel.js"],
-  outfile: "site/panel.js",
+  entryPoints: ["demo/panel.js", "demo/ruby.js"],
+  outdir: "site",
   allowOverwrite: true,
   bundle: true,
   format: "esm",
