@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Show furigana from Jisho’s dictionary and reader in word results, full entries, example sentences, the reader, study lists, and embedded lookups.
+- 単語の検索結果、完全な項目、例文、リーダー、学習リスト、埋め込みの検索結果に、辞書とリーダーの読みをふりがなで表示します。
+
 ## [2.12.0] - 2026-12-06
 
 A minor version: new forms are read; nothing that 2.11.1 gave is taken away.

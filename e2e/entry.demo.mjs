@@ -33,6 +33,8 @@ test("a word's full entry opens in its card and is kept in the address", async (
   await page.locator('[data-testid="entry-open"]').first().click();
   const card = page.locator('[data-testid="entry-card"]');
   await expect(card.locator('[data-testid="entry-sense"]').first()).toBeVisible();
+  await expect(card.locator("h3")).toHaveAccessibleName("Full entry of 紙");
+  await expect(card.locator("h3 rt")).toHaveText("かみ");
   await expect(card).toContainText("paper");
   await expect(card.locator(".jisho-pos").first()).toHaveText("noun");
   await expect(page.locator('[data-testid="entry-open"]').first()).toHaveAttribute("aria-pressed", "true");
@@ -47,8 +49,17 @@ test("the address opens the entry it names, in Japanese too", async ({ page }) =
   const errors = await open(page, `lang=ja&help=off&${KAMI}&entry=%E7%B4%99`);
   const card = page.locator('[data-testid="entry-card"]');
   await expect(card.locator('[data-testid="entry-sense"]').first()).toBeVisible();
-  await expect(card.locator("h3")).toContainText("完全な項目");
+  await expect(card.locator("h3")).toHaveAccessibleName("紙の完全な項目");
+  await expect(card.locator("h3 rt")).toHaveText("かみ");
   await expect(card.locator(".jisho-pos").first()).toHaveText("名詞");
+  expect(errors).toEqual([]);
+});
+
+test("the written forms use readings that apply to their own spellings", async ({ page }) => {
+  const word = encodeURIComponent("オギノ式");
+  const errors = await open(page, `lang=en&view=words&word=${word}&entry=${word}`);
+  const forms = page.getByTestId("entry-card").locator("p.jisho-fine", { hasText: "Written forms" });
+  await expect(forms.locator("rt")).toHaveText(["しき", "おぎのしき"]);
   expect(errors).toEqual([]);
 });
 

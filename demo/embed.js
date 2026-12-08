@@ -5,7 +5,8 @@
 //   &mode=unfiltered  &limit=5  &lang=ja  &theme=dark
 import { KANJI } from "./dist/data/kanji.data.js";
 import { readKanji } from "./dist/index.js";
-import { findByMeaning, inflectedOf, loadWords, wordsWithKanji } from "./dist/words.js";
+import { findByMeaning, furiganaOf, inflectedOf, loadWords, wordsWithKanji } from "./dist/words.js";
+import { ruby } from "./ruby.js";
 
 const query = new URLSearchParams(location.search);
 const lang = query.get("lang") === "ja" ? "ja" : "en";
@@ -59,7 +60,9 @@ const wordList = (words) => {
   const list = document.createElement("ul");
   for (const word of words.slice(0, limit)) {
     const item = document.createElement("li");
-    item.append(element("p", "e-written", word.written, "ja"));
+    const written = element("p", "e-written", undefined, "ja");
+    written.innerHTML = ruby(furiganaOf(word.written, word.reading));
+    item.append(written);
     item.append(element("p", "e-reading", word.written === word.reading ? "" : word.reading, "ja"));
     item.append(element("p", "e-meaning", word.meaning, "en"));
     if (word.common) item.append(element("p", "e-tag", say.common));

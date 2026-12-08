@@ -2,6 +2,8 @@
 // languages a loanword comes from. The entry is fetched on demand, one piece of about 40 kB gzipped, in the mode the word was found in.
 import { loadEntry, referenceOf } from "./dist/entries.js";
 import { exampleCredit, loadExamples } from "./dist/examples.js";
+import { furiganaOf } from "./dist/furigana.js";
+import { ruby } from "./ruby.js";
 
 export const ENTRY_WORDS = {
   en: {
@@ -151,14 +153,7 @@ export function createEntryCard({ t, language, state, onLookUp, onChange }) {
       const row = make("li", "jisho-example");
       row.dataset.testid = "entry-example";
       const japanese = make("p", "jisho-example-ja", "", "ja");
-      for (const part of one.furigana) {
-        if (part.reading === undefined) japanese.append(part.text);
-        else {
-          const ruby = document.createElement("ruby");
-          ruby.append(part.text, make("rt", "", part.reading));
-          japanese.append(ruby);
-        }
-      }
+      japanese.innerHTML = ruby(one.furigana);
       const level = make(
         "span",
         "jisho-mark",
@@ -228,17 +223,27 @@ export function createEntryCard({ t, language, state, onLookUp, onChange }) {
     close.type = "button";
     close.dataset.testid = "entry-close";
     close.addEventListener("click", hide);
-    const title = make("h3", "jisho-entry-title", t("entryTitle", { word: shown.written }));
+    const title = make("h3", "jisho-entry-title");
+    title.setAttribute("aria-label", t("entryTitle", { word: shown.written }));
+    const [before, after] = t("entryTitle", { word: "{word}" }).split("{word}");
+    const headword = make("span", "", undefined, "ja");
+    headword.innerHTML = ruby(furiganaOf(shown.written, shown.reading));
+    title.append(before, headword, after);
     if (failed) return card.replaceChildren(title, make("p", "fam-muted", t("entryFailed")), close);
     if (entry === null) return card.replaceChildren(title, make("p", "fam-muted", t("entryLoading")), close);
     const forms = make("p", "jisho-fine", `${t("entryForms")}: `, "ja");
-    forms.append(
-      entry.forms.length === 0
-        ? t("entryNoForms")
-        : entry.forms
-            .map((form) => (form.marks.length === 0 ? form.text : `${form.text} (${form.marks.join(", ")})`))
-            .join("、"),
-    );
+    if (entry.forms.length === 0) forms.append(t("entryNoForms"));
+    entry.forms.forEach((form, index) => {
+      if (index > 0) forms.append("、");
+      const applicable = entry.readings.filter(
+        (one) => !one.noKanji && (one.onlyForms.length === 0 || one.onlyForms.includes(form.text)),
+      );
+      const reading = applicable.find((one) => one.text === shown.reading) ?? applicable[0];
+      const written = make("span");
+      written.innerHTML = ruby(reading === undefined ? [{ text: form.text }] : furiganaOf(form.text, reading.text));
+      forms.append(written);
+      if (form.marks.length > 0) forms.append(` (${form.marks.join(", ")})`);
+    });
     const readings = make("p", "jisho-fine", `${t("entryReadings")}: `, "ja");
     readings.append(
       entry.readings
