@@ -3,7 +3,7 @@
 Japanese word and kanji data for JavaScript (`@johnmorrisdotca/jisho`, GitHub johnmorrisdotca/jisho). Read
 [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE-STYLE.md](CODE-STYLE.md) first; the package's own commands are listed in the former.
 
-- **Ports.** Jisho owns local ports **8500-8599** (the port table): 8500 demo or dev server, 8501 tests, 8502 and up for
+- **Ports.** Jisho owns local ports **8500-8599** (John's port table): 8500 demo or dev server, 8501 tests, 8502 and up for
   worktrees and other servers. Check `lsof -iTCP:<port> -sTCP:LISTEN` first, stop only your own processes by PID, and give
   every server and browser base URL an explicit port. The demo's Playwright tests serve `site/` from disk and need none.
 - **Worktrees** go in `~/Projects/worktrees/jisho/<name>`, removed when their work has landed.
