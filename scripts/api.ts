@@ -39,7 +39,12 @@ export function apiOf() {
   const config = ts.getParsedCommandLineOfConfigFile(
     join(root, "tsconfig.json"),
     {},
-    { ...ts.sys, onUnRecoverableConfigFileDiagnostic: () => {} },
+    {
+      ...ts.sys,
+      onUnRecoverableConfigFileDiagnostic: () => {
+        // The type check reports config errors. This reader falls back to the source files below.
+      },
+    },
   );
   const program = ts.createProgram(
     entries.map((entry) => entry.file),

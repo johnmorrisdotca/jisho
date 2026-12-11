@@ -1,4 +1,9 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-  "extends": ["./scripts/biome-family.json"]
+  "extends": ["@johnmorrisdotca/kazoku-ui/biome.json", "./scripts/biome-family.json"],
+  "formatter": { "enabled": true },
+  "linter": {
+    "domains": { "react": "recommended" },
+    "rules": { "a11y": { "preset": "recommended" } }
+  }
 }

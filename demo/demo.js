@@ -203,7 +203,7 @@ function docsLink(lang) {
     .querySelector('[data-say="pageDocs"]')
     ?.setAttribute("href", lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
 }
-const language = familyLanguage({
+const language = globalThis.familyLanguage({
   id: "jisho",
   words: {
     en: { ...WORDS.en, ...READER_WORDS.en, ...ENTRY_WORDS.en, ...STROKE_WORDS.en },

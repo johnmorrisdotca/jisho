@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { GOLDEN } from "./deinflect-golden.test.ts";
+import { GOLDEN } from "./deinflect-golden.fixture.ts";
 import { findInflected, inflectedOf, loadCommonWords, loadWords } from "./words.ts";
 
 const same = (left: readonly string[], right: readonly string[]) => left.join(", ") === right.join(", ");
