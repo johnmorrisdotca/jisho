@@ -1,8 +1,8 @@
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { MANIFEST } from "./data/words/manifest.data.ts";
 import { loadWords, wordsOf } from "./words.ts";
 import type { PieceSet, WordsPiece } from "./words.types.ts";
-import { cacheLimit, indexed, retry, WordsLoadError } from "./words-pieces.ts";
+import { cacheLimit, indexed, once, retry, WordsLoadError } from "./words-pieces.ts";
 
 const key = (line: string) => line.slice(0, line.indexOf("\t"));
 const piece: WordsPiece = { rows: ["a\t1", "b\t2"] };
@@ -205,6 +205,39 @@ describe("a piece that fails is asked for once more", () => {
     }
     const words = await loadWords(text);
     expect(wordsOf(words, text)).toBeInstanceOf(Array);
+  });
+});
+
+describe("a shared dictionary manifest", () => {
+  it("backs off after a failure and lets later lookups fetch the manifest once it is back", async () => {
+    vi.useFakeTimers();
+    retry.delayMs = 250;
+    const cause = "connection lost";
+    const fetch = vi.fn<() => Promise<WordsPiece>>().mockRejectedValueOnce(cause).mockRejectedValueOnce(cause);
+    fetch.mockResolvedValue(piece);
+    const manifest = once("manifest", fetch);
+    try {
+      const pending = manifest();
+      const failed = expect(pending).rejects.toMatchObject({
+        name: "WordsLoadError",
+        kind: "manifest",
+        piece: "the manifest file",
+        cause,
+      });
+      expect(manifest()).toBe(pending);
+      await vi.advanceTimersByTimeAsync(retry.delayMs - 1);
+      expect(fetch).toHaveBeenCalledTimes(1);
+      await vi.advanceTimersByTimeAsync(1);
+      await failed;
+      expect(fetch).toHaveBeenCalledTimes(2);
+
+      const recovered = manifest();
+      await expect(recovered).resolves.toBe(piece);
+      expect(manifest()).toBe(recovered);
+      expect(fetch).toHaveBeenCalledTimes(3);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
 

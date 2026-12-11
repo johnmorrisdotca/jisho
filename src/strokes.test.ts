@@ -119,6 +119,16 @@ describe("the points of a path", () => {
     expect(pathPoints("M1,2Q3", 2)).toEqual([[1, 2]]);
     expect(pathPoints("")).toEqual([]);
   });
+
+  it("reflects the last cubic control point when an absolute smooth curve follows a relative curve", () => {
+    expect(pathPoints("M0,0c0,10,10,10,10,0S20,-10,20,0", 2)).toEqual([
+      [0, 0],
+      [5, 7.5],
+      [10, 0],
+      [15, -7.5],
+      [20, 0],
+    ]);
+  });
 });
 
 /** A small deterministic noise, so that the same test gives the same answer. */

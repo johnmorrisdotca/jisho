@@ -111,6 +111,21 @@ describe("the table", () => {
   });
 });
 
+describe("lookup in a partial character table", () => {
+  it("treats a supplementary kanji as one character and keeps missing lists empty", () => {
+    const grades = { source: "test", release: "", grades: { "9": "吉𠮷" } };
+    const jlpt = { source: "test", levels: { N1: "吉𠮷" } };
+    expect(kanjiOfGrade(grades, 9)).toEqual(["吉", "𠮷"]);
+    expect(gradeOf(grades, "𠮷")).toBe(9);
+    expect(gradeOf(grades, "𠮷吉")).toBeNull();
+    expect(kanjiOfGrade(grades, 8)).toEqual([]);
+    expect(kanjiOfLevel(jlpt, "N1")).toEqual(["吉", "𠮷"]);
+    expect(levelOf(jlpt, "𠮷")).toBe("N1");
+    expect(levelOf(jlpt, "𠮷吉")).toBeNull();
+    expect(kanjiOfLevel(jlpt, "N2")).toEqual([]);
+  });
+});
+
 describe("the pairs that look alike", () => {
   it("hold the classic pairs a stroke apart, at the score a reader is told about", () => {
     const has = (a: string, b: string) => lookAlikes(LOOK_ALIKE, a, { max: 99 }).some((one) => one.kanji === b);
