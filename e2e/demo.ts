@@ -1,34 +1,8 @@
 // The demo, driven as a person drives it. Each flow ends by checking that the page fits the screen and nothing was complained of.
-import { existsSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-
+import { readFileSync } from "node:fs";
 import { expect, type Locator, type Page, test } from "@playwright/test";
 
-const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES: Partial<Record<string, string>> = {
-  ".html": "text/html",
-  ".js": "text/javascript",
-  ".css": "text/css",
-  ".json": "application/json",
-};
-
-async function open(page: Page, address = "?lang=en") {
-  const errors: string[] = [];
-  page.on("pageerror", (error) => errors.push(String(error)));
-  await page.route("http://jisho.test/**", (route) => {
-    const { pathname } = new URL(route.request().url());
-    const file = join(site, pathname === "/" ? "index.html" : pathname);
-    if (!existsSync(file)) return route.fulfill({ status: 404, body: "" });
-    return route.fulfill({
-      body: readFileSync(file),
-      contentType: TYPES[file.slice(file.lastIndexOf("."))] ?? "application/octet-stream",
-    });
-  });
-  await page.goto(`http://jisho.test/${address}`);
-  await expect(page.locator("html")).toHaveAttribute("data-ready", "true");
-  return errors;
-}
+import { openDemo as open } from "./site.ts";
 
 async function tap(target: Locator) {
   await target.scrollIntoViewIfNeeded();

@@ -1,34 +1,9 @@
 // The full entry of a word in the demo: its card beside the list, in the address, safe by default, and a cross-reference that looks the word up.
-import { existsSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-
 import { expect, type Page, test } from "@playwright/test";
 
-const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES: Partial<Record<string, string>> = {
-  ".html": "text/html",
-  ".js": "text/javascript",
-  ".css": "text/css",
-  ".png": "image/png",
-};
+import { openDemo } from "./site.ts";
 
-async function open(page: Page, address: string) {
-  const errors: string[] = [];
-  page.on("pageerror", (error) => errors.push(String(error)));
-  await page.route("http://jisho.test/**", (route) => {
-    const { pathname } = new URL(route.request().url());
-    const file = join(site, pathname === "/" ? "index.html" : pathname);
-    if (!existsSync(file)) return route.fulfill({ status: 404, body: "" });
-    return route.fulfill({
-      body: readFileSync(file),
-      contentType: TYPES[file.slice(file.lastIndexOf("."))] ?? "application/octet-stream",
-    });
-  });
-  await page.goto(`http://jisho.test/?${address}`);
-  await expect(page.locator("html")).toHaveAttribute("data-ready", "true");
-  return errors;
-}
+const open = (page: Page, address: string) => openDemo(page, `/?${address}`);
 
 const KAMI = "view=words&word=%E3%81%8B%E3%81%BF";
 
@@ -76,7 +51,7 @@ test("safe mode leaves out a sense JMdict marks vulgar, and unfiltered gives it"
   await expect(card.locator('[data-testid="entry-sense"]').first()).toBeVisible();
   await expect(card).toContainText("harmonica");
   await expect(card).not.toContainText("cunnilingus");
-  await page.goto(`http://jisho.test/?lang=en&help=off&view=words&mode=unfiltered&${word}`);
+  await page.goto(`/?lang=en&help=off&view=words&mode=unfiltered&${word}`);
   await expect(page.locator("html")).toHaveAttribute("data-ready", "true");
   await page.locator('[data-testid="entry-open"]').first().click();
   await expect(card).toContainText("cunnilingus");

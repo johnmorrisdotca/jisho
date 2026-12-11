@@ -862,15 +862,25 @@ Jisho is one of forty-two packages, each made for the same site, each at
 
 ## Development
 
+Biome formats and lints the code. Vitest enforces the coverage floor. Playwright tests the demo and docs, compares screenshots in Linux Chromium, and runs axe accessibility checks.
+
+コードの整形と静的解析にはBiomeを使います。Vitestはテストカバレッジの下限を検証します。Playwrightはデモとドキュメントをテストし、Linux上のChromiumでスクリーンショットを比較して、axeでアクセシビリティを確認します。
+
 ```sh
 pnpm install
-pnpm check              # lint, types, tests and sizes
+pnpm check              # lint, types, coverage, sizes, build and packed package
+pnpm lint               # check Biome lint and formatting
+pnpm test:coverage      # run Vitest and check the coverage floor
 pnpm test:readme        # run every example in this README
 pnpm data               # write src/data/ again from the sources
 pnpm words              # write src/data/words/ again from the newest JMdict
-pnpm test:demo          # build the demo and the docs, and drive them in a browser
+pnpm test:demo          # run Playwright, compare screenshots and run axe
 pnpm screenshots:readme # take this README's pictures again
 ```
+
+To update the screenshot baselines after an intentional visual change, use the Linux Playwright image named in CI and run `pnpm test:demo e2e/quality.demo.ts --project=chromium-desk --update-snapshots`.
+
+表示を意図的に変更した場合は、CIと同じLinux版Playwrightイメージで上記のコマンドを実行し、比較用スクリーンショットを更新します。
 
 ## Contributing
 

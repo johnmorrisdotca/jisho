@@ -1,0 +1,4 @@
+:root {
+  /* Keep muted text above 4.5:1 against the light theme's page background. */
+  --muted: #666b64;
+}

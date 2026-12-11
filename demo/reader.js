@@ -222,8 +222,13 @@ export function createReader({ t, state, pathText, writeAddress }) {
             button.className = "jisho-token";
             button.dataset.testid = "token";
             button.setAttribute("aria-pressed", String(at === chosen));
-            button.setAttribute("aria-label", token.text);
-            button.innerHTML = ruby(token.furigana);
+            const label = document.createElement("span");
+            label.className = "fam-sr";
+            label.textContent = token.text;
+            const annotated = document.createElement("span");
+            annotated.setAttribute("aria-hidden", "true");
+            annotated.innerHTML = ruby(token.furigana);
+            button.append(label, annotated);
             button.addEventListener("click", () => {
               chosen = at;
               draw();

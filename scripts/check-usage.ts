@@ -18,6 +18,7 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 const at = (...parts: string[]) => join(root, ...parts);
 const usage = at(".usage");
 const NAME = "@johnmorrisdotca/jisho";
+const EXAMPLE_ORIGIN = "https://app.test:8346";
 const require = createRequire(import.meta.url);
 
 /** Run a program and, if it fails, say what it printed. */
@@ -73,7 +74,7 @@ execFileSync("tar", ["-xzf", tarball, "-C", installed, "--strip-components=1"]);
 cpSync(at("examples"), join(usage, "examples"), { recursive: true });
 const examples = (name: string) => join(usage, "examples", name);
 
-// 2. A page that is a folder of built files, served to the browser without a port.
+// 2. A page that is a folder of built files, served to the browser without a listener.
 const TYPES: Partial<Record<string, string>> = {
   ".html": "text/html",
   ".js": "text/javascript",
@@ -127,10 +128,10 @@ const cdn = async (page: Page, host: string, base: string) => {
   });
 };
 const showPage = async (page: Page, file: string) => {
-  await page.route("https://page.test/**", (route) =>
+  await page.route(`${EXAMPLE_ORIGIN}/**`, (route) =>
     route.fulfill({ body: readFileSync(join(examples(""), file), "utf8"), contentType: "text/html" }),
   );
-  await page.goto("https://page.test/");
+  await page.goto(`${EXAMPLE_ORIGIN}/`);
 };
 
 await step("node", () => {
@@ -226,8 +227,8 @@ const viteApp = async (name: string, plugins: PluginOption[] = [], selector = "#
     configFile: false,
   });
   await opened(async (page) => {
-    await serve(page, "https://app.test", out);
-    await page.goto("https://app.test/");
+    await serve(page, EXAMPLE_ORIGIN, out);
+    await page.goto(`${EXAMPLE_ORIGIN}/`);
     await seesWords(page, selector);
   });
 };
@@ -272,8 +273,8 @@ await step("webpack", async () => {
     `<!doctype html><html lang="en"><head><meta charset="utf-8" /></head><body><script src="main.js"></script></body></html>`,
   );
   await opened(async (page) => {
-    await serve(page, "https://app.test", out);
-    await page.goto("https://app.test/");
+    await serve(page, EXAMPLE_ORIGIN, out);
+    await page.goto(`${EXAMPLE_ORIGIN}/`);
     await seesWords(page);
   });
 });
@@ -305,8 +306,8 @@ await step("angular", async () => {
   });
   writeFileSync(join(out, "index.html"), readFileSync(join(dir, "index.html")));
   await opened(async (page) => {
-    await serve(page, "https://app.test", out);
-    await page.goto("https://app.test/");
+    await serve(page, EXAMPLE_ORIGIN, out);
+    await page.goto(`${EXAMPLE_ORIGIN}/`);
     await seesWords(page);
   });
 });

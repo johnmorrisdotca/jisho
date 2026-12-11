@@ -1,34 +1,9 @@
 // Stroke order on the card, a kanji found by drawing it, and "did you mean" for a lookup that found nothing.
-import { existsSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-
 import { expect, type Page, test } from "@playwright/test";
 
-const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES: Partial<Record<string, string>> = {
-  ".html": "text/html",
-  ".js": "text/javascript",
-  ".css": "text/css",
-  ".png": "image/png",
-};
+import { openDemo } from "./site.ts";
 
-async function open(page: Page, address: string) {
-  const errors: string[] = [];
-  page.on("pageerror", (error) => errors.push(String(error)));
-  await page.route("http://jisho.test/**", (route) => {
-    const { pathname } = new URL(route.request().url());
-    const file = join(site, pathname === "/" ? "index.html" : pathname);
-    if (!existsSync(file)) return route.fulfill({ status: 404, body: "" });
-    return route.fulfill({
-      body: readFileSync(file),
-      contentType: TYPES[file.slice(file.lastIndexOf("."))] ?? "application/octet-stream",
-    });
-  });
-  await page.goto(`http://jisho.test/?${address}`);
-  await expect(page.locator("html")).toHaveAttribute("data-ready", "true");
-  return errors;
-}
+const open = (page: Page, address: string) => openDemo(page, `/?${address}`);
 
 /** Draws strokes on the pad with the pointer: each a list of [x, y] as fractions of the pad. */
 async function draw(page: Page, strokes: readonly (readonly (readonly [x: number, y: number])[])[]) {

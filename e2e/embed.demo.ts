@@ -1,34 +1,9 @@
 // The embed page (demo/embed.html): a page made for an <iframe>, drawing what its address says, with nothing else on it.
-import { existsSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
-
 import { expect, type Page, test } from "@playwright/test";
 
-const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
-const TYPES: Partial<Record<string, string>> = {
-  ".html": "text/html",
-  ".js": "text/javascript",
-  ".css": "text/css",
-  ".png": "image/png",
-};
+import { openDemo } from "./site.ts";
 
-async function open(page: Page, address: string) {
-  const errors: string[] = [];
-  page.on("pageerror", (error) => errors.push(String(error)));
-  await page.route("http://jisho.test/**", (route) => {
-    const { pathname } = new URL(route.request().url());
-    const file = join(site, pathname === "/" ? "index.html" : pathname);
-    if (!existsSync(file)) return route.fulfill({ status: 404, body: "" });
-    return route.fulfill({
-      body: readFileSync(file),
-      contentType: TYPES[file.slice(file.lastIndexOf("."))] ?? "application/octet-stream",
-    });
-  });
-  await page.goto(`http://jisho.test/embed.html?${address}`);
-  await expect(page.locator("html")).toHaveAttribute("data-ready", "true");
-  return errors;
-}
+const open = (page: Page, address: string) => openDemo(page, `/embed.html?${address}`);
 
 test("a reading gives its words, and the page holds nothing else", async ({ page }) => {
   const errors = await open(page, "word=%E3%81%8B%E3%81%BF&limit=4");
@@ -56,6 +31,7 @@ test("the language and the theme are in the address", async ({ page }) => {
   const errors = await open(page, "kanji=%E5%B1%B1&lang=ja&theme=dark");
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await expect(page.getByRole("main")).toHaveAccessibleName("辞書検索");
   await expect(page.locator("#embed .e-card")).toContainText("画数");
   expect(errors).toEqual([]);
 });

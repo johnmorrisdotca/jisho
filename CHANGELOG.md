@@ -14,6 +14,10 @@ All notable changes to this project are written here. The format follows
 - ビルド、データ生成、ドキュメント用のスクリプトをTypeScriptに移行し、Node標準の型除去機能で実行するようにしました。
 - Move the package scripts, tests and bundled demo panel to TypeScript. The development scripts use Node's built-in type stripping.
 - 開発用スクリプト、テスト、デモの埋め込みパネルをTypeScriptに移行しました。開発用スクリプトはNode標準の型除去機能で実行します。
+- Adopt the shared Biome configuration and pnpm dependency safeguards, check the packed build in `pnpm check`, and raise the Vitest coverage floor.
+- 共通のBiome設定とpnpmの依存関係保護設定を採用し、`pnpm check`にパッケージのビルドと検証を追加し、Vitestのカバレッジ下限を引き上げました。
+- Add Playwright screenshot and axe checks. Improve text contrast and give the demo and embed landmarks distinct accessible names.
+- Playwrightでスクリーンショットとaxeによる検証を追加しました。文字のコントラストを改善し、デモと埋め込みのランドマークに識別できる名前を付けました。
 
 ## [2.12.0] - 2026-12-06
 

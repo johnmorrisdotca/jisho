@@ -1,6 +1,6 @@
 // Builds the static demo for GitHub Pages into ./site: the page, written here from the family's shared header and footer,
 // with the family's stylesheet, Jisho's own, the page's script and the compiled library beside it.
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { appendFileSync, cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 import { build } from "esbuild";
 
@@ -62,7 +62,12 @@ const page = readFileSync("demo/index.html", "utf8").replace(
 );
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
-cpSync("demo", "site", { recursive: true, filter: (path) => !path.endsWith(".ts") });
+cpSync("demo", "site", {
+  recursive: true,
+  filter: (path) => !path.endsWith(".ts") && !path.endsWith("jisho-theme.css"),
+});
+// The docs generator also copies the built theme, so all of Jisho's pages get the contrast adjustment.
+appendFileSync("site/family.css", readFileSync("demo/jisho-theme.css"));
 cpSync("dist", "site/dist", { recursive: true });
 writeFileSync("site/index.html", page);
 // The family's card, dark card and icon, at <site>/thumbnail.png, thumbnail-dark.png and icon.png.

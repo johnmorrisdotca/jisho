@@ -42,7 +42,7 @@
         </div>
         <p class="fam-muted" id="count" data-testid="count" data-kanji-view aria-live="polite"></p>
       </section>
-      <section class="jisho-words-view" id="words-view" data-testid="words-view" aria-labelledby="choose-title" hidden>
+      <section class="jisho-words-view" id="words-view" data-testid="words-view" data-say-label="viewWords" hidden>
         <div class="fam-row" data-help-en="Reading or word: kana, romaji or kanji. English meaning: the commonest words whose meaning holds what you type. Kanji in it: the words written with a kanji." data-help-ja="読みか単語：かな、ローマ字、漢字で引きます。英語の意味：入力した語を意味に含む、よく使う単語を探します。含まれる漢字：その漢字で書かれる単語を探します。">
           <span class="fam-label" id="by-label" data-say="byLabel"></span>
           <div class="fam-seg" id="by" role="group" aria-labelledby="by-label" data-testid="by"></div>
@@ -71,7 +71,7 @@
         </div>
         <p class="fam-muted" id="word-release" data-testid="word-release"></p>
       </section>
-      <section class="jisho-words-view" id="reader-view" data-testid="reader-view" aria-labelledby="choose-title" hidden>
+      <section class="jisho-words-view" id="reader-view" data-testid="reader-view" data-say-label="viewReader" hidden>
         <div class="jisho-reader">
         <div class="jisho-reader-text">
         <form class="jisho-reader-form" id="reader-form">
@@ -101,7 +101,7 @@
         </div>
         </div>
       </section>
-      <section class="jisho-board" id="kanji-view" aria-labelledby="choose-title">
+      <section class="jisho-board" id="kanji-view" data-say-label="viewKanji">
         <div class="jisho-grid" id="grid" data-testid="grid" lang="ja"></div>
         <article class="fam-panel jisho-card" id="card" data-testid="card" aria-live="polite"></article>
       </section>

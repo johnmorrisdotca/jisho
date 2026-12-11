@@ -18,6 +18,7 @@ const limit = Math.min(Math.max(Number.parseInt(query.get("limit") ?? "", 10) ||
 
 const SAY = {
   en: {
+    title: "Dictionary lookup",
     none: "No word to show.",
     nothing: "Nothing to look up: add ?word=かみ, ?meaning=water or ?kanji=山 to the address.",
     failed: "Could not look that up.",
@@ -31,6 +32,7 @@ const SAY = {
     credit: "Words from JMdict, kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0).",
   },
   ja: {
+    title: "辞書検索",
     none: "表示できる単語がありません。",
     nothing: "調べる語がありません。アドレスに ?word=かみ、?meaning=water、?kanji=山 を付けてください。",
     failed: "調べられませんでした。",
@@ -46,6 +48,8 @@ const SAY = {
 };
 const say = SAY[lang];
 const root = document.getElementById("embed");
+const heading = document.getElementById("embed-title");
+heading.textContent = say.title;
 
 const element = (tag, className, text, language) => {
   const node = document.createElement(tag);
@@ -106,13 +110,13 @@ async function draw() {
   if (withKanji !== "") parts.push(wordList(await wordsWithKanji(withKanji, { mode, limit })));
   if (parts.length === 0) parts.push(element("p", "e-note", say.nothing));
   parts.push(element("p", "e-credit", say.credit));
-  root.replaceChildren(...parts);
+  root.replaceChildren(heading, ...parts);
 }
 
 draw().then(
   () => document.documentElement.setAttribute("data-ready", "true"),
   () => {
-    root.replaceChildren(element("p", "e-note", say.failed));
+    root.replaceChildren(heading, element("p", "e-note", say.failed));
     document.documentElement.setAttribute("data-ready", "true");
   },
 );
