@@ -94,3 +94,11 @@ Development scripts use Node's built-in TypeScript type stripping and require No
 Bug reports and ideas go in the [issues](https://github.com/johnmorrisdotca/jisho/issues).
 
 The data in `src/data/` is machine output: `pnpm data` writes it from KANJIDIC2 and from `data-sources/`, `pnpm words` writes `src/data/words/` from JMdict, `pnpm shapes` scores look-alike pairs from the stroke paths (run it before `pnpm data` when the strokes change), and a row is never edited by hand. A wrong grade or reading belongs with the source, and the [NOTICE](NOTICE.md) says where each one is kept. Nothing goes in from a commercial study service, or from any source whose terms do not clearly allow it.
+
+Biome formats and lints the code. Vitest enforces the coverage floor. `pnpm test:readme` runs the README examples. `pnpm test:demo` uses Playwright to test the demo and docs, compares Linux Chromium screenshots, and runs axe accessibility checks.
+
+コードの整形と静的解析にはBiomeを使います。Vitestはテストカバレッジの下限を検証します。`pnpm test:readme`はREADMEのサンプルを実行します。`pnpm test:demo`はPlaywrightでデモとドキュメントをテストし、Linux上のChromiumでスクリーンショットを比較して、axeでアクセシビリティを確認します。
+
+To update the screenshot baselines after an intentional visual change, use the Linux Playwright image named in CI and run `pnpm test:demo e2e/quality.demo.ts --project=chromium-desk --update-snapshots`. Run `pnpm screenshots:readme` to update the pictures in the README.
+
+表示を意図的に変更した場合は、CIと同じLinux版Playwrightイメージで上記のコマンドを実行し、比較用スクリーンショットを更新します。READMEの画像を更新するには、`pnpm screenshots:readme`を実行します。
