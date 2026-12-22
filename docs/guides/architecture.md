@@ -14,6 +14,7 @@ src/
 ├── index.ts   the types, and the functions that read the kanji tables
 ├── entries.ts the entries entry point: loadEntry, readEntry and referenceOf, which are not in words, so a page that looks words up never carries the whole entries
 ├── words.ts   the words entry point: what it exports, from the files below
+├── word-tags.ts    the names and search words of dictionary kinds
 ├── words.types.ts  the shapes of the tables and of the words
 ├── words-text.ts   a text made plain (NFKC, spaces, invisible characters, the long vowel mark), and the English terms of a meaning
 ├── words-rows.ts   a row read into a word, with its priority tags and rank
