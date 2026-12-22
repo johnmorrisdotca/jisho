@@ -19,7 +19,7 @@ const work = join(root, ".readme-examples");
 rmSync(work, { recursive: true, force: true });
 mkdirSync(work, { recursive: true });
 
-const blocks = [];
+const blocks: { file: string; source: string; line: number; typescript: boolean; run: boolean }[] = [];
 for (const document of documents) {
   const markdown = readFileSync(join(root, document), "utf8").replace(/\r\n/g, "\n");
   for (const part of parts(markdown)) {
@@ -86,7 +86,7 @@ for (const block of blocks) {
     );
   } else
     console.log(
-      `ok   ${block.source} line ${block.line} ran${ran.stdout.trim() ? `: ${ran.stdout.trim().split("\n").slice(0, 4).join(" | ").slice(0, 110)` : ""}`,
+      `ok   ${block.source} line ${block.line} ran${ran.stdout.trim() ? `: ${ran.stdout.trim().split("\n").slice(0, 4).join(" | ").slice(0, 110)}` : ""}`,
     );
 }
 rmSync(work, { recursive: true, force: true });
