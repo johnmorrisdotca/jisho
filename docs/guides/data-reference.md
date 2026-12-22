@@ -11,7 +11,7 @@ description: "Dictionary rows and indexes, kanji tables, and look-alike scores. 
 
 JMdict's English dictionary, one row for each reading of each entry that has an English meaning: 265,958 rows. Safe mode keeps 263,987 rows, with only the senses it keeps and only the written forms that go with them, and 26,014 of those are common. A row has the reading, the written forms that go with it (the commonest first), its first four senses with their marks and glosses, and the kinds of word it is.
 
-JMdictの英語辞書では、英語の意味がある項目の読み一つにつき1行あり、全部で265,958行です。セーフモードでは263,987行が残り、対象となる語義とそれに対応する表記だけを収めます。そのうち26,014行はよく使う語です。各行には、読み、対応する表記（よく使う順）、最初の四つの語義とその印・訳語、語の種類があります。
+JMdictの英語版を使い、英語の意味がある項目の読み一つにつき1行で、全部で265,958行です。セーフモードでは263,987行が残り、対象となる語義とそれに対応する表記だけを収めます。そのうち26,014行はよく使う語です。各行には、読み、対応する表記（よく使う順）、最初の四つの語義とその印・訳語、語の種類があります。
 
 | Field of a `Word` / `Word` のフィールド | What it is / 内容 |
 | --- | --- |
@@ -71,7 +71,7 @@ From KANJIDIC2 of 2026-10-31. There is no grade 7. Grade 10 includes compatibili
 
 From Jonathan Waller's [JLPT Resources](http://www.tanos.co.uk/jlpt/), under CC BY. The test itself has published no list of kanji since its five levels began in 2010, so these lists are one person's reconstruction, and a level says which list holds a kanji, not what the test will ask. Each is every kanji of that list and not the levels below it, and all 2,211 have a school grade. Of the 2,136 jōyō kanji, 172 are on no list.
 
-上記の [JLPT Resources](http://www.tanos.co.uk/jlpt/) が出典で、CC BYです。試験が2010年に現在の五つのレベルになって以来、試験自体は漢字一覧を公開していません。そのため、このリストは個人が再構成したものです。レベルは漢字がどのリストにあるかを示しており、試験に何が出るかを示すものではありません。各レベルにはそのリストの漢字がすべて入り、下のレベルの漢字は含みません。全2,211字に学年が付いています。常用漢字2,136字のうち172字はどのリストにもありません。
+Jonathan Wallerの [JLPT Resources](http://www.tanos.co.uk/jlpt/) が出典で、CC BYです。試験が2010年に現在の五つのレベルになって以来、試験自体は漢字一覧を公開していません。そのため、このリストは個人が再構成したものです。レベルは漢字がどのリストにあるかを示しており、試験に何が出るかを示すものではありません。各レベルにはそのリストの漢字がすべて入り、下のレベルの漢字は含みません。全2,211字に学年が付いています。常用漢字2,136字のうち172字はどのリストにもありません。
 
 ### The table / 漢字の表
 
@@ -93,7 +93,7 @@ From Jonathan Waller's [JLPT Resources](http://www.tanos.co.uk/jlpt/), under CC 
 
 10,093 pairs, each scored out of 100. 7,211 are from Lars Yencken's [kanji confusion datasets](https://lars.yencken.org/datasets/kanji-confusion/), under CC BY 3.0: by how few stroke edits separate two kanji, and by the parts they share. They cover only the 1,945 jōyō kanji of before 2010, so 2,882 more are scored by shape, from the stroke paths of [KanjiVG](https://kanjivg.tagaini.net) (CC BY-SA 3.0): for newer kanji, and pairs such as 己/巳 and 崎/埼. `lookAlikes` answers from 70 by default.
 
-10,093組あり、それぞれ100点満点で点数を付けています。7,211組は上記の [間違えやすい漢字のデータセット](https://lars.yencken.org/datasets/kanji-confusion/) のもので、CC BY 3.0です。二つの漢字を何画変えれば同じになるかと、共通する構成要素で点数を付けています。2010年より前の常用漢字1,945字だけが対象なので、新しい漢字や「己/巳」「崎/埼」のような組について、[KanjiVG](https://kanjivg.tagaini.net)（CC BY-SA 3.0）の画の軌跡から、形をもとに2,882組を追加で採点しています。`lookAlikes` は初期値では70点以上を返します。
+10,093組あり、それぞれ100点満点で点数を付けています。7,211組はLars Yenckenの [漢字混同データセット](https://lars.yencken.org/datasets/kanji-confusion/) のもので、CC BY 3.0です。二つの漢字を何画変えれば同じになるかと、共通する構成要素で点数を付けています。2010年より前の常用漢字1,945字だけが対象なので、新しい漢字や「己/巳」「崎/埼」のような組について、[KanjiVG](https://kanjivg.tagaini.net)（CC BY-SA 3.0）の画の軌跡から、形をもとに2,882組を追加で採点しています。`lookAlikes` は初期値では70点以上を返します。
 
 Each kanji keeps its ten nearest, so an empty answer proves nothing. None is added by hand: see [how the pairs are measured](https://johnmorrisdotca.github.io/jisho/docs/guides/look-alike.html).
 

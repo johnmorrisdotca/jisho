@@ -5,7 +5,7 @@
 <p align="center"><strong>Jisho 辞書: Japanese word and kanji data for JavaScript: look words up by reading, written form, English meaning, a kanji in them or romaji, and read the school grades, JLPT levels, readings, meanings and look-alike pairs of 2,999 kanji.</strong><br>
 The words are JMdict's, in small pieces that a lookup fetches as it needs them, with every sense carrying the marks JMdict gives it, and a safe mode, the default, that leaves out what is vulgar, X-rated, sensitive or derogatory, or a sense whose gloss names a sex act, a sex organ or the sex trade, and never fetches the files that hold it. Every table is machine output from public sources, each named with its licence in <a href="NOTICE.md">NOTICE.md</a>. Typed, with no dependencies, and a demo to try it in.</p>
 
-<p align="center" lang="ja"><strong>Jisho 辞書は、JavaScript向けの日本語の単語と漢字のデータです。単語は読み、表記、英語の意味、含まれる漢字、ローマ字から引けます。2,999字の漢字の学年、JLPTレベル、読み、意味、形の似た漢字の組も調べられます。</strong><br>単語はJMdictのもので、小さなチャンクに分かれており、検索に必要な分だけ取得します。各語義にはJMdictの印が付きます。初期値のセーフモードでは、下品、性的、配慮が必要、侮辱的と記された語義や、英訳が性行為、性器、性産業を指す語義を除き、それを含むファイルは取得しません。すべての表は公開データから自動で作られ、出典とライセンスは<a href="NOTICE.md">NOTICE.md</a>に記載しています。型付きで外部依存はなく、デモで試せます。</p>
+<p align="center" lang="ja"><strong>Jisho 辞書は、JavaScript向けの日本語の単語と漢字のデータです。単語は読み、表記、英語の意味、含まれる漢字、ローマ字から引けます。2,999字の漢字の学年、JLPTレベル、読み、意味、形の似た漢字の組も調べられます。</strong><br>単語はJMdictのもので、小さなチャンクに分かれており、検索に必要な分だけ取得します。各語義にはJMdictの印が付きます。指定がなければセーフモードになり、下品、性的、配慮が必要、侮辱的と記された語義や、英訳が性行為、性器、性産業を指す語義を除き、それを含むファイルは取得しません。すべての表は公開データから自動で作られ、出典とライセンスは<a href="NOTICE.md">NOTICE.md</a>に記載しています。型付きで外部依存はなく、デモで試せます。</p>
 
 <p align="center">
   <a href="https://github.com/johnmorrisdotca/jisho/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/johnmorrisdotca/jisho/actions/workflows/ci.yml/badge.svg"></a>
@@ -42,7 +42,7 @@ The words are JMdict's, in small pieces that a lookup fetches as it needs them, 
 </table>
 <p align="center">Look a word up, or choose a list, tap a kanji, and follow it to the kanji it can be mistaken for.</p>
 
-<p align="center" lang="ja">単語を引いたり、一覧から漢字をタップして、形が似ていて間違えやすい漢字をたどったりできます。</p>
+<p align="center" lang="ja">単語を引いたり、一覧の漢字をタップしたりして、形が似ていて間違えやすい漢字をたどれます。</p>
 
 ## In 30 seconds / 30秒で試す
 
@@ -64,14 +64,14 @@ console.log(levelOf(JLPT, "語")); // N5
 console.log(lookAlikes(LOOK_ALIKE, "土")[0]?.kanji); // the closest look-alike of 土
 ```
 
-## Who it is for / どんな人向けか
+## Who it is for / こんな方に
 
 - **Games and quizzes** that take any kana as a guess and want to show what it means, with the safe mode's answer by default, and that fetch about 25 kB (gzipped) to do it.
-  **ゲームやクイズ**では、どんなかな入力も答えとして受け取り、その意味を表示できます。初期値ではセーフモードの結果を使い、取得するのはgzip圧縮後で約25 kBです。
+  **ゲームやクイズ**では、どんなかな入力も答えとして受け取り、その意味を表示できます。指定がなければセーフモードの結果を使い、取得するのはgzip圧縮後で約25 kBです。
 - **Language learning apps** that look words up by reading or written form, and order kanji by school year or JLPT level, and want to warn a learner about the pair they are about to confuse.
   **語学学習アプリ**では、読みや表記で単語を引いたり、漢字を学年やJLPTレベル順に並べたり、間違えやすい漢字の組を学習者に知らせたりできます。
 - **Text tools** that say how hard a piece of Japanese is, from the kanji in it.
-  **テキストを扱うツール**では、文章に含まれる漢字から、日本語の文章の難しさを示せます。
+  **テキストを扱うツール**では、含まれる漢字をもとに、日本語の文章の難しさを示せます。
 - **Quizzes** that need a list of kanji with their readings and meanings, and wrong answers that look right.
   **クイズ**では、読みと意味が付いた漢字の一覧や、正解に似た誤答の選択肢を用意できます。
 - **Anybody who needs the data under terms they can read**: every table names its source and its licence, and no row comes from a commercial study service.
@@ -228,17 +228,17 @@ Each way is a file in [`examples/`](examples), built, type-checked or run agains
 | Search, lookups, loading and kanji examples<br>検索、辞書引き、読み込み、漢字の使用例 | [Features and more examples / 機能とそのほかの使用例](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html) |
 | Dictionary rows and indexes, kanji tables, and look-alike scores<br>辞書の行と索引、漢字の表、形の似た漢字の点数 | [The data / データ](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html) |
 | Entry points, function calls, and limits<br>エントリポイント、関数の呼び出し方、制限 | [API and limits / APIと制限](https://johnmorrisdotca.github.io/jisho/docs/guides/api-and-limits.html) |
-| A page with a script tag, from jsDelivr or unpkg<br>scriptタグを使い、jsDelivrまたはunpkgから読み込むページ | [A plain page and a CDN](https://johnmorrisdotca.github.io/jisho/docs/guides/html-and-cdn.html)<br>[HTMLページとCDN](https://johnmorrisdotca.github.io/jisho/docs/guides/html-and-cdn.html) |
+| A page with a script tag, from jsDelivr or unpkg<br>scriptタグを使い、jsDelivrまたはunpkgから読み込むページ | [A plain page and a CDN](https://johnmorrisdotca.github.io/jisho/docs/guides/html-and-cdn.html)<br>[HTMLページとCDN](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/html-and-cdn.html) |
 | Vite or webpack | [Vite and webpack](https://johnmorrisdotca.github.io/jisho/docs/guides/bundlers.html) |
 | React (with server rendering), Vue, Svelte or Angular<br>React（サーバー描画を含む）、Vue、Svelte、Angularのいずれか | [React, Vue, Svelte and Angular](https://johnmorrisdotca.github.io/jisho/docs/guides/frameworks.html) |
 | TypeScript, and Node on a server or in a script<br>TypeScriptと、サーバーやスクリプトで使うNode | [TypeScript and Node](https://johnmorrisdotca.github.io/jisho/docs/guides/typescript-and-node.html) |
-| Any page, with one iframe and no script (the demo's "Put it in your page" writes it, and the code for every way a page is made)<br>iframe一つで、スクリプトなしで使えるページです。デモの「自分のページに入れる」が、iframeと各構成向けのコードを作ります。 | [Embed it with an iframe](https://johnmorrisdotca.github.io/jisho/docs/guides/embed-in-an-iframe.html)<br>[iframeに埋め込む](https://johnmorrisdotca.github.io/jisho/docs/guides/embed-in-an-iframe.html) |
+| Any page, with one iframe and no script (the demo's "Put it in your page" writes it, and the code for every way a page is made)<br>iframe一つで、スクリプトなしで使えるページです。デモの「自分のページに入れる」が、iframeと各構成向けのコードを作ります。 | [Embed it with an iframe](https://johnmorrisdotca.github.io/jisho/docs/guides/embed-in-an-iframe.html)<br>[iframeに埋め込む](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/embed-in-an-iframe.html) |
 
 ### In an iframe / iframeに埋め込む
 
 The demo site has a page made to be framed. It draws what its address says (`word=`, `meaning=`, `kanji=`, `with=`, `limit=`, `mode=`, `lang=`, `theme=`) and nothing else, and it is in safe mode unless the address says otherwise:
 
-デモサイトには埋め込み用のページがあります。アドレスに指定されたもの（`word=`、`meaning=`、`kanji=`、`with=`、`limit=`、`mode=`、`lang=`、`theme=`）だけを表示し、アドレスで別の指定をしない限り、セーフモードで動きます。
+デモサイトには埋め込み用のページがあります。URLで指定されたもの（`word=`、`meaning=`、`kanji=`、`with=`、`limit=`、`mode=`、`lang=`、`theme=`）だけを表示し、URLで別の指定をしない限り、セーフモードで動きます。
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johnmorrisdotca/jisho/main/docs/images/embed-desk-dark.webp">
@@ -302,7 +302,7 @@ console.log(wordsOf(words, "神").map((one) => one.reading).slice(0, 3)); // か
 console.log(wordsOf(words, "カミ")[0]?.written); // 紙
 ```
 
-### Safe by default, unfiltered when asked / 初期値はセーフモード、指定すればフィルターなし
+### Safe by default, unfiltered when asked / 指定がなければセーフモード、指定すればフィルターなし
 
 A lookup is in safe mode unless it says `mode: "unfiltered"`. Safe leaves out a sense JMdict marks vulgar (`vulg`), X-rated (`X`), sensitive (`sens`) or derogatory (`derog`), or a sense whose gloss names a sex act, a sex organ or the sex trade, the written forms and readings only such a sense gives, and a word with nothing else to say, and it fetches only files that hold none of it. Unfiltered is everything JMdict has. Each sense says what JMdict marks it, so a consumer can leave out more.
 
@@ -466,7 +466,7 @@ Node 22以降が必要です。テストはNode 24で行い、デモはChromium�
 
 The demo and the guides are in English and Japanese; the Japanese has not yet been read by a native reader. The kanji hold meanings in English and French, because KANJIDIC2 does, the words hold meanings in English, and both hold readings in Japanese. A language with no meanings in KANJIDIC2 would need a source with terms that allow it.
 
-デモとガイドは英語と日本語に対応しています。日本語はまだ母語話者の確認を受けていません。漢字の意味はKANJIDIC2にある英語とフランス語で、単語の意味は英語です。どちらも読みは日本語です。KANJIDIC2に意味が載っていない言語を加えるには、その利用を認める条件の出典が必要です。
+デモとガイドは英語と日本語に対応しています。日本語はまだ母語話者の確認を受けていません。漢字の意味はKANJIDIC2にある英語とフランス語で、単語の意味は英語です。読みはどちらも日本語です。KANJIDIC2に意味が載っていない言語を加えるには、その利用を認める条件の出典が必要です。
 
 ## Roadmap / 今後の予定
 
@@ -495,14 +495,14 @@ Jishoは日本語の「辞書」をローマ字で表した名前です。この
 
 Made from public sources by `scripts/build-data.ts` and `scripts/build-words.ts`, with the address, date and SHA-256 of each in [data-sources/sources.json](data-sources/sources.json):
 
-`scripts/build-data.ts` と `scripts/build-words.ts` が公開データから作ります。それぞれのアドレス、日付、SHA-256は [data-sources/sources.json](data-sources/sources.json) にあります。
+`scripts/build-data.ts` と `scripts/build-words.ts` が公開データから作ります。それぞれのURL、日付、SHA-256は [data-sources/sources.json](data-sources/sources.json) にあります。
 
 - **KANJIDIC2** and **JMdict**, the property of the Electronic Dictionary Research and Development Group: CC BY-SA 4.0 and the Group's conditions. Each is fetched again every month, KANJIDIC2 by `edrdg-refresh.yml` and JMdict by `jmdict-refresh.yml`.
   **KANJIDIC2** と **JMdict** は電子辞書研究開発グループのもので、CC BY-SA 4.0と同グループの利用条件に従います。毎月、KANJIDIC2は `edrdg-refresh.yml` で、JMdictは `jmdict-refresh.yml` で取得し直します。
 - **Jonathan Waller's JLPT lists**, [tanos.co.uk](http://www.tanos.co.uk/jlpt/): CC BY. Read on 2026-10-31 from the Internet Archive's copies of 2020, because the site did not answer.
-  上記の **JLPTリスト**（[tanos.co.uk](http://www.tanos.co.uk/jlpt/)）はCC BYです。サイトから応答がなかったので、2026-10-31にInternet Archiveにある2020年の保存版を読みました。
+  **Jonathan WallerのJLPTリスト**（[tanos.co.uk](http://www.tanos.co.uk/jlpt/)）はCC BYです。サイトから応答がなかったので、2026-10-31にInternet Archiveにある2020年の保存版を読みました。
 - **Lars Yencken's kanji confusion datasets**: CC BY 3.0.
-  上記の **間違えやすい漢字のデータセット**はCC BY 3.0です。
+  **Lars Yenckenの漢字混同データセット**はCC BY 3.0です。
 
 ### Used by / 利用例
 
@@ -609,7 +609,7 @@ pnpm test:demo      # Playwright screenshots / 画像比較, axe accessibility c
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Bugs and ideas go in the [issues](https://github.com/johnmorrisdotca/jisho/issues). A wrong grade, reading or level is usually the source's to fix: say which one you think is wrong.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) をお読みください。不具合やアイデアは [issues](https://github.com/johnmorrisdotca/jisho/issues) へお願いします。学年、読み、レベルの誤りは、たいてい出典側で直す必要があります。どの出典に誤りがありそうかをお知らせください。
+[CONTRIBUTING.md](CONTRIBUTING.md) をお読みください。不具合やアイデアは [issues](https://github.com/johnmorrisdotca/jisho/issues) へお願いします。学年、読み、レベルの誤りは、たいてい出典側で直す必要があります。どれが間違っていると思うかをお知らせください。
 
 ## Changes / 変更履歴
 
@@ -621,4 +621,4 @@ See the [changelog](CHANGELOG.md) for release history.
 
 The code is under the [MIT licence](LICENSE). The data is under its sources' terms, set out in full in [NOTICE.md](NOTICE.md), which ships in the package: `grades`, `kanji` and the words are CC BY-SA 4.0 with the Electronic Dictionary Research and Development Group's conditions, the JLPT levels are CC BY (Jonathan Waller), and `look-alike` is CC BY-SA 3.0 (Yencken's scores CC BY 3.0, the shape scores from KanjiVG). A page that shows the data credits it, and NOTICE.md has wording to use.
 
-コードは [MITライセンス](LICENSE) です。データには出典ごとの条件があり、全文はパッケージに同梱する [NOTICE.md](NOTICE.md) にあります。`grades`、`kanji`、単語はCC BY-SA 4.0と電子辞書研究開発グループの条件に従います。JLPTレベルは上記のリストのCC BY、`look-alike` はCC BY-SA 3.0です（上記データセット由来の点数はCC BY 3.0で、形から求めた点数の出典はKanjiVGです）。データを表示するページには出典を記載してください。表記例はNOTICE.mdにあります。
+コードは [MITライセンス](LICENSE) です。データには出典ごとの条件があり、全文はパッケージに同梱する [NOTICE.md](NOTICE.md) にあります。`grades`、`kanji`、単語はCC BY-SA 4.0と電子辞書研究開発グループの条件に従います。JLPTレベルはCC BY（Jonathan Waller）、`look-alike` はCC BY-SA 3.0です（Yenckenの点数はCC BY 3.0、形の点数はKanjiVGから算出）。データを表示するページには出典を記載してください。表記例はNOTICE.mdにあります。
