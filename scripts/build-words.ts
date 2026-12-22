@@ -14,7 +14,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node
 import process from "node:process";
 import { gunzipSync } from "node:zlib";
 import { cleanEntry, entriesOfDictionary, entryKey, packEntry } from "./words-entries.ts";
-import { entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.ts";
+import { EDRDG, entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.ts";
 import { indexesOf, patched, tablesOf } from "./words-tables.ts";
 import { writeWordTags } from "./words-tags.ts";
 
@@ -73,10 +73,6 @@ export function cut(sorted: readonly (readonly [key: string, line: string])[], b
   }
   return pieces;
 }
-
-const EDRDG = ` * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
- * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
- * This table is derived from it and is under the same licence.`;
 
 const rowsLiteral = (lines: readonly string[]) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
 

@@ -1,4 +1,10 @@
-// Tag readings derived from JMdict by scripts/build-words.ts. See NOTICE.md for its licence.
+/**
+ * Tag readings derived from JMdict. Written by `scripts/build-words.ts`, never edited by hand.
+ *
+ * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
+ * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
+ * This table is derived from it and is under the same licence.
+ */
 export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
   "adjective": [
     "あんぜん",

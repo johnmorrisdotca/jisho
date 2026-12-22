@@ -306,3 +306,8 @@ export function packRow(
 export function packClean(row: WordRow) {
   return row.clean === null ? null : packRow({ ...row, ...row.clean });
 }
+
+/** The licence lines at the head of every data file made from JMdict. */
+export const EDRDG = ` * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
+ * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
+ * This table is derived from it and is under the same licence.`;

@@ -7,7 +7,7 @@ import type { EntrySense } from "../src/words.types.ts";
 import { readEntry } from "../src/words-entry.ts";
 import { priorityTags, rankOfTags } from "../src/words-rows.ts";
 import { packSenseTags, tagsOfSenses } from "../src/words-tagging.ts";
-import { readingKey, shortGlosses } from "./words-parse.ts";
+import { EDRDG, readingKey, shortGlosses } from "./words-parse.ts";
 
 const TAG_CHUNK = 128;
 const TAG_CANDIDATES = 60;
@@ -138,7 +138,7 @@ export function writeWordTags(folder: string, expectedRelease?: string): void {
     const index = indexOf(rows);
     changes.set(
       file,
-      "// Tag readings derived from JMdict by scripts/build-words.ts. See NOTICE.md for its licence.\n" +
+      `/**\n * Tag readings derived from JMdict. Written by \`scripts/build-words.ts\`, never edited by hand.\n *\n${EDRDG}\n */\n` +
         `export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = ${JSON.stringify(index, null, 2)};\n`,
     );
   }
