@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Search for kinds of words and senses with tags in English, Japanese and French.
+- 語の種類で検索できるよう、英語・日本語・フランス語のタグを追加しました。
+
 ### Changed
 
 - Show furigana from Jisho’s dictionary and reader in word results, full entries, example sentences, the reader, study lists, and embedded lookups.

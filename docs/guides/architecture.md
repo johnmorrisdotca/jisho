@@ -7,7 +7,7 @@ description: "How the source is laid out, and why."
 
 ## Architecture
 
-The main entry holds types and plain functions and no data. Each table is an entry point of its own, so a page pays only for what it imports. `src/data/` is machine output, written by `scripts/build-data.ts`, and `src/data/words/` by `scripts/build-words.ts`. The words are the one table cut into pieces: `words-load.ts` finds the piece a lookup needs and `words-pieces.ts` fetches it, once however many lookups ask at the same moment, with one retry and a typed error. The indexes that find words by meaning and by kanji are pieces of their own, which `words-search.ts` fetches only when one of those lookups is made.
+The main entry holds types and plain functions and no data. Each table is an entry point of its own, so a page pays only for what it imports. `src/data/` is machine output, written by `scripts/build-data.ts`, and `src/data/words/` by `scripts/build-words.ts`. The words are the one table cut into pieces: `words-load.ts` finds the piece a lookup needs and `words-pieces.ts` fetches it, once however many lookups ask at the same moment, with one retry and a typed error. The indexes that find words by meaning, by kind and by kanji are pieces of their own, which `words-search.ts` fetches only when one of those lookups is made.
 
 ```text
 src/
@@ -24,7 +24,7 @@ src/
 ├── words-load.ts   loadWords: the pieces of the dictionary some texts are in
 ├── words-lookup.ts reading what was loaded: wordsOf, meaningOf, isLoaded, allWords
 ├── words-common.ts the common words as one table
-├── words-search.ts words by what they mean, and by a kanji in them
+├── words-search.ts words by kind, meaning or a kanji in them
 ├── words-filter.ts  the small tools for what a lookup returned
 ├── examples.ts the examples entry point: loadExamples, exampleCredit and furiganaOfExample, which are not in words, so a page that looks words up never carries the sentences
 ├── words-examples.ts loadExamples: the example sentences of a word, each linked to the sense it shows, fetched in a piece of their own
@@ -58,6 +58,8 @@ src/
         ├── extra-manifest.data.ts  the same for the pieces of what safe mode leaves out
         ├── index-manifest.data.ts  where the pieces of the indexes by meaning and by kanji start
         ├── index-extra-manifest.data.ts  the same for what safe mode leaves out of those indexes
+        ├── tag-index.data.ts  readings indexed by kind, for safe searches
+        ├── tag-extra-index.data.ts  readings indexed by kind, for unfiltered searches
         ├── r000.data.ts …    pieces of rows, by reading
         ├── f00.data.ts …     pieces of the index from each written form to its readings
         ├── m000.data.ts …    pieces of the index from each English term to the readings of the words that have it
