@@ -4,12 +4,13 @@ import type { PackedPatch, PackedWords, WordRow, Words, WordsOptions } from "./w
 import { checkLists, modeOf } from "./words-filter.ts";
 import { commonExtra, commonTable } from "./words-manifests.ts";
 import { readRow } from "./words-rows.ts";
+import { rowsWithTags } from "./words-tagging.ts";
 import { formKey, readingKey } from "./words-text.ts";
 
 /** The rows of the common words once a patch has been laid over them: every row as JMdict has it. */
 function patchedRows(rows: readonly string[], patch: PackedPatch): string[] {
   const edits = new Map(
-    patch.edits.map((edit) => {
+    rowsWithTags(patch.edits, patch.senseTags).map((edit) => {
       const [at = "", kind = "", ...line] = edit.split("\t");
       return [Number(at), { kind, line: line.join("\t") }] as const;
     }),
@@ -54,7 +55,8 @@ export function readCommonWords(
   checkLists(options);
   if (mode === "unfiltered" && options.extra === undefined)
     throw new TypeError("Unfiltered needs the table of what to add: pass extra, COMMON_EXTRA from words-common-extra.");
-  const lines = mode === "safe" || options.extra === undefined ? table.rows : patchedRows(table.rows, options.extra);
+  const rows = rowsWithTags(table.rows, table.senseTags);
+  const lines = mode === "safe" || options.extra === undefined ? rows : patchedRows(rows, options.extra);
   const entries = new Map<string, WordRow[]>();
   const add = (key: string, row: WordRow) => {
     const held = entries.get(key);

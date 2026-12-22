@@ -134,6 +134,11 @@ export function glossesOf(sense: string) {
     typed: match[1] !== undefined && /g_type="(lit|expl|fig|tm)"/.test(match[1]),
     text: decode(match[2]!.trim()),
   }));
+  return shortGlosses(glosses);
+}
+
+/** Selects the compact row’s gloss order from the source glosses. */
+export function shortGlosses(glosses: readonly { text: string; typed: boolean }[]) {
   const plain = glosses.filter((gloss) => !gloss.typed && gloss.text !== "");
   const kept = (plain.length > 0 ? plain : glosses).map((gloss) => gloss.text).filter((text) => text !== "");
   const first = kept.find((text) => !text.startsWith("(")) ?? kept[0];

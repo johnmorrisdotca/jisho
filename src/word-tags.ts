@@ -56,7 +56,11 @@ export const TAGS = [
     ja: "古い言い方",
     fr: "Archaïque",
     reading: "ふるいいいかた",
-    search: { en: ["archaic words", "obsolete"], ja: ["古語", "こご", "kogo"], fr: ["archaique", "désuet", "mots anciens"] },
+    search: {
+      en: ["archaic words", "obsolete"],
+      ja: ["古語", "こご", "kogo"],
+      fr: ["archaique", "désuet", "mots anciens"],
+    },
   },
   {
     id: "colloquial",
@@ -72,7 +76,11 @@ export const TAGS = [
     ja: "言い回し",
     fr: "Expression",
     reading: "いいまわし",
-    search: { en: ["expressions", "set phrases", "idioms"], ja: ["慣用句", "かんようく", "kanyouku"], fr: ["expressions", "locutions"] },
+    search: {
+      en: ["expressions", "set phrases", "idioms"],
+      ja: ["慣用句", "かんようく", "kanyouku"],
+      fr: ["expressions", "locutions"],
+    },
   },
   {
     id: "honorific",
@@ -80,7 +88,11 @@ export const TAGS = [
     ja: "尊敬語",
     fr: "Honorifique",
     reading: "そんけいご",
-    search: { en: ["honorifics", "honorific expressions"], ja: ["sonkeigo"], fr: ["honorifiques", "expressions honorifiques"] },
+    search: {
+      en: ["honorifics", "honorific expressions"],
+      ja: ["sonkeigo"],
+      fr: ["honorifiques", "expressions honorifiques"],
+    },
   },
   {
     id: "humble",
@@ -88,7 +100,11 @@ export const TAGS = [
     ja: "謙譲語",
     fr: "Modeste",
     reading: "けんじょうご",
-    search: { en: ["humble expressions", "humble language"], ja: ["kenjougo"], fr: ["expressions modestes", "langage humble"] },
+    search: {
+      en: ["humble expressions", "humble language"],
+      ja: ["kenjougo"],
+      fr: ["expressions modestes", "langage humble"],
+    },
   },
   {
     id: "intransitive",
@@ -113,7 +129,11 @@ export const TAGS = [
     ja: "擬音語",
     fr: "Onomatopée",
     reading: "ぎおんご",
-    search: { en: ["onomatopoeias", "sound effects", "mimetic words"], ja: ["擬態語", "ぎたいご", "giongo", "gitaigo"], fr: ["onomatopées", "onomatopee", "mots mimétiques"] },
+    search: {
+      en: ["onomatopoeias", "sound effects", "mimetic words"],
+      ja: ["擬態語", "ぎたいご", "giongo", "gitaigo"],
+      fr: ["onomatopées", "onomatopee", "mots mimétiques"],
+    },
   },
   {
     id: "other",
@@ -137,7 +157,11 @@ export const TAGS = [
     ja: "専門用語",
     fr: "Terme technique",
     reading: "せんもんようご",
-    search: { en: ["technical terms", "specialized vocabulary"], ja: ["senmon yougo"], fr: ["termes techniques", "vocabulaire spécialisé"] },
+    search: {
+      en: ["technical terms", "specialized vocabulary"],
+      ja: ["senmon yougo"],
+      fr: ["termes techniques", "vocabulaire spécialisé"],
+    },
   },
   {
     id: "transitive",
