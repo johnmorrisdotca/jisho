@@ -13,6 +13,7 @@ const DEFAULT = files.filter(
     name === "manifest.data.ts" ||
     name === "index-manifest.data.ts" ||
     name === "entry-manifest.data.ts" ||
+    name === "tag-index.data.ts" ||
     /^[rfmke]\d+\.data\.ts$/.test(name),
 );
 /** What only a host that asks for everything fetches. */
@@ -22,6 +23,7 @@ const EXTRA = files.filter(
     name === "index-extra-manifest.data.ts" ||
     name === "common-extra.data.ts" ||
     name === "entry-extra-manifest.data.ts" ||
+    name === "tag-extra-index.data.ts" ||
     /^x[rfmke]\d+\.data\.ts$/.test(name),
 );
 const text = (names: readonly string[]) => names.map((name) => readFileSync(`${FOLDER}/${name}`, "utf8")).join("\n");
