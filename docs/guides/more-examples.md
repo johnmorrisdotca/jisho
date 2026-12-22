@@ -7,36 +7,36 @@ description: "Load the tables and look up words and kanji. / 表を読み込み�
 
 ## Features / 機能
 
-- **[Words](#the-words)**: JMdict's rows, found by reading or written form, commonest first, each with a short English meaning and how common it is, in 316 pieces by reading and 70 of an index of written forms, so a lookup fetches about 25 kB gzipped.
-  **[単語](#the-words)**はJMdictの行を読みや表記で引けます。よく使う順に、短い英語の意味と使用の多さを添えて返します。読み別の316チャンクと表記索引の70チャンクに分かれ、1回の検索で取得するのはgzip圧縮後で約25 kBです。
-- **[Find by meaning, by kanji, or in romaji](#find-words-by-what-they-mean-or-by-a-kanji)**: `findByMeaning("water")`, `wordsWithKanji("山")` and `loadWords("kami", { romaji: true })`, each with an index in small pieces of its own that a plain lookup never fetches.
-  **[意味、漢字、ローマ字で探す](#find-words-by-what-they-mean-or-by-a-kanji)**には、`findByMeaning("water")`、`wordsWithKanji("山")`、`loadWords("kami", { romaji: true })` を使います。それぞれ小さなチャンクに分かれた専用の索引があり、通常の検索では取得しません。
-- **[Find by kind](#find-words-by-kind)**: search for transitive verbs, honorific expressions and other kinds of words, in English, Japanese or French.
-  **[語の種類から探す](#find-words-by-kind)**では、他動詞や敬語表現などを英語、日本語、フランス語で探せます。
-- **[The whole entry](#the-whole-entry)**: `loadEntry(word)` fetches every sense of a word with its part of speech, marks, cross-references, antonyms, notes and loanword sources, from an entry point of its own, in safe mode unless asked otherwise.
-  **[単語の完全な項目](#the-whole-entry)**は、専用のエントリポイントにある `loadEntry(word)` で取得できます。単語のすべての語義と、品詞、印、参照先、反対語、注記、借用元が含まれます。指定がなければセーフモードです。
-- **[Example sentences](#example-sentences)**: `loadExamples(word)` gives the Tatoeba sentences that show each sense of a word, with furigana, English, a JLPT level and a credit, safe by default.
-  **[例文](#example-sentences)**は、`loadExamples(word)` で取得できます。単語の各語義に対応するTatoebaの例文に、ふりがな、英訳、JLPTレベル、出典が付きます。初期値はセーフモードです。
-- **[Stroke order, and a kanji found by drawing it](#stroke-order-and-drawing)**: `strokeOrderSvg` draws a kanji's strokes, from KanjiVG, as an SVG that writes itself in order, and `findByDrawing` finds the kanji nearest to strokes drawn on a pad.
-  **[筆順と手書き検索](#stroke-order-and-drawing)**では、`strokeOrderSvg` がKanjiVGの画を筆順どおりに描くSVGを作り、`findByDrawing` が入力欄に手書きした画に最も近い漢字を探します。
-- **[A typo finds a suggestion](#did-you-mean)**: `suggestWords("arigatuo")` gives the common words one slip away from romaji or kana that found nothing.
-  **[入力ミスから候補を探す](#did-you-mean)**には `suggestWords("arigatuo")` を使います。ローマ字やかなで何も見つからなかったとき、一か所の入力ミスで異なる、よく使う単語を返します。
-- **[Conjugated words](#a-word-as-a-sentence-writes-it)**: `findInflected("食べなかった")` finds 食べる and says how, `negative, past`, from a rule table of about 2.3 kB gzipped that works offline; the dictionary keeps only the proposals that are the right kind of word.
-  **[活用した形の単語を引く](#a-word-as-a-sentence-writes-it)** には `findInflected("食べなかった")` を使います。「食べる」と、そこからの変化 `negative, past`（否定・過去）が分かります。gzip圧縮後で約2.3 kBの規則表はオフラインで動き、辞書は語の種類が合う候補だけを残します。
-- **[Read a text](#read-a-text)**: `readText("私は寿司を食べなかった。")` cuts Japanese into words by the longest match on the dictionary and on conjugated forms, with the furigana, meaning, JLPT level and kanji grades of each, lists what it cannot find, and `studyList` takes the words away as rows, CSV or TSV. No tokenizer: Jisho's own pieces, fetched as the text needs them.
-  **[テキストを読む](#read-a-text)**ための `readText("私は寿司を食べなかった。")` は、そのままの形か活用形で辞書に当てはまる最長の文字列を選び、日本語を単語に分けます。各単語のふりがな、意味、JLPTレベル、漢字の学年を添え、見つからなかった部分も一覧にします。`studyList` で単語を行、CSV、TSVとして取り出せます。形態素解析器は使わず、必要に応じてJishoのチャンクを取得します。
+- **[Words](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-words-単語)**: JMdict's rows, found by reading or written form, commonest first, each with a short English meaning and how common it is, in 316 pieces by reading and 70 of an index of written forms, so a lookup fetches about 25 kB gzipped.
+  **[単語](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-words-単語)**はJMdictの行を読みや表記で引けます。よく使う順に、短い英語の意味と使用の多さを添えて返します。読み別の316チャンクと表記索引の70チャンクに分かれ、1回の検索で取得するのはgzip圧縮後で約25 kBです。
+- **[Find by meaning, by kanji, or in romaji](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#find-words-by-what-they-mean-or-by-a-kanji--意味や漢字から単語を探す)**: `findByMeaning("water")`, `wordsWithKanji("山")` and `loadWords("kami", { romaji: true })`, each with an index in small pieces of its own that a plain lookup never fetches.
+  **[意味、漢字、ローマ字で探す](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#find-words-by-what-they-mean-or-by-a-kanji--意味や漢字から単語を探す)**には、`findByMeaning("water")`、`wordsWithKanji("山")`、`loadWords("kami", { romaji: true })` を使います。それぞれ小さなチャンクに分かれた専用の索引があり、通常の検索では取得しません。
+- **[Find by kind](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#find-words-by-kind-語の種類から探す)**: search for transitive verbs, honorific expressions and other kinds of words, in English, Japanese or French.
+  **[語の種類から探す](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/more-examples.html#find-words-by-kind-語の種類から探す)**では、他動詞や敬語表現などを英語、日本語、フランス語で探せます。
+- **[The whole entry](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#the-whole-entry--単語の完全な項目)**: `loadEntry(word)` fetches every sense of a word with its part of speech, marks, cross-references, antonyms, notes and loanword sources, from an entry point of its own, in safe mode unless asked otherwise.
+  **[単語の完全な項目](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#the-whole-entry--単語の完全な項目)**は、専用のエントリポイントにある `loadEntry(word)` で取得できます。単語のすべての語義と、品詞、印、参照先、反対語、注記、借用元が含まれます。指定がなければセーフモードです。
+- **[Example sentences](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#example-sentences--例文)**: `loadExamples(word)` gives the Tatoeba sentences that show each sense of a word, with furigana, English, a JLPT level and a credit, safe by default.
+  **[例文](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#example-sentences--例文)**は、`loadExamples(word)` で取得できます。単語の各語義に対応するTatoebaの例文に、ふりがな、英訳、JLPTレベル、出典が付きます。初期値はセーフモードです。
+- **[Stroke order, and a kanji found by drawing it](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#stroke-order-and-drawing--筆順と手書き検索)**: `strokeOrderSvg` draws a kanji's strokes, from KanjiVG, as an SVG that writes itself in order, and `findByDrawing` finds the kanji nearest to strokes drawn on a pad.
+  **[筆順と手書き検索](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#stroke-order-and-drawing--筆順と手書き検索)**では、`strokeOrderSvg` がKanjiVGの画を筆順どおりに描くSVGを作り、`findByDrawing` が入力欄に手書きした画に最も近い漢字を探します。
+- **[A typo finds a suggestion](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#did-you-mean--入力ミスから候補を探す)**: `suggestWords("arigatuo")` gives the common words one slip away from romaji or kana that found nothing.
+  **[入力ミスから候補を探す](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#did-you-mean--入力ミスから候補を探す)**には `suggestWords("arigatuo")` を使います。ローマ字やかなで何も見つからなかったとき、一か所の入力ミスで異なる、よく使う単語を返します。
+- **[Conjugated words](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#a-word-as-a-sentence-writes-it-活用した形の単語を引く)**: `findInflected("食べなかった")` finds 食べる and says how, `negative, past`, from a rule table of about 2.3 kB gzipped that works offline; the dictionary keeps only the proposals that are the right kind of word.
+  **[活用した形の単語を引く](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/more-examples.html#a-word-as-a-sentence-writes-it-活用した形の単語を引く)** には `findInflected("食べなかった")` を使います。「食べる」と、そこからの変化 `negative, past`（否定・過去）が分かります。gzip圧縮後で約2.3 kBの規則表はオフラインで動き、辞書は語の種類が合う候補だけを残します。
+- **[Read a text](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#read-a-text-テキストを読む)**: `readText("私は寿司を食べなかった。")` cuts Japanese into words by the longest match on the dictionary and on conjugated forms, with the furigana, meaning, JLPT level and kanji grades of each, lists what it cannot find, and `studyList` takes the words away as rows, CSV or TSV. No tokenizer: Jisho's own pieces, fetched as the text needs them.
+  **[テキストを読む](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/more-examples.html#read-a-text-テキストを読む)**ための `readText("私は寿司を食べなかった。")` は、そのままの形か活用形で辞書に当てはまる最長の文字列を選び、日本語を単語に分けます。各単語のふりがな、意味、JLPTレベル、漢字の学年を添え、見つからなかった部分も一覧にします。`studyList` で単語を行、CSV、TSVとして取り出せます。トークナイザーは使わず、必要に応じてJishoのチャンクを取得します。
 - **Odd input is nothing, never a crash**: full-width and half-width, stray spaces, invisible characters and far too much text are made plain or answered with no words, and a piece that cannot be fetched is asked for once more and then rejects with a `WordsLoadError` that names it.
-  **想定外の入力でも異常終了しません。** 全角・半角の違い、余分な空白、見えない文字などを整え、長すぎる入力などには空の結果を返します。チャンクを取得できなければ一度だけ再試行し、それでも失敗すると対象を示す `WordsLoadError` を返します。
+  **想定外の入力でも異常終了しません。** 全角・半角の違い、余分な空白、見えない文字などを整え、長すぎる入力などには空の結果を返します。チャンクを取得できなければ一度だけ再試行し、それでも失敗すると対象を示す `WordsLoadError` で失敗します。
 - **Safe by default, unfiltered when asked**: `mode: "safe"` leaves out a sense JMdict marks vulgar, X-rated, sensitive or derogatory, or a sense whose gloss names a sex act, a sex organ or the sex trade, and a word with nothing else to say, and fetches only files that hold none of it. `mode: "unfiltered"` is everything JMdict has. Every sense carries its marks, and the consumer's own `block` and `allow` lists, and a few small tools, do the rest. Jisho keeps no list of words of its own.
   **初期値はセーフモードで、指定すればフィルターなしになります。** `mode: "safe"` はJMdictが下品、性的、配慮が必要、侮辱的と記した語義や、英訳が性行為、性器、性産業を指す語義を除きます。ほかに語義が残らない単語も除き、それらを含まないファイルだけを取得します。`mode: "unfiltered"` はJMdictのすべてが対象です。各語義には印が付き、使う側で `block` と `allow` のリストや小さな関数を使って絞り込めます。Jishoは独自の単語リストを持ちません。
-- **[School grades](#the-school-grades)**: 2,999 kanji by grade, 1,026 of them taught in elementary school and 2,136 in all for everyday use.
-  **[学年](#the-school-grades)**別の漢字は2,999字あります。そのうち小学校で習う漢字は1,026字で、常用漢字は全部で2,136字です。
-- **[JLPT levels](#the-jlpt-levels)**: 2,211 kanji on Jonathan Waller's five lists, N5 to N1.
-  **[JLPTレベル](#the-jlpt-levels)**は、上記のN5からN1までの五つのリストに載る2,211字です。
-- **[A table of the kanji](#the-table)**: strokes, grade, level, newspaper rank, on and kun readings, and meanings in English and French.
-  **[漢字の表](#the-table)**には、画数、学年、レベル、新聞での使用頻度の順位、音読みと訓読み、英語とフランス語の意味があります。
-- **[Look-alike pairs](#the-look-alike-pairs)**: 10,093 pairs, scored by strokes, by parts and by shape.
-  **[形の似た漢字の組](#the-look-alike-pairs)**は10,093組あり、画、構成要素、形から点数を付けています。
+- **[School grades](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-school-grades-学年)**: 2,999 kanji by grade, 1,026 of them taught in elementary school and 2,136 in all for everyday use.
+  **[学年](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-school-grades-学年)**別の漢字は2,999字あります。そのうち小学校で習う漢字は1,026字で、常用漢字は全部で2,136字です。
+- **[JLPT levels](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-jlpt-levels-jlptレベル)**: 2,211 kanji on Jonathan Waller's five lists, N5 to N1.
+  **[JLPTレベル](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-jlpt-levels-jlptレベル)**は、上記のN5からN1までの五つのリストに載る2,211字です。
+- **[A table of the kanji](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-table-漢字の表)**: strokes, grade, level, newspaper rank, on and kun readings, and meanings in English and French.
+  **[漢字の表](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-table-漢字の表)**には、画数、学年、レベル、新聞での使用頻度の順位、音読みと訓読み、英語とフランス語の意味があります。
+- **[Look-alike pairs](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-look-alike-pairs-形の似た漢字の組)**: 10,093 pairs, scored by strokes, by parts and by shape.
+  **[形の似た漢字の組](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-look-alike-pairs-形の似た漢字の組)**は10,093組あり、画、構成要素、形から点数を付けています。
 - **Plain functions**: which grade, which level, the kanji in a text, a search by reading or meaning.
   **関数**で、学年やレベル、テキストの中の漢字を調べたり、読みや意味から探したりできます。
 - **Each table an entry point**: importing the grades loads 8 KB gzipped, not the table of 146 KB. The 26,014 common words that safe mode keeps are one table of their own.

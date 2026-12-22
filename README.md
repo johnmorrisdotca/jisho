@@ -79,9 +79,9 @@ console.log(lookAlikes(LOOK_ALIKE, "土")[0]?.kanji); // the closest look-alike 
 
 ## Features / 機能
 
-See the [feature list](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#features--機能).
+See the [feature list](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#features-機能).
 
-[機能一覧](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#features--機能)をご覧ください。
+[機能一覧](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#features-機能)をご覧ください。
 
 ### What's in it / 画面で見る機能
 
@@ -442,13 +442,13 @@ See the [entry points and function calls](https://johnmorrisdotca.github.io/jish
 
 The package draws nothing, so there is nothing of its own to theme: it hands back data. The demo uses the family's cloth and colours.
 
-このパッケージはデータを返すだけなので、テーマを変える表示部分はありません。デモは関連パッケージと共通の背景と配色を使います。
+このパッケージはデータを返すだけなので、テーマを変える表示部分はありません。デモは関連パッケージと共通の布地風の背景と配色を使います。
 
 ## Limits / 制限
 
-See the [limits of the data and searches](https://johnmorrisdotca.github.io/jisho/docs/guides/api-and-limits.html#limits--制限).
+See the [limits of the data and searches](https://johnmorrisdotca.github.io/jisho/docs/guides/api-and-limits.html#limits-制限).
 
-[データと検索の制限](https://johnmorrisdotca.github.io/jisho/docs/guides/api-and-limits.html#limits--制限)をご覧ください。
+[データと検索の制限](https://johnmorrisdotca.github.io/jisho/docs/guides/api-and-limits.html#limits-制限)をご覧ください。
 
 ## Accessibility / アクセシビリティ
 
@@ -482,6 +482,8 @@ The demo and the guides are in English and Japanese; the Japanese has not yet be
 The main entry holds types and plain functions and no data; each table is an entry point of its own, and `src/data/` is machine output. The words are cut into pieces, and `words-load.ts` finds the one a lookup needs. The [architecture guide](docs/guides/architecture.md) has the source tree.
 
 メインのエントリポイントには型と関数だけがあり、データはありません。各表には独立したエントリポイントがあり、`src/data/` は自動で作られます。単語はチャンクに分かれており、`words-load.ts` が検索に必要なものを探します。ソースの構成は [構成ガイド](docs/guides/architecture.md) にあります。
+
+<a name="the-name"></a>
 
 ## The name / 名前について
 
