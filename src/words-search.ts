@@ -1,18 +1,19 @@
 /**
- * Finding words by what they mean in English and by the kanji in them. Each has an index of its own, in small pieces that are
+ * Finding words by their dictionary kind, by what they mean in English, and by the kanji in them. Each has an index of its own, in small pieces that are
  * fetched only when one of these is asked, so a plain lookup by reading fetches what it always did. An index says which readings
  * to read; the words are then read as `loadWords` reads them, in the same mode and under the same lists.
  */
 
 import { type Kanji, kanjiIn } from "./index.ts";
+import { TAGS, type WordTagId } from "./word-tags.ts";
 import type { FindOptions, PieceSet, Word, Words } from "./words.types.ts";
 import { checkLists, modeOf } from "./words-filter.ts";
 import { loadWords } from "./words-load.ts";
 import { allWords } from "./words-lookup.ts";
-import { extraIndexes, indexes } from "./words-manifests.ts";
+import { extraIndexes, indexes, tagReadings } from "./words-manifests.ts";
 import { formOfLine, indexed, pieceOf, type WordsPieceKind } from "./words-pieces.ts";
 import { listed, wordOf } from "./words-rows.ts";
-import { formKey, keyOf, normalizeText, termsInOrder, withoutAsides } from "./words-text.ts";
+import { foldKana, formKey, keyOf, normalizeText, termsInOrder, withoutAsides } from "./words-text.ts";
 
 /** The most words a find gives, and so the most pieces of the dictionary it fetches; it is what the index holds for a term. */
 export const FIND_MOST = 20;
@@ -43,6 +44,29 @@ const containsRun = (hay: readonly string[], needle: readonly string[]) =>
   needle.length > 0 && hay.some((_, at) => needle.every((term, i) => hay[at + i] === term));
 
 /** How well a word answers a search: its first gloss is exactly it, another gloss is, or a gloss only holds it. The index is built the same way. */
+const tagTerms = (text: string) => termsInOrder(foldKana(normalizeText(text)));
+const TAG_SEARCH_TERMS = new Map<string, WordTagId[]>();
+for (const tag of TAGS) {
+  const aliases = [tag.id, tag.en, tag.ja, tag.fr, tag.reading, ...Object.values(tag.search).flat()];
+  for (const key of new Set(aliases.map((alias) => tagTerms(alias).join(" ")))) {
+    const held = TAG_SEARCH_TERMS.get(key) ?? [];
+    TAG_SEARCH_TERMS.set(key, [...held, tag.id]);
+  }
+}
+
+function tagQueryOf(text: string): { ids: readonly WordTagId[]; rest: readonly string[] } | undefined {
+  const terms = tagTerms(text);
+  const exact = TAG_SEARCH_TERMS.get(terms.join(" "));
+  if (exact !== undefined) return { ids: exact, rest: [] };
+  // A tag phrase at either end can qualify an English gloss, e.g. "transitive verbs eat".
+  for (let size = terms.length - 1; size > 0; size--) {
+    const prefix = TAG_SEARCH_TERMS.get(terms.slice(0, size).join(" "));
+    if (prefix !== undefined) return { ids: prefix, rest: terms.slice(size) };
+    const suffix = TAG_SEARCH_TERMS.get(terms.slice(-size).join(" "));
+    if (suffix !== undefined) return { ids: suffix, rest: terms.slice(0, -size) };
+  }
+}
+
 const HEADLINE = 0;
 const EXACT = 1;
 const HOLDS = 2;
@@ -67,13 +91,13 @@ function tierOf(word: Word, query: readonly string[]): number | undefined {
 }
 
 /**
- * The words already loaded whose English meaning holds some words, the whole word at a time (`water` is a gloss with the word
+ * The words already loaded whose tag or English meaning matches. A gloss is matched the whole word at a time (`water` is a gloss with the word
  * water in it, `watermelon` is not), the ones whose first gloss is exactly it first, then those with another gloss that is, then the commonest. It reads what is in `words`
  * and fetches nothing: for a table of common words, or words from `loadWords`. `to`, `the`, `a` and the other words every gloss
  * has are left out of the search, so `walk` finds "to walk".
  *
  * @param words - What `loadWords` or `loadCommonWords` gave back.
- * @param text - English: one word or several that follow each other in a gloss.
+ * @param text - An English gloss, a tag name or alias, or a tag followed or preceded by an English gloss.
  * @returns The words that match, in that order; none for a text with no word to find.
  * @example
  * ```ts
@@ -86,17 +110,41 @@ function tierOf(word: Word, query: readonly string[]): number | undefined {
 export function searchMeanings(words: Words, text: string): Word[] {
   const query = termsInOrder(normalizeText(text));
   if (query.length === 0) return [];
+  const tag = tagQueryOf(text);
   const found: { word: Word; group: number; score: number; at: number }[] = [];
   for (const [at, word] of allWords(words).entries()) {
     const tier = tierOf(word, query);
-    if (tier !== undefined)
-      found.push({ word, group: tier === HOLDS ? 1 : 0, score: word.rank + (tier === EXACT ? EXACT_PENALTY : 0), at });
+    const matchingSenses =
+      tag === undefined
+        ? []
+        : word.senses.filter(
+            (sense) =>
+              sense.tags?.some((id) => tag.ids.includes(id)) &&
+              (tag.rest.length === 0 || sense.glosses.some((gloss) => containsRun(termsInOrder(gloss), tag.rest))),
+          );
+    const tagged = matchingSenses.length > 0;
+    if (tier === undefined && !tagged) continue;
+    found.push({
+      word: tagged ? { ...word, matchingSenses: Object.freeze(matchingSenses) } : word,
+      group: tier === HEADLINE || tier === EXACT ? 0 : tagged ? 1 : 2,
+      score: word.rank + (tier === EXACT ? EXACT_PENALTY : 0),
+      at,
+    });
   }
-  return found.sort((a, b) => a.group - b.group || a.score - b.score || a.at - b.at).map((one) => one.word);
+  const seen = new Set<number>();
+  return found
+    .sort((a, b) => a.group - b.group || a.score - b.score || a.at - b.at)
+    .flatMap(({ word, group }) => {
+      if (word.id !== undefined) {
+        if (group === 1 && seen.has(word.id)) return [];
+        seen.add(word.id);
+      }
+      return [word];
+    });
 }
 
 /**
- * Words found by what they mean in English, the best answers first. The index holds, for each English term, the readings of twenty
+ * Words found by dictionary kind or what they mean in English, the best answers first. The index holds, for each English term, the readings of twenty
  * words: up to ten whose gloss is exactly the term (`drink` is the first gloss of 飲む, "to drink"), the commonest first, then the
  * commonest that merely have it (every word JMdict ranks has all of its terms; a word it does not rank, only those of its
  * first gloss), so `limit` words cost the term's piece, about 15 kB gzipped, and at most that many pieces of the dictionary.
@@ -105,9 +153,13 @@ export function searchMeanings(words: Words, text: string): Word[] {
  * follow each other in the gloss of a word JMdict ranks, and no more). The words are in the mode asked for, and the `block` and `allow` lists are laid over them, as for `loadWords`. Words every gloss has
  * (`to`, `the`, `a`) are left out of the text. A piece that cannot be fetched rejects with a `WordsLoadError`.
  *
- * @param text - English: `water`, `go out`.
+ * A tag's ID, name, reading or alias can be searched in English, Japanese or French. Exact glosses come first. A word found by
+ * tag gives the matching senses in `matchingSenses`, and still includes all its visible senses. A tag search may read a second
+ * set of up to `limit` candidate readings.
+ *
+ * @param text - An English gloss, a tag name or alias, or a tag with an English gloss.
  * @param options - The mode, the lists, and the most words to give (10 unless given, and no more than 20).
- * @returns The words, the ones whose gloss is exactly the text first (a word's first gloss before a later one), then the commonest; none when nothing matches.
+ * @returns Exact glosses first, then words that match the tag, then glosses that contain the text, ranked by frequency within each group.
  * @example
  * ```ts
  * import { findByMeaning } from "@johnmorrisdotca/jisho/words";
@@ -120,19 +172,20 @@ export async function findByMeaning(text: string, options: FindOptions = {}): Pr
   const mode = modeOf(options.mode);
   checkLists(options);
   const query = termsInOrder(normalizeText(text));
-  const first = query[0];
-  if (first === undefined) return [];
+  if (query.length === 0) return [];
   // One term is a key of the index; several are found by the first two, which the index keys as they follow each other, and the
   // rest of the phrase is held against the glosses once the words are read.
-  const key = query[1] === undefined ? first : `${first} ${query[1]}`;
-  const readings = await readingsFor("meanings", mode === "unfiltered", key);
-  if (readings.length === 0) return [];
+  const english = (terms: readonly string[]) =>
+    readingsFor("meanings", mode === "unfiltered", terms.slice(0, 2).join(" "));
+  const tag = tagQueryOf(text);
+  const [gloss, tagged] = await Promise.all([
+    english(query),
+    tag === undefined ? [] : tag.rest.length > 0 ? english(tag.rest) : tagReadings(tag.ids, mode),
+  ]);
   const limit = limitOf(options);
-  const words = await loadWords(readings.slice(0, limit), {
-    mode,
-    block: options.block,
-    allow: options.allow,
-  });
+  const readings = [...new Set([...gloss.slice(0, limit), ...tagged.slice(0, limit)])];
+  if (readings.length === 0) return [];
+  const words = await loadWords(readings, { mode, block: options.block, allow: options.allow });
   return searchMeanings(words, text).slice(0, limit);
 }
 

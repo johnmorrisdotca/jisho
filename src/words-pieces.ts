@@ -5,6 +5,7 @@
  */
 
 import type { PieceSet, WordsPiece } from "./words.types.ts";
+import { rowsWithTags } from "./words-tagging.ts";
 import { readingKey } from "./words-text.ts";
 
 /**
@@ -180,7 +181,9 @@ export function indexed(
   }
   const load = set.load[at];
   if (load === undefined) return Promise.reject(new RangeError(`The ${kind} piece ${at} does not exist.`));
-  const made = attempt(load, kind, at, set.load.length).then((piece: WordsPiece) => indexLines(piece.rows, keyOfLine));
+  const made = attempt(load, kind, at, set.load.length).then((piece: WordsPiece) =>
+    indexLines(rowsWithTags(piece.rows, piece.senseTags), keyOfLine),
+  );
   held.set(at, made);
   remember(held, at);
   made.catch(() => {

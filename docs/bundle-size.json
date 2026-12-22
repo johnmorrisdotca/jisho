@@ -3,51 +3,51 @@
   "entries": {
     ".": {
       "minified": 1639,
-      "gzip": 899
+      "gzip": 900
     },
     "./deinflect": {
       "minified": 7629,
-      "gzip": 2332
+      "gzip": 2348
     },
     "./entries": {
-      "minified": 31556129,
-      "gzip": 9099582
+      "minified": 31560995,
+      "gzip": 9060122
     },
     "./examples": {
-      "minified": 11922950,
-      "gzip": 2919924
+      "minified": 11926974,
+      "gzip": 2908994
     },
     "./grades": {
       "minified": 18121,
-      "gzip": 8091
+      "gzip": 8009
     },
     "./jlpt": {
       "minified": 13386,
-      "gzip": 6052
+      "gzip": 5991
     },
     "./kanji": {
       "minified": 471637,
-      "gzip": 146646
+      "gzip": 146044
     },
     "./look-alike": {
       "minified": 230041,
-      "gzip": 50672
+      "gzip": 50561
     },
     "./strokes": {
-      "minified": 2715496,
-      "gzip": 1087418
+      "minified": 2719520,
+      "gzip": 1085319
     },
     "./words": {
-      "minified": 67759223,
-      "gzip": 14938419
+      "minified": 68961446,
+      "gzip": 15191306
     },
     "./words-common": {
-      "minified": 2875795,
-      "gzip": 913199
+      "minified": 3004995,
+      "gzip": 934987
     },
     "./words-common-extra": {
-      "minified": 90195,
-      "gzip": 29645
+      "minified": 95119,
+      "gzip": 30598
     }
   }
 }

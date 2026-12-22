@@ -26,6 +26,21 @@ const common=await loadCommonWords();
 console.log(searchMeanings(common,"paper").slice(0,3).map((one)=>one.written));
 ```
 
+## 語の種類で探す
+
+`TAGS` は語の種類を英語・日本語・フランス語で並べた一覧で、ひらがなの読みと検索用の言葉も付いています。`findByMeaning` には、タグの ID、名前、読み、検索用の言葉も使えます。「transitive verbs」「honorific expressions」「擬音語」などで試せます。「transitive verbs eat」のように、英語の意味を足すこともできます。
+
+```ts
+import { findByMeaning, TAGS } from "@johnmorrisdotca/jisho/words";
+
+console.log(TAGS.find((tag) => tag.id === "transitive")?.fr); // Verbe transitif
+for (const word of await findByMeaning("transitive verbs eat", { limit: 5 })) {
+  console.log(word.written, word.matchingSenses?.flatMap((sense) => sense.glosses));
+}
+```
+
+見つかった語の `tags` には、表示される語義の種類と、より広い種類が入ります。`matchingSenses` は、検索に当てはまった語義です。
+
 ## 関連
 
 - [単語を引く](words.md)：これらの土台になる検索、セーフモードとフィルターなし、自分のリスト。

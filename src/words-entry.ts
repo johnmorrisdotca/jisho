@@ -18,6 +18,8 @@ import type {
 import { modeOf } from "./words-filter.ts";
 import { ENTRY_KEY_WIDTH, entryKey, indexed, once, pieceOf, type WordsPieceKind } from "./words-pieces.ts";
 
+import { tagsOfSense, tagsOfSenses } from "./words-tagging.ts";
+
 /** The pieces of the whole entries: their manifest is fetched only when `loadEntry` is called. */
 const entryPieces: () => Promise<EntryManifest> = once("manifest", () =>
   import("./data/words/entry-manifest.data.ts").then((one) => one.ENTRY_MANIFEST),
@@ -73,10 +75,13 @@ function readSense(field: string, at: number): EntrySense {
     else glosses.push(Object.freeze({ text: part, kind: null }));
   }
   const list = (mark: string) => frozen([...split(optional.get(mark) ?? "", "|")]);
+  const partsOfSpeech = frozen([...split(pos, ",")]);
+  const usage = frozen([...split(marks, ",")]);
   return Object.freeze({
     number: Number(optional.get(NUMBER) ?? at + 1),
-    pos: frozen([...split(pos, ",")]),
-    marks: frozen([...split(marks, ",")]),
+    pos: partsOfSpeech,
+    marks: usage,
+    tags: tagsOfSense(partsOfSpeech, usage),
     glosses: frozen(glosses),
     onlyForms: list(ONLY_FORMS),
     onlyReadings: list(ONLY_READINGS),
@@ -101,6 +106,7 @@ function readSense(field: string, at: number): EntrySense {
  */
 export function readEntry(line: string): Entry {
   const [key = "", forms = "", readings = "", ...senses] = line.split("\t");
+  const readSenses = frozen(senses.map((field, at) => readSense(field, at)));
   return Object.freeze({
     id: Number.parseInt(key, 36),
     forms: frozen(
@@ -120,7 +126,8 @@ export function readEntry(line: string): Entry {
         });
       }),
     ),
-    senses: frozen(senses.map((field, at) => readSense(field, at))),
+    senses: readSenses,
+    tags: tagsOfSenses(readSenses),
   });
 }
 

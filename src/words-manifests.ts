@@ -3,7 +3,8 @@
  * name a file of data, so that an entry point that does not need them (`entries`) does not carry what they name.
  */
 
-import type { IndexManifest, WordsManifest } from "./words.types.ts";
+import type { WordTagId } from "./word-tags.ts";
+import type { IndexManifest, WordsManifest, WordsMode } from "./words.types.ts";
 import { once } from "./words-pieces.ts";
 
 /** The pieces of what safe mode leaves out: their manifest is fetched only when a lookup asks for everything. */
@@ -27,3 +28,12 @@ export const commonTable = once("common", () => import("./data/words/common.data
 export const commonExtra = once("common", () =>
   import("./data/words/common-extra.data.ts").then((one) => one.COMMON_EXTRA),
 );
+
+const safeTags = once("manifest", () => import("./data/words/tag-index.data.ts").then((one) => one.TAG_READINGS));
+const fullTags = once("manifest", () => import("./data/words/tag-extra-index.data.ts").then((one) => one.TAG_READINGS));
+
+/** The readings indexed for a tag, from the safe or unfiltered dictionary. */
+export async function tagReadings(ids: readonly WordTagId[], mode: WordsMode): Promise<string[]> {
+  const index = await (mode === "safe" ? safeTags() : fullTags());
+  return ids.flatMap((id) => index[id] ?? []);
+}

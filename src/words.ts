@@ -18,6 +18,7 @@ export { MAX_READ_LENGTH, readText } from "./reader.ts";
 export { kanaFromRomaji, romajiToKana } from "./romaji.ts";
 export type { StudyRow } from "./study-list.ts";
 export { studyList, studyListText } from "./study-list.ts";
+export { TAGS, type WordTag, type WordTagId } from "./word-tags.ts";
 export type {
   FindOptions,
   IndexManifest,
