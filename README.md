@@ -428,12 +428,6 @@ console.log(first?.japanese, first?.english);
 console.log(first === undefined ? "" : exampleCredit(first));
 ```
 
-### Read a text / テキストを読む
-
-`readText` cuts a text into words: from each place it takes the longest stretch the dictionary has a word for, as it stands or as a conjugated form, and gives each word its `furigana`, `reading`, `meaning` and JLPT `level`; Japanese no word fits is `unknown`. `studyList(result)` and `studyListText(rows, "csv")` turn the words into a list for a spreadsheet or flashcards. The example, the pieces it fetches and how the levels are found are in [Read a text](docs/READ_A_TEXT.md).
-
-`readText` はテキストを単語に分けます。各位置から、そのままの形か活用形として辞書に当てはまる最長の文字列を選び、各単語のふりがな（`furigana`）、読み（`reading`）、意味（`meaning`）、JLPTレベル（`level`）を返します。単語に当てはまらない日本語は `unknown` になります。`studyList(result)` と `studyListText(rows, "csv")` は、表計算や単語カードに使えるリストにまとめます。例、取得するチャンク、レベルの調べ方は [テキストを読む](docs/READ_A_TEXT.md) にあります。
-
 ## API / APIリファレンス
 
 The [API reference](https://johnmorrisdotca.github.io/jisho/api.html) lists every export of every entry point, made from the source, and the [documentation](https://johnmorrisdotca.github.io/jisho/docs/) gives each its own page.
