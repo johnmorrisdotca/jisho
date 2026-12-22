@@ -1,9 +1,29 @@
 ---
-title: "More examples / そのほかの使用例"
+title: "Features and more examples / 機能とそのほかの使用例"
 section: how-to
 order: 90
 description: "Load the tables and look up words and kanji. / 表を読み込み、単語や漢字を調べます。"
 ---
+
+## Features / 機能
+
+- **[Words](#the-words)**: JMdict's rows, found by reading or written form, commonest first, each with a short English meaning and how common it is, in 316 pieces by reading and 70 of an index of written forms, so a lookup fetches about 25 kB gzipped.
+- **[Find by meaning, by kanji, or in romaji](#find-words-by-what-they-mean-or-by-a-kanji)**: `findByMeaning("water")`, `wordsWithKanji("山")` and `loadWords("kami", { romaji: true })`, each with an index in small pieces of its own that a plain lookup never fetches.
+- **[Find by kind](#find-words-by-kind)**: search for transitive verbs, honorific expressions and other kinds of words, in English, Japanese or French.
+- **[The whole entry](#the-whole-entry)**: `loadEntry(word)` fetches every sense of a word with its part of speech, marks, cross-references, antonyms, notes and loanword sources, from an entry point of its own, in safe mode unless asked otherwise.
+- **[Example sentences](#example-sentences)**: `loadExamples(word)` gives the Tatoeba sentences that show each sense of a word, with furigana, English, a JLPT level and a credit, safe by default.
+- **[Stroke order, and a kanji found by drawing it](#stroke-order-and-drawing)**: `strokeOrderSvg` draws a kanji's strokes, from KanjiVG, as an SVG that writes itself in order, and `findByDrawing` finds the kanji nearest to strokes drawn on a pad.
+- **[A typo finds a suggestion](#did-you-mean)**: `suggestWords("arigatuo")` gives the common words one slip away from romaji or kana that found nothing.
+- **[Conjugated words](#a-word-as-a-sentence-writes-it)**: `findInflected("食べなかった")` finds 食べる and says how, `negative, past`, from a rule table of about 2.3 kB gzipped that works offline; the dictionary keeps only the proposals that are the right kind of word.
+- **[Read a text](#read-a-text)**: `readText("私は寿司を食べなかった。")` cuts Japanese into words by the longest match on the dictionary and on conjugated forms, with the furigana, meaning, JLPT level and kanji grades of each, lists what it cannot find, and `studyList` takes the words away as rows, CSV or TSV. No tokenizer: Jisho's own pieces, fetched as the text needs them.
+- **Odd input is nothing, never a crash**: full-width and half-width, stray spaces, invisible characters and far too much text are made plain or answered with no words, and a piece that cannot be fetched is asked for once more and then rejects with a `WordsLoadError` that names it.
+- **Safe by default, unfiltered when asked**: `mode: "safe"` leaves out a sense JMdict marks vulgar, X-rated, sensitive or derogatory, or a sense whose gloss names a sex act, a sex organ or the sex trade, and a word with nothing else to say, and fetches only files that hold none of it. `mode: "unfiltered"` is everything JMdict has. Every sense carries its marks, and the consumer's own `block` and `allow` lists, and a few small tools, do the rest. Jisho keeps no list of words of its own.
+- **[School grades](#the-school-grades)**: 2,999 kanji by grade, 1,026 of them taught in elementary school and 2,136 in all for everyday use.
+- **[JLPT levels](#the-jlpt-levels)**: 2,211 kanji on Jonathan Waller's five lists, N5 to N1.
+- **[A table of the kanji](#the-table)**: strokes, grade, level, newspaper rank, on and kun readings, and meanings in English and French.
+- **[Look-alike pairs](#the-look-alike-pairs)**: 10,093 pairs, scored by strokes, by parts and by shape.
+- **Plain functions**: which grade, which level, the kanji in a text, a search by reading or meaning.
+- **Each table an entry point**: importing the grades loads 8 KB gzipped, not the table of 146 KB. The 26,014 common words that safe mode keeps are one table of their own.
 
 ## Use it in your project / プロジェクトで使う
 

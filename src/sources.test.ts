@@ -66,6 +66,9 @@ describe("the data's sources", () => {
       "src/data/kanji.data.ts",
       "src/data/look-alike.data.ts",
       "README.md",
+      "docs/guides/more-examples.md",
+      "docs/guides/data-reference.md",
+      "docs/guides/api-and-limits.md",
       "NOTICE.md",
       "scripts/build-data.ts",
     ]
@@ -75,8 +78,9 @@ describe("the data's sources", () => {
   });
 });
 
-describe("the README's numbers", () => {
+describe("the README and data reference numbers", () => {
   const readme = readFileSync("README.md", "utf8");
+  const data = readFileSync("docs/guides/data-reference.md", "utf8");
 
   it("are the data's, so that none is typed and left to drift", async () => {
     const { KANJI } = await import("./data/kanji.data.ts");
@@ -86,16 +90,16 @@ describe("the README's numbers", () => {
     const { COMMON_WORDS } = await import("./data/words/common.data.ts");
     const { MANIFEST } = await import("./data/words/manifest.data.ts");
     const words = (n: number) => n.toLocaleString("en-US");
-    expect(readme).toContain(`${words(COMMON_WORDS.rows.length)} common`);
-    expect(readme).toContain(`${words(MANIFEST.rowCount)} rows`);
-    expect(readme).toContain(`${words(MANIFEST.readings.starts.length)} pieces`);
-    expect(readme).toContain(`JMdict of ${MANIFEST.release}`);
+    expect(data).toContain(`${words(COMMON_WORDS.rows.length)} of those are common`);
+    expect(data).toContain(`${words(MANIFEST.rowCount)} rows`);
+    expect(data).toContain(`${words(MANIFEST.readings.starts.length)} pieces`);
+    expect(data).toContain(`JMdict of ${MANIFEST.release}`);
     expect(readme).toContain(`${words(KANJI.rows.length)} kanji`);
-    expect(readme).toContain(`${words(LOOK_ALIKE.pairs.length)} pairs`);
+    expect(data).toContain(`${words(LOOK_ALIKE.pairs.length)} pairs`);
     for (const [level, kanji] of Object.entries(JLPT.levels))
-      expect(readme).toContain(`| ${level} | ${words([...kanji].length)} |`);
+      expect(data).toContain(`| ${level} | ${words([...kanji].length)} |`);
     for (const [grade, kanji] of Object.entries(GRADES.grades))
-      expect(readme).toContain(`| ${grade} | ${words([...kanji].length)} |`);
-    expect(readme).toContain(`KANJIDIC2 of ${GRADES.release}`);
+      expect(data).toContain(`| ${grade} | ${words([...kanji].length)} |`);
+    expect(data).toContain(`KANJIDIC2 of ${GRADES.release}`);
   });
 });
