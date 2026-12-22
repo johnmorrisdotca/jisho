@@ -5,6 +5,7 @@
  */
 
 import type { Sense, Word, WordsMode } from "./words.types.ts";
+import { tagsOfSenses } from "./words-tagging.ts";
 import { foldKana } from "./words-text.ts";
 
 /** A meaning stops at a whole gloss inside this many characters, except that the first gloss is always whole. */
@@ -122,7 +123,17 @@ export function withoutMarks(words: readonly Word[], marks: readonly string[]): 
   listOf("marks", marks);
   return words.flatMap((word) => {
     const senses = word.senses.filter((sense) => !sense.marks.some((mark) => marks.includes(mark)));
-    return senses.length === 0 ? [] : [{ ...word, senses, meaning: meaningFrom(senses) }];
+    if (senses.length === 0) return [];
+    const matchingSenses = word.matchingSenses?.filter((sense) => senses.includes(sense));
+    return [
+      {
+        ...word,
+        senses,
+        ...(matchingSenses === undefined ? {} : { matchingSenses: Object.freeze(matchingSenses) }),
+        ...(word.tags === undefined ? {} : { tags: tagsOfSenses(senses) }),
+        meaning: meaningFrom(senses),
+      },
+    ];
   });
 }
 

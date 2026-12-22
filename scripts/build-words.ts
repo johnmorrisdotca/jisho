@@ -14,8 +14,9 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node
 import process from "node:process";
 import { gunzipSync } from "node:zlib";
 import { cleanEntry, entriesOfDictionary, entryKey, packEntry } from "./words-entries.ts";
-import { entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.ts";
+import { EDRDG, entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.ts";
 import { indexesOf, patched, tablesOf } from "./words-tables.ts";
+import { writeWordTags } from "./words-tags.ts";
 
 const JMDICT_URL = "http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz";
 const OUT = "src/data/words";
@@ -72,10 +73,6 @@ export function cut(sorted: readonly (readonly [key: string, line: string])[], b
   }
   return pieces;
 }
-
-const EDRDG = ` * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
- * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
- * This table is derived from it and is under the same licence.`;
 
 const rowsLiteral = (lines: readonly string[]) => lines.map((line) => `    ${JSON.stringify(line)},`).join("\n");
 
@@ -427,6 +424,7 @@ ${loaders(prefix, pieces)}
     `Where the pieces are of the whole entries that safe mode cuts: the first number of each, and how to fetch it. ${extraEntryPieces.length} pieces. Only for a lookup of a whole entry that asks for everything.`,
   );
 
+  writeWordTags(OUT, release);
   recordSource({ release, sha256 });
   const kb = (n: number) => `${(n / 1e3).toFixed(0)} kB`;
   const size = (pieces: ReturnType<typeof cut>) => pieces.map((piece) => Buffer.byteLength(piece.lines.join("\n")));
@@ -464,4 +462,7 @@ function recordSource({ release, sha256 }: { release: string; sha256: string }) 
   writeFileSync(file, `${JSON.stringify(sources, null, 2)}\n`);
 }
 
-if (process.argv[1]?.endsWith("build-words.ts")) main(await jmdictBytes());
+if (process.argv[1]?.endsWith("build-words.ts")) {
+  if (process.argv[2] === "--tags-only") writeWordTags(OUT);
+  else main(await jmdictBytes());
+}

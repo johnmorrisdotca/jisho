@@ -6,6 +6,19 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.13.0] - 2026-12-22
+
+A minor version: tags and tag search are added; no export is taken away.
+
+マイナーバージョンです。タグとタグ検索を追加しました。これまでのエクスポートはすべて残っています。
+
+### Added
+
+- Search for kinds of words and senses with tags in English, Japanese and French.
+- 語の種類で検索できるよう、英語・日本語・フランス語のタグを追加しました。
+- The README is in English and Japanese, the longer sections have moved to guides in both languages, and the package keywords are narrowed to forty.
+- READMEを英語と日本語の併記にし、長い節は両方の言語のガイドに移しました。パッケージのキーワードは40個にしぼりました。
+
 ### Changed
 
 - Show furigana from Jisho’s dictionary and reader in word results, full entries, example sentences, the reader, study lists, and embedded lookups.

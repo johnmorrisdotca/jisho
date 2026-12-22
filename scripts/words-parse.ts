@@ -134,6 +134,11 @@ export function glossesOf(sense: string) {
     typed: match[1] !== undefined && /g_type="(lit|expl|fig|tm)"/.test(match[1]),
     text: decode(match[2]!.trim()),
   }));
+  return shortGlosses(glosses);
+}
+
+/** Selects the compact row’s gloss order from the source glosses. */
+export function shortGlosses(glosses: readonly { text: string; typed: boolean }[]) {
   const plain = glosses.filter((gloss) => !gloss.typed && gloss.text !== "");
   const kept = (plain.length > 0 ? plain : glosses).map((gloss) => gloss.text).filter((text) => text !== "");
   const first = kept.find((text) => !text.startsWith("(")) ?? kept[0];
@@ -301,3 +306,8 @@ export function packRow(
 export function packClean(row: WordRow) {
   return row.clean === null ? null : packRow({ ...row, ...row.clean });
 }
+
+/** The licence lines at the head of every data file made from JMdict. */
+export const EDRDG = ` * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
+ * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
+ * This table is derived from it and is under the same licence.`;

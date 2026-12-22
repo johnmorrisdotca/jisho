@@ -1,3 +1,5 @@
+import type { WordTagId } from "./word-tags.ts";
+
 /**
  * The shapes of the words: the tables as the data files hold them, and the words a lookup gives. Types only; they are exported
  * from `@johnmorrisdotca/jisho/words`, which is where to import them.
@@ -23,6 +25,8 @@ export type PackedWords = {
   readonly release: string;
   /** One string a row. */
   readonly rows: readonly string[];
+  /** Packed sense tags, positionally aligned with the rows or edits. */
+  readonly senseTags?: readonly string[];
 };
 
 /**
@@ -41,6 +45,8 @@ export type PackedPatch = {
   readonly source: string;
   readonly release: string;
   readonly edits: readonly string[];
+  /** Packed sense tags, positionally aligned with the rows or edits. */
+  readonly senseTags?: readonly string[];
 };
 
 /**
@@ -57,6 +63,8 @@ export type PackedPatch = {
 export type WordsPiece = {
   /** One string a row. */
   readonly rows: readonly string[];
+  /** Packed sense tags, positionally aligned with the rows or edits. */
+  readonly senseTags?: readonly string[];
 };
 
 /**
@@ -129,6 +137,8 @@ export type EntryManifest = {
  * ```
  */
 export type Sense = {
+  /** Dictionary kind IDs, including parents. Present on words and senses the dictionary returns. */
+  readonly tags?: readonly WordTagId[];
   /** The marks JMdict gives the sense. */
   readonly marks: readonly string[];
   /** Up to three glosses, the plain one first. */
@@ -147,8 +157,12 @@ export type Sense = {
  * ```
  */
 export type Word = {
+  /** Dictionary kind IDs, including parents. Present on words and senses the dictionary returns. */
+  readonly tags?: readonly WordTagId[];
   /** The way to show it: the form you looked up, else its commonest written form, else the reading when it has no kanji or is usually written in kana. */
   readonly written: string;
+  /** Senses that answered a tag query, when the word was found by tag. */
+  readonly matchingSenses?: readonly Sense[];
   /** How it is read, in the kana JMdict writes it in (katakana for a loanword). */
   readonly reading: string;
   /** Every written form, the commonest first; none for a word with no kanji. */
@@ -340,6 +354,8 @@ export type Words = {
  * ```
  */
 export type EntrySense = {
+  /** Dictionary kind IDs, including parents. Present on words and senses the dictionary returns. */
+  readonly tags?: readonly WordTagId[];
   /** Its number in the entry of JMdict, counting from 1: the number a cross-reference means, which stays when safe mode leaves a sense out. */
   readonly number: number;
   /** The parts of speech, as JMdict's codes (`n`, `v5r`, `adj-i`, `vt`…). */
@@ -446,6 +462,8 @@ export type EntryReading = {
  * ```
  */
 export type Entry = {
+  /** Dictionary kind IDs, including parents. Present on words and senses the dictionary returns. */
+  readonly tags?: readonly WordTagId[];
   /** The number JMdict gives it (`ent_seq`). */
   readonly id: number;
   /** Its written forms, with their marks. */

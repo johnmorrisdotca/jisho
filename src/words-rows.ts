@@ -5,6 +5,7 @@
 
 import type { Sense, Word, WordRow, Words } from "./words.types.ts";
 import { meaningFrom, onlyWords, withoutWords } from "./words-filter.ts";
+import { TAG_FIELD, tagsOfSense, tagsOfSenses, unpackSenseTags } from "./words-tagging.ts";
 import { formKey } from "./words-text.ts";
 
 /** The rank of a word JMdict gives no priority: after every word it does. */
@@ -80,10 +81,12 @@ export function rankOfTags(tags: readonly string[]): number {
  * A sense out of the field it is stored as: its marks, then its glosses. Everything in it is frozen: a row is kept and handed to
  * every later lookup of the word, so a caller that changes one would change what the next caller sees.
  */
-function readSense(field: string): Sense {
-  const [marks = "", ...glosses] = field.split("¦");
+function readSense(field: string, packed: string | undefined): Sense {
+  const [stored = "", ...glosses] = field.split("¦");
+  const marks = Object.freeze(stored === "" ? [] : stored.split(","));
   return Object.freeze({
-    marks: Object.freeze(marks === "" ? [] : marks.split(",")),
+    marks,
+    tags: packed === undefined ? tagsOfSense([], marks) : unpackSenseTags(packed),
     glosses: Object.freeze(glosses),
   });
 }
@@ -103,6 +106,8 @@ function readSense(field: string): Sense {
  */
 export function readRow(line: string): WordRow {
   const [reading = "", forms = "", whole = "", ...senses] = line.split("\t");
+  const tail = senses.at(-1);
+  const tags = tail?.startsWith(TAG_FIELD) ? senses.pop()?.slice(TAG_FIELD.length).split(",") : undefined;
   const numbered = whole.indexOf("#");
   const stored = numbered === -1 ? whole : whole.slice(0, numbered);
   const id = numbered === -1 ? undefined : Number.parseInt(whole.slice(numbered + 1), 36);
@@ -111,7 +116,7 @@ export function readRow(line: string): WordRow {
   return Object.freeze({
     reading,
     forms: Object.freeze(forms === "" ? [] : forms.split("|")),
-    senses: Object.freeze(senses.map(readSense)),
+    senses: Object.freeze(senses.map((sense, index) => readSense(sense, tags?.[index]))),
     kinds: flags.replace(/[CU]/g, ""),
     common: flags.includes("C"),
     usuallyKana: flags.includes("U"),
@@ -139,6 +144,7 @@ export function wordOf(row: WordRow, written: string): Word {
     forms: row.forms,
     meaning: meaningFrom(row.senses),
     senses: row.senses,
+    tags: tagsOfSenses(row.senses),
     kinds: row.kinds,
     common: row.common,
     rank,
