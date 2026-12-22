@@ -13,8 +13,8 @@ const TAG_CHUNK = 128;
 const TAG_CANDIDATES = 60;
 
 function dataLines(source: string): string[] {
-  const data = source.split("\n  senseTags: [")[0];
-  return Array.from(data.matchAll(/^ {4}("(?:[^"\\]|\\.)*"),$/gm), ([, json]) => JSON.parse(json) as string);
+  const data = source.split("\n  senseTags: [", 1)[0] ?? "";
+  return Array.from(data.matchAll(/^ {4}("(?:[^"\\]|\\.)*"),$/gm), ([, json]) => JSON.parse(json!) as string);
 }
 
 const compactSense = (sense: EntrySense) =>
@@ -32,8 +32,9 @@ type TaggedRow = {
 
 function rowsOf(source: string, entries: Map<number, readonly EntrySense[]>, safe: boolean, patch: boolean) {
   return dataLines(source).map((line) => {
-    const [reading, , flags, ...senses] = line.split("\t").slice(patch ? 2 : 0);
-    const id = Number.parseInt(flags.split("#")[1] ?? "", 36);
+    const [reading = "", , flags = "", ...senses] = line.split("\t").slice(patch ? 2 : 0);
+    const [priorityFlags = "", entryId = ""] = flags.split("#");
+    const id = Number.parseInt(entryId, 36);
     const eligible = entries
       .get(id)
       ?.filter((sense) => !safe || sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading));
@@ -47,7 +48,7 @@ function rowsOf(source: string, entries: Map<number, readonly EntrySense[]>, saf
     return {
       reading,
       id,
-      rank: rankOfTags(priorityTags(flags.split("#")[0].split("~")[1] ?? "")),
+      rank: rankOfTags(priorityTags(priorityFlags.split("~")[1] ?? "")),
       tags: tagsOfSenses(matches),
       packed: matches.map((sense) => packSenseTags(sense.tags ?? [])).join(","),
     };
@@ -71,7 +72,7 @@ function indexOf(rows: readonly TaggedRow[]): Record<string, string[]> {
 /** Update the reading and common tables and the lazy tag indexes, without changing any packed row. */
 export function writeWordTags(folder: string, expectedRelease?: string): void {
   const read = (file: string) => readFileSync(join(folder, file), "utf8");
-  const files = readdirSync(folder).sort();
+  const files: string[] = readdirSync(folder).sort();
   const releaseOf = (file: string) => /release: "([^"]+)"/.exec(read(file))?.[1];
   const release = releaseOf("manifest.data.ts");
   for (const file of [
