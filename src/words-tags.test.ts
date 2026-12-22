@@ -84,6 +84,7 @@ describe("dictionary kind tags", () => {
     ["honorific expressions", "honorific"],
     ["擬音語", "onomatopoeia"],
     ["ギオンゴ", "onomatopoeia"],
+    ["オノマトペ", "onomatopoeia"],
     ["giongo", "onomatopoeia"],
     ["Verbes transitifs", "transitive"],
     ["ONOMATOPÉE", "onomatopoeia"],

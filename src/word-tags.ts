@@ -68,7 +68,11 @@ export const TAGS = [
     ja: "くだけた言い方",
     fr: "Familier",
     reading: "くだけたいいかた",
-    search: { en: ["colloquialisms", "slang"], ja: ["口語", "こうご", "kougo"], fr: ["langage familier", "argot"] },
+    search: {
+      en: ["colloquialisms", "slang"],
+      ja: ["口語", "こうご", "俗語", "ぞくご", "kougo"],
+      fr: ["langage familier", "argot"],
+    },
   },
   {
     id: "expression",
@@ -131,7 +135,7 @@ export const TAGS = [
     reading: "ぎおんご",
     search: {
       en: ["onomatopoeias", "sound effects", "mimetic words"],
-      ja: ["擬態語", "ぎたいご", "giongo", "gitaigo"],
+      ja: ["擬態語", "ぎたいご", "オノマトペ", "giongo", "gitaigo"],
       fr: ["onomatopées", "onomatopee", "mots mimétiques"],
     },
   },

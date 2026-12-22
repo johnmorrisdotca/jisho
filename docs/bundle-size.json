@@ -10,12 +10,12 @@
       "gzip": 2348
     },
     "./entries": {
-      "minified": 31560926,
-      "gzip": 9060100
+      "minified": 31560995,
+      "gzip": 9060122
     },
     "./examples": {
-      "minified": 11926905,
-      "gzip": 2908969
+      "minified": 11926974,
+      "gzip": 2908994
     },
     "./grades": {
       "minified": 18121,
@@ -34,12 +34,12 @@
       "gzip": 50561
     },
     "./strokes": {
-      "minified": 2719451,
-      "gzip": 1085294
+      "minified": 2719520,
+      "gzip": 1085319
     },
     "./words": {
-      "minified": 68961377,
-      "gzip": 15191283
+      "minified": 68961446,
+      "gzip": 15191306
     },
     "./words-common": {
       "minified": 3004995,

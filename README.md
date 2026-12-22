@@ -71,8 +71,7 @@ console.log(lookAlikes(LOOK_ALIKE, "土")[0]?.kanji); // the closest look-alike 
 ## Features
 
 - **[Words](#the-words)**: JMdict's rows, found by reading or written form, commonest first, each with a short English meaning and how common it is, in 316 pieces by reading and 70 of an index of written forms, so a lookup fetches about 25 kB gzipped.
-- **[Find by meaning, by kanji, or in romaji](#find-words-by-what-they-mean-or-by-a-kanji)**: `findByMeaning("water")`, `wordsWithKanji("山")` and `loadWords("kami", { romaji: true })`, each with an index in small pieces of its own that a plain lookup never fetches.
-- **[Find by kind](#find-words-by-kind)**: search for transitive verbs, honorific expressions and other kinds of words, in English, Japanese or French.
+- **[Find by meaning, by kanji, or in romaji](#find-words-by-what-they-mean-or-by-a-kanji)**: `findByMeaning("water")`, `wordsWithKanji("山")` and `loadWords("kami", { romaji: true })`, each with an index in small pieces of its own that a plain lookup never fetches. Also [by kind](docs/guides/find-by-meaning.md).
 - **[The whole entry](#the-whole-entry)**: `loadEntry(word)` fetches every sense of a word with its part of speech, marks, cross-references, antonyms, notes and loanword sources, from an entry point of its own, in safe mode unless asked otherwise.
 - **[Example sentences](#example-sentences)**: `loadExamples(word)` gives the Tatoeba sentences that show each sense of a word, with furigana, English, a JLPT level and a credit, safe by default.
 - **[Stroke order, and a kanji found by drawing it](#stroke-order-and-drawing)**: `strokeOrderSvg` draws a kanji's strokes, from KanjiVG, as an SVG that writes itself in order, and `findByDrawing` finds the kanji nearest to strokes drawn on a pad.
@@ -369,23 +368,6 @@ console.log((await findByMeaning("water", { limit: 3 })).map((one) => `${one.wri
 for (const word of await wordsWithKanji("山", { limit: 3 }))
   console.log(word.written, word.meaning, kanjiOfWord(word, table).map((one) => `${one.kanji} grade ${one.grade}`));
 ```
-
-### Find words by kind
-
-`TAGS` lists the kinds of words in English, Japanese and French, with a hiragana reading and search words for each one. `findByMeaning` also accepts a tag ID, name, reading or search word. Try “transitive verbs”, “honorific expressions”, or “擬音語”. To combine a tag and an English gloss, try “transitive verbs eat”.
-
-```ts
-import { findByMeaning, TAGS } from "@johnmorrisdotca/jisho/words";
-
-console.log(TAGS.find((tag) => tag.id === "transitive")?.fr); // Verbe transitif
-for (const word of await findByMeaning("transitive verbs eat", { limit: 5 })) {
-  console.log(word.written, word.matchingSenses?.flatMap((sense) => sense.glosses));
-}
-```
-
-Each word's `tags` hold the kinds of its visible senses, including broader kinds such as `verb` for a `transitive` sense. `matchingSenses` identifies which senses answered a tag search. The search keeps exact English glosses first and takes the same `mode`, `block` and `allow` options as other word searches. It fetches the index for the chosen mode only when a tag is asked for. The demo's English meaning search uses the same finder. `searchMeanings` does the same search over words you already loaded.
-
-語の種類は、英語・日本語・フランス語の名前や、ひらがなの読みで検索できます。たとえば「擬音語」で検索すると、その印が付いた語義が見つかります。
 
 ### Romaji
 
