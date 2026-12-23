@@ -1,9 +1,9 @@
 // The demo's own tests: a real browser, real taps. `pnpm test:demo` builds the demo and runs them.
+import { SOFTWARE_GL_ARGS } from "@johnmorrisdotca/kazoku-ui/testing";
 import { defineConfig, devices } from "@playwright/test";
 
 // Chromium draws in software, never on the machine's graphics card (a GPU kernel panic on 2026-11-02). WebKit has no such switch.
-const SOFTWARE_GL_ARGS = ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"];
-const software = { launchOptions: { args: SOFTWARE_GL_ARGS } };
+const software = { launchOptions: { args: [...SOFTWARE_GL_ARGS] } };
 
 const phone = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true };
 
