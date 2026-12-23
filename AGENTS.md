@@ -3,7 +3,7 @@
 Japanese word and kanji data for JavaScript (`@johnmorrisdotca/jisho`, GitHub johnmorrisdotca/jisho). Read
 [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE-STYLE.md](CODE-STYLE.md) first; the package's own commands are listed in the former.
 
-- **Ports.** Jisho owns local ports **8325-8349** (the owner's port table): 8325 demo or dev server, 8326 tests, 8327 pictures, 8328 and up for
+- **Ports.** The local port table assigns **8325-8349** to Jisho. Use 8325 for the demo or dev server, 8326 for tests, 8327 for pictures, and 8328 and up for
   worktrees and other servers. Check `lsof -iTCP:<port> -sTCP:LISTEN` first, stop only your own processes by PID, and give
   every server and browser base URL an explicit port. The demo and bundled usage tests use ports 8345 and 8346 in routed URLs
   and read files from disk without starting a server.
