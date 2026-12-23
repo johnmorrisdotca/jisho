@@ -9,6 +9,7 @@ import { extname, join, relative } from "node:path";
 import process from "node:process";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
+import { SOFTWARE_GL_ARGS } from "@johnmorrisdotca/kazoku-ui/testing";
 import { type Browser, chromium, type Page } from "@playwright/test";
 import { build as esbuild } from "esbuild";
 import type { PluginOption } from "vite";
@@ -30,14 +31,6 @@ const sh = (program: string, args: readonly string[], cwd: string) => {
     throw new Error(`${program} ${args.join(" ")} failed:\n${output.stdout ?? ""}${output.stderr ?? ""}`);
   }
 };
-
-// Chromium draws in software, never on the machine's graphics card (a GPU kernel panic on 2026-11-02).
-const SOFTWARE_GL_ARGS = [
-  "--use-gl=angle",
-  "--use-angle=swiftshader",
-  "--enable-unsafe-swiftshader",
-  "--ignore-gpu-blocklist",
-];
 
 const only = process.argv.slice(2);
 const results: string[] = [];
@@ -95,7 +88,7 @@ const serve = async (page: Page, origin: string, folder: string, prefix = "") =>
 
 let browser: Browser | undefined;
 const opened = async (run: (page: Page, errors: string[]) => Promise<void>) => {
-  browser ??= await chromium.launch({ args: SOFTWARE_GL_ARGS });
+  browser ??= await chromium.launch({ args: [...SOFTWARE_GL_ARGS] });
   const context = await browser.newContext({ viewport: { width: 800, height: 700 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   const errors: string[] = [];
