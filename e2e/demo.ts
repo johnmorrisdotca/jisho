@@ -12,8 +12,9 @@ async function tap(target: Locator) {
 
 /** The page's language, chosen in the header's Menu, which is then closed so the next tap lands where it is aimed. */
 async function tapLanguage(page: Page, code: string) {
-  const opener = page.locator("kazoku-menu.fam-menu button.opener");
+  const opener = page.locator('kazoku-menu.fam-menu button.opener[part="opener"]');
   if ((await opener.getAttribute("aria-expanded")) !== "true") await tap(opener);
+  await tap(page.locator("kazoku-language-picker button.opener"));
   await tap(page.locator(`kazoku-language-picker [data-v="${code}"]`));
   await page.keyboard.press("Escape");
 }

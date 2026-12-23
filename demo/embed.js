@@ -29,7 +29,6 @@ const SAY = {
     on: "On",
     kun: "Kun",
     meanings: "Meanings",
-    credit: "Words from JMdict, kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0).",
   },
   ja: {
     title: "辞書検索",
@@ -43,10 +42,13 @@ const SAY = {
     on: "音読み",
     kun: "訓読み",
     meanings: "意味",
-    credit: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。",
   },
 };
 const say = SAY[lang];
+// The demo frames this page: its credit line needs a name of its own, apart from the framing page's.
+document.querySelector("kazoku-page-credits").words = {
+  credits: lang === "ja" ? "Jisho のデータと出典" : "Jisho data and credits",
+};
 const root = document.getElementById("embed");
 const heading = document.getElementById("embed-title");
 heading.textContent = say.title;
@@ -109,7 +111,6 @@ async function draw() {
   if (meaning !== "") parts.push(wordList(await findByMeaning(meaning, { mode, limit })));
   if (withKanji !== "") parts.push(wordList(await wordsWithKanji(withKanji, { mode, limit })));
   if (parts.length === 0) parts.push(element("p", "e-note", say.nothing));
-  parts.push(element("p", "e-credit", say.credit));
   root.replaceChildren(heading, ...parts);
 }
 

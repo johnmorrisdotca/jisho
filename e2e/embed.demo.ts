@@ -11,7 +11,8 @@ test("a reading gives its words, and the page holds nothing else", async ({ page
   await expect(page.locator("#embed")).toContainText("紙");
   await expect(page.locator("#embed .e-written rt").first()).toHaveText("かみ");
   await expect(page.locator("#embed")).toContainText("paper");
-  expect(await page.locator("header, nav, footer, button, input, select, a").count()).toBe(0);
+  expect(await page.locator("header, nav, footer, button, input, select, #embed a").count()).toBe(0);
+  await expect(page.locator("kazoku-page-credits")).toContainText("JMdict");
   const wide = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
   expect(wide).toBe(true);
   expect(errors).toEqual([]);
