@@ -45,7 +45,7 @@ const FRAME_TEXTS = {
     name: "辞書 Jisho",
     what: "日本語の単語と漢字",
     description:
-      "日本語の単語を、読み、表記、英語の意味、含まれる漢字から引けます。2,999字の漢字の学年、JLPTレベル、読み、意味、形の似た漢字も見られます。型の付いた、依存のないパッケージです。",
+      "日本語の単語を、読み、表記、英語の意味、含まれる漢字から引けます。2,999字の漢字の学年、JLPTレベル、読み、意味、形の似た漢字も見られます。型定義が付いていて、依存パッケージはありません。",
   },
 };
 
@@ -81,7 +81,7 @@ const page = readFileSync("demo/index.html", "utf8")
     pageCreditsHtml(
       {
         en: "Words from JMdict and kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0); JLPT levels from Jonathan Waller (CC BY); look-alike kanji from Lars Yencken (CC BY 3.0) and KanjiVG; stroke order from KanjiVG (CC BY-SA 3.0); example sentences from Tatoeba (CC BY 2.0 FR).",
-        ja: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）、形の似た漢字はLars Yencken（CC BY 3.0）とKanjiVG、書き順はKanjiVG（CC BY-SA 3.0）、例文はTatoeba（CC BY 2.0 FR）のものです。",
+        ja: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）、形の似た漢字はLars Yencken（CC BY 3.0）とKanjiVG、筆順はKanjiVG（CC BY-SA 3.0）、例文はTatoeba（CC BY 2.0 FR）のものです。",
       },
       { href: NOTICE },
     ),

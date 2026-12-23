@@ -35,8 +35,7 @@ const WORDS = {
   en: {
     pageDocs: "Docs",
     pageApi: "API",
-    pitch:
-      "Look Japanese words up by reading, written form, English meaning or a kanji in them, with a short English meaning each. Or choose a list of the 2,999 kanji, tap one, and follow it to the kanji it can be mistaken for.",
+    pitch: "Look up Japanese words and kanji by reading, meaning or written form.",
     name: "Jisho (辞書) is Japanese for a dictionary.",
     nameLink: "About the name",
     chooseTitle: "What to look up",
@@ -117,8 +116,7 @@ const WORDS = {
   ja: {
     pageDocs: "ドキュメント",
     pageApi: "API（英語）",
-    pitch:
-      "日本語の単語を読み、表記、英語の意味、含まれる漢字から引け、それぞれに短い英語の意味が付きます。2,999字の漢字のリストを選び、漢字を押して、見間違えやすい漢字をたどることもできます。",
+    pitch: "日本語の単語と漢字を、読み、意味、表記から引ける辞書です。",
     name: "「Jisho」は「辞書」のローマ字表記です。日本語の単語と漢字を収めています。",
     nameLink: "名前について（英語）",
     chooseTitle: "調べるもの",
