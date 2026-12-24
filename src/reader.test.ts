@@ -138,7 +138,7 @@ describe("a long stretch no word fits", () => {
     const from = performance.now();
     const read = await readText(text);
     expect(read.tokens.map((token) => [token.kind, token.text.length])).toEqual([["unknown", text.length]]);
-    expect(performance.now() - from).toBeLessThan(3000);
+    expect(performance.now() - from).toBeLessThan(300);
   });
 });
 
