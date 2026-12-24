@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 1 of 172, from "". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 1 of 173, from "". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -25,7 +25,7 @@ export const PIECE: WordsPiece = {
     "022\tいんさつひょうじゅんじたい|ひょうがいかんじじたいひょう",
     "026\tきょういくかんじ|がくしゅうかんじ",
     "03\tじょう",
-    "04\tのべかね|ジェイエムディクト",
+    "04\tのべかね",
     "044\tはんぶ",
     "08\tほうえいだいふんか",
     "09\tいっちょう",
@@ -92,6 +92,7 @@ export const PIECE: WordsPiece = {
     "1000cc engine\tリッターカー|リッター・カー",
     "1004\tちょうほう|かんこう|けいとくでんとうろく|でんとうろく",
     "1007\tこういん",
+    "100kg\tみけぽ",
     "100th\tせいたんひゃくねん|しきねん|じょうじゅ|ゆうかいき",
     "101\tいちまるいちキーボード",
     "1011\tこういん",
@@ -438,8 +439,9 @@ export const PIECE: WordsPiece = {
     "1597\tちょうせんせいばつ|ちょうせんしゅっぺい|ぶんろくけいちょうのえき|けいちょうのえき",
     "1598\tじんしんわらん|ユグノーせんそう",
     "15mps\tきょうふういき",
-    "15th\tもちづき|ぼうげつ|ちゅうげん|じゅうごにち|ちゅうしゅう|ちゅうじゅう|なかあき|めいげつ|どんどやき|どんど|とんど|あんご|げ|かたつきみ|つちのえとら|ぼいん|たかかしてはととなる|たかけしてはととなる|じゅうや|ねはんえ",
+    "15th\tもちづき|ぼうげつ|ちゅうげん|じゅうごにち|つきみ|ちゅうしゅう|ちゅうじゅう|なかあき|めいげつ|どんどやき|どんど|とんど|あんご|げ|かたつきみ|つちのえとら|ぼいん|たかかしてはととなる|たかけしてはととなる|じゅうや",
     "15th day\tもちづき|ぼうげつ|ちゅうげん|じゅうごにち|ちゅうしゅう|ちゅうじゅう|なかあき|めいげつ",
+    "15th night\tつきみ",
     "15x15\tだいしょうぎ",
     "15x21\tあいばん",
     "16\tじゅうろく|きょう|けい|じゅうろくにち|だいもんじ|はか|やつぎり|てんぴょうじんご|じんごけいうん|じょうがん|がんぎょう|げんけい|てんとく|おうわ|じゅえい|げんりゃく|えんおう|にんじ|かんえい|しょうほう",

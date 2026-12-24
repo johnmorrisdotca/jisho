@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 2 of 172, from "1936". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 2 of 173, from "1936". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -365,7 +365,7 @@ export const PIECE: WordsPiece = {
     "32\tこう|つちへん|らいふうこう|ベストさんじゅうに",
     "320\tたい|グプタ|グプタちょう",
     "320 180\tたい",
-    "32nd\tさんじゅうにぶおんぷ|きのとひつじ|いつび|おつび|さんじゅうさんかいき|とむらいあげ|といあげ|といきり|あげどき|とぶらいあげ",
+    "32nd\tさんじゅうにぶおんぷ|きのとひつじ|いつび|おつび|さんじゅうさんかいき|とむらいあげ|といあげ|といきり|あげどき|くうじょうのけい|とぶらいあげ",
     "33\tしんちゅうろう|さいごくじゅんれい|さいこくじゅんれい|てんざんとん",
     "33333\tきりばん|キリバン|キリリク",
     "334\tえつ",

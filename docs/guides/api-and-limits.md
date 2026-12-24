@@ -19,7 +19,7 @@ description: "Entry points, function calls, and the limits of the data and searc
 | `@johnmorrisdotca/jisho/look-alike` | `LOOK_ALIKE`: the pairs, read with `lookAlikes`<br>`LOOK_ALIKE` は形の似た漢字の組で、`lookAlikes` で読みます。 |
 | `@johnmorrisdotca/jisho/strokes` | `loadStrokes`, `loadAllStrokes`, `strokesOf`, `strokeOrderSvg`, `pathPoints` and `findByDrawing`: stroke order and search by drawing<br>`loadStrokes`、`loadAllStrokes`、`strokesOf`、`strokeOrderSvg`、`pathPoints`、`findByDrawing` は筆順と手書き検索を扱います。 |
 | `@johnmorrisdotca/jisho/words` | `loadWords`, `loadCommonWords`, `wordsOf`, `findByMeaning`, `wordsWithKanji`, `findInflected`, `readText` and `romajiToKana`: the words, in pieces fetched as needed<br>`loadWords`、`loadCommonWords`、`wordsOf`、`findByMeaning`、`wordsWithKanji`、`findInflected`、`readText`、`romajiToKana` は、必要なチャンクだけを取得する単語データを扱います。 |
-| `@johnmorrisdotca/jisho/words-common` | `COMMON_WORDS`: the 26,014 common words that safe mode keeps, read with `readCommonWords`<br>`COMMON_WORDS` はセーフモードで残る、よく使う26,014語で、`readCommonWords` で読みます。 |
+| `@johnmorrisdotca/jisho/words-common` | `COMMON_WORDS`: the 26,055 common words that safe mode keeps, read with `readCommonWords`<br>`COMMON_WORDS` はセーフモードで残る、よく使う26,055語で、`readCommonWords` で読みます。 |
 | `@johnmorrisdotca/jisho/words-common-extra` | `COMMON_EXTRA`: what to add to them to have every common word, for unfiltered mode<br>`COMMON_EXTRA` は、フィルターなしでよく使う語をすべてそろえるために追加する分です。 |
 
 ### The calls to learn first / 最初に覚える関数
@@ -33,7 +33,7 @@ description: "Entry points, function calls, and the limits of the data and searc
 | `lookAlikes(LOOK_ALIKE, kanji, { atLeast, max })` | The kanji most like one kanji<br>ある漢字に最も形が似ている漢字を探します。 |
 | `kanjiIn(text)` | The kanji in a piece of text, once each<br>テキストにある漢字を一字につき一度ずつ取り出します。 |
 | `loadWords(texts, { mode, block, allow, previous, romaji, inflected })` | Fetches what JMdict holds for the texts (and, for `inflected`, for the forms they could come from), and nothing else<br>指定した文字列についてJMdictにあるものだけを取得します。`inflected` の場合は、元になりうる形も取得します。 |
-| `wordsOf(words, text, { romaji })`, `meaningOf(words, text)` | The words for a reading or a written form, commonest first, and the meaning of the first or null<br>読みや表記に該当する単語をよく使う順に返します。先頭の意味を調べると、該当なしなら `null` になります。 |
+| `wordsOf(words, text, { romaji })`, `meaningOf(words, text)` | The words for a reading or a written form, commonest first (for a written form, those usually written so before those rarely), and the meaning of the first or null<br>読みや表記に該当する単語をよく使う順に返します。表記で引く場合は、ふつうその表記で書く単語が先です。先頭の意味を調べると、該当なしなら `null` になります。 |
 | `findByMeaning(text, { limit, mode, block, allow })` | The commonest words whose English meaning holds the whole word or phrase<br>英語の意味に検索した語や句を丸ごと含む単語を、よく使う順に返します。 |
 | `wordsWithKanji(kanji, { limit, mode, block, allow })`, `kanjiOfWord(word, table)` | The commonest words written with a kanji, and the entries of the kanji table for the kanji in a word<br>ある漢字を含む単語をよく使う順に返します。また、単語に含まれる漢字を、漢字の表の項目に結び付けます。 |
 | `findInflected(text, { mode, block, allow, romaji })`, `inflectedOf(words, text)` | The words for a conjugated text with the path from the dictionary form (`negative, past`), fetching, and from words loaded with `inflected: true`<br>活用した形に当てはまる単語と辞書形からの変化（`negative, past` など）を返します。その場で取得する方法と、`inflected: true` で取得済みの単語から読む方法があります。 |
@@ -74,7 +74,7 @@ description: "Entry points, function calls, and the limits of the data and searc
   KANJIDIC2に日本語の意味がないので、日本語の意味はありません。英語の意味はほぼすべてに、フランス語の意味は約3分の2の漢字にあります。
 - Stroke order is KanjiVG's, for 2,967 of the 2,999 kanji (32 old forms have none), and the search by drawing needs the right strokes in the right order. No radicals: [Bushu](https://github.com/johnmorrisdotca/bushu) has the parts. No pitch accent.
   KanjiVGの筆順データがあるのは2,999字のうち2,967字で、旧字体32字にはありません。手書き検索には、正しい画を正しい順で書く必要があります。部首は含まれません。漢字の構成要素は [Bushu](https://github.com/johnmorrisdotca/bushu) にあります。ピッチアクセントも含まれません。
-- `suggestWords` covers the 26,014 common words, by reading, one slip away; it is not a spell checker for text, and not for kanji.
-  `suggestWords` は、よく使う26,014語の中から、読みが一か所の入力ミスで異なる候補を探します。文章や漢字の誤りを直す機能ではありません。
+- `suggestWords` covers the 26,055 common words, by reading, one slip away; it is not a spell checker for text, and not for kanji.
+  `suggestWords` は、よく使う26,055語の中から、読みが一か所の入力ミスで異なる候補を探します。文章や漢字の誤りを直す機能ではありません。
 - `readText` takes the longest word, not the best reading of a sentence: it has no grammar, so a rare word that happens to be longer can win, a name is not found or is cut into small words, and a word with several readings gets the commonest one JMdict ranks, which for one kanji can be the wrong one (本 is もと before ほん; the card lists the others). In safe mode a word the mode leaves out is not found, so its text is listed as not found. It reads up to 5,000 characters and is not a tool for books; a page of text fetches tens of pieces. The levels are those of the kanji, not of the word.
   `readText` が選ぶのは最も長い単語で、文に一番合う読みではありません。文法を見ないので、たまたま長いまれな語が選ばれたり、人名が見つからなかったり、短い単語に分けられたりします。読みが複数ある単語にはJMdictの優先度で最もよく使う読みが付き、一字の漢字では合わない場合があります（「本」は「ほん」より「もと」が先で、ほかの読みはカードに出ます）。セーフモードで除かれる単語は見つからず、その文字列は未検出として表示されます。最大5,000文字までで、本を読むための機能ではありません。1ページ分のテキストで数十チャンクを取得します。レベルは単語ではなく漢字のものです。

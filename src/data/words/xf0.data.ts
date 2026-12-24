@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole list of readings, as JMdict has it, for each written form whose readings are not the same in safe mode, each: form, then its readings joined by "|". Only for a lookup that asks for everything. Piece 1 of 1, from "". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole list of readings, as JMdict has it, for each written form whose readings are not the same in safe mode, each: form, then its readings joined by "|". Only for a lookup that asks for everything. Piece 1 of 1, from "". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -752,6 +752,7 @@ export const PIECE: WordsPiece = {
     "情慾\tじょうよく",
     "情欲\tじょうよく",
     "愛妾\tあいしょう",
+    "愛戯\tあいぎ",
     "愛撫\tあいぶ",
     "愛液\tあいえき",
     "慇懃を通じる\tいんぎんをつうじる",
@@ -1471,10 +1472,7 @@ export const PIECE: WordsPiece = {
     "風呂女\tふろおんな",
     "風呂屋者\tふろやもの",
     "風商売\tふうしょうばい",
-    "飢え死\tうえじに|かつえじに",
     "飢え死に\tうえじに|かつえじに",
-    "飢死\tうえじに|かつえじに",
-    "飢死に\tうえじに|かつえじに",
     "飯売女\tめしうりおんな",
     "飯盛り女\tめしもりおんな",
     "飯盛女\tめしもりおんな",
@@ -1483,7 +1481,6 @@ export const PIECE: WordsPiece = {
     "餓え死に\tうえじに|かつえじに",
     "餓鬼ども\tがきども",
     "餓鬼共\tがきども",
-    "饑死\tうえじに|かつえじに",
     "馬の骨\tうまのほね",
     "馬喰\tばくろう",
     "馬面\tうまづら|ばめん|うまがお",

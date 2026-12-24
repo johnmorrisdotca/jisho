@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything. Piece 4 of 6, from "1br". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything. Piece 4 of 6, from "1br". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -329,7 +329,7 @@ export const PIECE: WordsPiece = {
     "1m4cg\t唐行きさん|唐行き様|唐行様\tからゆきさん\tn¦uk¦karayuki-san¦young Japanese women who were sent to work (mainly as prostitutes) in foreign countries, esp. in Southeast Asia (Meiji to early Showa)¦唐行き・からゆき",
     "1m4d0\t唐行き\tからゆき\tn¦uk¦karayuki-san¦young Japanese women who were sent to work (mainly as prostitutes) in foreign countries, esp. in Southeast Asia (Meiji to early Showa)",
     "1m4pi\t冷感症\tれいかんしょう\tn¦med¦female sexual arousal disorder¦FSAD¦anaphrodisia¦hyphedonia¦frigidity",
-    "1m66a\t飢え死に|餓え死に|飢死に|飢え死~io|飢死~io|饑死~io\tうえじに|かつえじに\tn,vs,vi¦sens¦(death from) starvation¦starving to death¦餓死・がし",
+    "1m66a\t飢え死に|餓え死に~rK|飢死に~sK|飢え死~sK|飢死~sK|饑死~sK\tうえじに|かつえじに\tn,vs,vi¦sens¦(death from) starvation¦starving to death¦餓死・がし",
     "1m6cy\tひとり笑い|独り笑い\tひとりわらい\tn,vs¦¦laughing by oneself\tn¦obs¦erotic pictures¦shunga¦春画",
     "1m6mo\t両個\tりゃんこ\tn¦¦two\tn¦arch,derog¦samurai",
     "1m7au\t逆セクハラ\tぎゃくセクハラ\tn¦¦reverse sexual harassment¦sexual harassment of males by females",

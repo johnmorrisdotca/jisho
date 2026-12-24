@@ -133,6 +133,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
   "archaic": [
     "いっぱん",
     "かつどう",
+    "かんとく",
     "こくさい",
     "さんぎょう",
     "しゃしん",
@@ -189,8 +190,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "しゃ",
     "はらん",
     "じしょ",
-    "にょうぼう",
-    "たき"
+    "にょうぼう"
   ],
   "colloquial": [
     "きほん",
@@ -201,14 +201,19 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "さんじゅう",
     "きち",
     "せきゆ",
+    "かのじょ",
     "びょうき",
+    "ほんと",
+    "なんか",
     "くうき",
     "かみ",
     "びみょう",
     "やさい",
+    "よゆう",
     "しょうわ",
     "はかせ",
     "はたけ",
+    "べつに",
     "あせ",
     "せめ",
     "さぎ",
@@ -231,6 +236,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "ほうしゃのう",
     "ぼく",
     "かいきん",
+    "にがて",
     "じらい",
     "にせい",
     "べっそう",
@@ -244,18 +250,13 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "はこ",
     "げきてき",
     "ぬま",
+    "きっぷ",
     "どろ",
-    "ひょうし",
-    "あんけん",
-    "いちぐん",
-    "こうそつ",
-    "ざいばつ",
-    "しんじゃ",
-    "ゆり",
-    "おわる"
+    "ひょうし"
   ],
   "expression": [
     "さいご",
+    "ほんと",
     "のこったぶん",
     "いっき",
     "なにか",
@@ -263,6 +264,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "じつは",
     "とうざい",
     "むかってひだり",
+    "べつに",
     "そって",
     "なんとか",
     "あせ",
@@ -312,9 +314,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "かみのけ",
     "おもてだって",
     "ばんざい",
-    "うみのおや",
-    "まにあわせる",
-    "まっとうする"
+    "うみのおや"
   ],
   "honorific": [
     "せんせい",
@@ -477,6 +477,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "せんそう",
     "そしき",
     "たいおう",
+    "ちょうせい",
     "つうしん",
     "でんわ",
     "どりょく",
@@ -494,13 +495,12 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "いう",
     "きょうどう",
     "きょうりょく",
+    "とりひき",
     "ろうどう",
     "あんてい",
     "いしき",
     "うんてん",
-    "えんちょう",
-    "えんぜつ",
-    "かいごう"
+    "えいぎょう"
   ],
   "noun": [
     "あんぜん",
@@ -673,7 +673,6 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "どう",
     "また",
     "ふうりょく",
-    "わたし",
     "かけ",
     "とうとう",
     "ふく",
@@ -686,7 +685,8 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "それで",
     "それとも",
     "それに",
-    "だから"
+    "だから",
+    "だけど"
   ],
   "particle": [
     "けっか",
@@ -718,6 +718,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "くせに",
     "だの",
     "とも",
+    "どころか",
     "たい",
     "かい",
     "からには",
@@ -747,12 +748,12 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "し",
     "って",
     "なんて",
-    "だい",
-    "え"
+    "だい"
   ],
   "technical": [
     "かのうせい",
     "かこ",
+    "かんとく",
     "かんこく",
     "きょうか",
     "きんり",
@@ -776,9 +777,11 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "そしき",
     "たいせい",
     "だいがく",
+    "おおて",
     "おおくらしょう",
     "だんせい",
     "ちゅうごく",
+    "ちょうせい",
     "とうしゅ",
     "はんだん",
     "ひこく",
@@ -807,10 +810,7 @@ export const TAG_READINGS: Readonly<Record<string, readonly string[]>> = {
     "こうえん",
     "こうけん",
     "さ",
-    "さくせん",
-    "じっさい",
-    "じゅよう",
-    "しょうひしゃ"
+    "さくせん"
   ],
   "transitive": [
     "いけん",

@@ -1,7 +1,7 @@
 import type { IndexManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces of the indexes by meaning and by kanji are: the first key of each, and how to fetch it. 172 pieces by meaning and 50 by kanji. Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Where the pieces of the indexes by meaning and by kanji are: the first key of each, and how to fetch it. 173 pieces by meaning and 50 by kanji. Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,9 +9,9 @@ import type { IndexManifest } from "../../words.types.ts";
  */
 export const INDEX_MANIFEST: IndexManifest = {
   source: "JMdict",
-  release: "2026-11-04",
+  release: "2026-12-24",
   meanings: {
-    starts: ["", "1936", "500 ", "acanthocephale", "actually ", "aesh", "airwo", "already h", "anarchy", "anticipated", "apte", "arrow ", "astragalus ", "authoris", "backward ", "bart", "bedsi", "best ", "biwa ", "bodyguards", "bowl i", "brink ", "bumper ", "caf", "capen", "caseworke", "centrali", "charlie'", "chisele", "circuse", "close w", "collection in", "communication wit", "concern ", "consideri", "convertin", "cost r", "creato", "cubist", "cyprinif", "deal e", "dehydrate", "desalt", "diaphragma", "disad", "distortion ", "door sa", "droso", "earth i", "elbowr", "emptiv", "enthusiasti", "esp christm", "evergreen ", "expert ", "failing p", "february ", "figu", "fitting e", "fluttering ", "forml", "fritte", "g dr", "gap v", "gerb", "glows", "gown ", "grievousl", "gyrost", "happiness ", "health ", "heroic ", "hobby ", "hosp", "hydrolas", "iku", "incantations", "inexpensive ", "insignis", "interpo", "ishikawa ", "jealousy", "justifies", "keywords", "koreans", "lanci", "lead p", "letho", "lineb", "logarithms", "lucidu", "mahj", "manifestation ", "massagi", "medullo", "metal ", "million ", "mobiliz", "mood", "mugworts", "naev", "needs ", "nickel ", "nor ", "nycte", "offici", "onn", "orientalist", "ovalip", "pain sy", "parents ", "pattr", "perception ", "petrolh", "piec", "plante", "points d", "portugal ", "precoo", "princess ", "promise ", "psyche", "put lo", "racket ", "reach d", "recursivel", "relat", "representative ", "reticulata ", "right pe", "rooms ", "rustling ", "sanctus", "scene ", "seali", "sell q", "set v", "shichit", "shr", "simultaneous ", "slide", "social c", "south r", "spicy ", "sta", "stealt", "strad", "style wh", "sullen ", "survey", "synonymo", "tanag", "telegraphic ", "tey", "three co", "tireso", "touched ", "transmissible ", "tripoda", "twelfth s", "under a", "unoc", "urt", "vase ", "view", "votive ", "water cou", "whaleb", "wind d", "worked ", "yami", "zitt"],
+    starts: ["", "1936", "500 ", "acanthit", "actual sp", "aeroplane ", "airport e", "alphanumeric ", "anamorphi", "anthropos", "approximately ", "arrh", "assured ", "austria ", "backpacke", "baror", "becoming brig", "berg", "bistorta", "bodhi ", "boundless ", "bright d", "bulk ", "cabinet secretary", "canol", "cartesiani", "cellulo", "character go", "chinab", "cing", "clinic ", "cold wi", "commitments", "computer i", "conni", "control ", "correspondence ", "cranes", "crusty", "cyani", "day", "defendi", "depicted w", "dew ", "diplomat", "disposal", "dollar ", "dried ", "dā", "efflu", "emergency t", "enlargement ", "ergom", "eun", "exhaustion ", "fab", "fasteners", "feudal ", "fireworks ", "floodl", "forei", "free chat", "funnel ", "gains l", "generation ", "giving bl", "good ", "gray ", "guidelines ", "hanag", "have th", "help us", "hilu", "hong ", "humans ", "icec", "imperm", "indica", "inhumane", "intensity ", "investiture ", "jacket ", "jostli", "karuta ", "klax", "laboratory ", "laterali", "legalit", "life et", "littere", "lor", "macco", "mako", "mariac", "maxima", "men's ", "micrograv", "mirin ", "momordica ", "motio", "muscaria", "nasu", "netf", "nissan ", "notes ", "obstinate s", "olde", "opponent ", "osteocl", "overseas ", "pandal", "partit", "pebbles", "perishe", "phobias", "pineapple ", "playi", "poll", "postmortem ", "prepar", "prize ", "proportionat", "public secu", "qs", "railroad ", "realm ", "reev", "religion p", "rescued", "reup", "rippling ", "rotunda", "sacred ", "sapin", "school can", "seats ", "semiv", "severance ", "shining ", "shutter ", "singular ", "slos", "sodd", "spacecraft ", "spinyc", "stagg", "stellatu", "stratagems", "subdur", "summoning ", "suspension ", "systems", "tanuki ", "telex", "thanksgiving ", "thrilling ", "toady", "tourist ", "transplanting ", "tro", "twinkle ", "underd", "unpatt", "usabl", "vats", "viewing ", "vox", "water pis", "whar", "wind ro", "worked u", "yamatog", "zir"],
     load: [
       () => import("./m000.data.ts").then((one) => one.PIECE),
       () => import("./m001.data.ts").then((one) => one.PIECE),
@@ -185,10 +185,11 @@ export const INDEX_MANIFEST: IndexManifest = {
       () => import("./m169.data.ts").then((one) => one.PIECE),
       () => import("./m170.data.ts").then((one) => one.PIECE),
       () => import("./m171.data.ts").then((one) => one.PIECE),
+      () => import("./m172.data.ts").then((one) => one.PIECE),
     ],
   },
   kanji: {
-    starts: ["", "仄", "促", "充", "判", "北", "叭", "啀", "坡", "夥", "嫂", "対", "嵐", "庖", "徧", "惰", "技", "掃", "擯", "昔", "朽", "桎", "橐", "汝", "涅", "漕", "熬", "獺", "疱", "県", "祷", "笆", "糫", "線", "而", "腟", "芸", "蓮", "蜾", "襠", "語", "貰", "転", "遍", "釦", "閦", "雪", "顚", "魍", "鼕"],
+    starts: ["", "什", "侶", "儲", "刎", "勺", "古", "唆", "圭", "夊", "婉", "寞", "峡", "幾", "待", "悲", "才", "捍", "撩", "旧", "望", "栞", "槙", "氓", "流", "溷", "焮", "猜", "畚", "監", "礼", "窯", "粔", "綮", "羽", "脉", "艀", "葭", "蛛", "裏", "詩", "豺", "踝", "通", "醂", "鐙", "隣", "頓", "験", "鷺"],
     load: [
       () => import("./k00.data.ts").then((one) => one.PIECE),
       () => import("./k01.data.ts").then((one) => one.PIECE),

@@ -9,26 +9,29 @@ All notable changes to this project are written here. The format follows
 ### Changed
 
 - The demo says at the top what the page is, with a way home, and credits its data above the footer; the embed page shows a small credit line. / デモの上部にページの内容とホームへのリンクを、フッターの上にデータの出典を表示します。埋め込みページには出典を小さく表示します。
+- The words and the example sentences are made again from JMdict of 2026-12-24: 557 entries more, 7 fewer and 1,602 changed, and 44,841 example sentences where there were 32,434. / 単語と例文を2026-12-24のJMdictから作り直しました。項目は557件増え、7件減り、1,602件が変わりました。例文は32,434件から44,841件になりました。
 
 ### Fixed
 
-- `wordsWithKanji`, `wordsOf` and `meaningOf` give the commonest word first across readings. / `wordsWithKanji`、`wordsOf`、`meaningOf` は、読みが違っても、よく使う言葉を先に返します。
-- `block`, `allow`, `withoutWords` and `onlyWords` match a list typed in half-width, with separate voicing marks or with stray spaces. / `block`、`allow`、`withoutWords`、`onlyWords` は、半角、分かれた濁点、余分な空白で入力したリストにも一致します。
-- A loanword from Hawaiian keeps its language code, `haw`. / ハワイ語から来た言葉の言語コード `haw` が正しくなりました。
-- A loanword with two source languages keeps both when the first has no word of its own (from the next data refresh). / 由来の言語が二つある外来語は、一つ目に語がない場合も両方を残します（次のデータ更新から）。
-- A sense JMdict limits to one reading is no longer on the rows of the other readings in unfiltered mode (from the next data refresh). / 一つの読みに限られた意味が、unfiltered モードで他の読みにも表示されなくなります（次のデータ更新から）。
-- `furiganaOf`, `furiganaOfSurface` and `furiganaOfExample` no longer take seconds on a long or odd text. / `furiganaOf`、`furiganaOfSurface`、`furiganaOfExample` は、長い文字列や変わった入力でも時間がかからなくなりました。
-- `readText` no longer takes seconds on a long stretch no word fits. / `readText` は、辞書にない長い部分があっても時間がかからなくなりました。
+- `wordsOf` and `meaningOf` give the usual word of a written form first: 米 is こめ, not メートル, 人 is ひと and 悪い is わるい. A further spelling counts as less common than it is, and a rare one comes last. `wordsWithKanji` and `readText` follow the same order, and `wordsWithKanji` gives the commonest first across readings. / `wordsOf` と `meaningOf` は、ふつうその表記で書く単語を先に返します。「米」は「メートル」ではなく「こめ」、「人」は「ひと」、「悪い」は「わるい」です。ほかの書き方は使用頻度が低いものとして扱い、まれな書き方は最後になります。`wordsWithKanji` と `readText` も同じ順番です。`wordsWithKanji` は、読みが違っても、よく使う単語を先に返します。
+- A word with two newspaper frequency bands is ranked by the commoner one, as a lookup ranks it. / 新聞の頻度の区分が二つある単語は、検索のときと同じように、よく使うほうの区分で順位を付けます。
+- `block`, `allow`, `withoutWords` and `onlyWords` match a list typed in half-width, with separate voicing marks, with stray spaces or in either letter case. / `block`、`allow`、`withoutWords`、`onlyWords` は、半角で入力したリストや、濁点が別の文字になっているリスト、余分な空白があるリストでも一致します。アルファベットの大文字と小文字は区別しません。
+- A loanword from Hawaiian keeps its language code, `haw`. / ハワイ語から来た言葉の言語コード `haw` がそのまま残るようになりました。
+- A loanword with two source languages keeps both when the first has no word of its own. / 由来の言語が二つある外来語は、一つ目の言語に元の単語が書かれていない場合も、両方を残します。
+- A sense JMdict limits to one reading is no longer on the rows of the other readings in unfiltered mode. / フィルターなしの場合も、一つの読みに限られた語義が、他の読みの行に表示されなくなります。
+- `furiganaOf`, `furiganaOfSurface` and `furiganaOfExample` no longer take seconds on a long or odd text. / `furiganaOf`、`furiganaOfSurface`、`furiganaOfExample` は、長い文字列や変わった入力でも何秒もかからなくなりました。
+- `readText` no longer takes seconds on a long stretch no word fits. / `readText` は、辞書にない長い部分があっても何秒もかからなくなりました。
 - `readText` gives the JMdict release even for a text with no Japanese. / `readText` は、日本語がない文章でも JMdict の版を返します。
 - Furigana and `readText` take the rarest kanji, such as 𰻞, for kanji. / ふりがなと `readText` は、𰻞 のような非常に珍しい漢字も漢字として扱います。
-- Furigana lines up when a voicing mark is stored apart from its kana, and a variation selector stays with its kanji. / 濁点が別の文字になっていてもふりがなが合い、異体字セレクタは漢字と一緒になります。
+- Furigana lines up when a voicing mark is stored apart from its kana, and a variation selector stays with its kanji. / 濁点が別の文字になっていても、ふりがなが正しい位置に付くようになりました。異体字セレクタは漢字と切り離しません。
 - `kanjiOfGrade` and `kanjiOfLevel` give no kanji for a name such as `constructor`, instead of throwing. / `kanjiOfGrade` と `kanjiOfLevel` は、`constructor` のような名前でもエラーにならず、空の結果を返します。
-- `searchKanji` finds an on reading typed in hiragana, a reading typed in half-width or with separate voicing marks, and a kanji typed with a variation selector. / `searchKanji` は、ひらがなで入力した音読み、半角や分かれた濁点の読み、異体字セレクタ付きの漢字も検索できます。
+- `searchKanji` finds on and kun readings typed in hiragana or katakana, in half-width or with separate voicing marks, and a kanji typed with a variation selector. A kanji, a whole reading or a whole meaning comes before what only holds the text. / `searchKanji` は、ひらがなで入力してもカタカナで入力しても音読みと訓読みを見つけます。半角の読みや、濁点が別の文字になっている読み、異体字セレクタ付きの漢字でも検索できます。漢字、読み全体、意味全体が一致するものが、一部に含むものより先に並びます。
 - `lookAlikes` with a `max` below 0 gives none. / `lookAlikes` は、`max` が 0 より小さいと何も返しません。
 - `findInflected`, `inflectedOf` and `suggestWords` give both of two entries with the same reading and written form. / `findInflected`、`inflectedOf`、`suggestWords` は、読みと書き方が同じ二つの項目を両方返します。
-- `referenceOf` no longer splits a katakana word at its dot. / `referenceOf` は、中黒のあるカタカナの言葉を二つに分けなくなりました。
-- `loadStrokes` fetches nothing for kana and Latin letters. / `loadStrokes` は、かなやアルファベットのためには何も読み込みません。
-- `loadEntry` and `loadExamples` given no word say what they take. / `loadEntry` と `loadExamples` は、言葉が渡されないときに、何を渡すべきかを伝えるエラーを返します。
+- `referenceOf` no longer splits a katakana word at its dot. / `referenceOf` は、中黒のあるカタカナの単語を二つに分けなくなりました。
+- `loadStrokes` fetches nothing for kana and Latin letters. / `loadStrokes` は、かなやアルファベットについては、何も取得しません。
+- `loadEntry` and `loadExamples` given no word say what they take. / `loadEntry` と `loadExamples` は、単語が渡されないときに、何を渡すべきかを伝えるエラーを返します。
+- The demo keeps the open card on the word it was opened on. / デモは、開いたカードの単語を、一覧を描き直しても変えません。
 
 ## [2.13.0] - 2026-12-22
 

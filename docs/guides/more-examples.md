@@ -7,8 +7,8 @@ description: "Load the tables and look up words and kanji. / 表を読み込み�
 
 ## Features / 機能
 
-- **[Words](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-words-単語)** : JMdict's rows, found by reading or written form, commonest first, each with a short English meaning and how common it is, in 316 pieces by reading and 70 of an index of written forms, so a lookup fetches about 25 kB gzipped.
-  **[単語](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-words-単語)** はJMdictの行を読みや表記で引けます。よく使う順に、短い英語の意味と使用頻度を添えて返します。読み別の316チャンクと表記索引の70チャンクに分かれ、1回の検索で取得するのはgzip圧縮後で約25 kBです。
+- **[Words](https://johnmorrisdotca.github.io/jisho/docs/guides/data-reference.html#the-words-単語)** : JMdict's rows, found by reading or written form, commonest first, each with a short English meaning and how common it is, in 320 pieces by reading and 70 of an index of written forms, so a lookup fetches about 25 kB gzipped.
+  **[単語](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-words-単語)** はJMdictの行を読みや表記で引けます。よく使う順に、短い英語の意味と使用頻度を添えて返します。読み別の320チャンクと表記索引の70チャンクに分かれ、1回の検索で取得するのはgzip圧縮後で約25 kBです。
 - **[Find by meaning, by kanji, or in romaji](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#find-words-by-what-they-mean-or-by-a-kanji--意味や漢字から単語を探す)** : `findByMeaning("water")`, `wordsWithKanji("山")` and `loadWords("kami", { romaji: true })`, each with an index in small pieces of its own that a plain lookup never fetches.
   **[意味、漢字、ローマ字で探す](https://github.com/johnmorrisdotca/jisho/blob/main/README.md#find-words-by-what-they-mean-or-by-a-kanji--意味や漢字から単語を探す)** には、`findByMeaning("water")`、`wordsWithKanji("山")`、`loadWords("kami", { romaji: true })` を使います。それぞれ小さなチャンクに分かれた専用の索引があり、通常の検索では取得しません。
 - **[Find by kind](https://johnmorrisdotca.github.io/jisho/docs/guides/more-examples.html#find-words-by-kind-語の種類から探す)** : search for transitive verbs, honorific expressions and other kinds of words, in English, Japanese or French.
@@ -39,8 +39,8 @@ description: "Load the tables and look up words and kanji. / 表を読み込み�
   **[形の似た漢字の組](https://johnmorrisdotca.github.io/jisho/docs/ja/guides/data-reference.html#the-look-alike-pairs-形の似た漢字の組)** は10,093組あり、画、構成要素、形から点数を付けています。
 - **Plain functions**: which grade, which level, the kanji in a text, a search by reading or meaning.
   **関数**で、学年やレベル、テキストの中の漢字を調べたり、読みや意味から探したりできます。
-- **Each table an entry point**: importing the grades loads 8 KB gzipped, not the table of 146 KB. The 26,014 common words that safe mode keeps are one table of their own.
-  **表ごとにエントリポイントがあります。** 学年の表をインポートするとgzip圧縮後で8 KBを読み込み、146 KBの漢字の表は読み込みません。セーフモードで残るよく使う26,014語も一つの表になっています。
+- **Each table an entry point**: importing the grades loads 8 KB gzipped, not the table of 146 KB. The 26,055 common words that safe mode keeps are one table of their own.
+  **表ごとにエントリポイントがあります。** 学年の表をインポートするとgzip圧縮後で8 KBを読み込み、146 KBの漢字の表は読み込みません。セーフモードで残るよく使う26,055語も一つの表になっています。
 
 ## Use it in your project / プロジェクトで使う
 

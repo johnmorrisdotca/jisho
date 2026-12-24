@@ -14,6 +14,8 @@ import {
   withoutMarks,
   withoutWords,
   wordsOf,
+  wordsWithKanji,
+  readText,
 } from "./words.ts";
 import { keyOf, normalizeText } from "./words-text.ts";
 
@@ -233,12 +235,11 @@ describe("the rows a lookup keeps", () => {
 });
 
 describe("the order of the readings of a written form", () => {
-  it("is commonest first", async () => {
-    const words = await loadWords(["陸", "撃つ", "さい"]);
-    for (const text of ["陸", "撃つ", "さい"]) {
-      const ranks = wordsOf(words, text).map((one) => one.rank);
-      expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
-    }
+  it("is the usual ways first, then the commonest", async () => {
+    const words = await loadWords(["陸", "さい"]);
+    expect(wordsOf(words, "陸").map((one) => one.reading)).toEqual(["りく", "おか", "ろく", "む", "むう", "ろく"]);
+    const ranks = wordsOf(words, "さい").map((one) => one.rank);
+    expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
   });
 });
 
@@ -257,5 +258,19 @@ describe("a list typed in the other case", () => {
     const words = wordsOf(await loadWords("ＳＭ", { mode: "unfiltered" }), "ＳＭ");
     expect(words.length).toBeGreaterThan(0);
     for (const typed of ["sm", "Sm", "ｓｍ"]) expect(withoutWords(words, [typed])).toEqual([]);
+  });
+});
+
+describe("the usual word of a written form, in the dictionary itself", () => {
+  const usual = { 米: "こめ", 人: "ひと", 風: "かぜ", 悪い: "わるい", 前: "まえ", 先: "さき", 中: "なか", 彼: "かれ" };
+
+  it("comes first, not one that is seldom written so or only joins another", async () => {
+    const words = await loadWords(Object.keys(usual));
+    for (const [written, reading] of Object.entries(usual)) expect(wordsOf(words, written)[0]?.reading).toBe(reading);
+  });
+
+  it("comes first among the words with a kanji and in a text that is read", async () => {
+    expect((await wordsWithKanji("米", { limit: 20 }))[0]?.reading).not.toBe("メートル");
+    expect((await readText("彼は来た。")).tokens[0]?.reading).toBe("かれ");
   });
 });

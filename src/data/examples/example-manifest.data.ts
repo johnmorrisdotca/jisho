@@ -1,7 +1,7 @@
 import type { EntryManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces of the example sentences are: the first number of each, and how to fetch it. 144 pieces. Written by `scripts/build-examples.mjs`, never edited by hand.
+ * Where the pieces of the example sentences are: the first number of each, and how to fetch it. 193 pieces. Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,9 +10,9 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const EXAMPLE_MANIFEST: EntryManifest = {
   source: "JMdict_e_examp and Tatoeba",
-  release: "2026-11-04",
+  release: "2026-12-24",
   entries: {
-    starts: ["", "0li9c", "0lkx", "0ln", "0lqg", "0m3h", "0mdr", "0mol", "0myg", "0n49o", "0ngk", "0np", "0nz", "0o8o", "0ojq", "0oq6", "0ouo", "0ozc", "0p3q", "0p94", "0per", "0pkic", "0pp7", "0psx", "0pw9", "0q12", "0q5", "0q86a", "0qcdo", "0qi1", "0qmkw", "0qsd", "0qw1q", "0qztk", "0r3h", "0r85", "0rd3c", "0rgy", "0rln", "0rqa", "0rug", "0rzp", "0s3ay", "0s7b", "0sb8", "0sfru", "0sike", "0sn9k", "0ss9", "0swl", "0szl", "0t48", "0t7g", "0tb5", "0tflu", "0tjsy", "0tnlm", "0tsbm", "0twp", "0u1bi", "0u51", "0u91u", "0ucsk", "0ugj", "0ulc", "0upi", "0uszw", "0uy8", "0v2kw", "0v6g", "0vbz", "0vgna", "0vkok", "0vpw", "0vu1", "0vyxm", "0w3r", "0w8g", "0we3", "0wi5", "0wmow", "0ws4g", "0wvf", "0wzfs", "0x4v", "0x8t", "0xchs", "0xhfu", "0xox", "0xtzi", "0xx8g", "0y0s", "0y3lm", "0y73q", "0y9zw", "0ycpe", "0yfoc", "0yjiy", "0yqd", "0yz5", "0z5u", "0zfj", "0zq1s", "107d", "10o7", "1173", "11o", "127f", "12o3", "137f", "13mrw", "1427", "14pu", "15d", "15ju", "15rl", "16g9", "16t", "170f", "1736", "175wa", "17g", "17oa", "1897", "18k2", "18nk", "18w", "196k", "19iaw", "19sum", "1a4i", "1aub", "1bb0m", "1bjv", "1bxa", "1cd2", "1cq", "1ffc", "1fk0o", "1iqr", "1lw", "1ol", "1owbu", "1p86"],
+    starts: ["", "0lhvq", "0lja", "0lks", "0lm5w", "0lnq", "0lpou", "0lwh", "0m6t", "0mddm", "0mkl", "0mt5", "0n0o", "0n4su", "0nfh", "0nlw", "0ntdk", "0o0oc", "0o8o", "0ohh", "0ooc", "0oray", "0ouj", "0oy6", "0p14k", "0p49", "0p80m", "0pb9", "0pg4u", "0pjym", "0pnno", "0pqj", "0pt4", "0pvpo", "0pyl", "0q19", "0q43w", "0q6pi", "0q9q", "0qcb", "0qg8a", "0qj5", "0qmo", "0qpy", "0qu6", "0qw6q", "0qz8", "0r1a", "0r45", "0r7q", "0rb4", "0rek", "0rh1", "0rk6", "0rnc", "0rqbq", "0rt1", "0rxs", "0s07", "0s2ua", "0s5dy", "0s8l", "0sb8", "0se0i", "0sga", "0siju", "0slm", "0som", "0srz", "0suq", "0sxue", "0szl", "0t33u", "0t5pq", "0t7uy", "0tai", "0te5w", "0th7", "0tju", "0tmiq", "0tpco", "0tsf", "0tv9", "0tyi", "0u1w", "0u4c", "0u74e", "0u9p", "0ucf", "0uf7i", "0uhnu", "0uld", "0unz", "0upu", "0usl", "0uw6", "0uz4g", "0v24", "0v4ak", "0v7ny", "0vbda", "0vf9u", "0vi4m", "0vkn", "0vntw", "0vqzs", "0vtr", "0vxf", "0w0yo", "0w3tq", "0w79w", "0wal", "0wem", "0wh5q", "0wjvs", "0wngy", "0wr7o", "0wtr", "0wwf", "0wz7", "0x3", "0x5v", "0x8hm", "0xany", "0xdw", "0xhfu", "0xmq", "0xs1", "0xuk", "0xwxc", "0xzs", "0y1w", "0y37g", "0y57", "0y7jk", "0y9am", "0yaxi", "0ycja", "0yea", "0ygn", "0yj4", "0yko", "0ys6", "0yz5", "0z4", "0zat", "0zjzq", "0zwe", "10ci", "10s", "117u", "11nb", "123cw", "12ji", "12zw", "13fg", "13qau", "149", "14u", "15do", "15km", "15ta", "16gb", "16sq", "170bq", "172qy", "175k", "17f", "17ht", "182y", "18f", "18luk", "18qby", "190yq", "19aj", "19lja", "19the", "1a4a", "1atp", "1bag", "1bht", "1bvt", "1cc6", "1clh", "1fe6", "1fiom", "1i3m", "1k5v", "1n7z", "1olz", "1ovq", "1p3pg", "1peia"],
     load: [
       () => import("./s000.data.ts").then((one) => one.PIECE),
       () => import("./s001.data.ts").then((one) => one.PIECE),
@@ -158,6 +158,55 @@ export const EXAMPLE_MANIFEST: EntryManifest = {
       () => import("./s141.data.ts").then((one) => one.PIECE),
       () => import("./s142.data.ts").then((one) => one.PIECE),
       () => import("./s143.data.ts").then((one) => one.PIECE),
+      () => import("./s144.data.ts").then((one) => one.PIECE),
+      () => import("./s145.data.ts").then((one) => one.PIECE),
+      () => import("./s146.data.ts").then((one) => one.PIECE),
+      () => import("./s147.data.ts").then((one) => one.PIECE),
+      () => import("./s148.data.ts").then((one) => one.PIECE),
+      () => import("./s149.data.ts").then((one) => one.PIECE),
+      () => import("./s150.data.ts").then((one) => one.PIECE),
+      () => import("./s151.data.ts").then((one) => one.PIECE),
+      () => import("./s152.data.ts").then((one) => one.PIECE),
+      () => import("./s153.data.ts").then((one) => one.PIECE),
+      () => import("./s154.data.ts").then((one) => one.PIECE),
+      () => import("./s155.data.ts").then((one) => one.PIECE),
+      () => import("./s156.data.ts").then((one) => one.PIECE),
+      () => import("./s157.data.ts").then((one) => one.PIECE),
+      () => import("./s158.data.ts").then((one) => one.PIECE),
+      () => import("./s159.data.ts").then((one) => one.PIECE),
+      () => import("./s160.data.ts").then((one) => one.PIECE),
+      () => import("./s161.data.ts").then((one) => one.PIECE),
+      () => import("./s162.data.ts").then((one) => one.PIECE),
+      () => import("./s163.data.ts").then((one) => one.PIECE),
+      () => import("./s164.data.ts").then((one) => one.PIECE),
+      () => import("./s165.data.ts").then((one) => one.PIECE),
+      () => import("./s166.data.ts").then((one) => one.PIECE),
+      () => import("./s167.data.ts").then((one) => one.PIECE),
+      () => import("./s168.data.ts").then((one) => one.PIECE),
+      () => import("./s169.data.ts").then((one) => one.PIECE),
+      () => import("./s170.data.ts").then((one) => one.PIECE),
+      () => import("./s171.data.ts").then((one) => one.PIECE),
+      () => import("./s172.data.ts").then((one) => one.PIECE),
+      () => import("./s173.data.ts").then((one) => one.PIECE),
+      () => import("./s174.data.ts").then((one) => one.PIECE),
+      () => import("./s175.data.ts").then((one) => one.PIECE),
+      () => import("./s176.data.ts").then((one) => one.PIECE),
+      () => import("./s177.data.ts").then((one) => one.PIECE),
+      () => import("./s178.data.ts").then((one) => one.PIECE),
+      () => import("./s179.data.ts").then((one) => one.PIECE),
+      () => import("./s180.data.ts").then((one) => one.PIECE),
+      () => import("./s181.data.ts").then((one) => one.PIECE),
+      () => import("./s182.data.ts").then((one) => one.PIECE),
+      () => import("./s183.data.ts").then((one) => one.PIECE),
+      () => import("./s184.data.ts").then((one) => one.PIECE),
+      () => import("./s185.data.ts").then((one) => one.PIECE),
+      () => import("./s186.data.ts").then((one) => one.PIECE),
+      () => import("./s187.data.ts").then((one) => one.PIECE),
+      () => import("./s188.data.ts").then((one) => one.PIECE),
+      () => import("./s189.data.ts").then((one) => one.PIECE),
+      () => import("./s190.data.ts").then((one) => one.PIECE),
+      () => import("./s191.data.ts").then((one) => one.PIECE),
+      () => import("./s192.data.ts").then((one) => one.PIECE),
     ],
   },
 };

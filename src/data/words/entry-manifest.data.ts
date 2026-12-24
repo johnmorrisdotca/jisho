@@ -1,7 +1,7 @@
 import type { EntryManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces of the whole entries are: the first number of each, and how to fetch it. 219 pieces. Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Where the pieces of the whole entries are: the first number of each, and how to fetch it. 220 pieces. Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,9 +9,9 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const ENTRY_MANIFEST: EntryManifest = {
   source: "JMdict",
-  release: "2026-11-04",
+  release: "2026-12-24",
   entries: {
-    starts: ["", "0llcg", "0lriy", "0m1pm", "0mc8", "0mmm", "0mx3m", "0n82", "0nir", "0nt9e", "0o3ps", "0oex", "0opj", "0oxqc", "0p5aa", "0pduc", "0pmqw", "0puua", "0q2kc", "0qaq", "0qjge", "0qrpc", "0qzmc", "0r7ii", "0rg2", "0roae", "0rwi", "0s49e", "0scsc", "0skd", "0ss8q", "0szos", "0t7fe", "0tfq", "0tnr", "0tvd", "0u3k", "0ubgi", "0uj8", "0uqek", "0uyn", "0v6pi", "0veua", "0vmlg", "0vumw", "0w2y", "0waxk", "0wjbs", "0ws3m", "0wzus", "0x89k", "0xg3s", "0xoe", "0xvce", "0y1im", "0y6zu", "0yc2w", "0yi5", "0yqqe", "0yzew", "0z7fs", "0zgzy", "0zpxc", "0zzu", "109sm", "10ja", "10t3m", "112ow", "11cwe", "11mkg", "11wk", "126di", "12fqq", "12q", "130ns", "13alu", "13k7", "13s9", "1454q", "14id", "14vi", "157i", "15gus", "15r5c", "161d", "16b6", "16kks", "16tw", "172og", "17b5q", "17iay", "17pmu", "17wcs", "183fi", "18ba", "18jxe", "18rea", "1907s", "197u", "19fnw", "19mt", "19uci", "1a1u", "1a9tq", "1ahaw", "1ap1i", "1awp", "1b3yg", "1bbck", "1bilo", "1bqk", "1bybs", "1c5b", "1ccqy", "1ck6g", "1crvy", "1d3d", "1ddl", "1do5w", "1dyk", "1e8um", "1eio", "1esei", "1f2de", "1fbxk", "1fjyq", "1fruc", "1fy1e", "1g6dy", "1gfps", "1goke", "1gy2m", "1h9ia", "1hmm", "1hvom", "1i47", "1icgs", "1ikcy", "1is1w", "1izhy", "1j6zo", "1jeba", "1jmee", "1jupu", "1k34m", "1kauy", "1kj4q", "1krg", "1kzea", "1l7ec", "1lfs", "1lo7c", "1lw1a", "1m3hw", "1mav", "1mihm", "1mqis", "1mysa", "1n63", "1ndw", "1nlku", "1nt6", "1o0k", "1o8u", "1oh6c", "1okxb", "1olrq", "1omjg", "1on9d", "1oo1l", "1oot", "1oplh", "1oqd2", "1or3y", "1ortm", "1oskw", "1otb8", "1ou5c", "1ouww", "1ovps", "1owhr", "1oxbs", "1oy3j", "1oywl", "1ozok", "1p0ht", "1p193", "1p21t", "1p2uy", "1p3o9", "1p4g3", "1p5al", "1p65c", "1p6ye", "1p7tm", "1p8oq", "1p9ib", "1pabe", "1pb47", "1pbz6", "1pcua", "1pdny", "1pehy", "1pfcq", "1pg82", "1ph2u", "1phus", "1pimq", "1pjcg", "1pk1r", "1pkrq", "30iau", "34dx", "37rvi", "3b0za", "3bnws", "3f1zn", "3f39r", "3f6ja"],
+    starts: ["", "0lla", "0lrd", "0m1g", "0mbwu", "0mm3", "0mwkq", "0n7d", "0ni", "0nscc", "0o2t", "0odps", "0ool", "0owtu", "0p4ce", "0pcs", "0plja", "0ptpg", "0q1k", "0q9ly", "0qi7y", "0qq7g", "0qya", "0r65c", "0renq", "0rmvu", "0rv1q", "0s2qo", "0sb2y", "0simc", "0sqj", "0syey", "0t5p", "0tdq", "0tlq", "0ttam", "0u1h", "0u9ag", "0uh1c", "0up0u", "0uw6w", "0v45u", "0vc7k", "0vkay", "0vs9c", "0w0m", "0w8dc", "0wgti", "0wp5", "0wx6o", "0x5l", "0xd5e", "0xlk", "0xt7g", "0xze", "0y4xy", "0yaag", "0yfk", "0ymr", "0ywhc", "0z48i", "0zdc", "0zmp", "0zvz", "105qs", "10fay", "10p4k", "10yr", "118pa", "11iog", "11seg", "122dm", "12bug", "12llk", "12w1o", "136dc", "13g1", "13ofc", "13zfq", "14cq", "14ppu", "1533", "15cc", "15mlq", "15x2e", "166ra", "16h1", "16pp", "16zee", "177bo", "17fie", "17m4g", "17t8a", "1807", "187zo", "18g3c", "18nw", "18w8q", "1948", "19c3a", "19jc", "19qyu", "19y7", "1a5mw", "1adv", "1almq", "1at3", "1b0hq", "1b7p", "1bf4e", "1bmp", "1buk", "1c1ug", "1c96m", "1cgla", "1co2", "1cxh", "1d8m", "1djdy", "1dtpw", "1e4", "1ee1", "1envg", "1exha", "1f7fm", "1fgbc", "1fnz", "1fun", "1g29w", "1gb9i", "1gkje", "1gtea", "1h3cw", "1hgk", "1hrj", "1i09m", "1i8gw", "1igza", "1iojs", "1ivnw", "1j38e", "1japk", "1jikc", "1jqp", "1jzaa", "1k77u", "1kfcm", "1knf", "1kvki", "1l3iw", "1lbny", "1lkb", "1ls8", "1lzte", "1m78w", "1men", "1mmo", "1muru", "1n2fy", "1na0g", "1nhzo", "1npro", "1nwtu", "1o4lu", "1od6g", "1okik", "1olc4", "1om6", "1omwh", "1ono1", "1oofe", "1op7b", "1opy7", "1oqr1", "1org2", "1os7q", "1osy8", "1otp1", "1ouj6", "1ovbf", "1ow3g", "1owws", "1oxpf", "1oyhz", "1ozad", "1p02y", "1p0v8", "1p1n6", "1p2gj", "1p39r", "1p423", "1p4uj", "1p5pc", "1p6jw", "1p7dz", "1p89i", "1p92l", "1p9xg", "1papc", "1pbje", "1pcf9", "1pd9o", "1pe43", "1pewf", "1pfrn", "1pgme", "1phg5", "1pi8r", "1pizt", "1pjp5", "1pkdi", "1pl57", "30aj", "33vws", "36uz", "3az", "3bnth", "3f1st", "3f37", "3f696"],
     load: [
       () => import("./e000.data.ts").then((one) => one.PIECE),
       () => import("./e001.data.ts").then((one) => one.PIECE),
@@ -232,6 +232,7 @@ export const ENTRY_MANIFEST: EntryManifest = {
       () => import("./e216.data.ts").then((one) => one.PIECE),
       () => import("./e217.data.ts").then((one) => one.PIECE),
       () => import("./e218.data.ts").then((one) => one.PIECE),
+      () => import("./e219.data.ts").then((one) => one.PIECE),
     ],
   },
 };

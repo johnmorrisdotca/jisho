@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything. Piece 6 of 6, from "1p88x". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything. Piece 6 of 6, from "1p88x". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -231,7 +231,6 @@ export const PIECE: WordsPiece = {
     "1pk14\t女菩薩\tにょぼさつ\tn¦obs¦compassionate and gentle woman (likened to a bodhisattva)¦saintly woman¦菩薩・1\tn¦arch¦courtesan¦prostitute¦如菩薩|外面如菩薩内心如夜叉¦pun on（外面）如菩薩",
     "1pk1q\t\tけつかる\taux-v,v5r¦vulg¦to have the nerve to do¦to dare to do¦to have the gall to do¦after -te form of a verb; shows contempt",
     "1pk2b\t居続け|流連~ateji\tいつづけ\tn,vs,vi¦¦continuous stay away from home¦staying on without returning¦居続け\tn,vs,vi¦¦continuous stay at a pleasure quarter¦staying for days on end at a brothel",
-    "1pk2e\t\tドパガキ\tn¦net-sl,derog,abbr¦iPad kid¦child with an extremely short attention span (due to overconsumption of short-form content)¦dopamine junkie¦short for ドーパミン中毒のガキ",
     "1pk2j\t五欲\tごよく\tn¦Buddh¦desire arising from the five senses (sight, sound, smell, taste, touch)\tn¦Buddh¦the five desires (for wealth, sex, food and drink, fame, and sleep)",
     "1pk45\t半中半外\tはんなかはんそと\tn¦vulg¦partial withdrawal during ejaculation (to show the moment on camera)¦half in, half out",
     "1pk46\t半外半中\tはんそとはんなか\tn¦vulg¦partial withdrawal during ejaculation (to show the moment on camera)¦half out, half in",
@@ -254,6 +253,7 @@ export const PIECE: WordsPiece = {
     "1pkx9\t\tホモビデオ|ホモ・ビデオ\tn¦sens¦gay porn video¦gay pornographic video¦engw~homo video",
     "1pkxa\t\tホモビ\tn¦sens,abbr,col¦gay porn video¦gay pornographic video¦ホモビデオ",
     "1pkxf\tチン騎士\tチンきし\tn¦net-sl,derog¦man who defends women online in hopes of sexual rewards¦white knight",
+    "1plcr\t愛戯\tあいぎ\tn¦¦lovemaking¦sexual play",
     "39vvc\t第二の性\tだいにのせい\tn¦work¦The Second Sex (book by Simone de Beauvoir)",
     "3bl4t\t肉蒲団\tにくぶとん\tn¦work¦Carnal Prayer Mat (Qing dynasty era erotic novel by Li Yu)",
   ],

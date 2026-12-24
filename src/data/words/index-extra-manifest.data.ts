@@ -1,7 +1,7 @@
 import type { IndexManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces are of the indexes by meaning and by kanji that hold what safe mode leaves out: the first key of each, and how to fetch it. 12 pieces by meaning and 7 by kanji. Only for a lookup that asks for everything. Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Where the pieces are of the indexes by meaning and by kanji that hold what safe mode leaves out: the first key of each, and how to fetch it. 6 pieces by meaning and 7 by kanji. Only for a lookup that asks for everything. Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,26 +9,20 @@ import type { IndexManifest } from "../../words.types.ts";
  */
 export const EXTRA_INDEX_MANIFEST: IndexManifest = {
   source: "JMdict",
-  release: "2026-11-04",
+  release: "2026-12-24",
   meanings: {
-    starts: ["", "bask", "cog", "dre", "forci", "imb", "loin ", "nost", "preco", "sect", "supposedl", "virgini"],
+    starts: ["", "clin", "follow ", "lic", "performed ", "stands "],
     load: [
-      () => import("./xm00.data.ts").then((one) => one.PIECE),
-      () => import("./xm01.data.ts").then((one) => one.PIECE),
-      () => import("./xm02.data.ts").then((one) => one.PIECE),
-      () => import("./xm03.data.ts").then((one) => one.PIECE),
-      () => import("./xm04.data.ts").then((one) => one.PIECE),
-      () => import("./xm05.data.ts").then((one) => one.PIECE),
-      () => import("./xm06.data.ts").then((one) => one.PIECE),
-      () => import("./xm07.data.ts").then((one) => one.PIECE),
-      () => import("./xm08.data.ts").then((one) => one.PIECE),
-      () => import("./xm09.data.ts").then((one) => one.PIECE),
-      () => import("./xm10.data.ts").then((one) => one.PIECE),
-      () => import("./xm11.data.ts").then((one) => one.PIECE),
+      () => import("./xm0.data.ts").then((one) => one.PIECE),
+      () => import("./xm1.data.ts").then((one) => one.PIECE),
+      () => import("./xm2.data.ts").then((one) => one.PIECE),
+      () => import("./xm3.data.ts").then((one) => one.PIECE),
+      () => import("./xm4.data.ts").then((one) => one.PIECE),
+      () => import("./xm5.data.ts").then((one) => one.PIECE),
     ],
   },
   kanji: {
-    starts: ["", "唇", "巫", "斬", "濫", "胎", "郎"],
+    starts: ["", "哲", "巨", "敬", "濡", "羞", "遅"],
     load: [
       () => import("./xk0.data.ts").then((one) => one.PIECE),
       () => import("./xk1.data.ts").then((one) => one.PIECE),

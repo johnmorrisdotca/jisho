@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything. Piece 1 of 6, from "". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * The whole entry, as JMdict has it, for each entry with a sense safe mode leaves out, in the same format. Only for a lookup of a whole entry that asks for everything. Piece 1 of 6, from "". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -99,6 +99,7 @@ export const PIECE: WordsPiece = {
     "0nane\tトルコ風呂\tトルコぶろ\tn¦¦Turkish bath\tn¦dated¦soapland¦brothel where one can bathe with prostitutes¦ソープランド",
     "0ngjm\t\tハードコア|ハード・コア\tadj-na¦¦hardcore\tn¦¦hardcore (music)\tn¦¦hardcore pornography\tn¦¦hard core (of a group, movement, etc.)",
     "0ngss\t\tハーモニカ|ハモニカ\tn¦¦harmonica¦mouth organ\tn¦sl,vulg¦cunnilingus\tn¦sl¦hypodermic syringe",
+    "0ngvk\t\tハイエナ\tn¦¦hyena\tn¦derog¦vulture¦predatory opportunist",
     "0nhbo\t\tハイミス|ハイ・ミス\tn¦sens¦older unmarried woman¦old maid¦spinster¦engw~high miss",
     "0njee\t\tヴァギナ|ワギナ|バギナ\tn¦anat¦vagina¦膣¦lat~",
     "0njt4\t\tバック\tn¦¦back¦rear\tn¦¦background¦backdrop\tn¦¦backing¦support¦backer¦supporter\tn,vs,vi¦¦going backwards¦reversing¦backing up\tn¦abbr¦reverse (gear)¦バックギア\tn,vs,vt¦¦refunding¦returning (e.g. profits)\tn¦sports¦back (player)\tn¦abbr¦backstroke (swimming)¦バックストローク\tn¦abbr,sports¦backhand¦バックハンド\tn¦sl¦doggy style (sexual position)",

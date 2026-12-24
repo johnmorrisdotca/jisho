@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 1 of 70, from "". Written by `scripts/build-words.mjs` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 1 of 70, from "". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -45,8 +45,8 @@ export const PIECE: WordsPiece = {
     "100億\tひゃくおく",
     "100円\tひゃくえん",
     "100円ショップ\tひゃくえんショップ",
-    "100円均一\tひゃくえんきんいち",
-    "100円均一ショップ\tひゃくえんきんいちショップ",
+    "100円均一\tひゃくえんきんいつ",
+    "100円均一ショップ\tひゃくえんきんいつショップ",
     "100円玉\tひゃくえんだま",
     "100均\tひゃっきん",
     "100年目\tひゃくねんめ",
@@ -928,6 +928,7 @@ export const PIECE: WordsPiece = {
     "AIエンジニア\tエーアイエンジニア",
     "AIエージェント\tエーアイエージェント",
     "AIスロップ\tエーアイスロップ",
+    "AI疲れ\tエーアイづかれ",
     "AI臭い\tエーアイくさい",
     "AKY\tエー・ケー・ワイ|エーケーワイ|エーケイワイ",
     "ALD\tエー・エル・ディー|エーエルディー",
@@ -2106,6 +2107,7 @@ export const PIECE: WordsPiece = {
     "RFID\tアール・エフ・アイ・ディー|アールエフアイディー",
     "RFタグ\tアールエフタグ",
     "RGB\tアール・ジー・ビー|アールジービー",
+    "RIF\tリフ",
     "RIP\tリップ|アール・アイ・ピー|アールアイピー",
     "RISC\tリスク",
     "RNA\tアール・エヌ・エー|アールエヌエー",
@@ -2395,11 +2397,13 @@ export const PIECE: WordsPiece = {
     "VFX\tブイ・エフ・エックス|ブイエフエックス",
     "VGA\tブイ・ジー・エー|ブイジーエー",
     "VHF\tブイ・エイチ・エフ|ブイエイチエフ|ブイエッチエフ",
+    "VHS\tブイ・エイチ・エス|ブイエイチエス",
     "VI\tブイ・アイ|ブイアイ",
     "VIP\tブイ・アイ・ピー|ビップ|ヴィップ|ブイアイピー",
     "VISAカード\tビザカード",
     "VIX指数\tビックスしすう",
     "VJデー\tブイジェーデー",
+    "VLM\tブイ・エル・エム|ブイエルエム",
     "VLSI\tブイ・エル・エス・アイ|ブイエルエスアイ",
     "VM\tブイ・エム|ブイエム",
     "VMS\tブイエムエス",
@@ -2438,7 +2442,7 @@ export const PIECE: WordsPiece = {
     "Vリーグ\tブイリーグ",
     "V字回復\tブイじかいふく",
     "V系\tブイけい",
-    "W\tダブリュー|ダブルユー",
+    "W\tダブリュー|ダブルユー|ダブル",
     "W3C\tダブリュースリーシー",
     "WAF\tワフ",
     "WAN\tワン",
@@ -2532,9 +2536,5 @@ export const PIECE: WordsPiece = {
     "bps\tビー・ピー・エス|ビーピーエス",
     "c\tシー",
     "cc\tシー・シー|シーシー",
-    "cf.\tシー・エフ|シーエフ",
-    "ch\tシー・エイチ|シーエイチ|シーエッチ",
-    "cm\tシー・エム|シーエム",
-    "config.sys\tコンフィグシス",
   ],
 };
