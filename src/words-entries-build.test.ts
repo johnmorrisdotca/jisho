@@ -133,3 +133,17 @@ describe("a row says which entry it is", () => {
     expect(none!.id).toBeUndefined();
   });
 });
+
+describe("a loanword from two languages", () => {
+  it("keeps both when the first has no word of its own", () => {
+    const whole = entryOf(
+      entry(
+        `<r_ele><reb>ビバーク</reb></r_ele><sense><lsource xml:lang="fre"/><lsource xml:lang="ger">Biwak</lsource><gloss>bivouac</gloss></sense>`,
+      ),
+    )!;
+    expect(whole.senses[0]!.sources.map((one) => [one.lang, one.text])).toEqual([
+      ["fre", ""],
+      ["ger", "Biwak"],
+    ]);
+  });
+});

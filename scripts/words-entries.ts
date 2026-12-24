@@ -32,8 +32,8 @@ function senseOf(body: string) {
     type: TYPES[/g_type="(\w+)"/.exec(match[1] ?? "")?.[1] as keyof typeof TYPES] ?? "",
   }));
   const marks = [...new Set(["misc", "field", "dial"].flatMap((name) => tags(body, name).map(code)))];
-  const sources = [...body.matchAll(/<lsource(\s[^>]*)?>([\s\S]*?)<\/lsource>|<lsource(\s[^>]*)?\/>/g)].map((match) => {
-    const attributes = match[1] ?? match[3] ?? "";
+  const sources = [...body.matchAll(/<lsource(\s[^>]*?)?(?:\/>|>([\s\S]*?)<\/lsource>)/g)].map((match) => {
+    const attributes = match[1] ?? "";
     return {
       lang: /xml:lang="(\w+)"/.exec(attributes)?.[1] ?? "eng",
       part: /ls_type="part"/.test(attributes),
