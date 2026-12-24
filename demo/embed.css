@@ -9,6 +9,7 @@ body {
   gap: 8px;
   max-width: 40rem;
   margin: 0 auto;
+  padding: 0;
 }
 #embed ul {
   list-style: none;
@@ -76,8 +77,8 @@ body {
   color: var(--muted);
   margin: 0;
 }
-.e-credit {
-  color: var(--muted);
-  font-size: 0.75rem;
-  margin: 0;
+kazoku-page-credits {
+  display: block;
+  max-width: 40rem;
+  margin: 8px auto 0;
 }

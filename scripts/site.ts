@@ -2,6 +2,7 @@
 // with the family's stylesheet, Jisho's own, the page's script and the compiled library beside it.
 import { appendFileSync, cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
+import { pageCreditsHtml, pageHeaderHtml, pageTitle } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { build } from "esbuild";
 
 import pkg from "../package.json" with { type: "json" };
@@ -31,13 +32,29 @@ const escapeHtml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "
 /** What the family's card shows, for a reader who cannot see it (the README's top picture says the same). */
 const ALT = "Jisho: the word cards for かみ, which is 紙 paper, 神 god and 髪 hair.";
 
+// What each page says it is (kazoku-ui's page-frame): the header line, the title and the description are these same words.
+const NOTICE = "https://github.com/johnmorrisdotca/jisho/blob/main/NOTICE.md";
+const FRAME_TEXTS = {
+  en: {
+    name: "Jisho 辞書",
+    what: "Japanese words and kanji",
+    description:
+      "Look Japanese words up by reading, written form, English meaning or a kanji in them, and read the school grades, JLPT levels, readings, meanings and look-alike pairs of 2,999 kanji, in a typed package with no dependencies.",
+  },
+  ja: {
+    name: "辞書 Jisho",
+    what: "日本語の単語と漢字",
+    description:
+      "日本語の単語を、読み、表記、英語の意味、含まれる漢字から引けます。2,999字の漢字の学年、JLPTレベル、読み、意味、形の似た漢字も見られます。型定義が付いていて、依存パッケージはありません。",
+  },
+};
+
 // The page is demo/index.html; each <!-- family:key --> in it is replaced by the text below.
 const pageParts = {
   head: familyHead({
     id,
-    title: "Jisho 辞書 — Japanese word and kanji data for JavaScript",
-    description:
-      "Look Japanese words up by reading, written form, English meaning or a kanji in them, and read the school grades, JLPT levels, readings, meanings and look-alike pairs of 2,999 kanji, in a typed package with no dependencies.",
+    title: pageTitle(FRAME_TEXTS.en),
+    description: FRAME_TEXTS.en.description,
     ogTitle: "Jisho Japanese word and kanji data",
     ogDescription:
       "Type a reading or a word and see what it means, or choose a school grade or a JLPT level and read each kanji.",
@@ -56,9 +73,28 @@ const pageParts = {
   footer: familyFooter({ id }),
   script: `<script>${FAMILY_SCRIPT}</script>\n    <script type="module" src="kazoku-parts.js"></script>`,
 };
-const page = readFileSync("demo/index.html", "utf8").replace(
-  /<!-- family:([A-Za-z]+) -->/g,
-  (_match, key: keyof typeof pageParts) => pageParts[key],
+const page = readFileSync("demo/index.html", "utf8")
+  .replace(/<!-- ?family:([A-Za-z]+) ?-->/g, (_match, key: keyof typeof pageParts) => pageParts[key])
+  .replace("<!--frame:header-->", pageHeaderHtml(FRAME_TEXTS, { meta: true }))
+  .replace(
+    "<!--frame:credits-->",
+    pageCreditsHtml(
+      {
+        en: "Words from JMdict and kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0); JLPT levels from Jonathan Waller (CC BY); look-alike kanji from Lars Yencken (CC BY 3.0) and KanjiVG; stroke order from KanjiVG (CC BY-SA 3.0); example sentences from Tatoeba (CC BY 2.0 FR).",
+        ja: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）、形の似た漢字はLars Yencken（CC BY 3.0）とKanjiVG、筆順はKanjiVG（CC BY-SA 3.0）、例文はTatoeba（CC BY 2.0 FR）のものです。",
+      },
+      { href: NOTICE },
+    ),
+  );
+const embedPage = readFileSync("demo/embed.html", "utf8").replace(
+  "<!--frame:credits-->",
+  pageCreditsHtml(
+    {
+      en: "Words from JMdict, kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0); JLPT levels from Jonathan Waller (CC BY).",
+      ja: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）。",
+    },
+    { embed: true, href: NOTICE },
+  ),
 );
 rmSync("site", { recursive: true, force: true });
 mkdirSync("site", { recursive: true });
@@ -70,16 +106,26 @@ cpSync("demo", "site", {
 appendFileSync("site/family.css", readFileSync("demo/jisho-theme.css"));
 cpSync("dist", "site/dist", { recursive: true });
 writeFileSync("site/index.html", page);
+writeFileSync("site/embed.html", embedPage);
 // The family's card, dark card and icon, at <site>/thumbnail.png, thumbnail-dark.png and icon.png.
 publishThumbnails(".", "site");
 // The family header's language picker and theme switch, as one small module for every page of the site (the demo, the embed page, the API reference and the docs).
 await build({
   stdin: {
     contents:
-      'import "@johnmorrisdotca/kazoku-ui/language-picker/define";\nimport "@johnmorrisdotca/kazoku-ui/theme-switch/define";\nimport "@johnmorrisdotca/kazoku-ui/menu/define";\n',
+      'import "@johnmorrisdotca/kazoku-ui/language-picker/define";\nimport "@johnmorrisdotca/kazoku-ui/theme-switch/define";\nimport "@johnmorrisdotca/kazoku-ui/menu/define";\nimport "@johnmorrisdotca/kazoku-ui/page-frame/define";\n',
     resolveDir: process.cwd(),
   },
   outfile: "site/kazoku-parts.js",
+  bundle: true,
+  format: "esm",
+  minify: true,
+  logLevel: "silent",
+});
+// The embed page's credit line is the only part of the family's it draws.
+await build({
+  stdin: { contents: 'import "@johnmorrisdotca/kazoku-ui/page-frame/define";\n', resolveDir: process.cwd() },
+  outfile: "site/kazoku-page-frame.js",
   bundle: true,
   format: "esm",
   minify: true,

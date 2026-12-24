@@ -1,7 +1,7 @@
 /* Jisho's own: the lists, the grid of kanji and the card of the one chosen. Everything else is family.css. */
 :root {
-  --intro-room: 11.5rem;
-  --intro-room-wide: 6.5rem;
+  --intro-room: 8rem;
+  --intro-room-wide: 5.25rem;
 }
 .setup {
   display: grid;
