@@ -23,7 +23,7 @@ All notable changes to this project are written here. The format follows
 - Furigana and `readText` take the rarest kanji, such as 𰻞, for kanji. / ふりがなと `readText` は、𰻞 のような非常に珍しい漢字も漢字として扱います。
 - Furigana lines up when a voicing mark is stored apart from its kana, and a variation selector stays with its kanji. / 濁点が別の文字になっていてもふりがなが合い、異体字セレクタは漢字と一緒になります。
 - `kanjiOfGrade` and `kanjiOfLevel` give no kanji for a name such as `constructor`, instead of throwing. / `kanjiOfGrade` と `kanjiOfLevel` は、`constructor` のような名前でもエラーにならず、空の結果を返します。
-- `searchKanji` finds a reading in hiragana or katakana, in half-width or with separate voicing marks, and a kanji typed with a variation selector. / `searchKanji` は、ひらがなでもカタカナでも読みを検索でき、半角や分かれた濁点、異体字セレクタ付きの漢字にも対応します。
+- `searchKanji` finds an on reading typed in hiragana, a reading typed in half-width or with separate voicing marks, and a kanji typed with a variation selector. / `searchKanji` は、ひらがなで入力した音読み、半角や分かれた濁点の読み、異体字セレクタ付きの漢字も検索できます。
 - `lookAlikes` with a `max` below 0 gives none. / `lookAlikes` は、`max` が 0 より小さいと何も返しません。
 - `findInflected`, `inflectedOf` and `suggestWords` give both of two entries with the same reading and written form. / `findInflected`、`inflectedOf`、`suggestWords` は、読みと書き方が同じ二つの項目を両方返します。
 - `referenceOf` no longer splits a katakana word at its dot. / `referenceOf` は、中黒のあるカタカナの言葉を二つに分けなくなりました。
