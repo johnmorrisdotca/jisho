@@ -14,8 +14,8 @@ All notable changes to this project are written here. The format follows
 
 ### Fixed
 
-- `wordsOf` and `meaningOf` give the usual word of a written form first: 米 is こめ, not メートル, 人 is ひと and 悪い is わるい. A word ranks lower under its other spellings, and last under a rare one. `wordsWithKanji` and `readText` follow the same order, and `wordsWithKanji` gives the commonest first across readings. / `wordsOf` と `meaningOf` は、ふつうその表記で書く単語を先に返します。「米」は「メートル」ではなく「こめ」、「人」は「ひと」、「悪い」は「わるい」です。二つ目以降の書き方は実際より使用頻度が低いものとして扱い、まれな書き方は最後になります。`wordsWithKanji` と `readText` も同じ順番です。`wordsWithKanji` は、読みが違っても、よく使う単語を先に返します。
-- A kanji written alone gives its everyday reading first, for 78 jōyō kanji chosen by hand for this package: 本 is ほん, 石 いし, 空 そら and 下 した. / 常用漢字78字は、漢字一字で書いたとき、ふだんの読みを先に返します。「本」は「ほん」、「石」は「いし」、「空」は「そら」、「下」は「した」です。この読みはこのパッケージのために手作業で選びました。
+- `wordsOf` and `meaningOf` give the usual word of a written form first: 米 is こめ, not メートル, 人 is ひと and 悪い is わるい. A word ranks lower under its other spellings, and last under a rare one. `wordsWithKanji` and `readText` follow the same order, and `wordsWithKanji` gives the commonest first across readings. / `wordsOf` と `meaningOf` は、ふつうその表記で書く単語を先に返します。「米」は「メートル」ではなく「こめ」、「人」は「ひと」、「悪い」は「わるい」です。二つ目以降の書き方で引くと、その単語の順位は下がり、まれな書き方で引くと最後になります。`wordsWithKanji` と `readText` も同じ順番です。`wordsWithKanji` は、読みが違っても、よく使う単語を先に返します。
+- A kanji written alone gives its everyday reading first, for 78 jōyō kanji chosen by hand for this package: 本 is ほん, 石 いし, 空 そら and 下 した. / 常用漢字78字は、一字だけで引くと、ふだんの読みが最初に返るようになりました。「本」は「ほん」、「石」は「いし」、「空」は「そら」、「下」は「した」です。この読みはこのパッケージのために手作業で選びました。
 - A word with two newspaper frequency bands is ranked by the commoner one, as a lookup ranks it. / 新聞の頻度の区分が二つ付いている単語は、検索のときと同じように、頻度の高いほうの区分で順位を決めます。
 - `block`, `allow`, `withoutWords` and `onlyWords` match a list typed in half-width, with separate voicing marks, with stray spaces or in either letter case. / `block`、`allow`、`withoutWords`、`onlyWords` は、半角で入力したリストや、濁点が別の文字になっているリスト、余分な空白があるリストでも一致します。アルファベットの大文字と小文字は区別しません。
 - A loanword from Hawaiian keeps its language code, `haw`. / ハワイ語から来た言葉の言語コード `haw` がそのまま残るようになりました。

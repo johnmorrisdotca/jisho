@@ -27,7 +27,7 @@ JMdictの英語版を使い、英語の意味がある項目の読み一つに�
 
 A kanji written alone often has several readings, and JMdict's marks do not always put the everyday one first. For 78 jōyō kanji the reading to give first was chosen by hand for this package; the list is not taken from another dictionary. It applies only to a kanji written alone: 本 alone is ほん before もと. The common-word table also holds the chosen readings that JMdict does not mark common; there they are found by the kanji, not by the reading.
 
-漢字一字で書く語には読みがいくつもあることが多く、JMdictの印だけでは、ふだんの読みが先にならないことがあります。常用漢字のうち78字は、先に返す読みをこのパッケージのために手作業で選びました。ほかの辞書から取ったものではありません。漢字一字だけで書いた場合にだけ適用されます。「本」一字なら、「もと」より「ほん」が先です。JMdictがよく使う語としていない読みも、選んだものはよく使う語の表に入っています。この表では、読みではなく漢字で引くと見つかります。
+漢字一字で書く語には読みがいくつもあることが多く、JMdictの印だけでは、ふだんの読みが先にならないことがあります。常用漢字のうち78字は、先に返す読みをこのパッケージのために手作業で選びました。ほかの辞書から取ったものではありません。漢字一字だけで書いた場合にだけ適用されます。「本」一字なら、「もと」より「ほん」が先です。選んだ読みのうち、JMdictがよく使う語としていないものも、よく使う語の表に入っています。ただし、この表で見つかるのは漢字で引いた場合だけで、読みからは引けません。
 
 From JMdict of 2026-12-24. Safe mode's rows are cut into 320 pieces by reading and 70 of an index from each written form to its readings. A piece of rows is about 74 kB (24 kB gzipped) and a piece of the index of written forms about 120 kB (29 kB gzipped). A guess in kana fetches one piece, about 25 kB gzipped; a written form fetches two, one after the other (the index, then the rows it names), about 57 kB gzipped. The common words are one table, `words-common`, of about 940 kB gzipped.
 
