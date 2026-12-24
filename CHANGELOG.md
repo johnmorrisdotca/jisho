@@ -10,6 +10,10 @@ All notable changes to this project are written here. The format follows
 
 - The demo says at the top what the page is, with a way home, and credits its data above the footer; the embed page shows a small credit line. / デモの上部にページの内容とホームへのリンクを、フッターの上にデータの出典を表示します。埋め込みページには出典を小さく表示します。
 
+### Fixed
+
+- `wordsWithKanji`, `wordsOf` and `meaningOf` give the commonest word first across readings. / `wordsWithKanji`、`wordsOf`、`meaningOf` は、読みが違っても、よく使う言葉を先に返します。
+
 ## [2.13.0] - 2026-12-22
 
 A minor version: tags and tag search are added; no export is taken away.

@@ -181,3 +181,10 @@ describe("what a lookup by reading fetches", () => {
     expect(asked).toHaveLength(1);
   });
 });
+
+describe("the order of the words of a kanji", () => {
+  it("is commonest first across readings", async () => {
+    const ranks = (await wordsWithKanji("山", { limit: 8 })).map((one) => one.rank);
+    expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+  });
+});

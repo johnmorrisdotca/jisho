@@ -12,7 +12,7 @@ import { loadWords } from "./words-load.ts";
 import { allWords } from "./words-lookup.ts";
 import { extraIndexes, indexes, tagReadings } from "./words-manifests.ts";
 import { formOfLine, indexed, pieceOf, type WordsPieceKind } from "./words-pieces.ts";
-import { listed, wordOf } from "./words-rows.ts";
+import { commonestFirst, listed, wordOf } from "./words-rows.ts";
 import { foldKana, formKey, keyOf, normalizeText, termsInOrder, withoutAsides } from "./words-text.ts";
 
 /** The most words a find gives, and so the most pieces of the dictionary it fetches; it is what the index holds for a term. */
@@ -223,7 +223,7 @@ export async function wordsWithKanji(kanji: string, options: FindOptions = {}): 
       return form === undefined || row.reading !== reading ? [] : [wordOf(row, form)];
     }),
   );
-  return listed(found, words).slice(0, limit);
+  return commonestFirst(listed(found, words)).slice(0, limit);
 }
 
 /**

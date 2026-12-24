@@ -229,3 +229,13 @@ describe("the rows a lookup keeps", () => {
     expect(Object.isFrozen(all[0]?.senses)).toBe(true);
   });
 });
+
+describe("the order of the readings of a written form", () => {
+  it("is commonest first", async () => {
+    const words = await loadWords(["陸", "撃つ", "さい"]);
+    for (const text of ["陸", "撃つ", "さい"]) {
+      const ranks = wordsOf(words, text).map((one) => one.rank);
+      expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+    }
+  });
+});

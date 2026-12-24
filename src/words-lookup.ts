@@ -50,7 +50,7 @@ export function wordsOf(words: Words, text: string, options: LookupOptions = {})
       found.push(wordOf(row, asked ? shownAs(row, key) : shown(row)));
     }
   }
-  return listed(found, words);
+  return listed(found, words).sort((a, b) => a.rank - b.rank);
 }
 
 /**
