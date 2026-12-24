@@ -10,22 +10,22 @@
       "gzip": 2348
     },
     "./entries": {
-      "minified": 69548,
-      "gzip": 22689,
+      "minified": 9729,
+      "gzip": 4235,
       "chunks": {
         "count": 229,
-        "minified": 31632575,
-        "gzip": 9247137,
+        "minified": 31692394,
+        "gzip": 9265591,
         "largestGzip": 46314
       }
     },
     "./examples": {
-      "minified": 81393,
-      "gzip": 21365,
+      "minified": 8300,
+      "gzip": 3682,
       "chunks": {
         "count": 199,
-        "minified": 15883160,
-        "gzip": 3965815,
+        "minified": 15956253,
+        "gzip": 3983498,
         "largestGzip": 22202
       }
     },
@@ -46,22 +46,22 @@
       "gzip": 50561
     },
     "./strokes": {
-      "minified": 19517,
-      "gzip": 8608,
+      "minified": 10548,
+      "gzip": 4788,
       "chunks": {
         "count": 58,
-        "minified": 2698982,
-        "gzip": 1127768,
+        "minified": 2707951,
+        "gzip": 1131588,
         "largestGzip": 20919
       }
     },
     "./words": {
-      "minified": 33810,
-      "gzip": 11964,
+      "minified": 71361,
+      "gzip": 22756,
       "chunks": {
         "count": 645,
-        "minified": 68425776,
-        "gzip": 15389500,
+        "minified": 68388225,
+        "gzip": 15378708,
         "largestGzip": 951888
       }
     },
