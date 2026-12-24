@@ -8,9 +8,11 @@ import {
   loadCommonWords,
   loadWords,
   meaningOf,
+  onlyWords,
   readCommonWords,
   searchMeanings,
   withoutMarks,
+  withoutWords,
   wordsOf,
 } from "./words.ts";
 import { keyOf, normalizeText } from "./words-text.ts";
@@ -236,6 +238,16 @@ describe("the order of the readings of a written form", () => {
     for (const text of ["陸", "撃つ", "さい"]) {
       const ranks = wordsOf(words, text).map((one) => one.rank);
       expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+    }
+  });
+});
+
+describe("a list typed another way", () => {
+  it("names the same words in half-width, with a separate voicing mark or with a space beside it", async () => {
+    const words = wordsOf(await loadWords("かぎ"), "かぎ");
+    for (const typed of ["ｶｷﾞ", "か\u304D\u3099", " かぎ "]) {
+      expect(withoutWords(words, [typed])).toEqual([]);
+      expect(onlyWords(words, [typed])).toEqual(words);
     }
   });
 });

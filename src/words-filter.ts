@@ -6,7 +6,7 @@
 
 import type { Sense, Word, WordsMode } from "./words.types.ts";
 import { tagsOfSenses } from "./words-tagging.ts";
-import { foldKana } from "./words-text.ts";
+import { foldKana, normalizeText } from "./words-text.ts";
 
 /** A meaning stops at a whole gloss inside this many characters, except that the first gloss is always whole. */
 export const MEANING_MAX = 60;
@@ -137,12 +137,15 @@ export function withoutMarks(words: readonly Word[], marks: readonly string[]): 
   });
 }
 
-/** Whether a word is named by a list: by its reading or by one of its written forms, kana in either kind folded to hiragana. */
+/** A reading or a written form as a list compares it: made plain as a lookup makes it, kana in either kind folded to hiragana. */
+const plain = (text: string) => foldKana(normalizeText(text));
+
+/** Whether a word is named by a list: by its reading or by one of its written forms. */
 function named(word: Word, list: ReadonlySet<string>): boolean {
-  return list.has(foldKana(word.reading)) || word.forms.some((form) => list.has(foldKana(form)));
+  return list.has(plain(word.reading)) || word.forms.some((form) => list.has(plain(form)));
 }
 
-const folded = (list: readonly string[]) => new Set(list.map(foldKana));
+const folded = (list: readonly string[]) => new Set(list.map(plain));
 
 /**
  * The words with those named on a list left out. A list names a word by its reading or by a written form, and a kana in either is
