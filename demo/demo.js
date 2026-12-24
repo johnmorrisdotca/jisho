@@ -118,7 +118,7 @@ const WORDS = {
     pageApi: "API",
     pitch: "日本語の単語と漢字を、読み、意味、表記から引ける辞書です。",
     name: "「Jisho」は「辞書」のローマ字表記です。日本語の単語と漢字を収めています。",
-    nameLink: "名前について（英語）",
+    nameLink: "名前について",
     chooseTitle: "調べるもの",
     viewLabel: "表示",
     viewKanji: "漢字",
