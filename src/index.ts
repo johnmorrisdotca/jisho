@@ -434,5 +434,5 @@ export function lookAlikes(table: PackedLookAlikes, kanji: string, options: Look
     const score = Math.max(strokes, parts, shape);
     if (score >= atLeast) found.push({ kanji: first === kanji ? second : first, score, strokes, parts, shape });
   }
-  return found.sort((a, b) => b.score - a.score || a.kanji.localeCompare(b.kanji, "ja")).slice(0, max);
+  return found.sort((a, b) => b.score - a.score || a.kanji.localeCompare(b.kanji, "ja")).slice(0, Math.max(0, max));
 }

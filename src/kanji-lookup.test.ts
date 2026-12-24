@@ -4,7 +4,8 @@ import { describe, expect, it } from "vitest";
 import { GRADES } from "./data/grades.data.ts";
 import { JLPT } from "./data/jlpt.data.ts";
 import { KANJI } from "./data/kanji.data.ts";
-import { type JlptLevel, kanjiOfGrade, kanjiOfLevel, readKanji, type SchoolGrade, searchKanji } from "./index.ts";
+import { LOOK_ALIKE } from "./data/look-alike.data.ts";
+import { type JlptLevel, kanjiOfGrade, kanjiOfLevel, lookAlikes, readKanji, type SchoolGrade, searchKanji } from "./index.ts";
 
 describe("a grade or a level no table has", () => {
   it("has no kanji, whatever it is called", () => {
@@ -32,5 +33,11 @@ describe("a search of the kanji table", () => {
 
   it("does not take the marks of a reading alone for every kanji", () => {
     expect(found("--")).toEqual([]);
+  });
+});
+
+describe("look-alikes asked for fewer than none", () => {
+  it("are none", () => {
+    expect(lookAlikes(LOOK_ALIKE, "土", { max: -1 })).toEqual([]);
   });
 });
