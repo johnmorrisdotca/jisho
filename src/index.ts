@@ -333,9 +333,7 @@ export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
   const words = (one: Kanji) => [...one.meanings, ...one.meaningsFr].map((word) => word.toLowerCase());
   const commonestFirst = (a: Kanji, b: Kanji) => (a.frequency ?? Infinity) - (b.frequency ?? Infinity);
   const character = kanji.some((one) => one.kanji === typed) ? typed : needle;
-  const exact = kanji
-    .filter((one) => one.kanji === character || words(one).includes(needle))
-    .sort(commonestFirst);
+  const exact = kanji.filter((one) => one.kanji === character || words(one).includes(needle)).sort(commonestFirst);
   const first = new Set(exact);
   const held = kanji.filter(
     (one) =>

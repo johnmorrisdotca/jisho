@@ -5,7 +5,15 @@ import { GRADES } from "./data/grades.data.ts";
 import { JLPT } from "./data/jlpt.data.ts";
 import { KANJI } from "./data/kanji.data.ts";
 import { LOOK_ALIKE } from "./data/look-alike.data.ts";
-import { type JlptLevel, kanjiOfGrade, kanjiOfLevel, lookAlikes, readKanji, type SchoolGrade, searchKanji } from "./index.ts";
+import {
+  type JlptLevel,
+  kanjiOfGrade,
+  kanjiOfLevel,
+  lookAlikes,
+  readKanji,
+  type SchoolGrade,
+  searchKanji,
+} from "./index.ts";
 
 describe("a grade or a level no table has", () => {
   it("has no kanji, whatever it is called", () => {

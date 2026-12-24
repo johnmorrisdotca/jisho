@@ -64,7 +64,7 @@ describe("furigana of a long text", () => {
   };
 
   it("takes time in step with its length, not with a power of it", () => {
-    expect(took(() => furiganaOf("亜あ".repeat(12), "ああああ".repeat(12) + "い"))).toBeLessThan(1000);
+    expect(took(() => furiganaOf("亜あ".repeat(12), `${"ああああ".repeat(12)}い`))).toBeLessThan(1000);
     expect(took(() => furiganaOfSurface(`${"あ".repeat(60_000)}た`, `${"あ".repeat(60_000)}る`, "あ"))).toBeLessThan(
       1000,
     );

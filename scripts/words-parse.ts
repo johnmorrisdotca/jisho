@@ -225,9 +225,7 @@ export function rowsOfEntry(entry: string) {
   ];
 
   return readings.map((reading) => {
-    const own = senses.filter(
-      (sense) => sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading.text),
-    );
+    const own = senses.filter((sense) => sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading.text));
     const written = reading.noKanji
       ? []
       : ordered

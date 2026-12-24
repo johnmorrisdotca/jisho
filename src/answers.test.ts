@@ -1,8 +1,8 @@
 // What the public functions answer for ordinary input, recorded so that a correction cannot change it by accident.
 import { describe, expect, it } from "vitest";
-import { LOOK_ALIKE } from "./data/look-alike.data.ts";
 import { KANJI } from "./data/kanji.data.ts";
-import { referenceOf, readEntry } from "./entries.ts";
+import { LOOK_ALIKE } from "./data/look-alike.data.ts";
+import { readEntry, referenceOf } from "./entries.ts";
 import { furiganaOfExample } from "./examples.ts";
 import { lookAlikes, readKanji, searchKanji } from "./index.ts";
 import { loadStrokes, strokesOf } from "./strokes.ts";
