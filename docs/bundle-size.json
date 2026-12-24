@@ -2,8 +2,8 @@
   "measured": "esbuild 0.28.2, bundled with splitting, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
-      "minified": 1939,
-      "gzip": 1069
+      "minified": 1989,
+      "gzip": 1110
     },
     "./deinflect": {
       "minified": 7629,
@@ -14,8 +14,8 @@
       "gzip": 22083,
       "chunks": {
         "count": 228,
-        "minified": 31487840,
-        "gzip": 9197981,
+        "minified": 31487838,
+        "gzip": 9197984,
         "largestGzip": 46748
       }
     },
@@ -24,8 +24,8 @@
       "gzip": 18745,
       "chunks": {
         "count": 149,
-        "minified": 11852462,
-        "gzip": 3026300,
+        "minified": 11852460,
+        "gzip": 3026301,
         "largestGzip": 21964
       }
     },
@@ -60,8 +60,8 @@
       "gzip": 3771,
       "chunks": {
         "count": 651,
-        "minified": 68929008,
-        "gzip": 15487894,
+        "minified": 68928982,
+        "gzip": 15487874,
         "largestGzip": 935011
       }
     },
