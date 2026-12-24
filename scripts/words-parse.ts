@@ -225,14 +225,15 @@ export function rowsOfEntry(entry: string) {
   ];
 
   return readings.map((reading) => {
+    const own = senses.filter(
+      (sense) => sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading.text),
+    );
     const written = reading.noKanji
       ? []
       : ordered
           .filter((form) => reading.only.length === 0 || reading.only.includes(form.text))
           .map((form) => form.text);
-    const fit = senses.filter(
-      (sense) => !sense.unfit && (sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading.text)),
-    );
+    const fit = own.filter((sense) => !sense.unfit);
     const clean =
       fit.length === 0
         ? null
@@ -246,7 +247,7 @@ export function rowsOfEntry(entry: string) {
       id,
       reading: reading.text,
       forms: written,
-      senses: shown(senses),
+      senses: shown(own),
       clean,
       kinds,
       // An irregular reading is never a common one, and comes after the regular ones that share it.

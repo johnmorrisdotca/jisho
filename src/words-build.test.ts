@@ -606,3 +606,14 @@ describe("a sense is left out in safe mode for a mark or for a gloss that names 
     expect(packClean(only[0]!)).toBeNull();
   });
 });
+
+describe("a sense limited to one reading", () => {
+  it("is not given to the other readings, in either mode", () => {
+    const rows = rowsOfEntry(
+      entry(
+        `<r_ele><reb>あ</reb></r_ele><r_ele><reb>い</reb></r_ele>${sense(["n"], [], ["both"])}<sense><stagr>あ</stagr><gloss>only the first</gloss></sense>`,
+      ),
+    );
+    expect(rows.map((row) => row.senses.map((one) => one.glosses[0]))).toEqual([["both", "only the first"], ["both"]]);
+  });
+});

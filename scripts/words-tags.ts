@@ -30,14 +30,14 @@ type TaggedRow = {
   readonly tags: readonly WordTagId[];
 };
 
-function rowsOf(source: string, entries: Map<number, readonly EntrySense[]>, safe: boolean, patch: boolean) {
+function rowsOf(source: string, entries: Map<number, readonly EntrySense[]>, patch: boolean) {
   return dataLines(source).map((line) => {
     const [reading = "", , flags = "", ...senses] = line.split("\t").slice(patch ? 2 : 0);
     const [priorityFlags = "", entryId = ""] = flags.split("#");
     const id = Number.parseInt(entryId, 36);
     const eligible = entries
       .get(id)
-      ?.filter((sense) => !safe || sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading));
+      ?.filter((sense) => sense.onlyReadings.length === 0 || sense.onlyReadings.includes(reading));
     const matches = senses.map((sense, at) => {
       const entrySense = eligible?.[at];
       if (entrySense === undefined || compactSense(entrySense) !== sense) {
@@ -97,12 +97,12 @@ export function writeWordTags(folder: string, expectedRelease?: string): void {
     }
   };
   const changes = new Map<string, string>();
-  const tagFiles = (pattern: RegExp, safe: boolean): TaggedRow[] =>
+  const tagFiles = (pattern: RegExp): TaggedRow[] =>
     files
       .filter((name) => pattern.test(name))
       .flatMap((file) => {
         const source = read(file);
-        const rows = rowsOf(source, entries, safe, file === "common-extra.data.ts");
+        const rows = rowsOf(source, entries, file === "common-extra.data.ts");
         const chunks = [];
         for (let at = 0; at < rows.length; at += TAG_CHUNK) {
           chunks.push(
@@ -123,11 +123,11 @@ export function writeWordTags(folder: string, expectedRelease?: string): void {
       });
   // Only the safe entry table is in scope when assigning tags to safe rows.
   readEntries(/^e\d+\.data\.ts$/);
-  const safe = tagFiles(/^r\d+\.data\.ts$/, true);
-  const common = tagFiles(/^common\.data\.ts$/, true);
+  const safe = tagFiles(/^r\d+\.data\.ts$/);
+  const common = tagFiles(/^common\.data\.ts$/);
   readEntries(/^xe\d+\.data\.ts$/);
-  const extra = tagFiles(/^xr\d+\.data\.ts$/, false);
-  tagFiles(/^common-extra\.data\.ts$/, false);
+  const extra = tagFiles(/^xr\d+\.data\.ts$/);
+  tagFiles(/^common-extra\.data\.ts$/);
   const replaced = new Set(extra.map(({ reading }) => readingKey(reading)));
   const full = [...safe.filter(({ reading }) => !replaced.has(readingKey(reading))), ...extra];
 
