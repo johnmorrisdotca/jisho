@@ -4,6 +4,10 @@
  * meaning. Nothing here throws, whatever it is given.
  */
 
+import { foldKana } from "./kana.ts";
+
+export { foldKana };
+
 /** A text longer than this, once made plain, is not a word JMdict has: it is answered with no words and fetches nothing. */
 export const MAX_TEXT = 100;
 
@@ -63,22 +67,6 @@ function plainOnce(text: string): string {
     .trim()
     .replace(SPACE_BY_JAPANESE, "")
     .replace(DASH_AFTER_KANA, "ー");
-}
-
-/**
- * A text folded to hiragana: the katakana move down, ー and everything else stay. The reading of a loanword is found by either.
- *
- * @param text - Any text.
- * @returns The text with each katakana changed to the hiragana of the same sound.
- * @example
- * ```ts
- * import { foldKana } from "@johnmorrisdotca/jisho/words";
- *
- * console.log(foldKana("カミ")); // かみ
- * ```
- */
-export function foldKana(text: string): string {
-  return text.replace(/[ァ-ヶ]/g, (one) => String.fromCharCode(one.charCodeAt(0) - 0x60));
 }
 
 /**

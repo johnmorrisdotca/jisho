@@ -4,7 +4,7 @@
  * read them, and no data.
  */
 
-import { foldKana } from "./words-text.ts";
+import { foldKana } from "./kana.ts";
 
 export { VERSION } from "./version.ts";
 
