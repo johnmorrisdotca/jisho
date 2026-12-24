@@ -64,7 +64,7 @@ async function tableOf(kanji: readonly string[] | undefined): Promise<PackedStro
  * ```
  */
 export function loadStrokes(text: string): Promise<PackedStrokes> {
-  return tableOf([...new Set([...text])]);
+  return tableOf([...new Set([...text].filter((one) => /\p{Script=Han}/u.test(one)))]);
 }
 
 /**

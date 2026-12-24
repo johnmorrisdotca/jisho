@@ -27,6 +27,7 @@ All notable changes to this project are written here. The format follows
 - `lookAlikes` with a `max` below 0 gives none. / `lookAlikes` は、`max` が 0 より小さいと何も返しません。
 - `findInflected`, `inflectedOf` and `suggestWords` give both of two entries with the same reading and written form. / `findInflected`、`inflectedOf`、`suggestWords` は、読みと書き方が同じ二つの項目を両方返します。
 - `referenceOf` no longer splits a katakana word at its dot. / `referenceOf` は、中黒のあるカタカナの言葉を二つに分けなくなりました。
+- `loadStrokes` fetches nothing for kana and Latin letters. / `loadStrokes` は、かなやアルファベットのためには何も読み込みません。
 
 ## [2.13.0] - 2026-12-22
 
