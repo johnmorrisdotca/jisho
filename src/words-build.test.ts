@@ -652,6 +652,13 @@ describe("the usual way a word is written", () => {
     expect(readingsOf("振り")).toEqual(["ふり"]);
   });
 
+  it("lets a much commoner word win though it is a further spelling of it", () => {
+    const town = made(7, `${form("町", "nf02")}${form("街")}${read("まち", "nf02")}${sense(["n"], [], ["town"])}`);
+    const quarter = made(8, `${form("街", "ichi1")}${read("がい", "ichi1")}${sense(["suf"], [], ["quarter"])}`);
+    const words = { scope: "all" as const, entries: new Map([["街", [quarter, town].map((row) => readRow(packRow(row)))]]) };
+    expect(wordsOf(words as never, "街").map((word) => word.reading)).toEqual(["まち", "がい"]);
+  });
+
   it("puts a word that stands alone before a suffix as common", () => {
     expect(readingsOf("人")).toEqual(["ひと", "じん"]);
   });

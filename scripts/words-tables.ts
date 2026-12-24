@@ -5,7 +5,7 @@
 // The rule that decides everything here: nothing that safe mode leaves out is in a default table. A word of which every sense is
 // marked is not in one at all; a sense, a written form or a reading that is marked is not either. What is left out goes in the
 // extra tables, which a host fetches only in unfiltered mode.
-import { formLevel } from "../src/words-rows.ts";
+import { formPlace } from "../src/words-rows.ts";
 import { formKey, packClean, packRow, readingKey, UNRANKED, type WordRow } from "./words-parse.ts";
 
 /** Readings that are not all kana (a middle dot is kana here, as it is in loanwords): they are looked up like a written form. */
@@ -195,18 +195,19 @@ export function kanjiOfForms(forms: readonly string[]) {
 }
 
 /**
- * For each kanji, the readings of the words written with it, at most `cap`: a word usually written with it before one that
- * rarely is (`formLevel`), and within that the commonest word's first. `rows` come commonest first.
+ * For each kanji, the readings of the words written with it, at most `cap`, ordered as a lookup orders the words of a written
+ * form (`formPlace`): the commonest first, but one that rarely is written with the kanji after the rest. `rows` come commonest
+ * first.
  */
 function refsByKanji(rows: readonly WordRow[], cap: number) {
-  const index = new Map<string, [level: number, reading: string][]>();
+  const index = new Map<string, [place: number, reading: string][]>();
   for (const row of rows) {
     for (const kanji of kanjiOfForms(row.forms)) {
-      const levels = row.forms.flatMap((form, at) =>
-        kanjiOfForms([form]).includes(kanji) ? [formLevel(row.rank, row.aside?.[at] ?? "0")] : [],
+      const places = row.forms.flatMap((form, at) =>
+        kanjiOfForms([form]).includes(kanji) ? [formPlace(row.rank, row.aside?.[at] ?? "0")] : [],
       );
       const held = index.get(kanji) ?? [];
-      held.push([Math.min(...levels), row.reading]);
+      held.push([Math.min(...places), row.reading]);
       index.set(kanji, held);
     }
   }

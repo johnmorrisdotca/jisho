@@ -155,21 +155,25 @@ export function wordOf(row: WordRow, written: string): Word {
   };
 }
 
+/** What being written a further way adds to a word's rank: enough to lose to a word somewhat less common written its own way. */
+const FURTHER_SPELLING = 10_000;
+/** Far enough that no rank reaches the next step. */
+const STEP = 1_000_000;
+
 /**
- * How far back a written form puts a word, before how common the word is: 0 for a usual form of a ranked word, 1 for a further
- * spelling of one, 2 for any form of a word with no rank, 3 for a rare one.
+ * Where a written form puts a word, lower being first: its rank, with `FURTHER_SPELLING` added for a further spelling (mark
+ * "1") of a ranked word; every word with no rank after those, and a rare form or reading (mark "2") after them all.
  */
-export function formLevel(rank: number, mark: string): number {
-  if (mark === "2") return 3;
-  if (rank >= UNRANKED) return 2;
-  return mark === "1" ? 1 : 0;
+export function formPlace(rank: number, mark: string): number {
+  const step = mark === "2" ? 2 : rank >= UNRANKED ? 1 : 0;
+  return step * STEP + rank + (mark === "1" && rank < UNRANKED ? FURTHER_SPELLING : 0);
 }
 
-const LEVEL = 1_000_000;
 /** The place of a word found by a written form that is not simply its rank's. Kept beside the word, which stays as it was. */
 const PLACES = new WeakMap<Word, number>();
+/** Of two ranked words in one place, one that first means a suffix, a prefix or a counter comes second. */
 const placeOf = (rank: number, mark: string, bound: boolean) =>
-  formLevel(rank, mark) * LEVEL + rank * 2 + (bound ? 1 : 0);
+  formPlace(rank, mark) * 2 + (bound && rank < UNRANKED ? 1 : 0);
 
 /** A row as the word a lookup by a written form gives: `wordOf`, with the place `usualFirst` puts it in. */
 export function wordAs(row: WordRow, written: string): Word {
@@ -180,8 +184,9 @@ export function wordAs(row: WordRow, written: string): Word {
 }
 
 /**
- * Orders the words one written form has: those it is a usual way to write first, then by rank, and of equal rank one that first
- * means a suffix, a prefix or a counter after one that does not. Words found by their reading are ordered by rank alone.
+ * Orders the words one written form has, by `formPlace`: a word it is a further spelling of counts as less common than it is,
+ * one that rarely is written so comes last, and of two ranked words in one place a suffix, a prefix or a counter comes second. Words found
+ * by their reading are ordered by rank alone.
  */
 export function usualFirst(a: Word, b: Word): number {
   return (PLACES.get(a) ?? placeOf(a.rank, "0", false)) - (PLACES.get(b) ?? placeOf(b.rank, "0", false));
