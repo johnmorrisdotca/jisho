@@ -5,12 +5,15 @@
 import { Buffer } from "node:buffer";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-
+import {
+  FAMILY_SCRIPT,
+  familyFooter,
+  familyHead,
+  familyHeader,
+  familyUnreviewed,
+} from "@johnmorrisdotca/kazoku-ui/family-template";
 import ts from "typescript";
-
 import pkg from "../package.json" with { type: "json" };
-
-import { FAMILY_SCRIPT, familyFooter, familyHead, familyHeader, familyUnreviewed } from "./family-template.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
