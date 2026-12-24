@@ -76,3 +76,14 @@ describe("a kanji of the third plane", () => {
     expect(furiganaOf("𰻞𰻞麺", "びゃんびゃんめん")).toEqual([{ text: "𰻞𰻞麺", reading: "びゃんびゃんめん" }]);
   });
 });
+
+describe("a word stored another way", () => {
+  it("is aligned with a voicing mark apart from its kana, as a Mac file name has it", () => {
+    const written = "遊び".normalize("NFD");
+    expect(furiganaOf(written, "あそび")).toEqual([{ text: "遊", reading: "あそ" }, { text: written.slice(1) }]);
+  });
+
+  it("keeps a variation selector with its kanji", () => {
+    expect(furiganaOf("葛\u{E0100}城", "かつらぎ")).toEqual([{ text: "葛\u{E0100}城", reading: "かつらぎ" }]);
+  });
+});

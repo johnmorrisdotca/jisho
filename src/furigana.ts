@@ -21,7 +21,12 @@ export type FuriganaPart = {
   readonly reading?: string;
 };
 
+/** A variation selector picks a shape of the kanji before it, and stays with it. */
+const SELECTOR = /[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/u;
 const KANJI = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF々〆ヶ]|[\u{20000}-\u{3FFFF}]/u;
+/** Kana as they are matched: a voicing mark stored apart is one character with its kana, and katakana are hiragana. */
+const composed = (kana: string) => foldKana(kana.normalize("NFC"));
+
 type Run = { text: string; kanji: boolean };
 
 /**
@@ -33,7 +38,7 @@ function aligned(runs: readonly Run[], reading: string): string[] | null {
   const groups: string[] = [];
   let at = 0;
   for (const [index, run] of runs.entries()) {
-    const literal = foldKana(run.text);
+    const literal = composed(run.text);
     if (!run.kanji) {
       if (index === 0) {
         if (!reading.startsWith(literal)) return null;
@@ -42,7 +47,7 @@ function aligned(runs: readonly Run[], reading: string): string[] | null {
       continue;
     }
     const next = runs[index + 1];
-    const kana = next === undefined ? "" : foldKana(next.text);
+    const kana = next === undefined ? "" : composed(next.text);
     const last = index + 2 >= runs.length;
     const end = last ? reading.length - kana.length : reading.indexOf(kana, at + 1);
     if (end <= at || (last && !reading.endsWith(kana))) return null;
@@ -73,12 +78,12 @@ export function furiganaOf(written: string, reading: string): FuriganaPart[] {
   if (!characters.some((one) => KANJI.test(one))) return [{ text: written }];
   const runs: Run[] = [];
   for (const one of characters) {
-    const kanji = KANJI.test(one);
     const last = runs.at(-1);
+    const kanji = KANJI.test(one) || (last?.kanji === true && SELECTOR.test(one));
     if (last !== undefined && last.kanji === kanji) last.text += one;
     else runs.push({ text: one, kanji });
   }
-  const found = aligned(runs, foldKana(reading));
+  const found = aligned(runs, composed(reading));
   if (found === null) return [{ text: written, reading: foldKana(reading) }];
   let group = 0;
   return runs.map((run) => (run.kanji ? { text: run.text, reading: found[group++] ?? "" } : { text: run.text }));
