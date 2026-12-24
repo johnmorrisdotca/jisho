@@ -19,6 +19,7 @@ All notable changes to this project are written here. The format follows
 - A sense JMdict limits to one reading is no longer on the rows of the other readings in unfiltered mode (from the next data refresh). / 一つの読みに限られた意味が、unfiltered モードで他の読みにも表示されなくなります（次のデータ更新から）。
 - `furiganaOf`, `furiganaOfSurface` and `furiganaOfExample` no longer take seconds on a long or odd text. / `furiganaOf`、`furiganaOfSurface`、`furiganaOfExample` は、長い文字列や変わった入力でも時間がかからなくなりました。
 - `readText` no longer takes seconds on a long stretch no word fits. / `readText` は、辞書にない長い部分があっても時間がかからなくなりました。
+- `readText` gives the JMdict release even for a text with no Japanese. / `readText` は、日本語がない文章でも JMdict の版を返します。
 
 ## [2.13.0] - 2026-12-22
 

@@ -1,5 +1,6 @@
 /** Reading a text: Japanese split into words by the longest match on the dictionary, each with its reading, meaning and levels. */
 
+import { MANIFEST } from "./data/words/manifest.data.ts";
 import { type FuriganaPart, furiganaOfSurface } from "./furigana.ts";
 import { gradeOf, JLPT_LEVELS, type JlptLevel, levelOf, type SchoolGrade } from "./index.ts";
 import type { Word, WordsOptions } from "./words.types.ts";
@@ -195,12 +196,10 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
       level: levelOf(JLPT, kanji),
     }));
   const cache = new Map<string, Found>();
-  let release = "";
   const look = async (spans: readonly string[]) => {
     const wanted = spans.filter((span) => !cache.has(span));
     if (wanted.length === 0) return;
     const words = await loadWords(wanted, { ...options, mode, inflected: true });
-    release = words.release;
     // Without the sentence around it, any godan stem plus an e-row kana would be an imperative (のレ as のる).
     for (const span of wanted)
       cache.set(
@@ -297,7 +296,7 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
     text: source,
     tokens,
     unknown: [...new Set(tokens.filter((token) => token.kind === "unknown").map((token) => token.text))],
-    release,
+    release: MANIFEST.release,
     truncated,
   };
 }

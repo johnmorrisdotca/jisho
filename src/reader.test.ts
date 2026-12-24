@@ -141,3 +141,9 @@ describe("a long stretch no word fits", () => {
     expect(performance.now() - from).toBeLessThan(3000);
   });
 });
+
+describe("a text with no Japanese", () => {
+  it("still says which JMdict release it was read with", async () => {
+    expect((await readText("abc")).release).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+});
