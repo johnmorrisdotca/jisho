@@ -70,3 +70,9 @@ describe("furigana of a long text", () => {
     );
   });
 });
+
+describe("a kanji of the third plane", () => {
+  it("is a kanji like any other", () => {
+    expect(furiganaOf("𰻞𰻞麺", "びゃんびゃんめん")).toEqual([{ text: "𰻞𰻞麺", reading: "びゃんびゃんめん" }]);
+  });
+});

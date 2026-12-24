@@ -20,6 +20,7 @@ All notable changes to this project are written here. The format follows
 - `furiganaOf`, `furiganaOfSurface` and `furiganaOfExample` no longer take seconds on a long or odd text. / `furiganaOf`、`furiganaOfSurface`、`furiganaOfExample` は、長い文字列や変わった入力でも時間がかからなくなりました。
 - `readText` no longer takes seconds on a long stretch no word fits. / `readText` は、辞書にない長い部分があっても時間がかからなくなりました。
 - `readText` gives the JMdict release even for a text with no Japanese. / `readText` は、日本語がない文章でも JMdict の版を返します。
+- Furigana and `readText` take the rarest kanji, such as 𰻞, for kanji. / ふりがなと `readText` は、𰻞 のような非常に珍しい漢字も漢字として扱います。
 
 ## [2.13.0] - 2026-12-22
 

@@ -147,3 +147,10 @@ describe("a text with no Japanese", () => {
     expect((await readText("abc")).release).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
 });
+
+describe("a word written with a kanji of the third plane", () => {
+  it("is read whole", async () => {
+    const read = await readText("𰻞𰻞麺");
+    expect(read.tokens.map((token) => [token.text, token.kind])).toEqual([["𰻞𰻞麺", "word"]]);
+  });
+});

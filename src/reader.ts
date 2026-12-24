@@ -108,7 +108,7 @@ const LOOKAHEAD = 3;
 /** A character of Japanese: kana, the long vowel mark, kanji and the iteration marks. */
 const KANA = String.raw`\u3041-\u3096\u309D\u309E\u30A1-\u30FA\u30FC-\u30FE`;
 const KANJI = String.raw`\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF々〆`;
-const ASTRAL = String.raw`\u{20000}-\u{2FA1F}`;
+const ASTRAL = String.raw`\u{20000}-\u{3FFFF}`;
 const HAN = new RegExp(`[${KANJI}${ASTRAL}]`, "u");
 const JAPANESE = new RegExp(`[${KANA}${KANJI}ヶ${ASTRAL}]`, "u");
 const RUNS = new RegExp(`[${KANA}${KANJI}ヶ${ASTRAL}]+|[^${KANA}${KANJI}ヶ${ASTRAL}]+`, "gu");

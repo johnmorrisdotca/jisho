@@ -20,7 +20,7 @@ export const INVISIBLE = new RegExp(
   "gu",
 );
 /** A character of Japanese: kana, kanji, the iteration mark, and the half-width kana that normalising has already made full-width. */
-const JAPANESE = "[\\u3040-\\u30FF\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF々〆\\u{20000}-\\u{2FA1F}]";
+const JAPANESE = "[\\u3040-\\u30FF\\u3400-\\u4DBF\\u4E00-\\u9FFF\\uF900-\\uFAFF々〆\\u{20000}-\\u{3FFFF}]";
 const SPACE_BY_JAPANESE = new RegExp(`\\s(?=${JAPANESE})|(?<=${JAPANESE})\\s`, "gu");
 /** A dash between kana, or ending a word of kana, is the long vowel mark, however it was typed (ｰ, -, ‐, –, —, ―, ─, －, −). ウラン-238 is not one. */
 const DASH_AFTER_KANA = /(?<=[ぁ-ゖァ-ヺー])[-‐‑‒–—―─━－−](?=[ぁ-ゖァ-ヺー]|$)/g;

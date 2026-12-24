@@ -21,7 +21,7 @@ export type FuriganaPart = {
   readonly reading?: string;
 };
 
-const KANJI = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF々〆ヶ]|[\u{20000}-\u{2FA1F}]/u;
+const KANJI = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF々〆ヶ]|[\u{20000}-\u{3FFFF}]/u;
 type Run = { text: string; kanji: boolean };
 
 /**
