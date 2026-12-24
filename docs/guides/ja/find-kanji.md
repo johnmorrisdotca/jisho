@@ -26,7 +26,7 @@ console.log(kanjiIn("日本語を勉強します").map((one)=>[one,levelOf(JLPT,
 
 ## 読みや意味で検索する
 
-`searchKanji`には、漢字、音読みや訓読み、英語かフランス語の意味を渡せます。言葉がそのまま一致するものが先に、含むものが後に、それぞれよく使う順に並びます。
+`searchKanji`には、漢字、音読みや訓読み、英語かフランス語の意味を渡せます。読みはひらがなでもカタカナでも入力できます。漢字、読み全体、意味全体が一致するものが先に、一部に含むものが後に、それぞれよく使う順に並びます。
 
 ```ts
 import {readKanji,searchKanji} from "@johnmorrisdotca/jisho";

@@ -26,7 +26,7 @@ console.log(kanjiIn("日本語を勉強します").map((one)=>[one,levelOf(JLPT,
 
 ## Search by a reading or a meaning
 
-`searchKanji` takes a kanji, an on or kun reading, or a meaning in English or French. Those that are exactly the word come first, then those that hold it, the commonest first in each.
+`searchKanji` takes a kanji, an on or kun reading, or a meaning in English or French. A reading may be typed in hiragana or katakana. Those where the text is the kanji, a whole reading or a whole meaning come first, then those that only hold it, the commonest first in each.
 
 ```ts
 import {readKanji,searchKanji} from "@johnmorrisdotca/jisho";

@@ -312,7 +312,8 @@ export function kanjiIn(text: string): string[] {
  *
  * @param kanji - The rows, from `readKanji`.
  * @param text - What was typed; blank text matches nothing.
- * @returns The rows that match: those that are the word typed first, then those that hold it, the commonest first in each.
+ * @returns The rows that match: first those where the text is the kanji, a whole reading or a whole meaning, then those that only
+ * hold it, the commonest first in each.
  * @example
  * ```ts
  * import { readKanji, searchKanji } from "@johnmorrisdotca/jisho";
@@ -326,19 +327,35 @@ export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
   const typed = text.trim().replace(/[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/gu, "");
   const needle = (/[\u3099\u309A\uFF01-\uFF9F]/.test(typed) ? typed.normalize("NFKC") : typed).toLowerCase();
   if (needle === "") return [];
-  // On readings are written in katakana and are asked for in either kana; kun readings are matched as they are typed.
+  // A reading is found in either kana: on readings are written in katakana, kun in hiragana, and a unit's, such as メートル, in katakana.
   const bare = (reading: string) => reading.replace(/[.-]/g, "");
-  const said = /[ぁ-ゖァ-ヺ]/.test(needle) ? bare(needle) : "";
-  const onSaid = said.replace(/[ぁ-ゖ]/g, (one) => String.fromCharCode(one.charCodeAt(0) + 0x60));
+  const said = /[ぁ-ゖァ-ヺー]/.test(needle) ? bare(needle) : "";
+  const hiragana = said.replace(/[ァ-ヶ]/g, (one) => String.fromCharCode(one.charCodeAt(0) - 0x60));
+  const katakana = said.replace(/[ぁ-ゖ]/g, (one) => String.fromCharCode(one.charCodeAt(0) + 0x60));
+  const isSaid = (reading: string) => {
+    const whole = bare(reading);
+    return whole === hiragana || whole === katakana;
+  };
   const words = (one: Kanji) => [...one.meanings, ...one.meaningsFr].map((word) => word.toLowerCase());
   const commonestFirst = (a: Kanji, b: Kanji) => (a.frequency ?? Infinity) - (b.frequency ?? Infinity);
   const character = kanji.some((one) => one.kanji === typed) ? typed : needle;
-  const exact = kanji.filter((one) => one.kanji === character || words(one).includes(needle)).sort(commonestFirst);
+  const exact = kanji
+    .filter(
+      (one) =>
+        one.kanji === character ||
+        (said !== "" && (one.on.some(isSaid) || one.kun.some(isSaid))) ||
+        words(one).includes(needle),
+    )
+    .sort(commonestFirst);
   const first = new Set(exact);
   const held = kanji.filter(
     (one) =>
       !first.has(one) &&
-      ((said !== "" && (one.on.some((on) => bare(on) === onSaid) || one.kun.some((kun) => bare(kun).includes(said)))) ||
+      ((said !== "" &&
+        one.kun.some((kun) => {
+          const whole = bare(kun);
+          return whole.includes(hiragana) || whole.includes(katakana);
+        })) ||
         words(one).some((word) => word.includes(needle))),
   );
   return [...exact, ...held.sort(commonestFirst)];

@@ -54,3 +54,20 @@ describe("look-alikes asked for fewer than none", () => {
     expect(lookAlikes(LOOK_ALIKE, "土", { max: -1 })).toEqual([]);
   });
 });
+
+describe("a reading typed in the other kana", () => {
+  const kanji = readKanji(KANJI);
+  const found = (text: string) => searchKanji(kanji, text).map((one) => one.kanji);
+
+  it("finds a kun reading as it finds an on reading", () => {
+    expect(found("カミ")).toEqual(found("かみ"));
+    expect(found("めーとる")).toEqual(found("メートル"));
+    expect(found("めーとる").length).toBeGreaterThan(0);
+    expect(found("ー").length).toBeGreaterThan(0);
+  });
+
+  it("puts a kanji with that whole reading before one that only holds it", () => {
+    expect(found("き").indexOf("木")).toBeLessThan(found("き").indexOf("大"));
+    expect(found("キ").indexOf("気")).toBeLessThan(found("キ").indexOf("大"));
+  });
+});
