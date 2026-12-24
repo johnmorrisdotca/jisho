@@ -111,3 +111,9 @@ describe("furigana marks that are never closed", () => {
     expect(performance.now() - from).toBeLessThan(1000);
   });
 });
+
+describe("no word where a word goes, for examples", () => {
+  it("is refused in loadExamples' own words", async () => {
+    await expect(loadExamples(null as unknown as number)).rejects.toThrow("loadExamples takes a word");
+  });
+});

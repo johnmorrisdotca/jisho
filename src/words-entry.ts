@@ -190,7 +190,7 @@ export async function loadEntry(
   options: { readonly mode?: WordsMode } = {},
 ): Promise<Entry | null> {
   const mode = modeOf(options.mode);
-  const id = typeof word === "number" ? word : word.id;
+  const id = typeof word === "number" ? word : word?.id;
   if (typeof id !== "number" || !Number.isInteger(id) || id < 0)
     throw new TypeError("loadEntry takes a word a lookup gave, or the number of an entry.");
   const key = entryKey(id);

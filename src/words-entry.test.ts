@@ -194,3 +194,10 @@ describe("a cross-reference to a word with a dot in it", () => {
     });
   });
 });
+
+describe("no word where a word goes", () => {
+  it("is refused in the entry's own words", async () => {
+    for (const none of [null, undefined])
+      await expect(loadEntry(none as unknown as number)).rejects.toThrow("loadEntry takes a word");
+  });
+});

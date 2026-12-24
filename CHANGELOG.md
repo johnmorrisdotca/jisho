@@ -28,6 +28,7 @@ All notable changes to this project are written here. The format follows
 - `findInflected`, `inflectedOf` and `suggestWords` give both of two entries with the same reading and written form. / `findInflected`、`inflectedOf`、`suggestWords` は、読みと書き方が同じ二つの項目を両方返します。
 - `referenceOf` no longer splits a katakana word at its dot. / `referenceOf` は、中黒のあるカタカナの言葉を二つに分けなくなりました。
 - `loadStrokes` fetches nothing for kana and Latin letters. / `loadStrokes` は、かなやアルファベットのためには何も読み込みません。
+- `loadEntry` and `loadExamples` given no word say what they take. / `loadEntry` と `loadExamples` は、言葉が渡されないときに、何を渡すべきかを伝えるエラーを返します。
 
 ## [2.13.0] - 2026-12-22
 
