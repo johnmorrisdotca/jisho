@@ -22,6 +22,7 @@ All notable changes to this project are written here. The format follows
 - `readText` gives the JMdict release even for a text with no Japanese. / `readText` は、日本語がない文章でも JMdict の版を返します。
 - Furigana and `readText` take the rarest kanji, such as 𰻞, for kanji. / ふりがなと `readText` は、𰻞 のような非常に珍しい漢字も漢字として扱います。
 - Furigana lines up when a voicing mark is stored apart from its kana, and a variation selector stays with its kanji. / 濁点が別の文字になっていてもふりがなが合い、異体字セレクタは漢字と一緒になります。
+- `kanjiOfGrade` and `kanjiOfLevel` give no kanji for a name such as `constructor`, instead of throwing. / `kanjiOfGrade` と `kanjiOfLevel` は、`constructor` のような名前でもエラーにならず、空の結果を返します。
 
 ## [2.13.0] - 2026-12-22
 

@@ -134,7 +134,7 @@ export type JlptTable = {
  * ```
  */
 export function kanjiOfGrade(table: GradeTable, grade: SchoolGrade): string[] {
-  return [...(table.grades[String(grade)] ?? "")];
+  return [...((Object.hasOwn(table.grades, grade) && table.grades[String(grade)]) || "")];
 }
 
 /** Whether a value is exactly one character (one code point), so that looking it up in a list of characters is a membership test and never a substring search. */
@@ -179,7 +179,7 @@ export function gradeOf(table: GradeTable, kanji: string): SchoolGrade | null {
  * ```
  */
 export function kanjiOfLevel(table: JlptTable, level: JlptLevel): string[] {
-  return [...(table.levels[level] ?? "")];
+  return [...((Object.hasOwn(table.levels, level) && table.levels[level]) || "")];
 }
 
 /**
