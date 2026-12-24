@@ -102,3 +102,12 @@ describe("an example read from its line", () => {
     expect(exampleCredit({ credit: { id: 7, japanese: null, english: null } })).toBe("Tatoeba #7 (CC BY 2.0 FR)");
   });
 });
+
+describe("furigana marks that are never closed", () => {
+  it("are read in time in step with the text, and left as they are", () => {
+    const from = performance.now();
+    for (const text of ["｜".repeat(100_000), "｜a《".repeat(30_000)])
+      expect(furiganaOfExample(text)).toEqual([{ text }]);
+    expect(performance.now() - from).toBeLessThan(1000);
+  });
+});

@@ -17,7 +17,7 @@ const extraExampleManifest: () => Promise<EntryManifest> = once("manifest", () =
   import("./data/examples/example-extra-manifest.data.ts").then((one) => one.EXTRA_EXAMPLE_MANIFEST),
 );
 
-const RUBY = /｜([^《]+)《([^》]+)》/g;
+const RUBY = /｜([^《｜]+)《([^》｜]+)》/g;
 const NO_EXAMPLES: readonly Example[] = Object.freeze([]);
 
 /**

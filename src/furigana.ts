@@ -22,7 +22,35 @@ export type FuriganaPart = {
 };
 
 const KANJI = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF々〆ヶ]|[\u{20000}-\u{2FA1F}]/u;
-const escapeText = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+type Run = { text: string; kanji: boolean };
+
+/**
+ * The part of the reading each run of kanji takes, or null when the kana of the word are not in the reading in their order.
+ * Runs of kanji and of kana take turns, so each kanji run takes the shortest stretch of at least one character before the kana
+ * that follow it, and no choice is ever taken back.
+ */
+function aligned(runs: readonly Run[], reading: string): string[] | null {
+  const groups: string[] = [];
+  let at = 0;
+  for (const [index, run] of runs.entries()) {
+    const literal = foldKana(run.text);
+    if (!run.kanji) {
+      if (index === 0) {
+        if (!reading.startsWith(literal)) return null;
+        at = literal.length;
+      }
+      continue;
+    }
+    const next = runs[index + 1];
+    const kana = next === undefined ? "" : foldKana(next.text);
+    const last = index + 2 >= runs.length;
+    const end = last ? reading.length - kana.length : reading.indexOf(kana, at + 1);
+    if (end <= at || (last && !reading.endsWith(kana))) return null;
+    groups.push(reading.slice(at, end));
+    at = end + kana.length;
+  }
+  return at === reading.length ? groups : null;
+}
 
 /**
  * The pieces of a written word with the kana that read each kanji: 食べる read たべる is 食 (た) and べる. The kana of the word
@@ -43,20 +71,16 @@ const escapeText = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
 export function furiganaOf(written: string, reading: string): FuriganaPart[] {
   const characters = [...written];
   if (!characters.some((one) => KANJI.test(one))) return [{ text: written }];
-  const runs: { text: string; kanji: boolean }[] = [];
+  const runs: Run[] = [];
   for (const one of characters) {
     const kanji = KANJI.test(one);
     const last = runs.at(-1);
     if (last !== undefined && last.kanji === kanji) last.text += one;
     else runs.push({ text: one, kanji });
   }
-  const pattern = new RegExp(
-    `^${runs.map((run) => (run.kanji ? "(.+?)" : escapeText(foldKana(run.text)))).join("")}$`,
-    "u",
-  );
-  const found = pattern.exec(foldKana(reading));
+  const found = aligned(runs, foldKana(reading));
   if (found === null) return [{ text: written, reading: foldKana(reading) }];
-  let group = 1;
+  let group = 0;
   return runs.map((run) => (run.kanji ? { text: run.text, reading: found[group++] ?? "" } : { text: run.text }));
 }
 
@@ -84,8 +108,10 @@ function kuruReading(rest: string): string {
  */
 export function furiganaOfSurface(surface: string, base: string, reading: string): FuriganaPart[] {
   if (surface === base) return furiganaOf(base, reading);
-  const shared = [...surface].findIndex((one, at) => one !== [...base][at]);
-  const stem = (shared === -1 ? [...surface].length : shared) as number;
+  const characters = [...surface];
+  const dictionary = [...base];
+  const shared = characters.findIndex((one, at) => one !== dictionary[at]);
+  const stem = shared === -1 ? characters.length : shared;
   const kept: FuriganaPart[] = [];
   let used = 0;
   for (const part of furiganaOf(base, reading)) {
@@ -93,7 +119,7 @@ export function furiganaOfSurface(surface: string, base: string, reading: string
     if (used + size <= stem) {
       kept.push(
         part.text === "来" && part.reading !== undefined
-          ? { text: "来", reading: kuruReading([...surface].slice(1).join("")) }
+          ? { text: "来", reading: kuruReading(characters.slice(1).join("")) }
           : part,
       );
       used += size;
@@ -106,6 +132,6 @@ export function furiganaOfSurface(surface: string, base: string, reading: string
       return [{ text: surface }];
     }
   }
-  const tail = [...surface].slice(stem).join("");
+  const tail = characters.slice(stem).join("");
   return tail === "" ? kept : [...kept, { text: tail }];
 }

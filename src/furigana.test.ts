@@ -55,3 +55,18 @@ describe("furiganaOfSurface", () => {
     expect(furiganaOfSurface("日本", "日本語", "にほんご")).toEqual([{ text: "日本" }]);
   });
 });
+
+describe("furigana of a long text", () => {
+  const took = (work: () => void) => {
+    const from = performance.now();
+    work();
+    return performance.now() - from;
+  };
+
+  it("takes time in step with its length, not with a power of it", () => {
+    expect(took(() => furiganaOf("亜あ".repeat(12), "ああああ".repeat(12) + "い"))).toBeLessThan(1000);
+    expect(took(() => furiganaOfSurface(`${"あ".repeat(60_000)}た`, `${"あ".repeat(60_000)}る`, "あ"))).toBeLessThan(
+      1000,
+    );
+  });
+});
