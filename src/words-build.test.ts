@@ -117,6 +117,7 @@ describe("an entry becomes a row for each reading", () => {
     expect(rankOf(["ichi1", "nf01"])).toBeLessThan(rankOf(["ichi1"]));
     expect(rankOf(["ichi1"])).toBeLessThan(rankOf(["news2"]));
     expect(rankOf(["news2"])).toBeLessThan(rankOf([]));
+    expect(rankOf(["nf12", "nf05"])).toBe(rankOf(["nf05"]));
   });
 
   it("orders the dictionary commonest first, and keeps its own order among equals", () => {

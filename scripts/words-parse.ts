@@ -108,8 +108,8 @@ export function kindLetters(codes: readonly string[]) {
 
 /** One rank from JMdict's priority tags, lower being commoner: the newspaper band if there is one, else the lists' own two grades. */
 export function rankOf(priorities: readonly string[]) {
-  const band = priorities.map((one) => /^nf(\d\d)$/.exec(one)).find(Boolean);
-  if (band) return (Number(band[1]) - 1) * BAND_SIZE + BAND_SIZE / 2;
+  const band = priorities.filter((one) => /^nf\d\d$/.test(one)).sort()[0];
+  if (band) return (Number(band.slice(2)) - 1) * BAND_SIZE + BAND_SIZE / 2;
   if (priorities.some((one) => ["news1", "ichi1", "spec1", "gai1"].includes(one))) return 12_000;
   if (priorities.some((one) => ["news2", "ichi2", "spec2", "gai2"].includes(one))) return 24_000;
   return UNRANKED;
