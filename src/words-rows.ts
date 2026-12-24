@@ -11,7 +11,7 @@ import { formKey } from "./words-text.ts";
 /** The rank of a word JMdict gives no priority: after every word it does. */
 export const UNRANKED = 100_000;
 
-/** The letters a row stores a priority tag as, after "~" in its flags; scripts/words-parse.mjs writes them. */
+/** The letters a row stores a priority tag as, after "~" in its flags; scripts/words-parse.ts writes them. */
 const TAG_OF_LETTER: Readonly<Record<string, string>> = {
   n: "news1",
   m: "news2",

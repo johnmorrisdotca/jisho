@@ -148,7 +148,7 @@ const example = (name: string, entry: string) => ` *
 writeFileSync(
   `${OUT}/grades.data.ts`,
   `/**
- * The school grades of ${rows.length} kanji, as a string of kanji a grade. Written by \`scripts/build-data.mjs\` from KANJIDIC2 of
+ * The school grades of ${rows.length} kanji, as a string of kanji a grade. Written by \`scripts/build-data.ts\` from KANJIDIC2 of
  * ${created}. Never edited by hand.
  *
 ${EDRDG}
@@ -166,7 +166,7 @@ writeFileSync(
   `${OUT}/jlpt.data.ts`,
   `/**
  * ${levelOf.size} kanji by JLPT level, each level a string of kanji in the order of Waller's list. Written by
- * \`scripts/build-data.mjs\` from \`data-sources/jlpt/\`. Never edited by hand.
+ * \`scripts/build-data.ts\` from \`data-sources/jlpt/\`. Never edited by hand.
  *
 ${WALLER}
 ${example("JLPT", "jlpt")}
@@ -183,7 +183,7 @@ writeFileSync(
 
 /**
  * ${rows.length} kanji: every one with a school grade in KANJIDIC2, which holds every one on the JLPT lists. Written by
- * \`scripts/build-data.mjs\` from KANJIDIC2 of ${created} and \`data-sources/jlpt/\`. Never edited by hand.
+ * \`scripts/build-data.ts\` from KANJIDIC2 of ${created} and \`data-sources/jlpt/\`. Never edited by hand.
  * Each row: kanji, strokes, grade, JLPT level or "", newspaper frequency rank or 0, on readings, kun readings, English meanings,
  * French meanings.
  *
@@ -208,7 +208,7 @@ writeFileSync(
  * the parts they share (0 where the measure did not rank the pair among either kanji's ten nearest). Kept at ${percent(KEEP_STROKES)} or more by
  * strokes, or ${percent(KEEP_PARTS)} or more by parts. The ${shapes.length} pairs those two left out (${[...kanjiOfShapes()].filter((kanji) => !scoredByYencken.has(kanji)).length} of their kanji are ones he never scored) have a
  * fourth number, the score by shape, made from KanjiVG's strokes, at ${KEEP_SHAPE} or more (${KEEP_SHAPE_NEW} for a kanji he never scored); the
- * others have three. Written by \`scripts/build-data.mjs\` from \`data-sources/look-alike/\`. Never edited by hand.
+ * others have three. Written by \`scripts/build-data.ts\` from \`data-sources/look-alike/\`. Never edited by hand.
  *
 ${YENCKEN}
 ${example("LOOK_ALIKE", "look-alike")}

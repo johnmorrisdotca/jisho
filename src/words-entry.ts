@@ -29,7 +29,7 @@ const entryPieces: () => Promise<EntryManifest> = once("manifest", () =>
 const extraEntryPieces: () => Promise<EntryManifest> = once("manifest", () =>
   import("./data/words/entry-extra-manifest.data.ts").then((one) => one.EXTRA_ENTRY_MANIFEST),
 );
-/** The marks that open an optional field of a sense, and a kind of gloss: private-use characters, which no JMdict text holds. scripts/words-entries.mjs writes them. */
+/** The marks that open an optional field of a sense, and a kind of gloss: private-use characters, which no JMdict text holds. scripts/words-entries.ts writes them. */
 const mark = (n: number) => String.fromCharCode(0xe000 + n);
 const [ONLY_FORMS, ONLY_READINGS, SEE_ALSO, ANTONYMS, NOTES, SOURCES, NUMBER] = [1, 2, 3, 4, 5, 6, 7].map(mark) as [
   string,

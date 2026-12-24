@@ -125,7 +125,7 @@ const dataFile = ({
   body,
 }: Record<"summary" | "imports" | "type" | "name" | "body", string>) => `${imports}
 /**
- * ${summary} Written by \`scripts/build-examples.mjs\`, never edited by hand.
+ * ${summary} Written by \`scripts/build-examples.ts\`, never edited by hand.
  *
 ${LICENCE}
  */

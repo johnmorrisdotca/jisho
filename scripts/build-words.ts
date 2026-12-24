@@ -105,7 +105,7 @@ function dataFile({
 `;
   return `${imports}
 /**
- * ${summary} Written by \`scripts/build-words.mjs\` from JMdict, never edited by hand.
+ * ${summary} Written by \`scripts/build-words.ts\` from JMdict, never edited by hand.
  *
 ${EDRDG}
 ${example} */

@@ -179,7 +179,7 @@ export const API_WORDS = {
 export const API_LINK_WORDS = { en: { pageApi: "API" }, ja: { pageApi: "API" } };
 
 /** The stylesheet of the reference, written beside the family's own as api.css. It uses the family's variables. */
-export const API_CSS = `/* The API reference page: made by scripts/api.mjs. */
+export const API_CSS = `/* The API reference page: made by scripts/api.ts. */
 .api-contents ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 0 12px; font-size: .9rem; }
 .api-contents li a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
 .api-contents p { margin: 0 0 4px; }

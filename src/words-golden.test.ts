@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { findByMeaning, loadWords, searchMeanings } from "./words.ts";
 
-/** About thirty-five of the commonest English words, and the word each must give within its top three (scripts/words-tables.mjs, MODULES-263). */
+/** About thirty-five of the commonest English words, and the word each must give within its top three (scripts/words-tables.ts, MODULES-263). */
 const GOLDEN: readonly (readonly [string, string])[] = [
   ["drink", "飲む"],
   ["walk", "歩く"],

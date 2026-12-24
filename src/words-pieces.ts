@@ -143,7 +143,7 @@ function indexLines(lines: readonly string[], keyOfLine: (line: string) => strin
   return index;
 }
 
-/** How wide an entry's number is as a key: base 36, five characters, so that the keys sort as the numbers do. Mirrors scripts/words-entries.mjs. */
+/** How wide an entry's number is as a key: base 36, five characters, so that the keys sort as the numbers do. Mirrors scripts/words-entries.ts. */
 export const ENTRY_KEY_WIDTH = 5;
 /** What an entry is looked up by, in the pieces of the whole entries and of the examples. */
 export const entryKey = (id: number): string => id.toString(36).padStart(ENTRY_KEY_WIDTH, "0");

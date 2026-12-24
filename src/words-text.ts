@@ -82,7 +82,7 @@ export function foldKana(text: string): string {
 }
 
 /**
- * What the tables are keyed by, which scripts/words-parse.mjs makes the same way: a written form as NFKC makes it (so １人 and 1人
+ * What the tables are keyed by, which scripts/words-parse.ts makes the same way: a written form as NFKC makes it (so １人 and 1人
  * are one key), and a reading as that folded to hiragana.
  */
 export const formKey = (text: string): string => (PLAIN.test(text) ? text : text.normalize("NFKC"));
@@ -103,7 +103,7 @@ export function keyOf(text: string): string {
 
 /**
  * Words too common in English glosses to find anything by: they are not indexed and are left out of a query. The same list as
- * `STOP_WORDS` in scripts/words-tables.mjs, which a test holds to this one.
+ * `STOP_WORDS` in scripts/words-tables.ts, which a test holds to this one.
  */
 export const STOP_WORDS: readonly string[] = [
   "a",
@@ -144,7 +144,7 @@ export function termsInOrder(text: string): string[] {
   return found.filter((term) => !STOPPED.has(term));
 }
 
-/** A gloss without its asides: "water (esp. cool or cold)" is "water", and the asides inside asides go too. The same rule as `withoutAsides` in scripts/words-tables.mjs. */
+/** A gloss without its asides: "water (esp. cool or cold)" is "water", and the asides inside asides go too. The same rule as `withoutAsides` in scripts/words-tables.ts. */
 export function withoutAsides(gloss: string): string {
   let text = gloss;
   for (let before = ""; before !== text; ) {
@@ -154,7 +154,7 @@ export function withoutAsides(gloss: string): string {
   return text;
 }
 
-/** The terms of an English text, once each: the same rule as `termsOf` in scripts/words-tables.mjs, which a test holds to it. */
+/** The terms of an English text, once each: the same rule as `termsOf` in scripts/words-tables.ts, which a test holds to it. */
 export function termsOf(text: string): string[] {
   return [...new Set(termsInOrder(text))];
 }

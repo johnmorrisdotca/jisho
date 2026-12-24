@@ -98,7 +98,7 @@ const file = ({
   body,
 }: Record<"summary" | "imports" | "type" | "name" | "body", string>) => `${imports}
 /**
- * ${summary} Written by \`scripts/build-strokes.mjs\` from KanjiVG ${RELEASE}, never edited by hand.
+ * ${summary} Written by \`scripts/build-strokes.ts\` from KanjiVG ${RELEASE}, never edited by hand.
  *
 ${LICENCE}
  */
