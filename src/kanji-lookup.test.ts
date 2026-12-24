@@ -3,7 +3,8 @@ import { describe, expect, it } from "vitest";
 
 import { GRADES } from "./data/grades.data.ts";
 import { JLPT } from "./data/jlpt.data.ts";
-import { type JlptLevel, kanjiOfGrade, kanjiOfLevel, type SchoolGrade } from "./index.ts";
+import { KANJI } from "./data/kanji.data.ts";
+import { type JlptLevel, kanjiOfGrade, kanjiOfLevel, readKanji, type SchoolGrade, searchKanji } from "./index.ts";
 
 describe("a grade or a level no table has", () => {
   it("has no kanji, whatever it is called", () => {
@@ -11,5 +12,25 @@ describe("a grade or a level no table has", () => {
       expect(kanjiOfGrade(GRADES, asked as unknown as SchoolGrade)).toEqual([]);
       expect(kanjiOfLevel(JLPT, asked as unknown as JlptLevel)).toEqual([]);
     }
+  });
+});
+
+describe("a search of the kanji table", () => {
+  const kanji = readKanji(KANJI);
+  const found = (text: string) => searchKanji(kanji, text).map((one) => one.kanji);
+
+  it("finds a reading in either kana, however it was typed", () => {
+    for (const typed of ["にち", "ﾆﾁ"]) expect(found(typed)).toEqual(found("ニチ"));
+    expect(found("か\u3099く")).toEqual(found("がく"));
+    expect(found("がく").length).toBeGreaterThan(0);
+  });
+
+  it("finds a kanji typed with a variation selector, and a compatibility ideograph as itself", () => {
+    expect(found("葛\u{E0100}")[0]).toBe("葛");
+    expect(found("\uFA19")[0]).toBe("\uFA19");
+  });
+
+  it("does not take the marks of a reading alone for every kanji", () => {
+    expect(found("--")).toEqual([]);
   });
 });

@@ -4,6 +4,8 @@
  * read them, and no data.
  */
 
+import { foldKana } from "./words-text.ts";
+
 export { VERSION } from "./version.ts";
 
 /**
@@ -322,16 +324,23 @@ export function kanjiIn(text: string): string[] {
  * ```
  */
 export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
-  const needle = text.trim().toLowerCase();
+  // NFKC would turn a compatibility ideograph of the table into another character, so a kanji is matched as it was typed.
+  const typed = text.trim().replace(/[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/gu, "");
+  const needle = typed.normalize("NFKC").toLowerCase();
   if (needle === "") return [];
+  const sound = (reading: string) => foldKana(reading.replace(/[.-]/g, ""));
+  const said = sound(needle);
   const words = (one: Kanji) => [...one.meanings, ...one.meaningsFr].map((word) => word.toLowerCase());
   const commonestFirst = (a: Kanji, b: Kanji) => (a.frequency ?? Infinity) - (b.frequency ?? Infinity);
-  const exact = kanji.filter((one) => one.kanji === needle || words(one).includes(needle)).sort(commonestFirst);
+  const character = kanji.some((one) => one.kanji === typed) ? typed : needle;
+  const exact = kanji
+    .filter((one) => one.kanji === character || words(one).includes(needle))
+    .sort(commonestFirst);
+  const first = new Set(exact);
   const held = kanji.filter(
     (one) =>
-      !exact.includes(one) &&
-      (one.on.includes(needle) ||
-        one.kun.some((kun) => kun.replace(/[.-]/g, "").includes(needle)) ||
+      !first.has(one) &&
+      ((said !== "" && (one.on.some((on) => sound(on) === said) || one.kun.some((kun) => sound(kun).includes(said)))) ||
         words(one).some((word) => word.includes(needle))),
   );
   return [...exact, ...held.sort(commonestFirst)];
