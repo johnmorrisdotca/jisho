@@ -105,7 +105,7 @@ console.log(withoutMarks(wordsOf(words,"かみ"),["arch","obs"]).map((one)=>one.
 | --- | --- | --- |
 | 入力された言葉の意味、目にした単語、少数の単語 | `loadWords` | 読みなら約25 kB（gzip）のチャンクが一つ。表記なら、索引の約30 kBのチャンクが一つと、行の約25 kBのチャンクが一つ |
 | JMdictにあるすべてを知りたい | `loadWords(…, { mode: "unfiltered" })` | 同じものに加え、読みなら約19 kBのチャンクを一つ追加で取得 |
-| 多数の単語（よく使う語だけ） | `loadCommonWords`、または`words-common`の`readCommonWords(COMMON_WORDS)` | 約820 kB（gzip）の表が一つ。そのあとの検索は待たずに答える |
+| 多数の単語（よく使う語だけ） | `loadCommonWords`、または`words-common`の`readCommonWords(COMMON_WORDS)` | 約940 kB（gzip）の表が一つ。そのあとの検索は待たずに答える |
 | 英語の意味から単語を探す | `findByMeaning` | その語の索引のチャンク（約15 kB、gzip）が一つと、見つかった単語ごとに辞書のチャンクが一つ。`water`で10語取得すると約160 kB、`walk`で10語取得すると最大約250 kB（gzip） |
 | 漢字から単語を探す | `wordsWithKanji` | 同じく、その漢字の索引のチャンクと、単語ごとのチャンク。「山」で10語取得すると約190 kB（gzip） |
 | ローマ字 | `loadWords(…, { romaji: true })` | 読み替えたかなと同じ。長音は複数に読めるので、チャンクが数個増えることがある |

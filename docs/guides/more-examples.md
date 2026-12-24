@@ -205,9 +205,9 @@ console.log(wordsOf(second, "いぬ")[0]?.written); // 犬
 
 ### Many common words at once / よく使う単語をまとめて取得する
 
-The common words are one table of about 820 kB gzipped, for a page that looks up many and needs none of the rare ones.
+The common words are one table of about 940 kB gzipped, for a page that looks up many and needs none of the rare ones.
 
-よく使う単語は、gzip圧縮後で約820 kBの一つの表になっています。多くの単語を引く一方で、まれな単語は必要ないページで使えます。
+よく使う単語は、gzip圧縮後で約940 kBの一つの表になっています。多くの単語を引く一方で、まれな単語は必要ないページで使えます。
 
 ```ts
 import { loadCommonWords, meaningOf } from "@johnmorrisdotca/jisho/words";

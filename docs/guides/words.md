@@ -105,7 +105,7 @@ Each of these has a guide of its own:
 | --- | --- | --- |
 | The meaning of a guess, a word you meet, a few words | `loadWords` | One piece of about 25 kB gzipped for a reading; for a written form, one piece of about 30 kB for the index and then one of about 25 kB for the rows |
 | The same for everything JMdict says | `loadWords(…, { mode: "unfiltered" })` | The same, and one more piece of about 19 kB for a reading |
-| Many words, all common ones | `loadCommonWords`, or `readCommonWords(COMMON_WORDS)` with `words-common` | One table of about 820 kB gzipped; a lookup then waits for nothing |
+| Many words, all common ones | `loadCommonWords`, or `readCommonWords(COMMON_WORDS)` with `words-common` | One table of about 940 kB gzipped; a lookup then waits for nothing |
 | Words by English meaning | `findByMeaning` | The index piece for the term, about 15 kB gzipped, and one piece of the dictionary for each word found: about 160 kB gzipped for 10 words of `water`, up to about 250 kB for 10 of `walk` |
 | Words with a kanji | `wordsWithKanji` | The same: the index piece for the kanji, and a piece for each word, about 190 kB gzipped for 10 words of 山 |
 | Romaji | `loadWords(…, { romaji: true })` | The same as the kana it reads as; a long vowel can read as more than one, so a few pieces more |

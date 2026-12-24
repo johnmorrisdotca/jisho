@@ -80,7 +80,7 @@ const held = new Map<WordsMode, ReturnType<typeof loadCommonWords>>();
 /**
  * The common words nearest to a text that may have a typo in it, the exact ones first and then those one slip away, the commonest first.
  * `kamii` suggests かみ, `gakko` suggests 学校 and `にほんこ` suggests 日本語; a text of kanji suggests nothing, because a kanji is not
- * a slip away from another. It covers the 26,000 common words, from one table of about 800 kB gzipped that it fetches once (a second
+ * a slip away from another. It covers the 26,000 common words, from one table of about 940 kB gzipped that it fetches once (a second
  * in unfiltered mode), and it is for a lookup that found nothing, not for every lookup.
  *
  * @param text - Romaji or kana, with a slip in it or not.
