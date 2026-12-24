@@ -10,6 +10,7 @@ All notable changes to this project are written here. The format follows
 
 - The demo says at the top what the page is, with a way home, and credits its data above the footer; the embed page shows a small credit line. / デモの上部にページの内容とホームへのリンクを、フッターの上にデータの出典を表示します。埋め込みページには出典を小さく表示します。
 - The words and the example sentences are made again from JMdict of 2026-12-24: 557 entries more, 7 fewer and 1,602 changed, and 44,841 example sentences where there were 32,434. / 単語と例文を2026-12-24のJMdictから作り直しました。項目は557件増え、7件減り、1,602件が変わりました。例文は32,434件から44,841件になりました。
+- The site has a site map, so search engines can find every page. / サイトマップを追加し、検索エンジンがすべてのページを見つけられるようにしました。
 
 ### Fixed
 
