@@ -272,5 +272,7 @@ describe("the usual word of a written form, in the dictionary itself", () => {
   it("comes first among the words with a kanji and in a text that is read", async () => {
     expect((await wordsWithKanji("米", { limit: 20 }))[0]?.reading).not.toBe("メートル");
     expect((await readText("彼は来た。")).tokens[0]?.reading).toBe("かれ");
+    expect((await readText("風")).tokens[0]?.reading).toBe("かぜ");
+    expect((await wordsWithKanji("詩"))[0]?.reading).toBe("し");
   });
 });
