@@ -95,6 +95,24 @@ function kuruReading(rest: string): string {
   return /^(?:る|れ)/.test(rest) ? "く" : "き";
 }
 
+const unshaped = (text: string) => [...text].filter((one) => !SELECTOR.test(one)).join("");
+
+/** The pieces with the text's own selectors back in them, each after the character it shapes. */
+function reshaped(parts: readonly FuriganaPart[], text: string): FuriganaPart[] {
+  const characters = [...text];
+  let at = 0;
+  const selectors = () => {
+    let held = "";
+    while (SELECTOR.test(characters[at] ?? "")) held += characters[at++];
+    return held;
+  };
+  return parts.map((part) => {
+    let held = selectors();
+    for (const _ of part.text) held += `${characters[at++] ?? ""}${selectors()}`;
+    return { ...part, text: held };
+  });
+}
+
 /**
  * The pieces of a word as it is written in a text, which may be a conjugated form of the dictionary form it was found by: 食べなかった
  * from 食べる (たべる) is 食 (た) and べなかった. Conjugation changes the end of a word, so the pieces of the dictionary form hold as far
@@ -113,6 +131,9 @@ function kuruReading(rest: string): string {
  */
 export function furiganaOfSurface(surface: string, base: string, reading: string): FuriganaPart[] {
   if (surface === base) return furiganaOf(base, reading);
+  // A variation selector only picks a shape, so the two spellings are compared without theirs.
+  if (SELECTOR.test(surface) || SELECTOR.test(base))
+    return reshaped(furiganaOfSurface(unshaped(surface), unshaped(base), reading), surface);
   const characters = [...surface];
   const dictionary = [...base];
   const shared = characters.findIndex((one, at) => one !== dictionary[at]);

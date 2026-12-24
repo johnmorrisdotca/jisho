@@ -103,3 +103,22 @@ describe("a reading that does not hold the kana of its word", () => {
     expect(furiganaOf("の上", "のうえ")).toEqual([{ text: "の" }, { text: "上", reading: "うえ" }]);
   });
 });
+
+describe("a conjugated word with a variation selector", () => {
+  const selector = "\u{E0100}";
+
+  it("reads 来 as the word without the selector does", () => {
+    expect(furiganaOfSurface(`来${selector}た`, "来る", "くる")).toEqual([
+      { text: `来${selector}`, reading: "き" },
+      { text: "た" },
+    ]);
+    expect(furiganaOfSurface(`来${selector}ない`, "来る", "くる")[0]).toEqual({ text: `来${selector}`, reading: "こ" });
+  });
+
+  it("keeps the selector with its kanji", () => {
+    expect(furiganaOfSurface(`叱${selector}った`, "叱る", "しかる")).toEqual([
+      { text: `叱${selector}`, reading: "しか" },
+      { text: "った" },
+    ]);
+  });
+});
