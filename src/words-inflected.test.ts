@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { GOLDEN } from "./deinflect-golden.fixture.ts";
-import { findInflected, inflectedOf, loadCommonWords, loadWords } from "./words.ts";
+import { findInflected, inflectedOf, loadCommonWords, loadWords, wordsOf } from "./words.ts";
 
 const same = (left: readonly string[], right: readonly string[]) => left.join(", ") === right.join(", ");
 
@@ -137,5 +137,13 @@ describe("inflectedOf", () => {
     const keys = found.map((one) => `${one.word.reading}${one.word.written}${one.word.meaning}`);
     expect(new Set(keys).size).toBe(keys.length);
     expect(found.filter((one) => one.word.reading === "いく").every((one) => same(one.path, ["te"]))).toBe(true);
+  });
+});
+
+describe("two entries that read, look and mean the same", () => {
+  it("are both given, as wordsOf gives them", async () => {
+    const words = await loadWords("閻魔", { inflected: true });
+    expect(inflectedOf(words, "閻魔").map((one) => one.word.id)).toEqual(wordsOf(words, "閻魔").map((one) => one.id));
+    expect(inflectedOf(words, "閻魔")).toHaveLength(2);
   });
 });

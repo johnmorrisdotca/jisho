@@ -65,3 +65,10 @@ describe("what it does not do", () => {
     await expect(suggestWords("kami", { block: "神" as never })).rejects.toThrow(TypeError);
   });
 });
+
+describe("two entries with one written form and reading", () => {
+  it("are both suggested", async () => {
+    const all = await suggestWords("そば", { limit: 20 });
+    expect(all.filter((one) => one.word.written === "そば").length).toBeGreaterThan(1);
+  });
+});

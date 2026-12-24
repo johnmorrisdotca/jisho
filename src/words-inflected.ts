@@ -48,7 +48,7 @@ export function inflectedOf(words: Words, text: string, options: LookupOptions =
   const found: InflectedWord[] = [];
   const seen = new Set<string>();
   const add = (word: Word, form: string, path: readonly string[]) => {
-    const key = `${word.reading}\t${word.written}\t${word.kinds}\t${word.meaning}`;
+    const key = `${word.id}\t${word.reading}\t${word.written}\t${word.kinds}\t${word.meaning}`;
     if (seen.has(key)) return;
     seen.add(key);
     found.push({ word, form, path });

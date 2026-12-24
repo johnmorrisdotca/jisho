@@ -122,7 +122,7 @@ export async function suggestWords(
   const found = new Map<string, Suggestion>();
   for (const { reading, distance } of candidates) {
     for (const word of wordsOf(words, reading)) {
-      const key = `${word.written}\t${word.reading}`;
+      const key = `${word.id}\t${word.written}\t${word.reading}`;
       const known = found.get(key);
       if (known === undefined || known.distance > distance) found.set(key, { word, distance });
     }
