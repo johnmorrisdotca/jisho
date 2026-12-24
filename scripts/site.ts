@@ -55,6 +55,16 @@ const FRAME_TEXTS = {
   },
 };
 
+const header = familyHeader({
+  id,
+  links: [
+    { href: "docs/index.html", say: "pageDocs" },
+    { href: "api.html", say: "pageApi" },
+  ],
+});
+// The Help switch is one of this page's own settings, so it stands in the page's row of choices, not in the Menu.
+const [help] = /<button [^>]*data-help-switch[^>]*><\/button>/.exec(header)!;
+
 // The page is demo/index.html; each <!-- family:key --> in it is replaced by the text below.
 const pageParts = {
   head: familyHead({
@@ -67,13 +77,8 @@ const pageParts = {
   }),
   thumbnail: thumbnailHead(pkg, { alt: ALT }),
   icon: ICON,
-  header: familyHeader({
-    id,
-    links: [
-      { href: "docs/index.html", say: "pageDocs" },
-      { href: "api.html", say: "pageApi" },
-    ],
-  }),
+  header: header.replace(help, ""),
+  help,
   unreviewed: familyUnreviewed({ id }),
   uses: uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
   footer: familyFooter({ id }),

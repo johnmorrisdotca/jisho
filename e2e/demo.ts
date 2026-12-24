@@ -10,31 +10,32 @@ async function tap(target: Locator) {
   else await target.click();
 }
 
-/** The page's language, chosen in the header's Menu, which is then closed so the next tap lands where it is aimed. */
+/** The page's language, chosen from the header's language button. */
 async function tapLanguage(page: Page, code: string) {
-  const opener = page.locator('kazoku-menu.fam-menu button.opener[part="opener"]');
-  if ((await opener.getAttribute("aria-expanded")) !== "true") await tap(opener);
   await tap(page.locator("kazoku-language-picker button.opener"));
   await tap(page.locator(`kazoku-language-picker [data-v="${code}"]`));
-  await page.keyboard.press("Escape");
 }
 
 async function sound(page: Page, errors: readonly string[]) {
   const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(over, "the page scrolls sideways").toBeLessThanOrEqual(0);
-  const small = await page.evaluate(() =>
-    [
-      ...document.querySelectorAll(
-        ".jisho-grid button, .jisho-token, .jisho-alike button, .jisho-examples button, .jisho-word-form button, .jisho-word-kanji button, .jisho-card dd button, .fam-seg button, input",
-      ),
-    ]
-      .filter((el) => {
-        const box = el.getBoundingClientRect();
-        return box.width > 0 && box.height > 0 && (box.width < 44 || box.height < 44);
-      })
-      .map((el) => el.textContent),
+  // The family's controls are 44px for a finger; with a mouse they are 36px, and 30px for a choice inside a row.
+  const [wide, high] = test.info().project.use.hasTouch === true ? [44, 44] : [36, 30];
+  const small = await page.evaluate(
+    ([wide, high]) =>
+      [
+        ...document.querySelectorAll(
+          ".jisho-grid button, .jisho-token, .jisho-alike button, .jisho-examples button, .jisho-word-form button, .jisho-word-kanji button, .jisho-card dd button, .fam-seg button, input",
+        ),
+      ]
+        .filter((el) => {
+          const box = el.getBoundingClientRect();
+          return box.width > 0 && box.height > 0 && (box.width < wide || box.height < high);
+        })
+        .map((el) => el.textContent),
+    [wide, high] as const,
   );
-  expect(small, "something to press is under 44px").toEqual([]);
+  expect(small, `something to press is under ${wide}x${high}px`).toEqual([]);
   expect(errors, "the page complained").toEqual([]);
 }
 

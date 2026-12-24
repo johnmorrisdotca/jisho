@@ -11,17 +11,11 @@
 .setup .fam-row {
   gap: 8px 14px;
 }
-.fam-seg button {
-  min-width: 44px;
+kazoku-page-header {
+  margin-bottom: 12px;
 }
 .jisho-input {
-  min-height: 44px;
-  min-width: 0;
   flex: 1 1 12rem;
-  padding: 0 12px;
-  border: 1px solid var(--rule);
-  border-radius: 10px;
-  background: transparent;
 }
 .jisho-board {
   display: grid;
@@ -84,24 +78,13 @@
   align-items: center;
   gap: 8px 14px;
 }
-.jisho-word-form .fam-button {
-  min-height: 44px;
-  min-width: 44px;
-}
 .jisho-examples {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
 }
 .jisho-examples button {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 12px;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: transparent;
   font-size: 1.1rem;
-  cursor: pointer;
 }
 .jisho-words {
   display: grid;
@@ -153,16 +136,8 @@
   gap: 4px;
   margin-top: 4px;
 }
-.jisho-word-kanji button,
-.jisho-card dd > button {
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 10px;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: transparent;
+.jisho-word-kanji button {
   font-size: 1.1rem;
-  cursor: pointer;
 }
 .jisho-big {
   font-size: 4.5rem;
@@ -188,13 +163,7 @@
   gap: 4px;
 }
 .jisho-alike button {
-  min-width: 44px;
-  min-height: 44px;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: transparent;
   font-size: 1.2rem;
-  cursor: pointer;
 }
 .more {
   display: grid;
@@ -225,13 +194,6 @@
 .uses code {
   overflow-wrap: anywhere;
 }
-/* Keep navigation width stable across languages. */
-header nav a[data-say="pageDocs"] {
-  inline-size: 8rem;
-  justify-content: center;
-  flex: none;
-}
-
 .jisho-reader-form {
   display: grid;
   gap: 8px;
@@ -240,13 +202,10 @@ header nav a[data-say="pageDocs"] {
 .jisho-textarea {
   width: 100%;
   min-height: 7rem;
-  padding: 10px 12px;
-  resize: vertical;
-  font: inherit;
   font-size: 1.1rem;
-  color: inherit;
 }
 .jisho-reader-examples button {
+  padding-block: 4px;
   text-align: left;
   font-size: 1rem;
 }
@@ -322,19 +281,6 @@ header nav a[data-say="pageDocs"] {
 }
 .jisho-entry-button {
   justify-self: start;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 0 12px;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: transparent;
-  font: inherit;
-  cursor: pointer;
-}
-.jisho-entry-button[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--page);
-  border-color: var(--ink);
 }
 .jisho-entry-title {
   margin: 0;
@@ -377,8 +323,8 @@ header nav a[data-say="pageDocs"] {
   color: var(--muted);
 }
 .jisho-link {
-  min-height: 44px;
-  min-width: 44px;
+  min-height: var(--control-height);
+  min-width: var(--control-height);
   padding: 0 8px;
   border: 0;
   background: transparent;
@@ -446,12 +392,6 @@ header nav a[data-say="pageDocs"] {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-}
-kazoku-embed-panel {
-  --kazoku-ink: var(--ink);
-  --kazoku-surface: var(--surface);
-  --kazoku-line: var(--rule);
-  --kazoku-accent: var(--accent);
 }
 .jisho-embed-options {
   display: grid;
