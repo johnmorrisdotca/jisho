@@ -10,12 +10,12 @@ import {
   meaningOf,
   onlyWords,
   readCommonWords,
+  readText,
   searchMeanings,
   withoutMarks,
   withoutWords,
   wordsOf,
   wordsWithKanji,
-  readText,
 } from "./words.ts";
 import { keyOf, normalizeText } from "./words-text.ts";
 
