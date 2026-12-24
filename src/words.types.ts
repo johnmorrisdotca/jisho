@@ -204,6 +204,12 @@ export type WordRow = {
   readonly priority: string;
   /** The number JMdict gives the entry, or undefined for a row that does not say. */
   readonly id: number | undefined;
+  /**
+   * What puts a written form of the row behind another word written the same: a digit for each form (`0` a usual one, `1` a
+   * further spelling, `2` a rare one or a rare reading of it), then `b` for a row that first means a suffix, a prefix or a
+   * counter. Absent when every form is a usual one.
+   */
+  readonly aside?: string;
 };
 
 /**

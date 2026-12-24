@@ -30,6 +30,7 @@ import {
   termsOf,
   withoutAsides,
 } from "../scripts/words-tables.ts";
+import { wordsOf } from "./words-lookup.ts";
 import { priorityTags, rankOfTags, readRow } from "./words-rows.ts";
 import {
   STOP_WORDS as TS_STOP_WORDS,
@@ -213,7 +214,7 @@ describe("what safe mode leaves out", () => {
       ),
     );
     expect(first?.forms).toEqual(["抜かす", "吐かす"]);
-    expect(first?.clean).toEqual({ forms: ["抜かす"], senses: [{ marks: [], glosses: ["to omit"] }] });
+    expect(first?.clean).toEqual({ aside: "", forms: ["抜かす"], senses: [{ marks: [], glosses: ["to omit"] }] });
     expect(second?.clean?.forms).toEqual(["抜かす"]);
     const [a, b] = rowsOfEntry(
       entry(
@@ -616,5 +617,47 @@ describe("a sense limited to one reading", () => {
       ),
     );
     expect(rows.map((row) => row.senses.map((one) => one.glosses[0]))).toEqual([["both", "only the first"], ["both"]]);
+  });
+});
+
+describe("the usual way a word is written", () => {
+  const made = (id: number, body: string) => rowsOfEntry(`\n<ent_seq>${id}</ent_seq>\n${body}\n`)[0]!;
+  const form = (text: string, priority?: string, info?: string) =>
+    `<k_ele><keb>${text}</keb>${info === undefined ? "" : `<ke_inf>&${info};</ke_inf>`}${priority === undefined ? "" : `<ke_pri>${priority}</ke_pri>`}</k_ele>`;
+  const read = (text: string, priority?: string) =>
+    `<r_ele><reb>${text}</reb>${priority === undefined ? "" : `<re_pri>${priority}</re_pri>`}</r_ele>`;
+  // A metre is written 米 only rarely, "-ian" is a suffix, and 風 is one further spelling of "swing".
+  const metre = made(1, `${form("米", undefined, "rK")}${read("メートル", "nf01")}${sense(["n"], [], ["metre"])}`);
+  const rice = made(2, `${form("米", "nf05")}${read("こめ", "nf05")}${sense(["n"], [], ["rice"])}`);
+  const ian = made(3, `${form("人", "ichi1")}${read("じん", "ichi1")}${sense(["suf"], [], ["-ian"])}`);
+  const person = made(4, `${form("人", "ichi1")}${read("ひと", "ichi1")}${sense(["n"], [], ["person"])}`);
+  const swing = made(5, `${form("振り", "nf01")}${form("風")}${read("ふり", "nf01")}${sense(["n"], [], ["swing"])}`);
+  const wind = made(6, `${form("風", "nf02")}${read("かぜ", "nf02")}${sense(["n"], [], ["wind"])}`);
+  const rows = [metre, swing, wind, rice, ian, person];
+  const readingsOf = (text: string) => {
+    const held = rows.filter((row) => row.forms.includes(text)).map((row) => readRow(packRow(row)));
+    const words = { scope: "all" as const, entries: new Map([[text, held]]) };
+    return wordsOf(words as never, text).map((word) => word.reading);
+  };
+
+  it("says in the row which forms are further spellings or rare, and which words only join another", () => {
+    expect([metre.aside, rice.aside, ian.aside, person.aside, swing.aside]).toEqual(["2", "", "0b", "", "01"]);
+    expect(readRow(packRow(metre))).toMatchObject({ forms: ["米"], id: 1, aside: "2", priority: "01" });
+    expect(packRow(rice)).not.toContain("^");
+  });
+
+  it("puts a word that is usually written so before a commoner one that rarely is", () => {
+    expect(readingsOf("米")).toEqual(["こめ", "メートル"]);
+    expect(readingsOf("風")).toEqual(["かぜ", "ふり"]);
+    expect(readingsOf("振り")).toEqual(["ふり"]);
+  });
+
+  it("puts a word that stands alone before a suffix as common", () => {
+    expect(readingsOf("人")).toEqual(["ひと", "じん"]);
+  });
+
+  it("gives a kanji's index the words usually written with it first", () => {
+    const { kanji } = indexesOf([metre, swing, wind, rice]);
+    expect(Object.fromEntries(kanji)).toMatchObject({ 米: "米\tこめ|メートル", 風: "風\tかぜ|ふり" });
   });
 });

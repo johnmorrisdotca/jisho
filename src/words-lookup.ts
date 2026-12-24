@@ -2,7 +2,7 @@
 
 import { kanaFromRomaji } from "./romaji.ts";
 import type { LookupOptions, Word, WordRow, Words } from "./words.types.ts";
-import { listed, shown, shownAs, wordOf } from "./words-rows.ts";
+import { listed, shown, shownAs, usualFirst, wordAs, wordOf } from "./words-rows.ts";
 import { isKana, keyOf } from "./words-text.ts";
 
 /** The keys a text is kept under: itself, or, asked as romaji, each kana it could read as. */
@@ -16,7 +16,8 @@ export function keysFor(text: string, romaji: boolean | undefined): string[] {
  * The words for a text that has been loaded, the commonest first.
  *
  * A text of kana alone is a reading, and hiragana and katakana find the same words (カミ finds かみ). Any other text is a written
- * form. The text is made plain first (`normalizeText`): full-width and half-width, stray spaces and invisible characters make no
+ * form, and among the words written so, those that usually are come first, then the commonest: 米 is こめ (rice) before メートル,
+ * which is rarely written 米. The text is made plain first (`normalizeText`): full-width and half-width, stray spaces and invisible characters make no
  * difference. With `romaji: true`, a text of Latin letters is read as romaji, as it must have been loaded. Nothing here waits: a
  * text that was not loaded is a mistake in the caller, so it throws instead of answering with no words, which would say the
  * dictionary has none.
@@ -47,14 +48,14 @@ export function wordsOf(words: Words, text: string, options: LookupOptions = {})
     for (const row of rows) {
       if (seen.has(row)) continue;
       seen.add(row);
-      found.push(wordOf(row, asked ? shownAs(row, key) : shown(row)));
+      found.push(asked ? wordAs(row, shownAs(row, key)) : wordOf(row, shown(row)));
     }
   }
-  return listed(found, words).sort((a, b) => a.rank - b.rank);
+  return listed(found, words).sort(usualFirst);
 }
 
 /**
- * The meaning of the commonest word a text has, or null: a text with no word, or none that the mode and the lists let through,
+ * The meaning of the first word `wordsOf` gives for a text, or null: a text with no word, or none that the mode and the lists let through,
  * has no meaning, and the answer is never a placeholder.
  *
  * @param words - What `loadWords` or `loadCommonWords` gave back.

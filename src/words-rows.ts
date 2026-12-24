@@ -108,9 +108,10 @@ export function readRow(line: string): WordRow {
   const [reading = "", forms = "", whole = "", ...senses] = line.split("\t");
   const tail = senses.at(-1);
   const tags = tail?.startsWith(TAG_FIELD) ? senses.pop()?.slice(TAG_FIELD.length).split(",") : undefined;
-  const numbered = whole.indexOf("#");
-  const stored = numbered === -1 ? whole : whole.slice(0, numbered);
-  const id = numbered === -1 ? undefined : Number.parseInt(whole.slice(numbered + 1), 36);
+  const [plain = "", aside] = whole.split("^");
+  const numbered = plain.indexOf("#");
+  const stored = numbered === -1 ? plain : plain.slice(0, numbered);
+  const id = numbered === -1 ? undefined : Number.parseInt(plain.slice(numbered + 1), 36);
   const at = stored.indexOf("~");
   const flags = at === -1 ? stored : stored.slice(0, at);
   return Object.freeze({
@@ -122,6 +123,7 @@ export function readRow(line: string): WordRow {
     usuallyKana: flags.includes("U"),
     priority: at === -1 ? "" : stored.slice(at + 1),
     id,
+    ...(aside === undefined ? {} : { aside }),
   });
 }
 
@@ -151,6 +153,38 @@ export function wordOf(row: WordRow, written: string): Word {
     priority,
     ...(row.id === undefined ? {} : { id: row.id }),
   };
+}
+
+/**
+ * How far back a written form puts a word, before how common the word is: 0 for a usual form of a ranked word, 1 for a further
+ * spelling of one, 2 for any form of a word with no rank, 3 for a rare one.
+ */
+export function formLevel(rank: number, mark: string): number {
+  if (mark === "2") return 3;
+  if (rank >= UNRANKED) return 2;
+  return mark === "1" ? 1 : 0;
+}
+
+const LEVEL = 1_000_000;
+/** The place of a word found by a written form that is not simply its rank's. Kept beside the word, which stays as it was. */
+const PLACES = new WeakMap<Word, number>();
+const placeOf = (rank: number, mark: string, bound: boolean) =>
+  formLevel(rank, mark) * LEVEL + rank * 2 + (bound ? 1 : 0);
+
+/** A row as the word a lookup by a written form gives: `wordOf`, with the place `usualFirst` puts it in. */
+export function wordAs(row: WordRow, written: string): Word {
+  const word = wordOf(row, written);
+  if (row.aside !== undefined)
+    PLACES.set(word, placeOf(word.rank, row.aside[row.forms.indexOf(written)] ?? "0", row.aside.endsWith("b")));
+  return word;
+}
+
+/**
+ * Orders the words one written form has: those it is a usual way to write first, then by rank, and of equal rank one that first
+ * means a suffix, a prefix or a counter after one that does not. Words found by their reading are ordered by rank alone.
+ */
+export function usualFirst(a: Word, b: Word): number {
+  return (PLACES.get(a) ?? placeOf(a.rank, "0", false)) - (PLACES.get(b) ?? placeOf(b.rank, "0", false));
 }
 
 /** The words of some rows with the consumer's lists laid over them: the block list, then the allow list. Nothing is applied unless it was given. */

@@ -57,6 +57,8 @@ export const SENSE_BREAK = "¦";
  * marks on a reading keep it, behind the regular ones, because a game that takes any kana as a guess is owed what it means.
  */
 export const SKIPPED_FORM_INFO = new Set(["sK", "iK", "oK", "sk", "ik", "ok"]);
+/** The parts of speech of a meaning a word has only as part of another: a suffix, a prefix or a counter. */
+const BOUND = new Set(["suf", "n-suf", "pref", "ctr", "n-pref"]);
 const BAND_SIZE = 500;
 /** The rank of a word JMdict puts in no frequency list at all. */
 export const UNRANKED = 100_000;
@@ -161,8 +163,13 @@ export function entriesOf(xml: string) {
  * The rows of one entry: one for each reading it has, a reading JMdict calls irregular or outdated last. Each is an object with the
  * reading, the written forms that go with it (best first, none for a word with no kanji), the first senses, each with its
  * glosses (the plain one first) and the marks JMdict gives it (`misc`, `field` and `dial`), the kinds of word, whether JMdict calls
- * it common, whether it is usually written in kana (by its first sense), the rank, and `clean`: the row as safe mode has it,
- * or null when nothing of it is left.
+ * it common, whether it is usually written in kana (by its first sense), the rank, `aside` (see below), and `clean`: the row as
+ * safe mode has it, or null when nothing of it is left.
+ *
+ * `aside` says what puts a written form of the row behind another word written the same: a digit for each form, "1" for a form
+ * that is neither the entry's first nor tagged with a priority, "2" for one JMdict calls rarely used (`rK`) or one read in an
+ * irregular or outdated way, else "0"; then "b" when the first sense is only a suffix, a prefix or a counter. Empty when
+ * there is nothing to say.
  *
  * A sense JMdict marks vulgar, X-rated, sensitive or derogatory, or whose gloss names sex or the sex trade, is left out of `clean`, with the written forms that only such a
  * sense applies to (a sense JMdict limits to some forms, with `stagk`, does not carry the others), and the reading that only such
@@ -217,6 +224,16 @@ export function rowsOfEntry(entry: string) {
   const kinds = kindLetters(senses.flatMap((sense) => sense.pos));
   // The first sense decides how the word is shown: 犬 has a later sense that is usually in kana, and is still 犬.
   const usuallyKana = senses[0]?.usuallyKana ?? false;
+  const asideOf = (written: readonly string[], sense: (typeof senses)[number], irregular: boolean) => {
+    const marks = written.map((text) => {
+      const form = forms.find((one) => one.text === text)!;
+      if (irregular || form.info.includes("rK")) return "2";
+      return form !== forms[0] && form.priorities.length === 0 ? "1" : "0";
+    });
+    const bound = sense.pos.length > 0 && sense.pos.every((one) => BOUND.has(one));
+    const said = `${marks.join("")}${bound ? "b" : ""}`;
+    return written.length === 0 || /^0*$/.test(said) ? "" : said;
+  };
   const rank = rankOf(priorities);
   // The forms JMdict tags common come first; the rest keep the dictionary's own order.
   const ordered = [
@@ -232,15 +249,13 @@ export function rowsOfEntry(entry: string) {
           .filter((form) => reading.only.length === 0 || reading.only.includes(form.text))
           .map((form) => form.text);
     const fit = own.filter((sense) => !sense.unfit);
+    const fitForms = written.filter((form) =>
+      fit.some((sense) => sense.onlyForms.length === 0 || sense.onlyForms.includes(form)),
+    );
     const clean =
       fit.length === 0
         ? null
-        : {
-            forms: written.filter((form) =>
-              fit.some((sense) => sense.onlyForms.length === 0 || sense.onlyForms.includes(form)),
-            ),
-            senses: shown(fit),
-          };
+        : { forms: fitForms, senses: shown(fit), aside: asideOf(fitForms, fit[0]!, reading.irregular) };
     return {
       id,
       reading: reading.text,
@@ -253,6 +268,7 @@ export function rowsOfEntry(entry: string) {
       priority: reading.irregular ? "" : priorityOf(priorities),
       usuallyKana,
       rank: reading.irregular ? UNRANKED + 1 : rank,
+      aside: own[0] === undefined ? "" : asideOf(written, own[0], reading.irregular),
     };
   });
 }
@@ -288,12 +304,12 @@ function packSense(sense: WordRow["senses"][number], reading: string) {
 
 export type WordRow = ReturnType<typeof rowsOfEntry>[number];
 
-/** A row as one line: reading, forms joined by "|", flags (the kinds, C and U, "~" and the priority, "#" and the entry's number in base 36), then one field for each sense. */
+/** A row as one line: reading, forms joined by "|", flags (the kinds, C and U, "~" and the priority, "#" and the entry's number in base 36, "^" and `aside`), then one field for each sense. */
 export function packRow(
   row: Pick<WordRow, "reading" | "forms" | "senses" | "kinds" | "common" | "usuallyKana"> &
-    Partial<Pick<WordRow, "priority" | "id">>,
+    Partial<Pick<WordRow, "priority" | "id" | "aside">>,
 ) {
-  const flags = `${row.kinds}${row.common ? "C" : ""}${row.usuallyKana ? "U" : ""}${row.priority ? `~${row.priority}` : ""}${Number.isFinite(row.id) ? `#${row.id!.toString(36)}` : ""}`;
+  const flags = `${row.kinds}${row.common ? "C" : ""}${row.usuallyKana ? "U" : ""}${row.priority ? `~${row.priority}` : ""}${Number.isFinite(row.id) ? `#${row.id!.toString(36)}` : ""}${row.aside ? `^${row.aside}` : ""}`;
   for (const part of [row.reading, ...row.forms])
     if (LIST_BREAK.test(part)) throw new Error(`A separator in the row for ${row.reading}: ${part}`);
   return [row.reading, row.forms.join("|"), flags, ...row.senses.map((sense) => packSense(sense, row.reading))].join(

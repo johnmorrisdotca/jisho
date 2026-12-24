@@ -7,6 +7,7 @@ import type { Word, WordsOptions } from "./words.types.ts";
 import { checkLists, modeOf } from "./words-filter.ts";
 import { type InflectedWord, inflectedOf } from "./words-inflected.ts";
 import { loadWords } from "./words-load.ts";
+import { usualFirst } from "./words-rows.ts";
 import { foldKana, INVISIBLE } from "./words-text.ts";
 
 /**
@@ -126,7 +127,7 @@ function ranked(found: Found, span: string): InflectedWord[] {
   const kana = KANA_ONLY.test(span);
   const spelled = (one: InflectedWord) => (kana && one.word.written === one.word.reading ? 0 : 1);
   return [...found].sort(
-    (a, b) => spelled(a) - spelled(b) || a.word.rank - b.word.rank || a.path.length - b.path.length,
+    (a, b) => spelled(a) - spelled(b) || usualFirst(a.word, b.word) || a.path.length - b.path.length,
   );
 }
 

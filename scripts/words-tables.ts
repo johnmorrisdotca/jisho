@@ -5,6 +5,7 @@
 // The rule that decides everything here: nothing that safe mode leaves out is in a default table. A word of which every sense is
 // marked is not in one at all; a sense, a written form or a reading that is marked is not either. What is left out goes in the
 // extra tables, which a host fetches only in unfiltered mode.
+import { formLevel } from "../src/words-rows.ts";
 import { formKey, packClean, packRow, readingKey, UNRANKED, type WordRow } from "./words-parse.ts";
 
 /** Readings that are not all kana (a middle dot is kana here, as it is in loanwords): they are looked up like a written form. */
@@ -193,17 +194,28 @@ export function kanjiOfForms(forms: readonly string[]) {
   return [...new Set(forms.flatMap((form) => [...formKey(form)]).filter((one) => HAN.test(one) && one !== "々"))];
 }
 
-/** For each key, the readings of the rows that have it, the commonest word's first, at most `cap` of them. `keysOf` says the keys of a row. */
-function refsByKey(rows: readonly WordRow[], keysOf: (row: WordRow) => string[], cap: number) {
-  const index = new Map<string, string[]>();
+/**
+ * For each kanji, the readings of the words written with it, at most `cap`: a word usually written with it before one that
+ * rarely is (`formLevel`), and within that the commonest word's first. `rows` come commonest first.
+ */
+function refsByKanji(rows: readonly WordRow[], cap: number) {
+  const index = new Map<string, [level: number, reading: string][]>();
   for (const row of rows) {
-    for (const key of keysOf(row)) {
-      const held = index.get(key);
-      if (held === undefined) index.set(key, [row.reading]);
-      else if (held.length < cap && !held.includes(row.reading)) held.push(row.reading);
+    for (const kanji of kanjiOfForms(row.forms)) {
+      const levels = row.forms.flatMap((form, at) =>
+        kanjiOfForms([form]).includes(kanji) ? [formLevel(row.rank, row.aside?.[at] ?? "0")] : [],
+      );
+      const held = index.get(kanji) ?? [];
+      held.push([Math.min(...levels), row.reading]);
+      index.set(kanji, held);
     }
   }
-  return index;
+  return new Map(
+    [...index].map(([kanji, held]) => [
+      kanji,
+      [...new Set(held.sort((a, b) => a[0] - b[0]).map(([, reading]) => reading))].slice(0, cap),
+    ]),
+  );
 }
 
 /** A gloss without its asides: "water (esp. cool or cold)" is "water". The same rule as `withoutAsides` in src/words-text.ts. */
@@ -303,7 +315,7 @@ export function indexesOf(rows: readonly WordRow[]) {
   type Index = "meanings" | "extraMeanings" | "kanji" | "extraKanji";
   const sets: [Index, Index, (rows: readonly WordRow[]) => Map<string, string[]>][] = [
     ["meanings", "extraMeanings", (some) => refsByMeaning(some, MEANING_CAP, MEANING_EXACT)],
-    ["kanji", "extraKanji", (some) => refsByKey(some, (row) => kanjiOfForms(row.forms), KANJI_CAP)],
+    ["kanji", "extraKanji", (some) => refsByKanji(some, KANJI_CAP)],
   ];
   const out = {} as Record<Index, ReturnType<typeof sortedLines>>;
   for (const [name, extraName, refsOf] of sets) {

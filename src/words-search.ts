@@ -12,7 +12,7 @@ import { loadWords } from "./words-load.ts";
 import { allWords } from "./words-lookup.ts";
 import { extraIndexes, indexes, tagReadings } from "./words-manifests.ts";
 import { formOfLine, indexed, pieceOf, type WordsPieceKind } from "./words-pieces.ts";
-import { commonestFirst, listed, wordOf } from "./words-rows.ts";
+import { listed, usualFirst, wordAs } from "./words-rows.ts";
 import { foldKana, formKey, keyOf, normalizeText, termsInOrder, withoutAsides } from "./words-text.ts";
 
 /** The most words a find gives, and so the most pieces of the dictionary it fetches; it is what the index holds for a term. */
@@ -190,7 +190,7 @@ export async function findByMeaning(text: string, options: FindOptions = {}): Pr
 }
 
 /**
- * Words written with a kanji, the commonest first, each shown by the written form that holds the kanji. The index holds the
+ * Words written with a kanji, the commonest first, those rarely written with it after the rest, each shown by the written form that holds the kanji. The index holds the
  * readings of the commonest sixty words with each kanji, so `limit` words cost the kanji's piece, about 15 kB gzipped, and at
  * most that many pieces of the dictionary. Show each word's kanji with `kanjiOfWord`.
  *
@@ -220,10 +220,10 @@ export async function wordsWithKanji(kanji: string, options: FindOptions = {}): 
   const found = asked.flatMap((reading) =>
     (words.entries.get(keyOf(reading)) ?? []).flatMap((row) => {
       const form = row.forms.find((one) => formKey(one).includes(character));
-      return form === undefined || row.reading !== reading ? [] : [wordOf(row, form)];
+      return form === undefined || row.reading !== reading ? [] : [wordAs(row, form)];
     }),
   );
-  return commonestFirst(listed(found, words)).slice(0, limit);
+  return listed(found, words).sort(usualFirst).slice(0, limit);
 }
 
 /**
