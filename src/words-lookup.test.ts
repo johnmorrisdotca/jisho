@@ -251,3 +251,11 @@ describe("a list typed another way", () => {
     }
   });
 });
+
+describe("a list typed in the other case", () => {
+  it("names the same words", async () => {
+    const words = wordsOf(await loadWords("ＳＭ", { mode: "unfiltered" }), "ＳＭ");
+    expect(words.length).toBeGreaterThan(0);
+    for (const typed of ["sm", "Sm", "ｓｍ"]) expect(withoutWords(words, [typed])).toEqual([]);
+  });
+});

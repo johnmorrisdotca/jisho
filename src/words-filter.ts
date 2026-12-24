@@ -6,7 +6,7 @@
 
 import type { Sense, Word, WordsMode } from "./words.types.ts";
 import { tagsOfSenses } from "./words-tagging.ts";
-import { foldKana, normalizeText } from "./words-text.ts";
+import { foldKana, formKey, normalizeText } from "./words-text.ts";
 
 /** A meaning stops at a whole gloss inside this many characters, except that the first gloss is always whole. */
 export const MEANING_MAX = 60;
@@ -137,15 +137,16 @@ export function withoutMarks(words: readonly Word[], marks: readonly string[]): 
   });
 }
 
-/** A reading or a written form as a list compares it: made plain as a lookup makes it, kana in either kind folded to hiragana. */
-const plain = (text: string) => foldKana(normalizeText(text));
+/** A reading or a written form of a word as a list compares it: kana in either kind folded to hiragana, letters in either case. */
+const compared = (text: string) => foldKana(formKey(text)).toLowerCase();
 
 /** Whether a word is named by a list: by its reading or by one of its written forms. */
 function named(word: Word, list: ReadonlySet<string>): boolean {
-  return list.has(plain(word.reading)) || word.forms.some((form) => list.has(plain(form)));
+  return list.has(compared(word.reading)) || word.forms.some((form) => list.has(compared(form)));
 }
 
-const folded = (list: readonly string[]) => new Set(list.map(plain));
+// What is on a list was typed, so it is made plain as a lookup makes a text; a word of the dictionary already is.
+const folded = (list: readonly string[]) => new Set(list.map((one) => compared(normalizeText(one))));
 
 /**
  * The words with those named on a list left out. A list names a word by its reading or by a written form, and a kana in either is
