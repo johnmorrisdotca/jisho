@@ -4,8 +4,6 @@
  * read them, and no data.
  */
 
-import { foldKana } from "./kana.ts";
-
 export { VERSION } from "./version.ts";
 
 /**
@@ -324,14 +322,14 @@ export function kanjiIn(text: string): string[] {
  * ```
  */
 export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
-  // NFKC would turn a compatibility ideograph of the table into another character, so a kanji is matched as it was typed.
+  // Only what a keyboard may give two ways is composed: NFKC would also change a ² in a meaning, and a compatibility ideograph.
   const typed = text.trim().replace(/[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/gu, "");
-  const needle = typed.normalize("NFKC").toLowerCase();
+  const needle = (/[\u3099\u309A\uFF01-\uFF9F]/.test(typed) ? typed.normalize("NFKC") : typed).toLowerCase();
   if (needle === "") return [];
-  // A reading is asked for in both kinds of kana: on readings are written in katakana and kun in hiragana, but not all of them.
+  // On readings are written in katakana and are asked for in either kana; kun readings are matched as they are typed.
   const bare = (reading: string) => reading.replace(/[.-]/g, "");
-  const said = /[ぁ-ゖァ-ヺ]/.test(needle) ? foldKana(bare(needle)) : "";
-  const katakana = said.replace(/[ぁ-ゖ]/g, (one) => String.fromCharCode(one.charCodeAt(0) + 0x60));
+  const said = /[ぁ-ゖァ-ヺ]/.test(needle) ? bare(needle) : "";
+  const onSaid = said.replace(/[ぁ-ゖ]/g, (one) => String.fromCharCode(one.charCodeAt(0) + 0x60));
   const words = (one: Kanji) => [...one.meanings, ...one.meaningsFr].map((word) => word.toLowerCase());
   const commonestFirst = (a: Kanji, b: Kanji) => (a.frequency ?? Infinity) - (b.frequency ?? Infinity);
   const character = kanji.some((one) => one.kanji === typed) ? typed : needle;
@@ -340,12 +338,7 @@ export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
   const held = kanji.filter(
     (one) =>
       !first.has(one) &&
-      ((said !== "" &&
-        (one.on.some((on) => bare(on) === katakana) ||
-          one.kun.some((kun) => {
-            const whole = bare(kun);
-            return whole.includes(said) || whole.includes(katakana);
-          }))) ||
+      ((said !== "" && (one.on.some((on) => bare(on) === onSaid) || one.kun.some((kun) => bare(kun).includes(said)))) ||
         words(one).some((word) => word.includes(needle))),
   );
   return [...exact, ...held.sort(commonestFirst)];

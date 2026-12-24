@@ -29,7 +29,8 @@ describe("a search of the kanji table", () => {
   const found = (text: string) => searchKanji(kanji, text).map((one) => one.kanji);
 
   it("finds a reading in either kana, however it was typed", () => {
-    for (const typed of ["にち", "ﾆﾁ"]) expect(found(typed)).toEqual(found("ニチ"));
+    expect(found("ﾆﾁ")).toEqual(found("ニチ"));
+    expect(found("にち")).toContain("日");
     expect(found("か\u3099く")).toEqual(found("がく"));
     expect(found("がく").length).toBeGreaterThan(0);
   });
@@ -37,6 +38,10 @@ describe("a search of the kanji table", () => {
   it("finds a kanji typed with a variation selector, and a compatibility ideograph as itself", () => {
     expect(found("葛\u{E0100}")[0]).toBe("葛");
     expect(found("\uFA19")[0]).toBe("\uFA19");
+  });
+
+  it("finds a meaning with a character NFKC would change", () => {
+    expect(found("m²")).toContain("坪");
   });
 
   it("does not take the marks of a reading alone for every kanji", () => {

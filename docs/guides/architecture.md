@@ -12,7 +12,6 @@ The main entry holds types and plain functions and no data. Each table is an ent
 ```text
 src/
 ├── index.ts   the types, and the functions that read the kanji tables
-├── kana.ts     foldKana, katakana folded to hiragana: on its own, so that the main entry carries nothing else of words-text
 ├── entries.ts the entries entry point: loadEntry, readEntry and referenceOf, which are not in words, so a page that looks words up never carries the whole entries
 ├── words.ts   the words entry point: what it exports, from the files below
 ├── word-tags.ts    the names and search words of dictionary kinds
