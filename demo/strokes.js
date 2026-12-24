@@ -60,11 +60,11 @@ export function strokeOrderBox({ t, kanji }) {
   const picture = make("div", "jisho-strokes-picture");
   picture.dataset.testid = "strokes-picture";
   picture.append(make("p", "fam-muted", t("strokeLoading")));
-  const replay = make("button", "jisho-entry-button", t("strokeReplay"));
+  const replay = make("button", "fam-button", t("strokeReplay"));
   replay.type = "button";
   replay.dataset.testid = "strokes-replay";
   replay.hidden = true;
-  const numbers = make("button", "jisho-entry-button", t("strokeNumbers"));
+  const numbers = make("button", "fam-button", t("strokeNumbers"));
   numbers.type = "button";
   numbers.dataset.testid = "strokes-numbers";
   numbers.setAttribute("aria-pressed", "false");
@@ -164,7 +164,7 @@ export function createDrawPad({ t, known, onPick }) {
     status.textContent = found.length === 0 ? t("drawNone") : "";
     results.replaceChildren(
       ...found.map((one) => {
-        const button = make("button", "", one.kanji);
+        const button = make("button", "fam-button", one.kanji);
         button.type = "button";
         button.lang = "ja";
         button.dataset.testid = "draw-result";

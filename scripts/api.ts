@@ -5,12 +5,15 @@
 import { Buffer } from "node:buffer";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-
+import {
+  FAMILY_SCRIPT,
+  familyFooter,
+  familyHead,
+  familyHeader,
+  familyUnreviewed,
+} from "@johnmorrisdotca/kazoku-ui/family-template";
 import ts from "typescript";
-
 import pkg from "../package.json" with { type: "json" };
-
-import { FAMILY_SCRIPT, familyFooter, familyHead, familyHeader, familyUnreviewed } from "./family-template.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -173,7 +176,7 @@ export const API_WORDS = {
 };
 
 /** The words the demo's own header link to this page needs, for the page that links to it: `pageApi`. */
-export const API_LINK_WORDS = { en: { pageApi: "API" }, ja: { pageApi: "API（英語）" } };
+export const API_LINK_WORDS = { en: { pageApi: "API" }, ja: { pageApi: "API" } };
 
 /** The stylesheet of the reference, written beside the family's own as api.css. It uses the family's variables. */
 export const API_CSS = `/* The API reference page: made by scripts/api.mjs. */

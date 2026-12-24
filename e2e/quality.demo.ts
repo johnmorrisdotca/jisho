@@ -5,6 +5,8 @@ import { expect, type Page, test } from "@playwright/test";
 import { openDemo, serveSite } from "./site.ts";
 
 async function expectAccessible(page: Page) {
+  // A control still fading to its chosen colour would be measured halfway.
+  await page.evaluate(() => Promise.all(document.getAnimations().map(({ finished }) => finished)));
   const { violations } = await new AxeBuilder({ page }).analyze();
   expect(violations.map(({ id, nodes }) => ({ id, targets: nodes.map(({ target }) => target) }))).toEqual([]);
 }

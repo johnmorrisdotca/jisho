@@ -1,13 +1,19 @@
 // Builds the static demo for GitHub Pages into ./site: the page, written here from the family's shared header and footer,
 // with the family's stylesheet, Jisho's own, the page's script and the compiled library beside it.
-import { appendFileSync, cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
+import { buildFamilyParts, familyCssPath } from "@johnmorrisdotca/kazoku-ui/family-style";
+import {
+  FAMILY_SCRIPT,
+  familyFooter,
+  familyHead,
+  familyHeader,
+  familyUnreviewed,
+} from "@johnmorrisdotca/kazoku-ui/family-template";
 import { pageCreditsHtml, pageHeaderHtml, pageTitle } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { build } from "esbuild";
-
 import pkg from "../package.json" with { type: "json" };
 import { API_CSS, apiPage } from "./api.ts";
-import { FAMILY_SCRIPT, familyFooter, familyHead, familyHeader, familyUnreviewed } from "./family-template.mjs";
 import { publishThumbnails, thumbnailHead } from "./family-thumbnail.mjs";
 
 const id = "jisho";
@@ -103,25 +109,17 @@ cpSync("demo", "site", {
   filter: (path) => !path.endsWith(".ts") && !path.endsWith("jisho-theme.css"),
 });
 // The docs generator also copies the built theme, so all of Jisho's pages get the contrast adjustment.
-appendFileSync("site/family.css", readFileSync("demo/jisho-theme.css"));
+writeFileSync(
+  "site/family.css",
+  `${readFileSync(familyCssPath(), "utf8").trimEnd()}\n\n${readFileSync("demo/jisho-theme.css", "utf8")}`,
+);
 cpSync("dist", "site/dist", { recursive: true });
 writeFileSync("site/index.html", page);
 writeFileSync("site/embed.html", embedPage);
 // The family's card, dark card and icon, at <site>/thumbnail.png, thumbnail-dark.png and icon.png.
 publishThumbnails(".", "site");
-// The family header's language picker and theme switch, as one small module for every page of the site (the demo, the embed page, the API reference and the docs).
-await build({
-  stdin: {
-    contents:
-      'import "@johnmorrisdotca/kazoku-ui/language-picker/define";\nimport "@johnmorrisdotca/kazoku-ui/theme-switch/define";\nimport "@johnmorrisdotca/kazoku-ui/menu/define";\nimport "@johnmorrisdotca/kazoku-ui/page-frame/define";\n',
-    resolveDir: process.cwd(),
-  },
-  outfile: "site/kazoku-parts.js",
-  bundle: true,
-  format: "esm",
-  minify: true,
-  logLevel: "silent",
-});
+// The family header's parts, as one small module for every page of the site (the demo, the embed page, the API reference and the docs).
+await buildFamilyParts("site");
 // The embed page's credit line is the only part of the family's it draws.
 await build({
   stdin: { contents: 'import "@johnmorrisdotca/kazoku-ui/page-frame/define";\n', resolveDir: process.cwd() },

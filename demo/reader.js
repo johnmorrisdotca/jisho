@@ -256,6 +256,7 @@ export function createReader({ t, state, pathText, writeAddress }) {
   ["昨日、友達と学校に行きました。", "今日はいい天気ですね。毎日日本語を勉強しています。"].forEach((text) => {
     const button = document.createElement("button");
     button.type = "button";
+    button.className = "fam-button";
     button.textContent = text;
     button.lang = "ja";
     button.addEventListener("click", () => void read(text));

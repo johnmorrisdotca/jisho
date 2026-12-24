@@ -115,7 +115,7 @@ const WORDS = {
   },
   ja: {
     pageDocs: "ドキュメント",
-    pageApi: "API（英語）",
+    pageApi: "API",
     pitch: "日本語の単語と漢字を、読み、意味、表記から引ける辞書です。",
     name: "「Jisho」は「辞書」のローマ字表記です。日本語の単語と漢字を収めています。",
     nameLink: "名前について（英語）",
@@ -376,6 +376,7 @@ function drawCard() {
   if (one.meaningsFr.length > 0) fact(facts, t("cardFrench"), one.meaningsFr.join(", "));
   const words = document.createElement("button");
   words.type = "button";
+  words.className = "fam-button";
   words.dataset.testid = "card-words";
   words.textContent = t("cardWordsButton", { kanji: one.kanji });
   words.addEventListener("click", () => {
@@ -395,6 +396,7 @@ function drawCard() {
     for (const other of alike) {
       const button = document.createElement("button");
       button.type = "button";
+      button.className = "fam-button";
       button.textContent = other.kanji;
       button.addEventListener("click", () => {
         state.kanji = other.kanji;
@@ -523,6 +525,7 @@ function wordItem(word) {
     for (const one of its) {
       const button = document.createElement("button");
       button.type = "button";
+      button.className = "fam-button";
       button.textContent = one.kanji;
       button.setAttribute("aria-label", t("wordKanjiOpen", { kanji: one.kanji }));
       button.addEventListener("click", () => {
@@ -540,7 +543,7 @@ function wordItem(word) {
   if (word.id !== undefined) {
     const open = document.createElement("button");
     open.type = "button";
-    open.className = "jisho-entry-button";
+    open.className = "fam-button jisho-entry-button";
     open.dataset.testid = "entry-open";
     open.textContent = t("entryOpen");
     open.setAttribute("aria-pressed", String(state.entry === word.written));
@@ -598,6 +601,7 @@ function drawWords() {
       ...EXAMPLES[state.by].map((text) => {
         const button = document.createElement("button");
         button.type = "button";
+        button.className = "fam-button";
         button.textContent = text;
         button.addEventListener("click", () => void lookUp(text));
         return button;
@@ -652,6 +656,7 @@ function drawWords() {
     ...suggested.map(({ word }) => {
       const button = document.createElement("button");
       button.type = "button";
+      button.className = "fam-button";
       button.textContent = word.written;
       button.title = word.meaning;
       button.dataset.testid = "suggestion";

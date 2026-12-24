@@ -27,7 +27,7 @@
         </div>
         <div class="fam-row" data-kanji-view data-help-en="Type a kanji, a reading or a meaning, in English or French." data-help-ja="漢字、読み、または英語かフランス語の意味を入力します。">
           <label class="fam-label" for="search" data-say="searchLabel"></label>
-          <input class="jisho-input" id="search" data-testid="search" type="search" autocomplete="off" spellcheck="false">
+          <input class="fam-field jisho-input" id="search" data-testid="search" type="search" autocomplete="off" spellcheck="false">
         </div>
         <div class="fam-row" data-kanji-view data-help-en="Draw a kanji with a finger or the mouse, one stroke after the other in the order you write them, and the kanji that look most like it appear." data-help-ja="指かマウスで、書く順番に1画ずつ漢字を描くと、形のいちばん近い漢字が出ます。">
           <span class="fam-label" id="draw-label" data-say="drawLabel"></span>
@@ -50,7 +50,7 @@
         </div>
         <form class="jisho-word-form" id="word-form" role="search">
           <label class="fam-label" for="word" data-say="wordLabel"></label>
-          <input class="jisho-input" id="word" name="word" data-testid="word" type="search" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+          <input class="fam-field jisho-input" id="word" name="word" data-testid="word" type="search" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
           <button class="fam-button" type="submit" data-testid="word-go" data-say="wordGo"></button>
         </form>
         <div class="fam-row" data-help-en="Tap a word to look it up." data-help-ja="単語を押すと、その単語を調べます。">
@@ -77,7 +77,7 @@
         <div class="jisho-reader-text">
         <form class="jisho-reader-form" id="reader-form">
           <label class="fam-label" for="reader-text" data-say="readerLabel"></label>
-          <textarea class="jisho-input jisho-textarea" id="reader-text" name="text" data-testid="reader-text" rows="3" maxlength="5000" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" data-say-placeholder="readerPlaceholder"></textarea>
+          <textarea class="fam-field jisho-input jisho-textarea" id="reader-text" name="text" data-testid="reader-text" rows="3" maxlength="5000" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" data-say-placeholder="readerPlaceholder"></textarea>
           <button class="fam-button" type="submit" data-testid="reader-go" data-say="readerGo"></button>
         </form>
         <div class="fam-row" data-help-en="Each word is the longest stretch the dictionary has a word for, or a conjugated form of one. Tap a word for its card. Names and rare words may be cut into small words or not found." data-help-ja="各語は、辞書に語がある最も長い部分か、その活用形です。語を押すとカードが開きます。名前や珍しい語は、小さな語に分かれたり、見つからなかったりします。">
@@ -118,7 +118,7 @@
             </div>
             <div class="fam-row">
               <label class="fam-label" for="embed-text" id="embed-text-label"></label>
-              <input class="jisho-input" id="embed-text" data-testid="embed-text" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">
+              <input class="fam-field jisho-input" id="embed-text" data-testid="embed-text" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">
             </div>
             <p class="fam-muted" id="embed-note" aria-live="polite"></p>
             <div class="fam-row" data-embed-words>

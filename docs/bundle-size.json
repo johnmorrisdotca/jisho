@@ -1,5 +1,5 @@
 {
-  "measured": "esbuild 0.28.2, bundled, minified, ES2020, gzip level 9",
+  "measured": "esbuild 0.28.2, bundled with splitting, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
       "minified": 1639,
@@ -10,12 +10,24 @@
       "gzip": 2348
     },
     "./entries": {
-      "minified": 31560995,
-      "gzip": 9060122
+      "minified": 69557,
+      "gzip": 22083,
+      "chunks": {
+        "count": 228,
+        "minified": 31487729,
+        "gzip": 9197919,
+        "largestGzip": 46748
+      }
     },
     "./examples": {
-      "minified": 11926974,
-      "gzip": 2908994
+      "minified": 72099,
+      "gzip": 18745,
+      "chunks": {
+        "count": 149,
+        "minified": 11852453,
+        "gzip": 3026297,
+        "largestGzip": 21964
+      }
     },
     "./grades": {
       "minified": 18121,
@@ -34,12 +46,24 @@
       "gzip": 50561
     },
     "./strokes": {
-      "minified": 2719520,
-      "gzip": 1085319
+      "minified": 19517,
+      "gzip": 8608,
+      "chunks": {
+        "count": 58,
+        "minified": 2698945,
+        "gzip": 1127746,
+        "largestGzip": 20919
+      }
     },
     "./words": {
-      "minified": 68961446,
-      "gzip": 15191306
+      "minified": 22231,
+      "gzip": 3771,
+      "chunks": {
+        "count": 651,
+        "minified": 68928647,
+        "gzip": 15487870,
+        "largestGzip": 935011
+      }
     },
     "./words-common": {
       "minified": 3004995,
