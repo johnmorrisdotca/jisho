@@ -25,6 +25,9 @@ const SAY = {
     common: "common",
     strokes: "Strokes",
     school: "School grade",
+    grade8: "Secondary",
+    grade9: "Names",
+    grade10: "Name variants",
     jlpt: "JLPT",
     on: "On",
     kun: "Kun",
@@ -38,6 +41,9 @@ const SAY = {
     common: "よく使う",
     strokes: "画数",
     school: "学年",
+    grade8: "中学以降",
+    grade9: "人名用",
+    grade10: "人名用の異体字",
     jlpt: "JLPT",
     on: "音読み",
     kun: "訓読み",
@@ -85,7 +91,7 @@ const kanjiCard = (one) => {
     facts.append(element("dt", "", term), element("dd", "", value, language));
   };
   add(say.strokes, String(one.strokes));
-  add(say.school, String(one.grade));
+  add(say.school, say[`grade${one.grade}`] ?? String(one.grade));
   add(say.jlpt, one.level ?? "–");
   if (one.on.length > 0) add(say.on, one.on.join("、"), "ja");
   if (one.kun.length > 0) add(say.kun, one.kun.join("、"), "ja");

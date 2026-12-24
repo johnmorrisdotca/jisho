@@ -267,6 +267,7 @@ export function createEntryCard({ t, language, state, onLookUp, onChange }) {
     examples = [];
     failed = false;
     state.entry = word.written;
+    state.opened = word;
     onChange();
     draw();
     const ask = ++asking;

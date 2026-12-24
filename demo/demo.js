@@ -191,7 +191,7 @@ const WORDS = {
       "引くものを選んで、ページの作り方を選び、コードをコピーします。コードの横の絵は、同じ選択から作った埋め込みページです。",
     moreTitle: "使い方",
     moreText:
-      "表はそれぞれ独立したエントリポイントなので、ページは読むものだけを読み込みます。単語は数キロバイトずつに分かれていて、引くときに必要な分だけを取得します。",
+      "表はそれぞれ独立したエントリポイントなので、ページは読むものだけを読み込みます。単語は約25 kBずつに分かれていて、引くときに必要な分だけを取得します。",
     foot: "コードはMITライセンスです。データはそれぞれの出典のライセンスに従います。ここでは何も保存せず、どこにも送りません。",
   },
 };
@@ -469,12 +469,15 @@ async function lookUp(text) {
   drawWords();
 }
 
+/** What tells one word's card from another's: an entry may be read two ways, and two entries may be written alike. */
+const openKey = (word) => (word && word.written === state.entry ? `${word.id} ${word.reading} ${word.written}` : "");
+
 /** Presses the "Full entry" button of the word whose card is open, and no other. */
 function markEntry() {
   for (const item of $("word-list").children)
     item
       .querySelector(".jisho-entry-button")
-      ?.setAttribute("aria-pressed", String(item.dataset.written === state.entry));
+      ?.setAttribute("aria-pressed", String(item.dataset.open === openKey(state.opened)));
 }
 
 function wordItem(word) {
@@ -546,8 +549,8 @@ function wordItem(word) {
     open.className = "fam-button jisho-entry-button";
     open.dataset.testid = "entry-open";
     open.textContent = t("entryOpen");
-    open.setAttribute("aria-pressed", String(state.entry === word.written));
-    item.dataset.written = word.written;
+    item.dataset.open = `${word.id} ${word.reading} ${word.written}`;
+    open.setAttribute("aria-pressed", String(item.dataset.open === openKey(state.opened)));
     open.addEventListener("click", () => {
       void entryCard.show(word);
       markEntry();
@@ -645,9 +648,11 @@ function drawWords() {
           : t(found.length === 1 ? "wordCountOne" : "wordCountMany", { n: found.length, text });
     list.replaceChildren(...found.map(wordItem));
     list.dataset.release = looked.release;
-    const named = state.entry === "" ? undefined : found.find((one) => one.written === state.entry);
+    // The card stays on the word it was opened on; an address names a written form alone, and opens the first word of it.
+    const written = state.entry === "" ? [] : found.filter((one) => one.written === state.entry);
+    const named = written.find((one) => openKey(one) === openKey(state.opened)) ?? written[0];
     if (named === undefined) entryCard.hide();
-    else if (entryCard.shown?.id !== named.id) void entryCard.show(named);
+    else if (entryCard.shown?.id !== named.id || entryCard.shown.reading !== named.reading) void entryCard.show(named);
     markEntry();
   }
   const suggested = looked?.suggestions ?? [];

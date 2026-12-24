@@ -83,3 +83,17 @@ test("a sense shows its example sentences with furigana, English, level and cred
   await expect(example.locator(".jisho-mark")).toHaveCount(1);
   expect(errors).toEqual([]);
 });
+
+test("the card stays on the word it was opened on when the list is drawn again", async ({ page }) => {
+  const errors = await open(page, "lang=en&help=off&view=words&word=%E7%94%9F");
+  const rows = page.locator('[data-testid="word-list"] > li').filter({ has: page.locator('[data-testid="entry-open"]') });
+  const second = rows.nth(1);
+  const reading = await second.locator("rt").first().innerText();
+  await second.locator('[data-testid="entry-open"]').click();
+  const card = page.locator('[data-testid="entry-card"]');
+  await expect(card.locator("h3 rt")).toHaveText(reading);
+  await page.locator('[data-testid="view"] [aria-pressed="true"]').click();
+  await expect(card.locator("h3 rt")).toHaveText(reading);
+  await expect(page.locator('[data-testid="entry-open"][aria-pressed="true"]')).toHaveCount(1);
+  expect(errors).toEqual([]);
+});

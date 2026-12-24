@@ -54,3 +54,9 @@ test("safe mode is the default and unfiltered has to be asked for", async ({ pag
   await open(page, "word=%E3%81%8B%E3%81%BF");
   expect(requests.filter((url) => /\/data\/words\/x[a-z]\d+/.test(url))).toEqual([]);
 });
+
+test("a kanji past the sixth grade says what the demo says", async ({ page }) => {
+  const errors = await open(page, "kanji=%E9%AC%B1");
+  await expect(page.locator("#embed .e-card")).toContainText("Secondary");
+  expect(errors).toEqual([]);
+});
