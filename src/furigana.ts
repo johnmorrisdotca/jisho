@@ -54,7 +54,7 @@ function aligned(runs: readonly Run[], reading: string): string[] | null {
     groups.push(reading.slice(at, end));
     at = end + kana.length;
   }
-  return at === reading.length ? groups : null;
+  return groups;
 }
 
 /**

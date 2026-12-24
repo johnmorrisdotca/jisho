@@ -123,8 +123,8 @@ export async function suggestWords(
   for (const { reading, distance } of candidates) {
     for (const word of wordsOf(words, reading)) {
       const key = `${word.id}\t${word.written}\t${word.reading}`;
-      const known = found.get(key);
-      if (known === undefined || known.distance > distance) found.set(key, { word, distance });
+      // The candidates come exact ones first, so the first time a word is found is its shortest distance.
+      if (!found.has(key)) found.set(key, { word, distance });
     }
   }
   return [...found.values()].sort((a, b) => a.distance - b.distance || a.word.rank - b.word.rank).slice(0, limit);

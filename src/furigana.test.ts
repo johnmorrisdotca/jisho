@@ -87,3 +87,19 @@ describe("a word stored another way", () => {
     expect(furiganaOf("葛\u{E0100}城", "かつらぎ")).toEqual([{ text: "葛\u{E0100}城", reading: "かつらぎ" }]);
   });
 });
+
+describe("a reading that does not hold the kana of its word", () => {
+  it("is the reading of the whole word, wherever the kana are missing", () => {
+    for (const [written, reading] of [
+      ["お金", "かね"],
+      ["食べ物", "たもの"],
+      ["金持ち", "かねも"],
+      ["取り扱い", "とりあつかう"],
+    ] as const)
+      expect(furiganaOf(written, reading)).toEqual([{ text: written, reading }]);
+  });
+
+  it("is split where the kana are, from the start of the word to its end", () => {
+    expect(furiganaOf("の上", "のうえ")).toEqual([{ text: "の" }, { text: "上", reading: "うえ" }]);
+  });
+});
