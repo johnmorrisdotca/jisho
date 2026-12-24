@@ -26,6 +26,7 @@ All notable changes to this project are written here. The format follows
 - `searchKanji` finds a reading in hiragana or katakana, in half-width or with separate voicing marks, and a kanji typed with a variation selector. / `searchKanji` は、ひらがなでもカタカナでも読みを検索でき、半角や分かれた濁点、異体字セレクタ付きの漢字にも対応します。
 - `lookAlikes` with a `max` below 0 gives none. / `lookAlikes` は、`max` が 0 より小さいと何も返しません。
 - `findInflected`, `inflectedOf` and `suggestWords` give both of two entries with the same reading and written form. / `findInflected`、`inflectedOf`、`suggestWords` は、読みと書き方が同じ二つの項目を両方返します。
+- `referenceOf` no longer splits a katakana word at its dot. / `referenceOf` は、中黒のあるカタカナの言葉を二つに分けなくなりました。
 
 ## [2.13.0] - 2026-12-22
 

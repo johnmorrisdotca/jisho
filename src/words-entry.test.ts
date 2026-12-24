@@ -184,3 +184,13 @@ describe("the language of a loanword", () => {
     ]);
   });
 });
+
+describe("a cross-reference to a word with a dot in it", () => {
+  it("is one word, not a word and its reading", () => {
+    expect(referenceOf("プレストレスト・コンクリート")).toEqual({
+      written: "プレストレスト・コンクリート",
+      reading: undefined,
+      sense: undefined,
+    });
+  });
+});

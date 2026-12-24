@@ -151,6 +151,9 @@ export function referenceOf(text: string): Reference {
   const last = parts[parts.length - 1] ?? "";
   const sense = parts.length > 1 && /^\d+$/.test(last) ? Number(last) : undefined;
   if (sense !== undefined) parts.pop();
+  // A reading follows a word of kanji: two runs of kana are one word with the dot in it (プレストレスト・コンクリート).
+  if (parts.length === 2 && parts.every((part) => /^[ぁ-ゖァ-ヺー]+$/.test(part)))
+    return { written: parts.join("・"), reading: undefined, sense };
   const [written = text, reading] = parts.length > 2 ? [parts.slice(0, -1).join("・"), parts[parts.length - 1]] : parts;
   return { written, reading, sense };
 }
