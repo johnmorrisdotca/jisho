@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 140 of 193, from "0ygn". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 140 of 193, from "0ygqy". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,10 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0ygnc\t1¦｜彼女《かのじょ》は｜近代音楽《きんだいおんがく》の｜典型的《てんけいてき》な｜例《れい》を｜挙《あ》げた。¦She took a typical example of modern music.¦¦1xrm¦¦¦近代音楽",
-    "0ygoq\t1¦｜最近《さいきん》、｜銀行《ぎんこう》の｜貸《か》し｜渋《しぶ》りで｜倒産《とうさん》する｜会社《かいしゃ》が｜増《ふ》えている。¦A lot of companies are going under lately because banks are so tight with their money.¦1¦3nqu¦¦CK¦貸し渋り",
-    "0ygpu\t1¦｜彼《かれ》は｜思《おも》い｜違《ちが》いをしているらしい。¦It appears that he is mistaken.¦3¦2a6b¦¦CH¦思い違い",
-    "0ygqe\t1¦｜静《しず》かな｜水面《すいめん》は、｜鏡《かがみ》のように｜彼女《かのじょ》の｜顔立《かおだ》ちを｜映《うつ》し｜出《だ》していた。¦The calm surface reflected her features like a mirror.¦1¦31zi¦KK_kaku_¦Dejo¦映し出していた\t1¦｜月《つき》が｜湖《みずうみ》に｜映《うつ》し｜出《だ》されていた。¦The moon was reflected in the lake.¦2¦3rjz¦¦sundown¦映し出されていた\t3¦｜手《て》は｜我々《われわれ》の｜内《うち》なる｜感情《かんじょう》を｜明《あき》らかに｜映《うつ》し｜出《だ》す。¦Hands reveal our inward emotions.¦1¦36ow¦¦¦映し出す\t3¦｜子供《こども》は｜家族《かぞく》の｜雰囲気《ふんいき》を｜映《うつ》し｜出《だ》す。¦Children reflect the family atmosphere.¦1¦3m1x¦¦¦映し出す",
     "0ygqy\t1¦｜彼《かれ》は｜医者《いしゃ》に｜見放《みはな》された。¦He was given up on by the doctors.¦3¦2cx1¦¦¦見放された\t1¦｜僕《ぼく》は｜困《こま》ってる｜友達《ともだち》を｜見放《みはな》したりしないよ。¦I never turn my back on a friend in need.¦1¦6pfyg¦bunbuku¦CM¦見放したり",
     "0ygr8\t1¦｜自民党《じみんとう》が｜小《しょう》｜泉《いずみ》｜人気《にんき》の｜尻馬《しりうま》に｜乗《の》った。¦The LDP rode on the wave of Koizumi's popularity.¦¦1lq3¦fcbond¦fcbond¦自民党",
     "0ygs2\t2¦｜鎌倉《かまくら》は｜源氏《げんじ》ゆかりの｜地《ち》です。¦Kamakura is a place noted in connection with the Genji family.¦1¦3y0v¦small_snow¦letsgolanguages¦源氏",
@@ -32,9 +28,9 @@ export const PIECE: WordsPiece = {
     "0yhfe\t1¦｜手八丁口八丁《てはっちょうくちはっちょう》の｜彼《かれ》だけど、｜誠《まこと》がないのが｜玉《たま》に｜瑕《きず》だね。¦He works fast and is very articulate but his insincerity is his biggest defect.¦¦36kn¦¦¦玉に瑕",
     "0yhg8\t1¦｜鉄砲玉《てっぽうだま》に｜当《あ》たるも｜当《あ》たらぬもみな｜運命《うんめい》だ。¦Every bullet has its billet.¦1¦2omh¦¦LowMemory¦鉄砲玉",
     "0yhgs\t1¦｜昔《むかし》の｜友情《ゆうじょう》のよしみで｜君《きみ》を｜助《たす》けてあげるよ。¦I will help you for the sake of our old friendship.¦3¦31w2¦mookeee¦Luornu¦よしみ",
-    "0yhh2\t1¦｜私《わたし》の｜後《のち》について｜各《かく》｜文《ふみ》を｜復唱《ふくしょう》しなさい。¦Repeat each sentence after me.¦1¦3iah¦¦CM¦復唱し",
+    "0yhh2\t1¦｜私《わたし》の｜後《のち》について｜各《かく》｜文《ぶん》を｜復唱《ふくしょう》しなさい。¦Repeat each sentence after me.¦1¦3iah¦¦CM¦復唱し",
     "0yhig\t1¦｜彼《かれ》はあおいで｜火《ひ》をおこした。¦He fanned the fire into flame.¦3¦2gpv¦¦¦あおいで\t1¦｜少年《しょうねん》は｜帽子《ぼうし》で｜自分《じぶん》を｜煽《あお》いだ。¦The boy fanned himself with his hat.¦¦1rqi¦¦CM¦煽いだ",
-    "0yhiq\t1¦｜字《あざ》と｜字《あざ》の｜間《あいだ》の｜空《あ》きをもっと｜広《ひろ》くしなさい。¦Leave more space between characters.¦4¦38b4¦¦shekitten¦空き\t2¦うちの｜会社《かいしゃ》には｜空《から》きがない。¦There is no opening in our firm.¦4¦4w3i¦¦¦空き",
+    "0yhiq\t1¦｜字《じ》と｜字《じ》の｜間《あいだ》の｜空《あ》きをもっと｜広《ひろ》くしなさい。¦Leave more space between characters.¦4¦38b4¦¦shekitten¦空き\t2¦うちの｜会社《かいしゃ》には｜空《そら》きがない。¦There is no opening in our firm.¦4¦4w3i¦¦¦空き",
     "0yhj0\t1¦その｜計画《けいかく》には｜大《おお》いに｜飽《あ》き｜足《た》らぬところがある。¦The plan is far from satisfactory.¦1¦4j0y¦¦CM¦飽き",
     "0yhja\t1¦｜私《わたし》はあさはかにも｜彼《かれ》が｜私《わたし》を｜助《たす》けてくれるんだなあと｜思《おも》った。¦I foolishly imagined that he was going to help me.¦3¦3gw4¦¦CK¦あさはか",
     "0yhjk\t1¦｜彼《かれ》はその｜賞《しょう》に｜値《あたい》する。¦He deserves the prize.¦2¦2ewz¦bunbuku¦CK¦値する\t1¦あの｜博物館《はくぶつかん》はくるに｜値《あたい》する。¦That museum is worth visiting.¦1¦4xuo¦blay_paul¦CK¦値する",
@@ -55,7 +51,7 @@ export const PIECE: WordsPiece = {
     "0yhp4\t1¦｜一遍《いっぺん》に｜二《ふた》つのことはできないよ。¦I can't do two things at the same time.¦1¦6gdsi¦bunbuku¦whitefishglobal¦一遍に\t1¦一遍に2か国語も習ってるの？¦Are you learning two foreign languages at the same time?¦1¦6v4e6¦small_snow¦sundown¦一遍に",
     "0yhpe\t1¦これを｜戒《いまし》めとしなさい。¦Let this be an example to you.¦1¦4ny6¦¦CM¦戒め\t3¦｜戒《いまし》めに｜廊下《ろうか》に｜立《た》たされた。¦To teach him a lesson, they made him stand in the hallway.¦1¦6bnfh¦verdantyuu¦verdantyuu¦戒め",
     "0yhpo\t1¦｜彼《かれ》は｜急《きゅう》げと｜言《い》われるのをいやがる。¦He hates being told to hurry up.¦3¦2bp1¦¦CK¦いやがる\t1¦｜猫《ねこ》は｜濡《ぬ》れるのを｜嫌《いや》がる。¦Cats dislike being wet.¦¦2m3x¦bunbuku¦CK¦嫌がる",
-    "0yhpy\t1¦｜私《わたし》はいろんな｜種類《しゅるい》の｜本《もと》を｜読《よ》んだ。¦I've read many kinds of books.¦3¦3ghg¦bunbuku¦CK¦いろんな\t1¦｜木《き》からはいろんな｜物《もの》が｜作《つく》られる。¦Wood is made into various kinds of articles.¦4¦1pud¦KK_kaku_¦¦いろんな",
+    "0yhpy\t1¦｜私《わたし》はいろんな｜種類《しゅるい》の｜本《ほん》を｜読《よ》んだ。¦I've read many kinds of books.¦3¦3ghg¦bunbuku¦CK¦いろんな\t1¦｜木《き》からはいろんな｜物《もの》が｜作《つく》られる。¦Wood is made into various kinds of articles.¦4¦1pud¦KK_kaku_¦¦いろんな",
     "0yhr2\t1¦｜彼《かれ》はうわさを｜打《う》ち｜消《け》したわよ。¦He denied the rumor.¦3¦85xta¦GreySquirrel¦CK¦打ち消した",
     "0yhrw\t1¦｜私《わたし》はうつぶせに｜寝《ね》た。¦I lay on my face.¦3¦3ggy¦bunbuku¦¦うつぶせ",
     "0yhs6\t1¦｜私《わたし》は｜生《う》まれも｜育《そだ》ちも｜東京《とうきょう》だ。¦I was born and raised in Tokyo.¦3¦3c0s¦small_snow¦CK¦生まれ\t2¦｜私《わたし》は｜大阪《おおさか》｜生《う》まれです。¦I was born in Osaka.¦¦3br8¦bunbuku¦CN¦生まれ\t2¦私は１９６０年生まれだ。¦I was born in 1960.¦4¦3h2e¦small_snow¦CK¦生まれ",
@@ -78,7 +74,7 @@ export const PIECE: WordsPiece = {
     "0yi0i\t1¦｜人生《じんせい》から｜非常《ひじょう》な｜喜《よろこ》びを｜感《かん》ずる。¦I get a kick out of life.¦3¦335d¦¦CK¦感ずる",
     "0yi0s\t1¦｜学校《がっこう》の｜決《き》まりは｜守《まも》らないといけないぞ。¦You must follow school rules.¦3¦3ybb¦bunbuku¦CK¦決まり\t2¦これで｜決《き》まりだ。¦That settles it.¦3¦1a6rh¦bunbuku¦CK¦決まり\t3¦｜毎日《まいにち》のきまり｜仕事《しごと》にはつくづく｜飽《あ》きた。¦I am quite tired of daily routine.¦1¦1qqk¦¦¦きまり\t4¦｜私《わたし》は｜決《き》まりが｜悪《わる》くて｜彼女《かのじょ》の｜目《め》をまともに｜見《み》られなかった。¦I was too embarrassed to look her in the eye.¦3¦3dej¦¦CK¦決まり",
     "0yi12\t1¦おそらく、｜人間《にんげん》の｜持《も》って｜生《う》まれた｜感情《かんじょう》の｜中《なか》で、｜虚栄心《きょえいしん》ほど｜抑《おさ》えにくいものはないだろう。¦There is, perhaps, not one of our natural passions so hard to subdue as vanity.¦1¦4vog¦KK_kaku_¦¦虚栄心",
-    "0yi26\t1¦｜私《わたし》は｜門《もん》をくぐって｜通《どお》りへと｜出《で》た。¦I went through the gate out onto the street.¦2¦68cg1¦bunbuku¦CK¦くぐって\t1¦｜黒《くろ》い｜小猫《こねこ》がぴょんぴょんと｜水《みず》溜をさけて、｜隣《となり》の｜生垣《いけがき》の｜下《もと》をくぐった。¦The black kitten hopped to avoid the puddle, and passed under the neighbouring hedge.¦¦12yi9¦Scott¦Scott¦くぐった\t3¦｜世《よ》の｜中《なか》には、｜法《ほう》の｜網《あみ》の｜目《め》をくぐって｜違法《いほう》まがいのことをする｜人《ひと》がいる。¦In this world, there are people who take advantage of legal loopholes to do things that are almost illegal.¦1¦jnxo¦bunbuku¦WestofEden¦くぐって",
+    "0yi26\t1¦｜私《わたし》は｜門《もん》をくぐって｜通《どお》りへと｜出《で》た。¦I went through the gate out onto the street.¦2¦68cg1¦bunbuku¦CK¦くぐって\t1¦｜黒《くろ》い｜小猫《こねこ》がぴょんぴょんと｜水《みず》溜をさけて、｜隣《となり》の｜生垣《いけがき》の｜下《した》をくぐった。¦The black kitten hopped to avoid the puddle, and passed under the neighbouring hedge.¦¦12yi9¦Scott¦Scott¦くぐった\t3¦｜世《よ》の｜中《なか》には、｜法《ほう》の｜網《あみ》の｜目《め》をくぐって｜違法《いほう》まがいのことをする｜人《ひと》がいる。¦In this world, there are people who take advantage of legal loopholes to do things that are almost illegal.¦1¦jnxo¦bunbuku¦WestofEden¦くぐって",
     "0yi2b\t1¦ロッククライミングも、｜海《うみ》で｜深《ふか》く｜潜《くぐ》ることもしたし、インドネシアの｜熱帯雨林《ねったいうりん》で｜眠《ねむ》ったこともある。¦I've done rock climbing and deep-sea diving and slept in an Indonesian jungle.¦1¦44ar¦¦Objectivesea¦潜る",
     "0yi2q\t1¦｜彼《かれ》はパイプをくわえて｜話《はな》した。¦He spoke with a pipe in his mouth.¦3¦2dw5¦¦CM¦くわえて\t1¦その｜犬《いぬ》は｜肉《にく》を｜一切《ひとき》れくわえていた。¦The dog had a piece of meat in its mouth.¦4¦4irw¦¦CK¦くわえていた",
     "0yi30\t1¦｜彼《かれ》は｜経済的《けいざいてき》に｜自立《じりつ》した。¦He became financially independent.¦¦2bb5¦bunbuku¦CK¦経済的に\t1¦｜私《わたし》は｜経済的《けいざいてき》に｜困《こま》っている。¦I am in financial difficulties.¦¦3dfi¦¦CK¦経済的に\t2¦｜小《ちい》さい｜車《くるま》は｜大《おお》きい｜車《くるま》より｜経済的《けいざいてき》だ。¦A small car is more economical than a large one.¦¦35ga¦¦CK¦経済的\t2¦タクシーを｜拾《ひろ》うよりバスで｜行《おこな》ったほうが｜経済的《けいざいてき》だ。¦It's more economical to go by bus instead of taking a taxi.¦¦218cj¦arnab¦Swift¦経済的だ",
@@ -124,8 +120,8 @@ export const PIECE: WordsPiece = {
     "0yije\t1¦｜科学《かがく》は｜注意深《ちゅういぶか》い｜観察《かんさつ》に｜基《もと》づいている。¦Science is based on careful observation.¦1¦406p¦¦Dejo¦注意深い",
     "0yijy\t1¦このうわさの張本人はだれだ？¦Who is at the bottom of these rumors?¦1¦4sto¦¦¦張本人",
     "0yik8\t1¦その｜理論《りろん》は｜私《わたし》にはちんぷんかんぷんだ。¦The theory is too abstract for me.¦3¦4f4z¦bunbuku¦CK¦ちんぷんかんぷん",
-    "0yiki\t1¦その｜件《けん》は｜通産省《つうさんしょう》の｜管轄《かんかつ》｜下《もと》にある。¦The matter comes under MITI.¦1¦4ius¦mookeee¦¦通産省",
-    "0yilc\t1¦｜私《わたし》は｜本《もと》を｜置《お》き、｜明《あ》かりをつけた。¦I put the book down and turned on the light.¦3¦39wk¦bunbuku¦CK¦つけた\t1¦テレビをつけて。¦Please turn on the television.¦5¦4bua¦small_snow¦CK¦つけて",
+    "0yiki\t1¦その｜件《けん》は｜通産省《つうさんしょう》の｜管轄《かんかつ》｜下《した》にある。¦The matter comes under MITI.¦1¦4ius¦mookeee¦¦通産省",
+    "0yilc\t1¦｜私《わたし》は｜本《ほん》を｜置《お》き、｜明《あ》かりをつけた。¦I put the book down and turned on the light.¦3¦39wk¦bunbuku¦CK¦つけた\t1¦テレビをつけて。¦Please turn on the television.¦5¦4bua¦small_snow¦CK¦つけて",
     "0yim6\t1¦つまり｜彼女《かのじょ》は｜下手《へた》な｜踊《おど》り｜子《こ》だ。¦That is, she is a poor dancer.¦2¦4c9r¦¦AlanF_US¦つまり\t1¦｜外国人《がいこくじん》の｜一団《いちだん》が｜江戸《えど》、つまり｜東京《とうきょう》に｜到着《とうちゃく》した。¦A group of foreigners arrived in Edo, i.e. Tokyo.¦1¦52ru¦mookeee¦CM¦つまり\t1¦彼らは３日後、つまり６月１０日に出発します。¦They are leaving in three days, that is to say June 10th.¦3¦23tr¦¦CK¦つまり\t2¦つまり、｜彼《かれ》が｜間違《まちが》ってたのよ。¦In short, he was wrong.¦3¦6kw3h¦small_snow¦AlanF_US¦つまり\t2¦つまり｜君《きみ》が｜責任《せきにん》を｜取《と》るべきだったのだ。¦In brief, you should have accepted the responsibility.¦3¦4c9x¦¦¦つまり",
     "0yimg\t1¦｜今年《ことし》は｜梅雨明《つゆあ》けが｜遅《おそ》かった。¦The end of the rainy season came late this year.¦1¦3o6e¦small_snow¦CM¦梅雨明け",
     "0yin0\t1¦｜彼《かれ》は｜夫人《ふじん》を｜一緒《いっしょ》につれてきた。¦He was accompanied by his wife.¦3¦25hy¦¦CK¦つれてきた\t1¦｜彼《かれ》は｜自分《じぶん》の｜犬《いぬ》を｜学校《がっこう》に｜連《つ》れてきた。¦He brought his dog to school.¦¦290h¦¦mamat¦連れてきた",
@@ -167,9 +163,14 @@ export const PIECE: WordsPiece = {
     "0yj1g\t1¦さっきなぜかマイクが｜入《い》らなかった。¦For some reason the microphone didn't work earlier.¦5¦1m05¦fcbond¦fcbond¦なぜか\t1¦｜彼女《かのじょ》はなぜかふさいでいる。¦She looks blue for some reason.¦3¦1yvb¦¦CM¦なぜか",
     "0yj1q\t1¦ヘロヘロになる｜前《まえ》に、｜夏《なつ》バテ｜対策《たいさく》をしっかり｜行《おこな》い｜元気《げんき》に｜夏《なつ》を｜乗《の》り｜切《き》りましょう。¦Let's take precautions against heat fatigue, before we flake out from the heat, and have a healthy summer.¦1¦1m4l¦fcbond¦fcbond¦夏バテ",
     "0yj20\t1¦ほらマンゴーがたくさんなっているよ。¦Look at all the mangoes growing on that tree.¦5¦1myz¦bunbuku¦CK¦なっている\t1¦この｜木《き》には｜実《み》がならないんだ。¦This tree does not bear fruit.¦3¦4pbo¦bunbuku¦CM¦ならない",
-    "0yj2a\t1¦｜彼《かれ》は｜何十《なんじゅう》｜冊《さつ》も｜英語《えいご》の｜本《もと》を｜持《も》っている。¦He has dozens of English books.¦2¦2cd4¦¦CK¦何十",
+    "0yj2a\t1¦｜彼《かれ》は｜何十《なんじゅう》｜冊《さつ》も｜英語《えいご》の｜本《ほん》を｜持《も》っている。¦He has dozens of English books.¦2¦2cd4¦¦CK¦何十",
     "0yj2k\t1¦何でわたしなの？¦Why me?¦5¦40x8¦bunbuku¦CK¦何で\t1¦なんで｜僕《ぼく》がやらなくちゃいけないの。¦Why do I have to do that?¦1¦49fy¦bunbuku¦CK¦なんで\t2¦ここになんで来たの？¦How did you come here?¦5¦4t7b¦small_snow¦CK¦なんで",
     "0yj2u\t1¦｜君《きみ》のためなら｜何《なん》でもする。¦I will do anything for you.¦3¦3tr0¦¦CK¦何でも\t1¦この｜犬《いぬ》は｜何《なん》でもほとんど｜食《た》べます。¦This dog eats almost anything.¦4¦4rdi¦¦CK¦何でも",
     "0yj3y\t1¦この仕事は日給１万円です。¦This job pays 10,000 yen a day.¦3¦4r4w¦small_snow¦CK¦日給",
+    "0yj48\t1¦｜彼《かれ》は｜一晩中《ひとばんじゅう》｜寝返《ねがえ》りをうった。¦He tossed and turned all night.¦3¦2crv¦bunbuku¦CK¦寝返り\t1¦｜彼女《かのじょ》がベッドで｜寝返《ねがえ》りばかりうっている。¦She is tossing and turning in bed.¦3¦21qp¦¦sundown¦寝返り",
+    "0yj4i\t1¦その｜取《と》っ｜手《て》を｜右《みぎ》にねじると｜箱《はこ》は｜開《ひら》きます。¦Twist that knob to the right and the box will open.¦3¦4ho1¦¦CK¦ねじる",
+    "0yj4s\t1¦｜私《わたし》は｜寝過《ねす》ごしてバスに｜乗《の》れなかった。¦I overslept and was not able to catch the bus.¦3¦3c6w¦bunbuku¦CK¦寝過ごして\t1¦あしたの｜朝《あさ》は｜寝過《ねす》ごさないようにしなさい。¦Do not oversleep tomorrow morning.¦3¦50x4¦bunbuku¦CK¦寝過ごさない",
+    "0yj5m\t1¦あなたは｜私《わたし》の｜夢《ゆめ》を、｜残《のこ》らず｜実現《じつげん》させてくれた。¦You have made all my dreams come true.¦3¦4yys¦mookeee¦CK¦残らず\t1¦｜彼《かれ》は｜有《あ》り｜金《がね》を｜残《のこ》らず｜奪《うば》われた。¦He was robbed of all his money.¦1¦24lh¦¦CK¦残らず",
+    "0yj5w\t1¦｜今日《きょう》は、ばーさんのお｜使《つか》いを｜兼《か》ねて｜街《まち》で｜買《か》い｜物《もの》。¦Today I'm shopping in town as well as running an errand for my grandmother.¦1¦1ltw¦fcbond¦fcbond¦ばーさん\t2¦「｜店《みせ》のばーさんは、すげー｜愛想《あいそ》｜悪《わる》いんだけどさー」「｜大《だい》輝、｜聞《き》こえとるぞ」「げっ・・・」¦\"The old lady of this shop is very unsociable but ...\" \"Taiki, I can hear you!\" \"Ack!\"¦1¦1m6s¦fcbond¦fcbond¦ばーさん",
   ],
 };

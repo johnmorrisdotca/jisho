@@ -91,7 +91,7 @@ export const PIECE: WordsPiece = {
     "0rdbe\t1¦｜口約束《くちやくそく》ではあてにならない。¦Verbal agreements are unreliable.¦3¦6kwec¦small_snow¦terrywallwork¦口約束",
     "0rdby\t1¦｜彼《かれ》は｜口《くち》ごもりながら｜二言三言《ふたことみこと》しゃべった。¦He stammered out a few words.¦3¦2aw3¦tommy__san¦CM¦口ごもり\t1¦その｜来《き》たばかりの｜子《こ》はおどおどして｜口《くち》ごもった。¦The new boy had a nervous stammer.¦4¦4f5a¦bunbuku¦CK¦口ごもった",
     "0rdc8\t1¦｜妻《つま》と｜私《わたし》はしょっちゅう｜口論《こうろん》する。¦I constantly quarrel with my wife.¦3¦3ngh¦¦CM¦口論する\t1¦お｜金《かね》のことで｜口論《こうろん》するのはやめろよ。¦Stop arguing about money.¦3¦4vcx¦bunbuku¦CK¦口論する",
-    "0rddc\t1¦｜体《からだ》の｜向《む》きを｜変《か》えてくれれば、ファスナーを｜閉《し》めてあげよう。¦If you turn around, I'll fasten your dress for you.¦3¦2yhl¦¦CM¦向き\t1¦これは｜若者《わかもの》｜向《む》きの｜車《くるま》です。¦This is a car for young people.¦3¦4of8¦arnab¦CK¦向き\t2¦この｜本《もと》は｜初心者《しょしんしゃ》｜向《む》きである。¦This book is suitable for beginners.¦3¦4pfv¦¦CK¦向き",
+    "0rddc\t1¦｜体《からだ》の｜向《む》きを｜変《か》えてくれれば、ファスナーを｜閉《し》めてあげよう。¦If you turn around, I'll fasten your dress for you.¦3¦2yhl¦¦CM¦向き\t1¦これは｜若者《わかもの》｜向《む》きの｜車《くるま》です。¦This is a car for young people.¦3¦4of8¦arnab¦CK¦向き\t2¦この｜本《ほん》は｜初心者《しょしんしゃ》｜向《む》きである。¦This book is suitable for beginners.¦3¦4pfv¦¦CK¦向き",
     "0rddw\t1¦｜女《おんな》の｜子《こ》はお｜互《たが》いに｜向《む》き｜合《あ》っている。¦The girls are facing each other.¦3¦35oq¦¦CK¦向き合っている\t2¦｜現実《げんじつ》と｜向《む》き｜合《ごう》わなきゃ。¦You must face the facts.¦3¦6j9xr¦bunbuku¦Swift¦向き合わなきゃ",
     "0rdeg\t1¦｜私《わたし》の｜方《ほう》を｜向《む》いてください。¦Turn toward me, please.¦3¦3hhv¦bunbuku¦CK¦向いて\t1¦もっと｜上《うえ》を｜向《む》きなさい。¦Look up more.¦3¦454h¦¦Dejo¦向き\t4¦この｜生地《きじ》は｜洋服《ようふく》をつくるのには｜向《む》かない。¦This material is not suitable for a dress.¦3¦4qgb¦¦CM¦向かない\t4¦｜彼《かれ》は｜先生《せんせい》に｜向《む》いてない。¦He's not cut out for teaching.¦3¦27ie¦bunbuku¦CK¦向いてない\t5¦｜足《あし》の｜向《む》くままに｜歩《ある》いた。¦We let our legs do the leading.¦3¦2zx5¦KK_kaku_¦¦向く\t5¦｜運《うん》が｜私《わたし》に｜向《む》いてきた。¦Luck turned in my favor.¦3¦427b¦¦CK¦向いて",
     "0rdeq\t1¦｜乗《の》り｜物《もの》は｜子供向《こどもむ》けである。¦Rides in the cars are for kids.¦3¦34sb¦¦¦向け\t1¦これは｜高校生《こうこうせい》｜向《む》けのよい｜辞書《じしょ》だ。¦This is a good dictionary for high school students.¦3¦4oj2¦¦CK¦向け",
@@ -154,6 +154,6 @@ export const PIECE: WordsPiece = {
     "0rehw\t1¦まあ、｜広義《こうぎ》｜的《てき》には｜間違《まちが》っていませんね。¦Well, broadly speaking that's right.¦¦1mys¦KK_kaku_¦¦広義",
     "0rei6\t1¦｜彼《かれ》は｜新聞《しんぶん》に｜広告《こうこく》を｜載《の》せた。¦He ran an ad in the paper.¦1¦2822¦¦CK¦広告\t1¦その｜商品《しょうひん》はテレビで｜広告《こうこく》された。¦The goods were advertised on TV.¦3¦4hhy¦¦¦広告",
     "0rej0\t1¦｜広告代理店《こうこくだいりてん》はこの｜仕事《しごと》にかなり｜入《い》れこんでいます。¦The ad agency has a lot riding on this account.¦3¦3pyv¦¦¦広告代理店",
-    "0reja\t1¦その｜大《おお》きな｜広告塔《こうこくとう》は｜私達《わたしたち》の｜市《いち》にとって｜恥《はじ》だ。¦That big advertisement tower puts our city to shame.¦2¦4gp1¦¦¦広告塔",
+    "0reja\t1¦その｜大《おお》きな｜広告塔《こうこくとう》は｜私達《わたしたち》の｜市《し》にとって｜恥《はじ》だ。¦That big advertisement tower puts our city to shame.¦2¦4gp1¦¦¦広告塔",
   ],
 };

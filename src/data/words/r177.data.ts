@@ -683,7 +683,7 @@ export const PIECE: WordsPiece = {
     "だい\t第\tC~s#uc0s^0b\t¦prefix for forming ordinal numbers",
     "だい\t大\tnC~s#18mtu\t¦large¦big¦great\t¦great¦prominent¦eminent\t¦-sized¦as big as¦the size of\tabbr¦university",
     "だい\t\tC~s#18ykw\tfam¦is it?¦isn't it?\tchn¦be¦is",
-    "だい\t代\t#16hzg\t¦charge¦cost¦price\t¦generation¦age¦(school) year\tgeol¦era\t¦a representative of¦on behalf of¦for (someone)",
+    "だい\t代\t#16hzg^3\t¦charge¦cost¦price\t¦generation¦age¦(school) year\tgeol¦era\t¦a representative of¦on behalf of¦for (someone)",
     "ダイア\t\tC~ig#n2ws\tabbr¦diamond",
     "ダイア\t\tC~ig#1p7fw\t¦timetable¦(railway) schedule\tabbr¦diagram",
     "ダイアウルフ\t\t#1l61g\t¦dire wolf (extinct, Canis dirus)",

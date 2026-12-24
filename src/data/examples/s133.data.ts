@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 134 of 193, from "0y57". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 134 of 193, from "0y58". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,8 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0y57e\t1¦｜小売商《こうりしょう》｜人《ひと》は｜卸《おろ》しで｜仕入《しい》れて｜小売《こう》りで｜売《う》る。¦A retail merchant buys wholesale and sells retail.¦1¦35cf¦¦AlanF_US¦小売",
-    "0y57y\t1¦｜地球人《ちきゅうじん》の｜一人《ひとり》として、｜私《わたし》は｜文化《ぶんか》の｜壁《かべ》を｜越《こ》える｜方法《ほうほう》を｜知《し》っています。¦As a citizen of the world, I know ways of overcoming cultural barriers.¦1¦2pxt¦¦CK¦越える\t1¦｜彼《かれ》らは｜国境《こっきょう》を｜越《こ》えて｜行《おこな》った。¦They passed across the border.¦2¦22ym¦¦¦越えて\t2¦｜昨年《さくねん》は｜輸入《ゆにゅう》が｜輸出《ゆしゅつ》を｜超《こ》えた。¦Imports exceeded exports last year.¦2¦3n01¦¦CK¦超えた\t2¦６５歳を超えるアメリカ人は全人口の１２．５％を構成している。¦Americans who are over sixty-five make up 12.5% of the total population.¦2¦51e7¦e4zh1nmcz¦CN¦超える",
     "0y588\t1¦｜彼女《かのじょ》は｜通《とお》り｜過《す》ぎるときに｜必《かなら》ず｜声《こえ》をかけた。¦She didn't pass me without speaking to me.¦3¦1vrj¦mookeee¦¦声をかけた",
     "0y58i\t1¦｜私達《わたしたち》は｜幸運《こううん》に｜小躍《こおど》りして｜喜《よろこ》んだ。¦We exulted at our good fortune.¦1¦38xj¦¦¦小躍り\t1¦｜乗組員《のりくみいん》たちは｜小躍《こおど》りして｜喜《よろこ》んだ。¦The crew jumped for joy.¦1¦34rd¦¦¦小躍りして",
     "0y58s\t1¦とても｜寒《さむ》くて｜湖《みずうみ》は｜一面《いちめん》に｜凍《こお》ってしまった。¦The weather was so cold that the lake froze over.¦2¦4ash¦¦CK¦凍って\t1¦｜道《みち》が｜凍《こお》っているから｜気《き》を｜付《つ》けなさい。¦The road is icy, so take care.¦2¦2ndy¦bunbuku¦CK¦凍っている",
@@ -27,7 +25,7 @@ export const PIECE: WordsPiece = {
     "0y5gk\t1¦｜彼女《かのじょ》は｜子猫《こねこ》をジャガーと｜名付《なづ》けた。¦She called the kitten \"Jaguar\".¦3¦1x7r¦¦shekitten¦子猫",
     "0y5gu\t1¦｜子羊《こひつじ》は｜狼《おおかみ》に｜殺《ころ》された。¦The lamb was killed by the wolf.¦¦3lxg¦KK_kaku_¦adjusting¦子羊",
     "0y5he\t1¦｜今晩《こんばん》は｜列車《れっしゃ》がとても｜込《こ》んでいる。¦The train is very crowded this evening.¦3¦3o46¦¦CK¦込んでいる\t1¦この｜時間《じかん》は｜道路《どうろ》がとても｜込《こ》んでいるからね。¦The roads are very crowded at this time of the day.¦3¦4r0a¦¦CK¦込んでいる\t2¦｜今日《きょう》の｜料理《りょうり》は｜随分《ずいぶん》と｜手《て》が｜込《こ》んでいるね。¦Today's food is quite elaborate.¦¦q1un¦bunbuku¦Scott¦込んで",
-    "0y5hy\t1¦｜家《いえ》にこもって｜本《もと》が｜読《よ》みたい。¦I want to stay at home and read a book.¦4¦7379n¦small_snow¦sundown¦こもって\t1¦｜彼《かれ》は、よく｜書斎《しょさい》にこもって、こういうものを｜書《か》きます。¦He often shuts himself up in the study and writes things like this.¦1¦35qz¦¦CM¦こもって\t2¦｜彼《かれ》は｜私《わたし》に｜愛情《あいじょう》のこもった｜手紙《てがみ》をくれた。¦He sent me an affectionate letter.¦3¦29vz¦¦CK¦こもった",
+    "0y5hy\t1¦｜家《いえ》にこもって｜本《ほん》が｜読《よ》みたい。¦I want to stay at home and read a book.¦4¦7379n¦small_snow¦sundown¦こもって\t1¦｜彼《かれ》は、よく｜書斎《しょさい》にこもって、こういうものを｜書《か》きます。¦He often shuts himself up in the study and writes things like this.¦1¦35qz¦¦CM¦こもって\t2¦｜彼《かれ》は｜私《わたし》に｜愛情《あいじょう》のこもった｜手紙《てがみ》をくれた。¦He sent me an affectionate letter.¦3¦29vz¦¦CK¦こもった",
     "0y5is\t2¦｜乳房《ちぶさ》にしこりがあります。¦I have a lump in my breast.¦1¦2m7x¦¦¦しこり\t3¦アリスは｜何《なに》か｜心《こころ》のしこりが｜溶《と》けるのを｜感《かん》じた。¦Alice felt something hard melt in her heart.¦2¦4xga¦¦¦しこり",
     "0y5j2\t1¦そろそろ｜衣替《ころもが》えしなくちゃ。¦I need to start changing my outfit for the new season.¦2¦p6n7¦bunbuku¦tsp_2¦衣替えしなくちゃ",
     "0y5jc\t1¦｜彼《かれ》は｜君《きみ》がヘビが｜恐《こわ》いのかしらと｜思《おも》っている。¦He wonders if you are afraid of snakes.¦3¦2bdz¦¦CK¦恐い\t2¦｜僕《ぼく》は｜先生《せんせい》が｜何《なん》と｜言《い》うか｜恐《こわ》い。¦I am afraid of what the teacher will say.¦1¦1r51¦bunbuku¦CM¦恐い\t2¦首になるのが怖いの？¦Are you afraid of being fired?¦3¦57p1m¦bunbuku¦CK¦怖い",
@@ -97,7 +95,7 @@ export const PIECE: WordsPiece = {
     "0y6le\t1¦｜日本《にほん》の｜産業《さんぎょう》は｜種《しゅ》｜々《のま》の｜製品《せいひん》をアメリカに｜輸出《ゆしゅつ》している。¦Japanese industries export various products to America.¦1¦2mlt¦¦Lumi¦種々の",
     "0y6lo\t1¦｜出処進退《しゅっしょしんたい》の潔さをわきまえている、と｜彼《かれ》は｜言《い》っているけれど、いざとなったらどうだかね。¦He always talks as though he knows how to handle himself but you never know how he'll act when the chips are down.¦1¦3603¦¦¦出処進退",
     "0y6ly\t1¦あの｜出版社《しゅっぱんしゃ》は｜黒字《くろじ》だ。¦That publishing company is in the black.¦2¦4y5u¦¦CM¦出版社",
-    "0y6nc\t1¦この｜本《もと》は｜賞賛《しょうさん》に｜値《あたい》する。¦This book is worthy of praise.¦2¦4pfs¦¦¦賞賛\t1¦｜彼《かれ》は｜多《おお》くの｜称賛《しょうさん》を｜得《え》た。¦He received a lot of praise.¦1¦275m¦bunbuku¦CK¦称賛",
+    "0y6nc\t1¦この｜本《ほん》は｜賞賛《しょうさん》に｜値《あたい》する。¦This book is worthy of praise.¦2¦4pfs¦¦¦賞賛\t1¦｜彼《かれ》は｜多《おお》くの｜称賛《しょうさん》を｜得《え》た。¦He received a lot of praise.¦1¦275m¦bunbuku¦CK¦称賛",
     "0y6nm\t1¦｜肉《にく》に｜塩《しお》を｜少々《しょうしょう》かけなさい。¦Put some salt on your meat.¦2¦2mwf¦¦CK¦少々\t1¦ぼくは｜少々《しょうしょう》｜君《きみ》に｜腹《はら》が｜立《た》っているんだ。¦I'm a little angry with you.¦3¦47h1¦¦CK¦少々\t2¦｜少々《しょうしょう》お｜待《ま》ち｜下《くだ》さい。いるかどうか｜見《み》てきます。¦Hold on a minute, please. I'll see if he is in.¦4¦355t¦¦CK¦少々",
     "0y6pa\t1¦消灯は何時ですか？¦What time do you turn off the lights?¦2¦10eni¦mookeee¦CK¦消灯\t1¦｜退室《たいしつ》の｜際《さい》は｜消灯《しょうとう》してください。¦Please turn off the lights when you leave the room.¦2¦1o0qg¦tommy_san¦CK¦消灯して",
     "0y6q4\t1¦｜同社《どうしゃ》は｜醤油《しょうゆ》その｜他《ほか》の｜食品《しょくひん》を｜生産《せいさん》する。¦The company produces soy sauce and other food products.¦¦2new¦¦CM¦醤油",
@@ -136,7 +134,7 @@ export const PIECE: WordsPiece = {
     "0y77m\t1¦かなり｜多《おお》くのアメリカ｜人《じん》が｜寿司《すし》を｜好《この》む。¦Quite a few Americans like sushi.¦¦4ul8¦bunbuku¦CK¦寿司",
     "0y77w\t1¦｜移民《いみん》たちは、そこへ、｜木《き》の｜漁船《ぎょせん》にすし｜詰《づ》め｜状態《じょうたい》で、｜危険《きけん》な｜航海《こうかい》をするのである。¦Packed into wooden fishing boats like sardines, the immigrants undergo the dangerous voyage there.¦1¦1m5r¦fcbond¦fcbond¦すし詰め",
     "0y786\t1¦このことに｜関《かん》してあなたに｜文句《もんく》を｜言《い》われる｜筋合《すじあ》いはありません。¦You have no business complaining about the matter.¦1¦1co4c¦Ianagisacos¦Zifre¦筋合い",
-    "0y78g\t1¦｜父《ちち》は｜私《わたし》にピアノを｜習《なら》うように｜勧《すす》めた。¦My father encouraged me to study the piano.¦1¦1t7v¦¦CK¦勧めた\t1¦｜私《わたし》は｜貴方《あなた》が｜汽車《きしゃ》で｜行《い》くことを｜勧《すす》めます。¦I recommend you to go by train.¦1¦3dp2¦mookeee¦CK¦勧めます\t2¦トムは｜彼《かれ》らにその｜小説《しょうせつ》を｜薦《すす》めた。¦Tom recommended the novel to them.¦1¦4a6y¦¦CK¦薦めた\t2¦これは｜先生《せんせい》が｜私《わたし》にすすめてくださった｜本《もと》です。¦This is the book that my teacher recommended to me.¦4¦4oe1¦¦CK¦すすめて\t3¦｜彼《かれ》にウイスキーかジンをすすめたが、｜彼《かれ》はどちらもいらないと｜言《い》った。¦I offered him whisky or gin, but he said he didn't need either.¦3¦2jwq¦¦¦すすめた\t3¦｜紳士《しんし》らしく｜彼《かれ》は｜立《た》って｜自分《じぶん》の｜席《せき》を｜彼女《かのじょ》に｜勧《すす》めた。¦Like a gentleman, he rose and offered her his seat.¦¦33ro¦¦CM¦勧めた",
+    "0y78g\t1¦｜父《ちち》は｜私《わたし》にピアノを｜習《なら》うように｜勧《すす》めた。¦My father encouraged me to study the piano.¦1¦1t7v¦¦CK¦勧めた\t1¦｜私《わたし》は｜貴方《あなた》が｜汽車《きしゃ》で｜行《い》くことを｜勧《すす》めます。¦I recommend you to go by train.¦1¦3dp2¦mookeee¦CK¦勧めます\t2¦トムは｜彼《かれ》らにその｜小説《しょうせつ》を｜薦《すす》めた。¦Tom recommended the novel to them.¦1¦4a6y¦¦CK¦薦めた\t2¦これは｜先生《せんせい》が｜私《わたし》にすすめてくださった｜本《ほん》です。¦This is the book that my teacher recommended to me.¦4¦4oe1¦¦CK¦すすめて\t3¦｜彼《かれ》にウイスキーかジンをすすめたが、｜彼《かれ》はどちらもいらないと｜言《い》った。¦I offered him whisky or gin, but he said he didn't need either.¦3¦2jwq¦¦¦すすめた\t3¦｜紳士《しんし》らしく｜彼《かれ》は｜立《た》って｜自分《じぶん》の｜席《せき》を｜彼女《かのじょ》に｜勧《すす》めた。¦Like a gentleman, he rose and offered her his seat.¦¦33ro¦¦CM¦勧めた",
     "0y79a\t1¦｜彼女《かのじょ》はだんだん、｜捨《す》て｜鉢《ばち》になった。¦She was beginning to get desperate.¦1¦1z34¦¦CM¦捨て鉢",
     "0y79u\t1¦｜彼女《かのじょ》は｜子供《こども》のために｜全《すべ》てを｜犠牲《ぎせい》にした。¦She gave up everything for her children.¦1¦1x8s¦¦CK¦全て\t2¦｜人間《にんげん》は｜全《すべ》て｜平等《びょうどう》である。¦All men are equal.¦3¦33b9¦bunbuku¦CK¦全て\t2¦あなたの｜計画《けいかく》をすべて｜話《はな》してください。¦Tell me all about your plan.¦4¦502g¦¦CK¦すべて",
     "0y7a4\t1¦アリスは｜長《なが》い｜滑《すべ》り｜台《だい》を｜滑《すべ》り｜降《お》りた。¦Alice slid down the long slide.¦1¦4xg4¦¦CN¦滑り台",
@@ -155,5 +153,7 @@ export const PIECE: WordsPiece = {
     "0y7iq\t1¦｜彼《かれ》はせいぜい｜二流《にりゅう》の｜学者《がくしゃ》だ。¦He is at best a second-rate scholar.¦3¦2fet¦¦CM¦せいぜい\t1¦｜桜《さくら》の｜花《はな》は｜数日《すうじつ》、せいぜい｜一週間《いっしゅうかん》しか｜持《も》たない。¦Cherry blossoms last only for a few days, a week at the most.¦1¦3muh¦small_snow¦CK¦せいぜい\t2¦｜狭《せま》い｜部屋《へや》をせいぜい｜広《ひろ》く｜使《つか》った。¦I made the best of my small room.¦1¦3uyq¦¦spockofvulcan¦せいぜい\t2¦せいぜい｜自分《じぶん》の｜能力《のうりょく》を｜活用《かつよう》しなさい。¦You should make the most of your ability.¦¦4l6k¦¦CM¦せいぜい",
     "0y7j0\t1¦その地震の生存者は２名だけだった。¦Only two people survived the earthquake.¦2¦4geb¦bunbuku¦CK¦生存者",
     "0y7ja\t1¦｜川《かわ》の｜水《みず》をせき｜止《と》めるために｜堤防《ていぼう》が｜建設《けんせつ》された。¦A bank was built to keep back the water of the river.¦1¦3131¦¦¦せき止める",
+    "0y7jk\t2¦あなたは｜赤裸々《せきらら》な｜現実《げんじつ》を｜直視《ちょくし》すべきだ。¦You ought to face the stark reality.¦1¦4yuq¦¦¦赤裸々な",
+    "0y7ju\t1¦せっかく｜雨《あめ》の｜中《なか》を｜会《かい》いに｜行《おこな》ったのに｜彼女《かのじょ》は｜留守《るす》だった。¦Though I went to see her all the way in the rain, she was out.¦3¦4l5j¦Urusai¦¦せっかく\t1¦せっかくの｜苦労《くろう》もあだになった。¦All my pains went for nothing.¦3¦4l5k¦¦¦せっかく\t2¦せっかくの｜新作《しんさく》｜発表会《はっぴょうかい》なのに、まったくワクワクしない。¦Even though the announcement of his new work has been long awaited, I'm not the least excited by it.¦3¦6jswe¦KK_kaku_¦pip¦せっかく\t2¦お｜前《まえ》が｜大声出《おおごえだ》すから、せっかくのシャッターチャンスを｜逃《のが》しちゃったよ。¦You just made me miss the perfect shot when you hollered.¦3¦4v4x¦¦CM¦せっかく\t3¦「週末にさ、映画、観に行かない？」「折角なんだけど、ダメなの。誘ってくれてありがとう」¦\"Would you like to go to a movie this weekend?\" \"I'm sorry I can't, but thanks for asking.\"¦1¦6bubv¦small_snow¦CK¦折角\t3¦こういう｜事情《じじょう》ですから、｜残念《ざんねん》ながら、せっかくのご｜招待《しょうたい》をお｜受《う》けいたしかねるのです。¦As such is the case, I am sorry I can't accept your kind invitation.¦3¦4tne¦¦¦せっかく",
   ],
 };

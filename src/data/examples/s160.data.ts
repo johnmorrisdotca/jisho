@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 161 of 193, from "15km". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 161 of 193, from "15kpe". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,13 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "15km2\t1¦｜睡眠時間《すいみんじかん》が｜十分《じゅうぶん》あればいいのに。¦I wish I had enough time to sleep.¦¦32t2¦¦CK¦睡眠時間",
-    "15knq\t1¦｜彼女《かのじょ》は｜世界一周旅行《せかいいっしゅうりょこう》をしている。¦She is traveling around the world.¦2¦1w7w¦¦CK¦世界一周旅行",
-    "15ko0\t1¦｜水泳《すいえい》で｜世界記録《せかいきろく》に｜挑戦《ちょうせん》するつもりだ。¦I am going to establish a new world record for swimming.¦1¦32vi¦¦CM¦世界記録",
-    "15koa\t1¦｜世界経済《せかいけいざい》はすぐには｜回復《かいふく》できないだろう。¦The world economy will not recover anytime soon.¦2¦32nb¦KK_kaku_¦CM¦世界経済",
-    "15kok\t1¦この｜雑誌《ざっし》のおかげで｜私《わたし》は｜世界情勢《せかいじょうせい》に｜遅《おく》れずにいられる。¦This magazine helps me to keep up with what's happening in the world.¦2¦4r7b¦¦CM¦世界情勢",
-    "15kou\t1¦「スーパーソニック」は｜世界制覇《せかいせいは》すると｜思《おも》うかい。¦Do you think the Supersonics will go all the way to the world championships?¦1¦52iy¦mookeee¦CN¦世界制覇",
-    "15kp4\t1¦彼は世界選手権で４連覇を成し遂げた。¦He won four successive world championships.¦1¦27sp¦mookeee¦CK¦世界選手権",
     "15kpe\t1¦｜我々《われわれ》は｜世界平和《せかいへいわ》を｜熱望《ねつぼう》している。¦We are anxious for world peace.¦1¦3zbd¦¦CK¦世界平和",
     "15kqs\t1¦クモがクモの｜巣《す》を｜張《は》るところを｜見《み》たことがありますか。¦Have you ever seen a spider spinning its web?¦1¦4u3k¦bunbuku¦Zifre¦クモの巣",
     "15krw\t1¦｜我々《われわれ》は｜背《せ》の｜高《たか》いポプラ｜並木《なみき》を｜歩《ある》いた。¦We walked along an avenue of tall poplars.¦1¦3z8o¦¦CK¦ポプラ",
@@ -109,12 +102,12 @@ export const PIECE: WordsPiece = {
     "15ofa\t1¦その｜本《ほん》の｜主題《しゅだい》はアメリカ｜独立戦争《どくりつせんそう》である。¦The principal theme of the book is the American Revolution.¦1¦4fhj¦KK_kaku_¦¦独立戦争",
     "15og4\t1¦グレースは｜階上《かいじょう》の｜内線電話《ないせんでんわ》のところへ｜行《い》く。¦Grace goes to phone extension upstairs.¦2¦4ty7¦¦¦内線電話",
     "15oge\t1¦｜交換手《こうかんしゅ》です。｜内線番号《ないせんばんごう》をどうぞ。¦Operator. Which extension would you like?¦2¦3qeq¦¦JimBreen¦内線番号",
-    "15on2\t1¦その｜日本庭園《にほんていえん》には｜石《こく》が｜見事《みごと》に｜配置《はいち》されている。¦Rocks are beautifully arranged in the Japanese-style garden.¦3¦4fyu¦¦¦日本庭園",
+    "15on2\t1¦その｜日本庭園《にほんていえん》には｜石《いし》が｜見事《みごと》に｜配置《はいち》されている。¦Rocks are beautifully arranged in the Japanese-style garden.¦3¦4fyu¦¦¦日本庭園",
     "15os2\t1¦｜最近《さいきん》｜熱帯植物《ねったいしょくぶつ》の｜貴重《きちょう》な｜化石《かせき》が｜見《み》つかった。¦A unique fossil of a tropical plant was found recently.¦1¦3nn4¦¦¦熱帯植物",
     "15osm\t1¦｜新《あたら》しい｜年金制度《ねんきんせいど》が｜実施《じっし》されることになっている｜日《ひ》より｜前《まえ》に、｜彼《かれ》は｜退職《たいしょく》する。¦He retires before the new pension scheme is due to come into effect.¦1¦345e¦¦sundown¦年金制度",
     "15oz0\t1¦｜彼《かれ》は｜彼《かれ》らと｜家具《かぐ》の｜売買契約《ばいばいけいやく》をした。¦He made a bargain with them about the furniture.¦1¦2627¦¦¦売買契約",
     "15p4a\t1¦｜彼《かれ》はその｜発明者《はつめいしゃ》とされている。¦He is accredited with the invention.¦3¦2erk¦bunbuku¦¦発明者",
-    "15p6i\t1¦あたしも｜賛成《さんせい》だから、｜三《さん》｜対《たい》｜一《ひとつ》ね。というわけで、ハルカの｜反対意見《はんたいいけん》は｜却下《きゃっか》されました。¦I'm also in favour so it's three to one. And thus your objection is overruled.¦1¦1lt1¦fcbond¦fcbond¦反対意見",
+    "15p6i\t1¦あたしも｜賛成《さんせい》だから、｜三《さん》｜対《たい》｜一《いち》ね。というわけで、ハルカの｜反対意見《はんたいいけん》は｜却下《きゃっか》されました。¦I'm also in favour so it's three to one. And thus your objection is overruled.¦1¦1lt1¦fcbond¦fcbond¦反対意見",
     "15p6s\t1¦｜厳密《げんみつ》に｜言《い》うと、｜彼《か》の｜意見《いけん》は｜反対派《はんたいは》のそれとはいくらか｜異《こと》なる。¦Strictly speaking, his view differs somewhat from that of his opponents.¦1¦3r08¦¦CM¦反対派",
     "15p7m\t1¦｜刑事《けいじ》が｜犯行現場《はんこうげんば》に｜到着《とうちゃく》した。¦A detective arrived upon the scene of the crime.¦1¦52nz¦KK_kaku_¦CM¦犯行現場",
     "15p86\t1¦２、３ヶ月後、彼らは北極にある繁殖地へと戻っていきます。¦A few months later they return to their breeding grounds in the Arctic.¦1¦51tl¦e4zh1nmcz¦CK¦繁殖地",
@@ -209,5 +202,9 @@ export const PIECE: WordsPiece = {
     "15stw\t1¦ある｜団体《だんたい》が｜雨林《うりん》を｜保護《ほご》する｜運動《うんどう》を｜起《お》こした。¦A group started a campaign to preserve rain forests.¦1¦4xcf¦¦CM¦雨林",
     "15sxs\t1¦｜先輩《せんぱい》は、｜嫌味《いやみ》なくらいの｜完璧《かんぺき》｜超人《ちょうじん》でしたからね。だから｜逆《ぎゃく》にその「｜癖《くせ》」は｜先輩《せんぱい》の｜可愛《かわい》げ・・・というか、チャームポイントでしたよ。¦You were always a perfect 'superhuman' to an infuriating extent, and so that 'habit' was actually one of your cute, or rather charming, attributes.¦¦1ml3¦mookeee¦¦可愛げ",
     "15t1y\t1¦｜窓《まど》は｜壊《こわ》されてよろいどははずれてななめに｜下《さ》がっていました。¦Her windows were broken and her shutters hung crookedly.¦1¦30bj¦¦CM¦よろいど",
+    "15ta0\t1¦｜先週《せんしゅう》あたりも｜誘《さそ》ってくれていたが、｜夜《よる》が｜遅《おそ》いので、｜泣《な》く｜泣《な》く｜断《ことわ》った。¦I was invited last week as well, but it was late so I regretfully turned them down.¦1¦1lig¦fcbond¦fcbond¦泣く泣く",
+    "15tge\t1¦｜地方《ちほう》の｜党員《とういん》たちは｜自党《じとう》に｜有利《ゆうり》な｜形《かたち》の｜選挙区《せんきょく》｜割《わ》りをもくろんでいます。¦Local party members are trying to gerrymander the district.¦1¦2pv9¦¦¦区割り",
+    "15tim\t1¦スミスは｜日曜日《にちようび》にはきまってやってくる。¦Mr. Smith is sure to come on Sunday.¦4¦4lbx¦¦CN¦きまって\t1¦｜彼女《かのじょ》の｜前《まえ》に｜出《で》るときまっておどおどする。¦I always get nervous in her presence.¦3¦20o3¦bunbuku¦CK¦きまって",
+    "15tpk\t1¦｜海軍《かいぐん》のジェット｜機《き》はとんでもない｜方向《ほうこう》に｜飛行《ひこう》して、｜味方《みかた》の｜軍隊《ぐんたい》を｜誤爆《ごばく》した｜模様《もよう》だ。¦It seems the navy jets had a major screw-up in navigation and they bombed their own troops by mistake.¦1¦3ys0¦¦papabear¦誤爆した",
   ],
 };

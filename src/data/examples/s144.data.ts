@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 145 of 193, from "0z4". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 145 of 193, from "0z4o". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,17 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0z44w\t1¦いかだでその｜川《かわ》を｜下《くだ》ったときはハラハラした。¦It was an adventure going down the river on a raft.¦5¦4wxc¦small_snow¦CK¦いかだ",
-    "0z48i\t1¦｜現在《げんざい》は、｜滅私奉公《めっしほうこう》ではなく、｜滅《めつ》｜公《おおやけ》奉｜私《わたし》の｜時代《じだい》だと｜言《い》われています。¦In the old days people valued selflessness. But this generation seems to make a virtue out of selfishness.¦1¦3qy5¦¦¦滅私奉公",
-    "0z49c\t1¦ソクラテスは｜主神《しゅしん》ゼウスを｜信《しん》じなかったので｜無神論《むしんろん》の｜罪《つみ》に｜問《と》われた。¦Socrates was accused of atheism because he did not believe in Zeus.¦¦4kxt¦¦CK¦主神",
-    "0z4b0\t1¦真っ赤な手紙を忌々しげに見つめ、これが悪名高い赤紙ってヤツなのか？¦I glare resentfully at the crimson letter, is this the infamous red-paper draft notice?¦1¦1mmr¦¦¦赤紙",
-    "0z4d8\t1¦｜袋《ふくろ》はとうもろこしではちきれそうだった。¦The bag was bursting with corn.¦2¦2yea¦KK_kaku_¦orcrist¦はちきれ",
-    "0z4ds\t1¦どうぞよい｜旅行《りょこう》をしてきてください。¦Have a nice trip!¦4¦4bbt¦¦nickyeow¦よい旅行を",
-    "0z4e2\t1¦オーバーシューズは｜水《みず》を｜通《とお》さない。¦Galoshes are impervious to water.¦4¦4vr0¦¦¦オーバーシューズ",
-    "0z4jw\t1¦ケイトは｜婚約者《こんやくしゃ》からもらった｜大《おお》きなダイヤモンドの｜指輪《ゆびわ》をいつもみせびらかしている。¦Kate always shows off the big diamond ring she got from her fiance.¦2¦4tvp¦¦CN¦婚約者",
-    "0z4kg\t1¦｜登場人物《とうじょうじんぶつ》がうまく｜割《わ》り｜振《ふ》られていた。¦The characters were well cast.¦1¦2o4z¦¦¦登場人物",
-    "0z4l0\t1¦｜観客席《かんきゃくせき》の｜最前列《さいぜんれつ》に｜席《せき》を｜予約《よやく》したわ。¦I've staked out places for us in the front row of the auditorium.¦3¦3xtu¦¦CK¦観客席",
-    "0z4me\t1¦｜新《あたら》しい｜製造過程《せいぞうかてい》は｜高《たか》い｜歩留《ぶど》まりを｜可能《かのう》にする。¦The new production process achieves a high yield.¦¦345w¦mookeee¦¦歩留まり",
     "0z4om\t1¦｜予定表《よていひょう》を｜見《み》てみましょう。¦I'll check my schedule.¦3¦1oyj¦small_snow¦CK¦予定表",
     "0z4p6\t1¦｜教会《きょうかい》は、YouTubeで｜礼拝《れいはい》を｜配信《はいしん》しています。¦Churches hold services via YouTube.¦2¦630xx¦small_snow¦Hybrid¦配信して\t1¦このメールアドレスは｜配信専用《はいしんせんよう》となっております。ご｜返信《へんしん》いただきましても｜対応《たいおう》いたしかねますので、あらかじめご｜了承《りょうしょう》ください。¦This e-mail address is only able to send emails. Even if you reply to this email, we cannot respond, thanks in advance for your understanding.¦1¦25ufd¦tommy_san¦tsp_2¦配信",
     "0z4pg\t1¦｜何《なに》｜言《い》っても｜和製英語《わせいえいご》は｜日本語《にほんご》だ。¦No matter what you say, waseieigo is Japanese.¦1¦p383¦cntrational¦Scott¦和製英語",
@@ -50,7 +39,7 @@ export const PIECE: WordsPiece = {
     "0z5iw\t1¦しかし｜城《しろ》にたどりつくなり、｜近衛兵《このえへい》を｜率《ひき》いた｜人《ひと》によって、わたしはこの｜牢獄《ろうごく》に｜勾引《かどわ》されてしまった。¦However, when I finally reached the castle I was thrown into this prison by the commander of the imperial guard.¦¦1n66¦¦papabear¦近衛兵",
     "0z5jg\t1¦｜私《わたし》は｜渾身《こんしん》の｜力《ちから》をこめてその｜戸《と》を｜開《あ》けようとした。¦I tried to open the door with all my force.¦¦39gn¦¦¦渾身",
     "0z5n2\t1¦メアリーは｜見知《みし》らぬ｜人《ひと》に｜話《はな》し｜掛《か》けられて、｜言葉《ことば》につまってしまった。¦When Mary was spoken to by a stranger, she was at a loss for words.¦3¦46aa¦¦CP¦言葉につまって",
-    "0z5nc\t1¦この｜本《もと》は｜言葉《ことば》のあやに｜富《と》んだ｜本《もと》だ。¦This book is full of figures of speech.¦3¦4ph4¦¦¦言葉のあや",
+    "0z5nc\t1¦この｜本《ほん》は｜言葉《ことば》のあやに｜富《と》んだ｜本《ほん》だ。¦This book is full of figures of speech.¦3¦4ph4¦¦¦言葉のあや",
     "0z5nm\t1¦そこがあなたと｜意見《いけん》を｜異《こと》にするところです。¦That's where I can't agree with you.¦1¦4kxs¦¦CM¦異にする",
     "0z5pu\t1¦｜端的《たんてき》に｜言《い》って、｜彼《かれ》は｜首《くび》になったのだ。¦To make a long story short, he was fired.¦¦2q9q¦¦CM¦首になった",
     "0z5q4\t1¦し、しまったぁ！つい口がすべった。¦D-drat! I didn't mean to let that slip..¦4¦1lhw¦fcbond¦fcbond¦口がすべった",
@@ -155,7 +144,7 @@ export const PIECE: WordsPiece = {
     "0z8ji\t1¦｜隊長《たいちょう》は｜礼砲《れいほう》を｜放《はな》つように｜命《めい》じた。¦The captain gave orders for a salute to be fired.¦1¦2yda¦¦¦礼砲",
     "0z8m0\t1¦｜全員《ぜんいん》が｜戦後《せんご》、｜連合軍《れんごうぐん》によって｜投獄《とうごく》され、その｜後《あと》｜戦犯《せんぱん》として｜死刑《しけい》か｜長期《ちょうき》の｜刑期《けいき》を｜宣告《せんこく》された。¦All were imprisoned by the Allies after the war and later sentenced to death or given long prison terms for war crimes.¦1¦30o0¦¦¦連合軍",
     "0z8ne\t1¦｜彼《かれ》はその｜分《ぶん》｜野《の》で｜練達《れんたつ》の｜芸術家《げいじゅつか》として｜知《し》られている。¦He is known as a proficient artist in his field.¦¦2eqm¦¦¦練達",
-    "0z8q6\t1¦この｜本《もと》は｜私《わたし》の｜理解力《りかいりょく》を｜超《こ》えている。¦This book is above my understanding.¦2¦4pg8¦¦Zifre¦理解力",
+    "0z8q6\t1¦この｜本《ほん》は｜私《わたし》の｜理解力《りかいりょく》を｜超《こ》えている。¦This book is above my understanding.¦2¦4pg8¦¦Zifre¦理解力",
     "0z8rk\t1¦今日では１０％の陸地しか覆われていないのである。¦Today only 10 percent is covered.¦1¦3oq6¦¦¦陸地",
     "0z8ru\t1¦｜過去《かこ》に｜陸上自衛隊《りくじょうじえいたい》｜演習場《えんしゅうじょう》で｜行《おこな》われた｜射撃《しゃげき》｜訓練《くんれん》で、｜砲弾《ほうだん》が｜場外《じょうがい》に｜着弾《ちゃくだん》する｜事故《じこ》が｜起《お》きている。¦In the past accidents have occurred where shells fell outside of the firing range area used for exercises by the JGSDF.¦1¦9u70¦qahwa¦blay_paul¦陸上自衛隊",
     "0z8uw\t1¦あんな｜風《ふう》に｜理路整然《りろせいぜん》と｜話《はな》されちゃうと、こっちは｜何《なに》も｜言《い》えないよな。¦What am I supposed to say when he puts it so logically?¦1¦4x3l¦¦¦理路",
@@ -204,5 +193,14 @@ export const PIECE: WordsPiece = {
     "0zaoq\t1¦このことを｜背景《はいけい》｜知識《ちしき》として、ここで｜進化論《しんかろん》｜生物学《せいぶつがく》の｜現状《げんじょう》についての｜考察《こうさつ》に｜移《うつ》ろう。¦With this as background I turn now to an account of the present state of evolutionary biology.¦2¦4sng¦¦papabear¦進化論",
     "0zapa\t1¦｜彼女《かのじょ》は｜絶《た》えず｜神経痛《しんけいつう》に｜悩《なや》まされている。¦She suffers from constant neuralgia.¦2¦1w3t¦¦¦神経痛",
     "0zars\t1¦｜多《おお》くの｜実業家《じつぎょうか》たちは｜政府《せいふ》の｜役人《やくにん》にとり｜入《い》るために、｜進物《しんもつ》や｜金《かね》を｜惜《お》しげもなくあたえる。¦Many businessmen, in order to curry favor with government officials, will shower them with gifts and money.¦1¦2yru¦¦papabear¦進物",
+    "0zatq\t2¦｜僕《ぼく》は｜新世界《しんせかい》の｜神《かみ》となる。¦I will become God of the new world.¦1¦1lng¦fcbond¦fcbond¦新世界",
+    "0zawi\t1¦｜彼女《かのじょ》はその｜子供《こども》の｜心痛《しんつう》をいやすのに｜苦労《くろう》した。¦She took pains to help the child overcome his grief.¦3¦1zcb¦¦CM¦心痛",
+    "0zay6\t1¦もう｜君《きみ》の｜尻拭《しりぬぐ》いはごめんだ。¦I'm fed up with always backing you up.¦¦45v2¦small_snow¦CM¦尻拭い",
+    "0zaz0\t1¦｜地球上《ちきゅうじょう》で｜最大《さいだい》の｜動物《どうぶつ》は｜巨大《きょだい》なシロナガスクジラだ。¦The largest animal on Earth is the gigantic blue whale.¦2¦2pxy¦¦¦シロナガスクジラ",
+    "0zb04\t1¦「｜神《かみ》はわれらの｜救《すく》いである」と｜司祭《しさい》は｜言《い》った。¦\"God is our salvation,\" said the priest.¦1¦52au¦mookeee¦¦司祭",
+    "0zb2c\t1¦｜深刻《しんこく》な｜就職難《しゅうしょくなん》のしわ｜寄《よ》せが、そういった｜不法就労《ふほうしゅうろう》の｜外国人労働者《がいこくじんろうどうしゃ》にまで｜及《およ》んでいる。¦The serious job shortage is also affecting those illegal foreign workers.¦1¦4kdl¦KK_kaku_¦CM¦しわ寄せ",
+    "0zb3g\t1¦１つの種が絶滅するたびに、我々は自然界の一部を永久に失うことになる。¦Every time a species dies out, we lose forever a part of our natural world.¦1¦51z7¦mookeee¦CM¦自然界",
+    "0zb40\t1¦それ自体はおめでたいことですが、１つ気になるコメントがありました。¦This is a really good thing, but one comment keeps bothering me.¦4¦1n3p¦¦AlanF_US¦おめでたい\t2¦そんな｜話《はなし》にだまされるなんて、よくよくおめでたいね。¦You must be very naive to be taken in by such a story.¦5¦4df6¦¦JimBreen¦おめでたい",
+    "0zb7c\t1¦｜一《いち》｜立方《りっぽう》メートルは｜千《せん》リットルにあたる。¦A cubic meter corresponds to 1000 liters.¦4¦3z6¦bunbuku¦Swift¦立方メートル",
   ],
 };

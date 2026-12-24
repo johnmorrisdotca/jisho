@@ -745,7 +745,7 @@ export const PIECE: WordsPiece = {
     "てい\t艇\t#1c5os\t¦(small) boat",
     "てい\t亭\t#1ji0m\t¦arbor¦arbour¦bower\t¦suffix forming the final part of the pseudonyms of some writers and performers\t¦suffix forming the final part of the name of a restaurant",
     "てい\t悌\t#1jl6s\t¦respect for one's elders\t¦harmony among siblings",
-    "てい\t邸\t#1mdl8\thon¦residence¦mansion",
+    "てい\t邸\t#1mdl8^3\thon¦residence¦mansion",
     "てい\t低\t#1p0w8^0b\t¦low (level, value, price, etc.)",
     "ていあつ\t低圧\t~m39#uqn6\t¦low pressure¦low voltage",
     "ていあつ\t定圧\t#1235e\t¦constant pressure",

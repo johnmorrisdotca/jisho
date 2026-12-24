@@ -877,7 +877,7 @@ export const PIECE: WordsPiece = {
     "じゅう\t住\tC~n06#sl92\t¦dwelling¦living",
     "じゅう\t獣\tC~ni14#smjq\t¦beast¦brute¦animal",
     "じゅう\t中\tC~s#18noy^0b\t¦throughout (e.g. the year)¦(all) through (e.g. the night)¦all ... long\t¦within (e.g. the week)¦in the course of (e.g. today)¦by the end of\t¦all over¦throughout (e.g. the world)\t¦all (of a group)¦the whole (family, school, etc.)",
-    "じゅう\t重\t#196q8\tabbr¦jūbako\t¦heavy\t¦serious¦extreme\t¦-fold¦-ply",
+    "じゅう\t重\t#196q8^3\tabbr¦jūbako\t¦heavy\t¦serious¦extreme\t¦-fold¦-ply",
     "じゅう\t従\t#1bz26\t¦subordinate¦secondary¦junior",
     "じゅう\t柱\t#1fyhi\t¦fret (of a biwa)",
     "じゅう\t柔\t#1n7ze\t¦softness¦gentleness¦weakness",

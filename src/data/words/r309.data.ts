@@ -281,7 +281,7 @@ export const PIECE: WordsPiece = {
     "りょう\t量\tC~i#xbkg\t¦quantity¦amount¦volume\t¦generosity¦magnanimity¦tolerance\t¦pramana (means by which one gains accurate and valid knowledge; in Indian philosophy)",
     "りょう\t両\tC~s#18lhs\t¦both (hands, parents, sides, etc.)\t¦counter for carriages (e.g. in a train)¦counter for vehicles\t¦ryō¦tael\t¦ryō",
     "りょう\t糧|粮\t#178ze^01\t¦food¦provisions",
-    "りょう\t領\t#18mok\t¦territory (of country, feudal domain, etc.)\tarch¦counter for suits of clothing, sets of armor, etc.",
+    "りょう\t領\t#18mok^3\t¦territory (of country, feudal domain, etc.)\tarch¦counter for suits of clothing, sets of armor, etc.",
     "りょう\t梁\t#18ygg\thist¦Liang dynasty (of China; 502-557)",
     "りょう\t令\t#1c642\tarch¦administrative and civil code",
     "りょう\t諒\t#1hu3e\t¦fact¦truth¦understanding",

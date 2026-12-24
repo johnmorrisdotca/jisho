@@ -31,7 +31,7 @@ export const PIECE: WordsPiece = {
     "0t3b2\t1¦その｜植物園《しょくぶつえん》は｜薔薇《ばら》の｜花《はな》が｜満開《まんかい》だった。¦The roses were in full bloom in the botanical garden.¦¦4h6s¦¦¦植物園",
     "0t3bw\t1¦この地域は２００年以上前に最初にオランダ人が植民した。¦This area was first settled by the Dutch more than two hundred years ago.¦2¦4q7w¦¦CK¦植民した\t1¦｜彼《かれ》らはミズーリ｜州《しゅう》に｜植民《しょくみん》する｜計画《けいかく》を｜立《た》てている。¦They are planning to settle Missouri.¦2¦23cq¦¦¦植民",
     "0t3c6\t1¦｜数年後《すうねんご》、ヨーロッパ｜人《じん》たちは｜沿岸《えんがん》の｜植民地《しょくみんち》に｜住《す》み｜着《つ》いた。¦Years later, Europeans established colonies in the coastal areas.¦1¦32q7¦¦CM¦植民地\t2¦その｜習慣《しゅうかん》を｜彼《かれ》は｜植民地時代《しょくみんちじだい》から｜始《はじ》まると｜推定《すいてい》している。¦He dates the custom from the colonial days.¦1¦4hlt¦¦CM¦植民地",
-    "0t3cq\t1¦｜植木屋《うえきや》さんに｜木《き》を｜何《なに》｜本《もと》か｜植《う》えてもらった。¦I had the gardener plant some trees.¦2¦34n1¦mookeee¦CK¦植木屋",
+    "0t3cq\t1¦｜植木屋《うえきや》さんに｜木《き》を｜何《なに》｜本《ほん》か｜植《う》えてもらった。¦I had the gardener plant some trees.¦2¦34n1¦mookeee¦CK¦植木屋",
     "0t3d0\t1¦｜植木鉢《うえきばち》が｜歩道《ほどう》に｜落《お》ちて、ガチャンと｜割《わ》れた。¦The flower pot crashed to the sidewalk.¦1¦34n0¦bunbuku¦CK¦植木鉢",
     "0t3da\t1¦｜自然環境《しぜんかんきょう》の｜回復《かいふく》を｜宣伝《せんでん》する｜組織《そしき》がリサイクルに｜力《ちから》を｜入《い》れて、｜植林《しょくりん》に｜貢献《こうけん》しないのは｜何故《なぜ》か。¦Since many organizations are putting effort into recycling in order to restore the natural environment, why won't you contribute to reforestation?¦1¦37t6¦¦¦植林",
     "0t3e4\t1¦｜私《わたし》の｜祖母《そぼ》ははたを｜織《お》るのが｜好《す》きだ。¦My grandmother likes to weave things.¦1¦3hvx¦¦CK¦織る\t1¦｜彼女《かのじょ》はずっとナプキンを｜織《お》り｜続《つづ》けた。¦She folded napkins all the way.¦1¦1zj9¦¦¦織り",

@@ -10,7 +10,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0u9pq\t1¦私の靴は２度とはけないような代物だ。¦My shoes won't bear wearing twice.¦3¦3if6¦¦¦代物\t2¦その｜中《なか》｜古《いにしえ》の｜冷蔵庫《れいぞうこ》はひどい｜代物《しろもの》だった。¦That used refrigerator was a real dog.¦2¦4gdh¦¦¦代物",
+    "0u9pq\t1¦私の靴は２度とはけないような代物だ。¦My shoes won't bear wearing twice.¦3¦3if6¦¦¦代物\t2¦その｜中《なか》｜古《ふる》の｜冷蔵庫《れいぞうこ》はひどい｜代物《しろもの》だった。¦That used refrigerator was a real dog.¦2¦4gdh¦¦¦代物",
     "0u9qk\t1¦｜彼女《かのじょ》は｜家《いえ》のない｜人々《ひとびと》の｜代弁《だいべん》をした。¦She spoke for the homeless.¦1¦1y3x¦¦CK¦代弁",
     "0u9qu\t1¦｜誰《た》が｜代弁者《だいべんしゃ》になるか。¦Who will act as spokesman?¦¦2xlz¦¦CK¦代弁者",
     "0u9ro\t1¦｜関係代名詞《かんけいだいめいし》は「｜接続詞《せつぞくし》+｜代名詞《だいめいし》」のはたらきをしています。¦Relative pronouns perform as 'conjunction + pronoun'.¦2¦1lre¦fcbond¦fcbond¦代名詞\t2¦「クレオパトラ」は｜美人《びじん》の｜代名詞《だいめいし》になっている。¦The name Cleopatra has become a byword for a beautiful woman.¦2¦1l6i¦fcbond¦fcbond¦代名詞",
@@ -91,7 +91,7 @@ export const PIECE: WordsPiece = {
     "0ub2c\t1¦カシの｜大樹《たいじゅ》も｜小《ちい》さなドングリから｜育《そだ》つ。¦Great oaks from little acorns grow.¦1¦4up9¦mookeee¦¦大樹",
     "0ub36\t1¦その｜問題《もんだい》は｜大衆《たいしゅう》を｜当惑《とうわく》させた。¦The problem puzzled the public.¦1¦4f9h¦¦¦大衆",
     "0ub4k\t1¦｜彼《かれ》は｜選挙《せんきょ》で｜大勝《たいしょう》した。¦He won the election by a large majority.¦1¦27gt¦bunbuku¦CK¦大勝した\t1¦｜私《わたし》たちのチームは｜大勝《たいしょう》した。¦Our team gained a great victory.¦3¦3kxm¦¦¦大勝",
-    "0ub4u\t2¦｜道路上《どうろじょう》の｜大小《だいしょう》の｜石《こく》に｜気《き》をつけなさい。¦Watch out for big and small stones on the road!¦3¦2nah¦¦¦大小の",
+    "0ub4u\t2¦｜道路上《どうろじょう》の｜大小《だいしょう》の｜石《いし》に｜気《き》をつけなさい。¦Watch out for big and small stones on the road!¦3¦2nah¦¦¦大小の",
     "0ub54\t1¦｜聴衆《ちょうしゅう》は｜大笑《おおわら》いした。¦The audience roared with laughter.¦1¦2p9d¦¦CK¦大笑い\t1¦｜私《わたし》は｜彼女《かのじょ》の｜冗談《じょうだん》に｜大笑《おおわら》いした。¦I had a good laugh at her joke.¦1¦3a97¦tommy__san¦CK¦大笑い",
     "0ub5o\t1¦｜薫《くん》、｜今《いま》のところおまえが｜一番《いちばん》のリアクション、｜大賞《たいしょう》だよ。¦Kaoru, yours is the best reaction so far - you win the grand prize.¦1¦1lmc¦fcbond¦fcbond¦大賞",
     "0ub5y\t1¦この｜水《みず》は｜飲《の》んでも｜大丈夫《だいじょうぶ》だ。¦This water is safe to drink.¦¦4qi3¦bunbuku¦CK¦大丈夫\t1¦｜彼女《かのじょ》は｜今《いま》のところ｜大丈夫《だいじょうぶ》です。¦She is all right at the moment.¦¦1xh0¦small_snow¦CK¦大丈夫\t2¦いったん｜駅《えき》に｜着《つ》けば、｜大丈夫《だいじょうぶ》｜道《みち》が｜分《わ》かりますよ。¦You'll find the way all right once you get to the station.¦¦4wlt¦¦CK¦大丈夫\t3¦いや、｜大丈夫《だいじょうぶ》だ。¦No, no, that's okay.¦¦4wb6¦small_snow¦¦大丈夫",
@@ -108,7 +108,7 @@ export const PIECE: WordsPiece = {
     "0ubae\t1¦｜彼《かれ》らは｜大西洋《たいせいよう》を｜横断《おうだん》した。¦They crossed the Atlantic Ocean.¦3¦22jc¦¦CK¦大西洋",
     "0ubao\t1¦リンドバーグの｜大西洋横断《たいせいようおうだん》｜無着陸《むちゃくりく》｜単独飛行《たんどくひこう》はめざましい｜偉業《いぎょう》であった。¦Lindbergh's solo nonstop transatlantic flight was a remarkable accomplishment.¦¦44h4¦arnab¦CM¦大西洋横断",
     "0ubay\t1¦｜人間《にんげん》は｜大昔《おおむかし》に｜道具《どうぐ》の｜使用《しよう》を｜覚《おぼ》えた。¦Man learned early to use tools.¦3¦33b8¦¦¦大昔",
-    "0ubb8\t1¦｜柔道《じゅうどう》では｜力《ちから》より｜技《わざ》のほうが｜大切《たいせつ》である。¦In judo, technique is more important than strength.¦2¦3671¦¦¦大切\t2¦｜友情《ゆうじょう》は、｜他《た》の｜何《なに》よりも｜大切《たいせつ》だ。¦Friendship is more precious than anything else.¦3¦1p9d¦bunbuku¦CK¦大切\t2¦｜大切《たいせつ》なものはここに｜置《お》かないで｜下《くだ》さい。¦Please don't leave valuable things here.¦3¦2y1o¦¦CK¦大切な\t3¦｜私《わたし》は｜古《ふる》い｜本《もと》を｜大切《たいせつ》に｜保存《ほぞん》している。¦I keep old books with care.¦1¦3dbi¦¦rul¦大切",
+    "0ubb8\t1¦｜柔道《じゅうどう》では｜力《ちから》より｜技《わざ》のほうが｜大切《たいせつ》である。¦In judo, technique is more important than strength.¦2¦3671¦¦¦大切\t2¦｜友情《ゆうじょう》は、｜他《た》の｜何《なに》よりも｜大切《たいせつ》だ。¦Friendship is more precious than anything else.¦3¦1p9d¦bunbuku¦CK¦大切\t2¦｜大切《たいせつ》なものはここに｜置《お》かないで｜下《くだ》さい。¦Please don't leave valuable things here.¦3¦2y1o¦¦CK¦大切な\t3¦｜私《わたし》は｜古《ふる》い｜本《ほん》を｜大切《たいせつ》に｜保存《ほぞん》している。¦I keep old books with care.¦1¦3dbi¦¦rul¦大切",
     "0ubbi\t1¦｜広《ひろ》い｜地域《ちいき》にわたって｜大雪《おおゆき》が｜降《ふ》った。¦There was heavy snow over a large area.¦2¦3pz1¦¦¦大雪",
     "0ubbs\t2¦あの｜家《いえ》の｜繁栄《はんえい》は｜大戦《たいせん》｜中《なか》からのことだ。¦The prosperity of the family dates from the Great War.¦1¦4ydo¦¦¦大戦",
     "0ubcc\t1¦｜今日《きょう》はたいそう｜冷《ひ》えますね。¦It's very cold today.¦3¦3ojb¦bunbuku¦CK¦たいそう",
@@ -157,7 +157,7 @@ export const PIECE: WordsPiece = {
     "0ubuy\t1¦｜父《ちち》はおおよそ｜非芸術的《ひげいじゅつてき》な｜人《ひと》だ。¦My father is far from artistic.¦¦1te0¦¦CM¦おおよそ",
     "0ubv8\t2¦｜空気《くうき》｜中《なか》には、｜大麻《たいま》の｜強烈《きょうれつ》な｜臭《くさ》いが｜漂《ただよ》っていた。¦There was a strong smell of cannabis in the air.¦1¦6pezc¦small_snow¦AlanF_US¦大麻",
     "0ubvi\t1¦彼女は１日で大枚１００万ドルも手に入れた。¦She got a cool million dollars a day.¦2¦207v¦¦CM¦大枚",
-    "0ubvs\t1¦あの｜大名《だいみょう》は｜十万《じゅうまん》｜石《こく》を｜領《りょう》している。¦That daimyo holds a fief yielding 100,000 koku of rice.¦2¦1nc1¦TheDQN¦¦大名",
+    "0ubvs\t1¦あの｜大名《だいみょう》は｜十万《じゅうまん》｜石《いし》を｜領《りょう》している。¦That daimyo holds a fief yielding 100,000 koku of rice.¦2¦1nc1¦TheDQN¦¦大名",
     "0ubw2\t1¦｜大木《たいぼく》の｜陰《いん》に｜避難《ひなん》した。¦We took refuge behind a big tree.¦1¦2xwe¦¦CK¦大木",
     "0ubwm\t1¦｜彼《か》の｜経験不足《けいけんぶそく》は｜大目《おおめ》にみなくてはならない。¦You must make allowance for his inexperience.¦3¦2iua¦¦¦大目にみ",
     "0ubww\t1¦｜主人《しゅじん》に｜大目玉《おおめだま》を｜食《く》った。¦The boss bawled me out.¦2¦36qq¦¦CM¦大目玉",
@@ -176,7 +176,7 @@ export const PIECE: WordsPiece = {
     "0uc44\t1¦｜第三者《だいさんしゃ》が｜解読《かいどく》を｜試《こころ》みても、この｜暗号《あんごう》を｜解読《かいどく》することはできない。¦A potential third party would not be able to crack the code.¦1¦2xuq¦¦¦第三者",
     "0uc4o\t1¦チューリッヒはロンドンに｜次《つ》ぐ｜世界《せかい》｜第二《だいに》｜位《くらい》の｜金市場《きんしじょう》である。¦Zurich is the second largest gold market in the world after London.¦1¦4clf¦bunbuku¦CK¦第二",
     "0uc4y\t1¦｜彼《かれ》らは｜第二次《だいにじ》オイルショックで｜一儲《ひともう》けした。¦They cashed in on the second oil crisis.¦¦22j1¦¦shekitten¦第二次",
-    "0uc58\t1¦この｜本《もと》は｜第二次大戦《だいにじたいせん》までしか｜扱《あつか》っていない。¦This book only goes down to World War II.¦1¦4pfd¦¦¦第二次大戦",
+    "0uc58\t1¦この｜本《ほん》は｜第二次大戦《だいにじたいせん》までしか｜扱《あつか》っていない。¦This book only goes down to World War II.¦1¦4pfd¦¦¦第二次大戦",
     "0uc62\t1¦｜彼女《かのじょ》は｜第六感《だいろっかん》でそれが｜分《わ》かった。¦She knew it by a sixth sense.¦¦1vw3¦¦mamat¦第六感",
     "0uc6m\t1¦「｜友情《ゆうじょう》」という｜題《だい》で｜作文《さくぶん》を｜書《か》きなさい。¦Write an essay on \"Friendship\".¦3¦527h¦mookeee¦CM¦題\t3¦先生は私達に宿題として１０題の問題を割り当てた。¦The teacher assigned us ten problems for homework.¦3¦318l¦¦CK¦題",
     "0uc6w\t1¦｜殺《ころ》し｜屋《や》というのはテレビ｜映画《えいが》では｜人気《にんき》のある｜題材《だいざい》だ。¦Hit men are a popular subject for TV movies.¦2¦3mtu¦¦CM¦題材",
@@ -186,7 +186,7 @@ export const PIECE: WordsPiece = {
     "0uc9y\t1¦ピカソは｜卓越《たくえつ》した｜画家《がか》だ。¦Picasso is an eminent painter.¦1¦48hx¦¦orcrist¦卓越",
     "0ucai\t1¦いくら｜年《とし》を｜取《と》ってもまだ｜卓球《たっきゅう》をやる｜元気《げんき》はある。¦No matter how old I get, I'll still have the energy to play ping-pong.¦1¦4wtc¦¦¦卓球",
     "0uce4\t1¦きつつきは、｜長《なが》く｜尖《とが》ったくちばしで、｜木《き》の｜幹《みき》をつついて、｜中《なか》にいる｜虫《むし》を｜食《た》べます。¦Woodpeckers peck tree trunks with their long pointed beaks and eat insects found there.¦¦1n90¦¦¦きつつき",
-    "0ucee\t1¦ワシントン｜市《いち》の｜友人宅《ゆうじんたく》に｜泊《と》まります。¦I'm staying at my friend's house in Washington City.¦2¦444m¦¦molokidan¦宅",
+    "0ucee\t1¦ワシントン｜市《し》の｜友人宅《ゆうじんたく》に｜泊《と》まります。¦I'm staying at my friend's house in Washington City.¦2¦444m¦¦molokidan¦宅",
     "0uceo\t1¦あなたの｜衣類《いるい》などは｜来月《らいげつ》、｜宅急便《たっきゅうびん》で｜送《おく》ります。¦I'll send you your clothes and some other things next month by express delivery.¦2¦504z¦¦CK¦宅急便",
   ],
 };

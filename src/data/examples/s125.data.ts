@@ -58,7 +58,7 @@ export const PIECE: WordsPiece = {
     "0xirc\t1¦｜彼《かれ》は｜我々《われわれ》に｜対《たい》し｜傲慢《ごうまん》だ。¦He is arrogant toward us.¦¦2c7l¦¦CM¦傲慢\t1¦｜彼《か》の｜傲慢《ごうまん》さには｜我慢《がまん》できない。¦I can't be doing with his arrogance.¦¦2hao¦¦sundown¦傲慢さ",
     "0xj2g\t1¦お｜金《かね》の｜事《こと》では｜彼女《かのじょ》は｜几帳面《きちょうめん》です。¦She is exact in money matters.¦¦4vcs¦¦¦几帳面",
     "0xj2q\t1¦｜彼女《かのじょ》は｜母《はは》の｜肩《かた》に｜頭《あたま》をもたせかけた。¦She rested her head on her mother's shoulder.¦2¦1uyi¦¦CK¦もたせかけた",
-    "0xj30\t1¦｜彼《かれ》は｜壁《かべ》にもたれていた。¦He was leaning against the wall.¦1¦259z¦bunbuku¦CK¦もたれていた\t1¦｜彼《かれ》はいすの｜背《せい》にもたれている。¦He is leaning on the back of the chair.¦3¦2gh6¦¦¦もたれている\t2¦ステーキは｜胃《い》にもたれる。¦Steak lies heavy on the stomach.¦2¦4llm¦¦¦もたれる\t2¦｜胃《い》がもたれます。¦My stomach feels heavy.¦2¦43dl¦¦Yepthatscool¦もたれます",
+    "0xj30\t1¦｜彼《かれ》は｜壁《かべ》にもたれていた。¦He was leaning against the wall.¦1¦259z¦bunbuku¦CK¦もたれていた\t1¦｜彼《かれ》はいすの｜背《せ》にもたれている。¦He is leaning on the back of the chair.¦3¦2gh6¦¦¦もたれている\t2¦ステーキは｜胃《い》にもたれる。¦Steak lies heavy on the stomach.¦2¦4llm¦¦¦もたれる\t2¦｜胃《い》がもたれます。¦My stomach feels heavy.¦2¦43dl¦¦Yepthatscool¦もたれます",
     "0xj3k\t1¦｜彼《かれ》は｜壁《かべ》にもたれかかっていた。¦He was leaning against the wall.¦1¦25a1¦KK_kaku_¦CK¦もたれかかっていた",
     "0xj6m\t1¦｜私《わたし》は｜刹那的《せつなてき》な｜生《い》き｜方《かた》をしている｜人間《にんげん》です。¦I'm a person who lives for the moment.¦¦39go¦¦¦刹那的な",
     "0xjas\t1¦「どうしたの？」「あのね、植木の枝の剪定をして欲しかったのよ」¦\"What is it?\" \"Well, you see, I wanted the shrubs pruned.\"¦¦1le2¦fcbond¦fcbond¦剪定",

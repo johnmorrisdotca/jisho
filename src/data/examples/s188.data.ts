@@ -164,7 +164,7 @@ export const PIECE: WordsPiece = {
     "1okvn\t1¦｜彼《かれ》は｜居空《いあ》きとして｜知《ち》られ、｜日中《にっちゅう》でも｜家《いえ》に｜忍《しの》び｜込《こ》んで｜貴重品《きちょうひん》を｜盗《ぬす》むことで｜評判《ひょうばん》となっていた。¦He was known as a burglar of houses where occupants are present and had a reputation for sneaking in and stealing valuables even during the day.¦1¦776zn¦Septum4534¦Septum4534¦知られ",
     "1okyo\t1¦あいつはのらりくらりの｜仕事《しごと》にお｜忙《いそが》しい｜事《こと》だ。¦He is busy loafing on the job.¦3¦511l¦¦¦お",
     "1ol2d\t1¦｜世界経済《せかいけいざい》の｜回復《かいふく》はまだ｜視野《しや》に｜入《い》ってこない。¦Recovery of the world economy is not yet in sight.¦1¦32nd¦¦¦視野に入って",
-    "1ol3e\t1¦あなたの｜興味《きょうみ》を｜引《ひ》くような｜本《もと》を｜読《よ》みなさい。¦Read such books as interest you.¦1¦502v¦¦¦興味を引く",
+    "1ol3e\t1¦あなたの｜興味《きょうみ》を｜引《ひ》くような｜本《ほん》を｜読《よ》みなさい。¦Read such books as interest you.¦1¦502v¦¦¦興味を引く",
     "1ol4y\t1¦この｜花《はな》は｜美《うつく》しいだけでなく、よい｜香《かお》りがします。¦These flowers are not only beautiful but also fragrant.¦2¦4rup¦bunbuku¦CK¦香りがします",
     "1ol5a\t1¦｜人生《じんせい》は｜思《おも》うようにはいかないものだ。¦Life doesn't always go the way we want it to.¦4¦333i¦¦CM¦思うように",
     "1ol5d\t1¦｜幽霊《ゆうれい》でも｜見《み》たかのように、｜彼女《かのじょ》は｜茫然《ぼうぜん》と｜立《た》っていた。¦She stood transfixed as if she had seen a ghost.¦¦1p66¦¦CM¦かのように",

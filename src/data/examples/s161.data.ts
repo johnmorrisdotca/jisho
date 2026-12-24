@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 162 of 193, from "15ta". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 162 of 193, from "15tr". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,10 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "15ta0\t1¦｜先週《せんしゅう》あたりも｜誘《さそ》ってくれていたが、｜夜《よる》が｜遅《おそ》いので、｜泣《な》く｜泣《な》く｜断《ことわ》った。¦I was invited last week as well, but it was late so I regretfully turned them down.¦1¦1lig¦fcbond¦fcbond¦泣く泣く",
-    "15tge\t1¦｜地方《ちほう》の｜党員《とういん》たちは｜自党《じとう》に｜有利《ゆうり》な｜形《かたち》の｜選挙区《せんきょく》｜割《わ》りをもくろんでいます。¦Local party members are trying to gerrymander the district.¦1¦2pv9¦¦¦区割り",
-    "15tim\t1¦スミスは｜日曜日《にちようび》にはきまってやってくる。¦Mr. Smith is sure to come on Sunday.¦4¦4lbx¦¦CN¦きまって\t1¦｜彼女《かのじょ》の｜前《まえ》に｜出《で》るときまっておどおどする。¦I always get nervous in her presence.¦3¦20o3¦bunbuku¦CK¦きまって",
-    "15tpk\t1¦｜海軍《かいぐん》のジェット｜機《き》はとんでもない｜方向《ほうこう》に｜飛行《ひこう》して、｜味方《みかた》の｜軍隊《ぐんたい》を｜誤爆《ごばく》した｜模様《もよう》だ。¦It seems the navy jets had a major screw-up in navigation and they bombed their own troops by mistake.¦1¦3ys0¦¦papabear¦誤爆した",
     "15tr8\t1¦｜彼女《かのじょ》は｜好《この》んで｜新鮮《しんせん》な｜生野菜《なまやさい》を｜食《た》べます。¦She likes to eat fresh raw vegetables.¦1¦1xk9¦¦CK¦好んで",
     "15tua\t1¦その｜国《くに》は｜鉱産物《こうさんぶつ》が｜豊富《ほうふ》です。¦That country is rich in mineral resources.¦2¦4ii2¦¦¦鉱産物",
     "15tuk\t1¦おいおい、｜一枚看板《いちまいかんばん》のお｜前《まえ》が｜来《く》れないんじゃ、｜今日《きょう》の｜合《ごう》コン｜盛《も》り｜上《あ》がらないよ。¦We're counting on you to be the life of the party. It'll bomb if you don't come.¦1¦4vt2¦¦papabear¦合コン",
@@ -59,7 +55,7 @@ export const PIECE: WordsPiece = {
     "15w8y\t1¦｜先生《せんせい》が｜来《く》るよ。｜歩《ある》き｜方《かた》がとてもゆっくりだね。¦There comes our teacher. He is walking very slowly.¦4¦31e0¦¦¦歩き方",
     "15wck\t1¦｜毎食《まいしょく》｜後《あと》｜歯《は》をみがきなさい。¦Brush your teeth after each meal.¦3¦1qrn¦bunbuku¦CK¦毎食",
     "15wcu\t1¦こんなひどい｜目《め》に｜合《あ》うよりまだしも｜死《し》んだほうがよい。¦I would rather die than have such a terrible experience.¦3¦4nr4¦¦¦まだしも\t1¦この｜方《かた》がまだしもあれよりよい。¦This would be better than that.¦4¦4pmk¦¦CK¦まだしも",
-    "15we8\t1¦｜羽子板《はごいた》で｜突《つ》く｜羽《わ》の｜玉《たま》は「むくろじ」という｜大木《たいぼく》の｜種《たね》です。¦The feathered balls you hit with a battledore are the seeds of a large tree called 'soapberry'.¦2¦1ljn¦fcbond¦fcbond¦むくろじ",
+    "15we8\t1¦｜羽子板《はごいた》で｜突《つ》く｜羽《はね》の｜玉《たま》は「むくろじ」という｜大木《たいぼく》の｜種《たね》です。¦The feathered balls you hit with a battledore are the seeds of a large tree called 'soapberry'.¦2¦1ljn¦fcbond¦fcbond¦むくろじ",
     "15wes\t1¦フェアにやろうとは｜申《もう》しませんけど、｜無思慮《むしりょ》な｜行《ぎょう》｜動《どう》はおやめ｜頂《いただ》きたいですわ。¦I will not say play fair but I would wish that you refrain from indiscreet acts.¦¦1n01¦mookeee¦¦無思慮な",
     "15wfw\t1¦そんな｜小《ちい》さなことに｜目《め》くじら｜立《た》てなくてもいいじゃないの。¦You don't have to go getting so hairy about such a small thing.¦4¦4dh7¦bunbuku¦¦目くじら",
     "15wg6\t1¦｜彼《かれ》は｜人々《ひとびと》を｜無知《むち》から｜目覚《めざ》めさせようとした。¦He tried to awake people from their ignorance.¦¦27wa¦¦¦目覚め",
@@ -107,7 +103,7 @@ export const PIECE: WordsPiece = {
     "15xzg\t1¦｜彼《かれ》は｜女性《じょせい》に｜扮装《ふんそう》した。¦He disguised himself as a woman.¦¦28f2¦bunbuku¦CK¦扮装",
     "15y00\t1¦｜無《む》から｜有《ゆう》は｜生《しょう》じない。¦Nothing comes from nothing.¦¦1qgj¦¦CM¦無\t2¦彼は高校３年間無遅刻無欠席だった。¦He attended the high school for three years without missing a single day or being late.¦¦2as8¦small_snow¦CK¦無",
     "15y1o\t1¦｜馬《うま》の｜背《せ》にまたがり｜野山《のやま》を｜走《はし》り｜回《まわ》った。¦I rode all over the countryside on horseback.¦3¦2luk¦¦stephenmk¦野山",
-    "15y2i\t1¦｜彼《かれ》は｜逃《に》げるためにありとあらゆる｜手段《しゅだん》を｜捜《さが》した。¦He looked for every possible means of escape.¦2¦26hc¦¦CK¦ありとあらゆる\t1¦わたしはこの｜図書館《としょかん》のありとあらゆる｜本《もと》を｜読《よ》んだ。¦I've read any and every book in this library.¦4¦441a¦¦al_ex_an_der¦ありとあらゆる",
+    "15y2i\t1¦｜彼《かれ》は｜逃《に》げるためにありとあらゆる｜手段《しゅだん》を｜捜《さが》した。¦He looked for every possible means of escape.¦2¦26hc¦¦CK¦ありとあらゆる\t1¦わたしはこの｜図書館《としょかん》のありとあらゆる｜本《ほん》を｜読《よ》んだ。¦I've read any and every book in this library.¦4¦441a¦¦al_ex_an_der¦ありとあらゆる",
     "15y2s\t1¦｜彼《か》の｜言葉《ことば》は｜理《り》にかなっているようだ。¦His words sound reasonable.¦3¦2ins¦¦orcrist¦理",
     "15y32\t1¦トマトの｜作柄《さくがら》は｜良《りょう》だ。¦The tomato crop is of good quality.¦1¦8fv0¦blay_paul¦blay_paul¦良\t2¦今学期は良が２つあった。¦I got two Bs this semester.¦3¦8fuy¦blay_paul¦blay_paul¦良",
     "15y3w\t1¦その｜老《ろう》｜医師《いし》は｜自分《じぶん》の｜仕事《しごと》に｜誇《ほこ》りを｜持《も》っている。¦The old doctor takes pride in his work.¦¦4f2x¦¦CM¦老",
@@ -159,7 +155,7 @@ export const PIECE: WordsPiece = {
     "166dy\t1¦｜急《きゅう》にブレーキをかけるな。¦Don't brake suddenly.¦4¦3wsn¦small_snow¦CK¦ブレーキをかける",
     "166kw\t1¦これに｜加《くわ》えて｜彼《かれ》は、ヘブライ｜語《ご》を｜読《よ》むことが｜出来《でき》る。¦Above and beyond this, he can read Hebrew.¦3¦4orn¦¦Eldad¦ヘブライ語",
     "166os\t1¦ねずみはペスト｜菌《きん》を｜運《はこ》ぶ。¦Rats carry the plague.¦1¦498o¦¦CK¦ペスト菌",
-    "166pw\t1¦ペルシャ｜猫《ねこ》がテーブルの｜下《もと》で｜眠《ねむ》っていた。¦A Persian cat was sleeping under the table.¦3¦47rt¦¦Eldad¦ペルシャ猫",
+    "166pw\t1¦ペルシャ｜猫《ねこ》がテーブルの｜下《した》で｜眠《ねむ》っていた。¦A Persian cat was sleeping under the table.¦3¦47rt¦¦Eldad¦ペルシャ猫",
     "166wu\t1¦｜私《わたし》はポピュラー｜音楽《おんがく》を｜聞《き》きたい。¦I'd like to listen to pop music.¦4¦3ema¦ITA¦CM¦ポピュラー音楽",
     "16706\t1¦ニュージーランド全体の人口は３４１万人で、その７分の１はマオリ族です。¦The whole population of New Zealand is 3,410,000, and one seventh of it are the Maori people.¦¦49d6¦KK_kaku_¦papabear¦マオリ族",
     "167u6\t1¦キューバリブレはラム｜酒《さけ》をベースにしたカクテルです。¦A Cuba Libre is a cocktail with a rum base.¦3¦44kz¦Scott¦Scott¦ラム酒",
@@ -168,7 +164,7 @@ export const PIECE: WordsPiece = {
     "16882\t1¦４７５年はローマ帝国の「衰退」を示す年ではあっても、「滅亡」を意味する年ではありません。¦Although 475AD is the year that shows the 'decline' of the Roman Empire, it is not the year of its 'fall'.¦1¦44bv¦¦magnificentgoddess¦ローマ帝国",
     "168hs\t1¦｜悪事千里《あくじせんり》を｜走《はし》るって｜言《い》うからね。¦Well, they say bad news travels fast.¦¦43p6¦small_snow¦jarbv¦悪事千里を走る",
     "168vy\t1¦その｜老人《ろうじん》は｜見《み》かけほど｜意地悪《いじわる》くなかった。¦The old man was not as mean as he looked.¦3¦4f1v¦bunbuku¦CK¦意地悪くなかった",
-    "1694u\t1¦｜何人《なにびと》も｜空《から》の｜胃《い》の｜腑《ふ》では｜愛国者《あいこくしゃ》たり｜得《え》ない。¦No man can be a patriot on an empty stomach.¦¦40kq¦¦CK¦胃の腑",
+    "1694u\t1¦｜何人《なにびと》も｜空《そら》の｜胃《い》の｜腑《ふ》では｜愛国者《あいこくしゃ》たり｜得《え》ない。¦No man can be a patriot on an empty stomach.¦¦40kq¦¦CK¦胃の腑",
     "1695e\t2¦明日の朝９時から胃カメラをとりますので、今夜９時以降は食べたり飲んだりしないでくださいね。¦You're having a gastroscopy at nine o'clock tomorrow morning, so please don't have any solid food or liquids from nine o'clock tonight.¦2¦5yta2¦small_snow¦patgfisher¦胃カメラ",
     "169rw\t1¦あの｜絵画《かいが》は｜印象派美術《いんしょうはびじゅつ》の｜傑作《けっさく》である。¦That painting is a masterpiece of impressionist art.¦1¦4yc4¦¦¦印象派美術",
     "16a12\t1¦｜長年《ながねん》の｜努力《どりょく》が｜烏有《うゆう》に｜帰《き》した。¦Years of effort came to nothing.¦¦1mjd¦Kojimano¦ddnktr¦烏有に帰した",
@@ -192,7 +188,7 @@ export const PIECE: WordsPiece = {
     "16exq\t1¦｜株価指数《かぶかしすう》は｜過去最高《かこさいこう》に｜上昇《じょうしょう》した。¦The stock price index soared to an all-time high.¦1¦3y1e¦¦CK¦株価指数",
     "16f3a\t1¦このガラクタは｜火《ひ》に｜燃《も》やしなさい。¦Burn this rubbish on the fire.¦2¦4sqt¦¦sundown¦ガラクタ",
     "16fps\t1¦あんたは｜世話《せわ》の｜焼《や》けるひとだね。¦You're a troublesome person!¦2¦1nbj¦mookeee¦CM¦あんた",
-    "16fq2\t1¦お｜互《たが》い｜相《しょう》｜性《しょう》がいい。¦The chemistry is right for us.¦3¦4va1¦small_snow¦¦お互い",
+    "16fq2\t1¦お｜互《たが》い｜相《そう》｜性《しょう》がいい。¦The chemistry is right for us.¦3¦4va1¦small_snow¦¦お互い",
     "16fwq\t1¦あの｜二人《ふたり》、｜元《もと》に｜戻《もど》すつもりなんて｜更々《さらさら》ないみたいだし・・・。¦It seems they don't have the slightest intention of restoring it.¦3¦1nc0¦mookeee¦JimBreen¦元に戻す\t1¦わたしたちはどうにか｜彼女《かのじょ》に｜知《し》られずそれを｜元《もと》に｜戻《もど》した。¦We managed to get it back without her knowing about it.¦3¦443e¦¦CK¦元に戻した",
     "16fye\t1¦｜社会保険庁《しゃかいほけんちょう》や｜厚生労働省《こうせいろうどうしょう》への｜不信感《ふしんかん》は｜募《つの》る｜一方《いっぽう》である。¦Distrust of the Social Insurance Agency and the Ministry of Health, Labour and Welfare just keeps getting stronger.¦1¦1mof¦bunbuku¦papabear¦厚生労働省",
     "16g66\t2¦｜彼《かれ》らは｜賄賂《わいろ》を｜使《つか》って｜証《あかし》｜人《ひと》の｜口《くち》を｜封《ふう》じた。¦They bribed the witness into silence.¦¦222u¦¦¦封じた",
@@ -200,5 +196,10 @@ export const PIECE: WordsPiece = {
     "16g98\t1¦｜式《しき》に｜余分《よぶん》の｜変数《へんすう》を｜加《くわ》えたことによって、この｜実験結果《じっけんけっか》は｜不明瞭《ふめいりょう》なものになっている。¦The result of this experiment is obscured by the extra variables added in the formula.¦¦37gm¦¦¦実験結果",
     "16gac\t1¦｜私《わたし》はすぐに｜泳《およ》ぎ｜方《かた》を｜身《み》につけた。¦I soon learned how to swim.¦¦3fvo¦¦CK¦身につけた\t1¦「｜日本《にほん》の｜経営陣《けいえいじん》は｜米国《べいこく》の｜労働者《ろうどうしゃ》の｜扱《あつか》い｜方《かた》を｜身《み》につけなければいけない」と｜彼《かれ》は｜言《い》った。¦Japanese management must learn how to deal with American workers, he said.¦¦529d¦mookeee¦AlanF_US¦身につけ\t2¦｜彼女《かのじょ》はゆったりとした｜上衣《うわぎ》を｜身《み》につけていた。¦She wore a loose jacket.¦¦1ygt¦¦xtofu80¦身につけていた\t2¦ダイヤの｜指輪《ゆびわ》なんて｜身《み》につけていないけど、｜私《わたし》は｜幸《しあわ》せだ。¦I'm not wearing a diamond ring, but I'm happy.¦¦4db8¦¦Swift¦身につけていない",
     "16gaw\t1¦｜弱《よわ》り｜目《め》に｜祟《たた》り｜目《め》。¦Misfortunes never come singly.¦¦36r1¦huizi99¦shekitten¦祟り目",
+    "16gbg\t1¦｜真昼《まひる》の｜太陽《たいよう》がテニスコートを｜目《め》も｜眩《くら》むほどに照らしあげた。¦The noonday sun beat down with dazzling brightness on the tennis court.¦¦1lg1¦fcbond¦fcbond¦眩む",
+    "16gbq\t1¦トムの｜話《はな》し｜方《かた》は｜私《わたし》の｜癇《かん》にさわる。¦Tom's way of speaking gets on my nerves.¦¦4afj¦¦CK¦癇",
+    "16gck\t1¦｜彼《かれ》はわきの｜下《した》に｜本《ほん》を｜抱《かか》えている。¦He is holding his books under his arm.¦3¦2d3c¦¦CK¦わきの下",
+    "16gcu\t1¦気苦労で彼女は１０歳もふけこんだ。¦Worry has made her look ten years older.¦3¦3xda¦mookeee¦shekitten¦ふけこんだ",
+    "16gd4\t1¦｜猫《ねこ》は｜生《い》きたネズミをもて｜遊《あそ》んでいた。¦The cat was playing with a live mouse.¦3¦2m39¦¦CM¦もて遊んでいた\t2¦あなたは｜彼《か》の｜気持《きも》ちを｜弄《もてあそ》んではいけない。¦You should not trifle with his feelings.¦¦4yqz¦¦¦弄んで\t3¦｜私《わたし》は｜数奇《すうき》な｜運命《うんめい》にもてあそばれてきた。¦I have lived a life of a puppet of fortune.¦1¦3c26¦¦¦もてあそばれて",
   ],
 };

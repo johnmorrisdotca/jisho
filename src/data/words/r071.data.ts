@@ -375,7 +375,7 @@ export const PIECE: WordsPiece = {
     "きゆうげんそ\t稀有元素|希有元素\t#1pepw^01\tchem¦rare element",
     "キユーピー\t\t#18d5i\t¦kewpie doll",
     "きょ\t距\t#19cps\tbot¦tubular nectary¦spur",
-    "きょ\t虚\t#1c6lk\t¦unpreparedness\t¦falsehood\tastron¦Chinese \"Emptiness\" constellation (one of the 28 mansions)",
+    "きょ\t虚\t#1c6lk^3\t¦unpreparedness\t¦falsehood\tastron¦Chinese \"Emptiness\" constellation (one of the 28 mansions)",
     "きょ\t居\t#1ceeo\t¦residence",
     "きょ\t挙\t#1oxmo\t¦action¦behavior¦behaviour\tarch¦recommendation (of a person for a position)",
     "きょ\t炬\t#1pazz\trare¦torch",

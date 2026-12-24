@@ -13,9 +13,10 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import process from "node:process";
 import { gunzipSync } from "node:zlib";
+import { markUsual } from "./usual-readings.ts";
 import { cleanEntry, entriesOfDictionary, entryKey, packEntry } from "./words-entries.ts";
 import { EDRDG, entriesOf, packRow, releaseOf, rowsOfDictionary } from "./words-parse.ts";
-import { indexesOf, patched, tablesOf } from "./words-tables.ts";
+import { inCommonTable, indexesOf, patched, tablesOf } from "./words-tables.ts";
 import { writeWordTags } from "./words-tags.ts";
 
 const JMDICT_URL = "http://ftp.edrdg.org/pub/Nihongo/JMdict_e.gz";
@@ -121,12 +122,13 @@ function main(zipped: Buffer) {
 
   const rows = rowsOfDictionary(xml);
   if (rows.length < 200_000) throw new Error(`JMdict gave ${rows.length} rows: far too few, read the source.`);
+  markUsual(rows);
   const tables = tablesOf(rows);
   const { common, commonPatch, counts } = tables;
   const readingPieces = cut(tables.readings, READING_PIECE_BYTES);
   const formPieces = cut(tables.forms, FORM_PIECE_BYTES);
   // The patch must turn the default common words back into every common word as JMdict has it.
-  const everyCommon = rows.filter((row) => row.common).map((row) => packRow(row));
+  const everyCommon = rows.filter(inCommonTable).map((row) => packRow(row));
   if (JSON.stringify(patched(common, commonPatch)) !== JSON.stringify(everyCommon))
     throw new Error("The patch of the common words does not make every common word again.");
 
@@ -139,7 +141,7 @@ function main(zipped: Buffer) {
     `${OUT}/common.data.ts`,
     dataFile({
       imports: `import type { PackedWords } from "../../words.types.ts";\n`,
-      summary: `The ${common.length.toLocaleString("en-US")} common words of JMdict that safe mode keeps, which tags a word common when any of its written forms or readings is in news1, ichi1, spec1, spec2 or gai1. Each row: reading, written forms joined by "|", flags, then one field for each sense: its marks, then its glosses. Nothing that safe mode leaves out is in it.`,
+      summary: `The ${counts.common.toLocaleString("en-US")} common words of JMdict that safe mode keeps, which tags a word common when any of its written forms or readings is in news1, ichi1, spec1, spec2 or gai1, and the chosen readings of kanji written alone that are not among them. Each row: reading, written forms joined by "|", flags, then one field for each sense: its marks, then its glosses. Nothing that safe mode leaves out is in it.`,
       type: "PackedWords",
       name: "COMMON_WORDS",
       entry: "words-common",

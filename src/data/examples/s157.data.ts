@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 158 of 193, from "149". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 158 of 193, from "14au". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,16 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "14910\t1¦しかし、イエスは、｜御《ご》｜自身《じしん》を｜彼《かれ》らにお｜任《まか》せにならなかった。¦But Jesus would not entrust himself to them.¦¦4mxw¦¦¦御自身",
-    "14924\t1¦｜御成功《ごせいこう》をお｜祝《いわ》いします。¦I congratulate you on your success.¦1¦3qgi¦¦Scott¦御成功",
-    "14956\t1¦初詣、ご利益があるのはどこの神社？¦New Year shrine visit; which shrines are potent?¦¦1lna¦fcbond¦fcbond¦ご利益",
-    "1495q\t1¦あなたは｜御両親《ごりょうしん》の｜期待《きたい》に｜応《こた》えるべきだ。¦You ought to live up to your parents' hopes.¦1¦4z2r¦¦Lumi_alt¦御両親",
-    "149b0\t1¦どの｜先生《せんせい》も｜最善《さいぜん》を｜尽《つ》くす。¦Every teacher does their best.¦1¦4aje¦¦MarijnKp¦最善を尽くす",
-    "149bk\t1¦｜適切《てきせつ》な｜話題《わだい》の｜最《さい》たるものは｜天気《てんき》です。¦Top among suitable topics is the weather.¦3¦2oo6¦¦¦最たるもの",
-    "149v0\t1¦その｜殺人犯《さつじんはん》はまだ｜逮捕《たいほ》されていない。¦The murderer is still at large.¦1¦4iey¦bunbuku¦CK¦殺人犯",
-    "14aaa\t1¦｜川沿《かわぞ》いにきれいな｜散歩道《さんぽみち》がある。¦There's a beautiful walk along the river.¦1¦312e¦¦sundown¦散歩道",
-    "14ae6\t1¦｜財《ざい》を｜成《な》すため、｜彼《かれ》は｜地位《ちい》を｜利用《りよう》した。¦He exploited his position to build up his fortune.¦3¦3ncf¦KK_kaku_¦AlanF_US¦財を成す",
-    "14ah8\t1¦この｜本《もと》は｜我々《われわれ》｜英学《えいがく》｜生《なま》にとっては｜正《まさ》に｜座右《ざゆう》の｜書《しょ》である。¦This book is a must for every student studying English.¦1¦4phn¦¦¦座右の書",
     "14aua\t1¦｜仕事《しごと》にかかる｜前《まえ》に｜考《かんが》えをよくまとめなさい。¦Collect your thoughts before you begin your work.¦4¦3miy¦¦al_ex_an_der¦仕事にかかる",
     "14auu\t1¦｜君《きみ》は｜仕事《しごと》の｜鬼《おに》だ。¦You're a workaholic.¦1¦lm3s¦mookeee¦marshmallowcat¦仕事の鬼",
     "14avo\t1¦｜仕事《しごと》を｜辞《や》めるつもりですか。¦Are you going to quit your job?¦3¦3mg7¦bunbuku¦CK¦仕事を辞める",
@@ -52,7 +42,7 @@ export const PIECE: WordsPiece = {
     "14e1u\t1¦｜姉《あね》は｜身支度《みじたく》に｜時間《じかん》をかけすぎる。¦My sister spends too much time dressing.¦¦3mbn¦¦¦時間をかけ",
     "14e2e\t1¦ちょっと｜時間《じかん》をさいてくださいますか。¦Can you spare me a few minutes?¦5¦4cgc¦¦CK¦時間をさいて",
     "14e6k\t1¦｜絶望《ぜつぼう》した｜彼《かれ》は｜自殺《じさつ》を｜図《はか》った。¦Despair drove him to attempt suicide.¦3¦1m1t¦fcbond¦fcbond¦自殺を図った",
-    "14ejm\t1¦あの｜本《もと》を｜自分《じぶん》のためにとっておこう。¦I'll keep that book for myself.¦¦4xtd¦¦CK¦自分のために",
+    "14ejm\t1¦あの｜本《ほん》を｜自分《じぶん》のためにとっておこう。¦I'll keep that book for myself.¦¦4xtd¦¦CK¦自分のために",
     "14etw\t1¦｜苔《こけ》は、｜倒《たお》れた｜丸太《まるた》や｜岩《いわ》の｜上《うえ》の｜繊細《せんさい》な｜緑《みどり》の｜柔毛《じゅうもう》だと｜私《わたし》は｜心《こころ》の｜中《うち》で｜思《おも》う。¦The moss is a delicate green fur on fallen logs and rocks, I say to myself.¦¦2yec¦¦¦柔毛",
     "14ev0\t1¦｜静《しず》かに、｜授業中《じゅぎょうちゅう》にしゃべってはいけません。¦Be quiet. Don't talk in class.¦1¦31za¦¦CK¦授業中",
     "14evk\t1¦｜父《ちち》は｜熟練《じゅくれん》した｜外科医《げかい》です。¦My father is an expert surgeon.¦1¦1t5o¦KK_kaku_¦¦熟練した",
@@ -206,8 +196,17 @@ export const PIECE: WordsPiece = {
     "14tfg\t1¦その｜国《くに》は｜侵略者《しんりゃくしゃ》の｜手《て》に｜落《お》ちた。¦The country fell into the invader's hand.¦1¦4ihr¦¦¦手に落ちた",
     "14tkg\t1¦｜彼《かれ》はいつも｜私《わたし》に｜対《たい》してひどい｜仕打《しう》ちをした。¦He always behaved badly to me.¦3¦2gdj¦¦¦ひどい仕打ち",
     "14tlk\t1¦そのようなことをするのは｜彼《か》の｜品位《ひんい》を｜落《お》とす。¦It is beneath him to do something like that.¦3¦4jzx¦¦CK¦品位",
-    "14tom\t1¦｜旅行《りょこう》をする｜暇《ひま》がない。¦I can't afford the time to travel.¦1¦1oaw¦mookeee¦CK¦暇がない\t1¦｜父《ちち》はとても｜忙《いそが》しいので｜本《もと》を｜読《よ》む｜暇《ひま》がない。¦My father, who is very busy, has no time to read books.¦1¦1tc6¦¦¦暇がない",
+    "14tom\t1¦｜旅行《りょこう》をする｜暇《ひま》がない。¦I can't afford the time to travel.¦1¦1oaw¦mookeee¦CK¦暇がない\t1¦｜父《ちち》はとても｜忙《いそが》しいので｜本《ほん》を｜読《よ》む｜暇《ひま》がない。¦My father, who is very busy, has no time to read books.¦1¦1tc6¦¦¦暇がない",
     "14tq0\t1¦｜上手《うま》い｜外交官《がいこうかん》は、｜人《ひと》に｜秘密《ひみつ》を｜漏《も》らさせる｜手《て》をいつも｜使《つか》う｜人《ひと》である。¦A good diplomat is a person who practices the technique of letting someone else let the cat out of the bag.¦1¦34to¦¦¦秘密を漏らさせる",
     "14twy\t1¦｜私《わたし》たちがその｜家《いえ》に｜着《つ》いたとき、チンとチラが｜広々《ひろびろ》とした｜階段《かいだん》の｜一番上《いちばんうえ》に｜座《すわ》っていた。¦When we arrived at the house, Chin and Chilla were sitting at the top of a broad flight of stairs.¦2¦3l3i¦¦papabear¦広々とした",
+    "14u0u\t1¦田島くん・・・。君はもう少し品のいい話はできないのか？¦Tajima ... can't you talk a little bit more genteelly?¦2¦1lib¦fcbond¦fcbond¦品のいい",
+    "14u46\t1¦うちの｜息子《むすこ》は｜病気《びょうき》がちだ。¦My son is subject to ill health.¦3¦3hv7¦huizi99¦¦病気がち",
+    "14u4q\t1¦｜彼女《かのじょ》は｜重《おも》い｜病気《びょうき》にかかっている。¦She's suffering from a serious disease.¦3¦1whw¦mookeee¦CK¦病気にかかっている",
+    "14u5k\t1¦その｜男《おとこ》の｜子《こ》は｜心配《しんぱい》して｜病気《びょうき》になった。¦The boy got sick from anxiety.¦3¦4glq¦¦¦病気になった",
+    "14u8m\t1¦｜不意《ふい》を｜討《う》たれて｜私《わたし》は｜何《なに》も｜言《い》う｜事《こと》を｜思《おも》い｜付《つ》かなかった。¦Taken by surprise, I couldn't think of anything to say.¦1¦1tos¦¦CM¦不意を討たれて",
+    "14ucs\t1¦｜私《わたし》は｜彼女《かのじょ》に｜深《ふか》い｜愛情《あいじょう》を｜持《も》っている。¦I have a deep affection for her.¦3¦3abn¦¦CK¦深い愛情",
+    "14uoq\t1¦｜彼《かれ》は｜不治《ふじ》の｜病《やまい》にかかってしまった。¦He contracted an incurable disease.¦3¦25iv¦¦CS¦不治の病",
+    "14vbs\t1¦｜円安《えんやす》は｜物価高《ぶっかだか》のもとになりますか。¦Does depreciation of the yen give rise to inflation?¦1¦41on¦¦CK¦物価高",
+    "14vrw\t1¦｜弟《おとうと》は｜部屋《へや》をちらかしっぱなしにしている。¦My brother leaves his room in a mess.¦3¦2orw¦small_snow¦CK¦部屋をちらかし",
   ],
 };

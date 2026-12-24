@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 146 of 193, from "0zat". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 146 of 193, from "0zb7w". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,15 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0zatq\t2¦｜僕《ぼく》は｜新世界《しんせかい》の｜神《かみ》となる。¦I will become God of the new world.¦1¦1lng¦fcbond¦fcbond¦新世界",
-    "0zawi\t1¦｜彼女《かのじょ》はその｜子供《こども》の｜心痛《しんつう》をいやすのに｜苦労《くろう》した。¦She took pains to help the child overcome his grief.¦3¦1zcb¦¦CM¦心痛",
-    "0zay6\t1¦もう｜君《きみ》の｜尻拭《しりぬぐ》いはごめんだ。¦I'm fed up with always backing you up.¦¦45v2¦small_snow¦CM¦尻拭い",
-    "0zaz0\t1¦｜地球上《ちきゅうじょう》で｜最大《さいだい》の｜動物《どうぶつ》は｜巨大《きょだい》なシロナガスクジラだ。¦The largest animal on Earth is the gigantic blue whale.¦2¦2pxy¦¦¦シロナガスクジラ",
-    "0zb04\t1¦「｜神《かみ》はわれらの｜救《すく》いである」と｜司祭《しさい》は｜言《い》った。¦\"God is our salvation,\" said the priest.¦1¦52au¦mookeee¦¦司祭",
-    "0zb2c\t1¦｜深刻《しんこく》な｜就職難《しゅうしょくなん》のしわ｜寄《よ》せが、そういった｜不法就労《ふほうしゅうろう》の｜外国人労働者《がいこくじんろうどうしゃ》にまで｜及《およ》んでいる。¦The serious job shortage is also affecting those illegal foreign workers.¦1¦4kdl¦KK_kaku_¦CM¦しわ寄せ",
-    "0zb3g\t1¦１つの種が絶滅するたびに、我々は自然界の一部を永久に失うことになる。¦Every time a species dies out, we lose forever a part of our natural world.¦1¦51z7¦mookeee¦CM¦自然界",
-    "0zb40\t1¦それ自体はおめでたいことですが、１つ気になるコメントがありました。¦This is a really good thing, but one comment keeps bothering me.¦4¦1n3p¦¦AlanF_US¦おめでたい\t2¦そんな｜話《はなし》にだまされるなんて、よくよくおめでたいね。¦You must be very naive to be taken in by such a story.¦5¦4df6¦¦JimBreen¦おめでたい",
-    "0zb7c\t1¦｜一《ひとつ》｜立方《りっぽう》メートルは｜千《せん》リットルにあたる。¦A cubic meter corresponds to 1000 liters.¦4¦3z6¦bunbuku¦Swift¦立方メートル",
     "0zb7w\t1¦ＪＳＴは日本標準時を表わす。¦JST stands for Japan Standard Time.¦1¦5174¦¦CK¦日本標準時",
     "0zb8q\t1¦ノスタルジックな｜感《かん》じがたまらなく｜好《す》きな｜人《ひと》もいるし、｜独創性《どくそうせい》を｜愛《あい》する｜人《ひと》もいる。¦There are people who go mad for the nostalgic feel and also those who love originality.¦1¦1n0p¦¦¦ノスタルジックな",
     "0zbig\t2¦｜口《くち》の｜中《なか》には｜蜜《みつ》、｜心《こころ》の｜中《うち》には｜毒《どく》。¦Honey in the mouth and poison in the heart.¦¦3q7d¦¦Swift¦蜜",
@@ -111,7 +102,7 @@ export const PIECE: WordsPiece = {
     "0zgbi\t1¦｜私《わたし》は｜社会科《しゃかいか》にはたいへん｜興味《きょうみ》をもっています。¦I'm very interested in social studies.¦1¦3chm¦¦CK¦社会科",
     "0zgeu\t1¦別の理由があるね？どう？図星でしょう？¦There's another reason, isn't there? Well, how did I do? I bet I hit the mark.¦2¦1lg0¦fcbond¦fcbond¦図星",
     "0zgf4\t1¦｜党大会《とうたいかい》は｜延期《えんき》された。¦The party convention was put off.¦2¦2nzi¦¦¦党大会",
-    "0zgiq\t1¦｜睡魔《すいま》と｜空《から》｜戦《たたか》わなくちゃ。¦You'd better fight off sleep.¦1¦32td¦¦¦睡魔\t1¦いつしか｜睡魔《すいま》が｜忍《しの》び｜寄《よ》った。¦Sleep stole over us.¦1¦4wo6¦¦¦睡魔",
+    "0zgiq\t1¦｜睡魔《すいま》と｜空《そら》｜戦《たたか》わなくちゃ。¦You'd better fight off sleep.¦1¦32td¦¦¦睡魔\t1¦いつしか｜睡魔《すいま》が｜忍《しの》び｜寄《よ》った。¦Sleep stole over us.¦1¦4wo6¦¦¦睡魔",
     "0zgky\t1¦この｜辞書《じしょ》には｜序文《じょぶん》はあるが｜端書《はしがき》きがない。¦This dictionary has a preface, not a foreword.¦1¦4qxs¦¦¦端書き",
     "0zgm2\t1¦テレビに｜映《うつ》し｜出《だ》されるものは、いわば｜実社会《じっしゃかい》の｜反映《はんえい》である。¦What is shown on television is, as it were, a reflection of what society is like.¦3¦4bvq¦¦CM¦実社会",
     "0zgn6\t1¦｜彼《かれ》はチェスのトーナメントで｜優勝《ゆうしょう》を｜勝《か》ち｜取《と》った。¦He carried off the first prize at the chess tournament.¦3¦2ee4¦bunbuku¦¦勝ち取った\t1¦｜庶民《しょみん》の｜身《み》から、ジョンは｜世界的《せかいてき》な｜名声《めいせい》を｜勝《か》ち｜取《と》った。¦From a humble background, John achieved worldwide fame.¦¦35rf¦¦¦勝ち取った",
@@ -121,16 +112,16 @@ export const PIECE: WordsPiece = {
     "0zgsg\t1¦あえて｜休暇《きゅうか》を｜取《と》りやめるには｜及《およ》ばない。¦You don't have to cancel your vacation.¦1¦50yo¦¦CK¦取りやめる",
     "0zgt0\t1¦｜彼《かれ》らは｜街路《がいろ》の｜雪《ゆき》を｜取《と》り｜払《はら》った。¦They cleared the street of snow.¦1¦235e¦¦CK¦取り払った",
     "0zgta\t1¦｜私《わたし》は｜取《と》り｜立《た》てて｜騒《さわ》ぎ｜立《た》てられるのは｜好《す》きではない。¦I don't like to be made a fuss about.¦1¦3cfv¦¦¦取り立てて",
-    "0zgtk\t1¦｜当店《とうてん》では｜様々《さまざま》な｜本《もと》を｜取《と》りそろえております。¦We have a wide choice of books.¦3¦qzin¦bunbuku¦CK¦取りそろえて",
+    "0zgtk\t1¦｜当店《とうてん》では｜様々《さまざま》な｜本《ほん》を｜取《と》りそろえております。¦We have a wide choice of books.¦3¦qzin¦bunbuku¦CK¦取りそろえて",
     "0zgw2\t2¦｜速攻《そっこう》で｜賛成《さんせい》した。¦I agreed immediately.¦1¦71l85¦small_snow¦ddnktr¦速攻\t2¦｜速攻《そっこう》でそっちに｜行《い》くよ。¦I'll be there in a minute.¦1¦5qlvf¦bunbuku¦CK¦速攻",
     "0zgwm\t1¦｜君《きみ》は｜速球《そっきゅう》が｜投《な》げられますか。¦Can you throw a fastball?¦3¦3smv¦¦CK¦速球",
-    "0zgww\t1¦｜彼《かれ》は｜私《わたし》の｜数倍《すうばい》｜多《おお》くの｜本《もと》を｜持《も》っている。¦He has several times as many books as I.¦2¦29ly¦¦¦数倍",
+    "0zgww\t1¦｜彼《かれ》は｜私《わたし》の｜数倍《すうばい》｜多《おお》くの｜本《ほん》を｜持《も》っている。¦He has several times as many books as I.¦2¦29ly¦¦¦数倍",
     "0zh9o\t1¦｜長方形《ちょうほうけい》の｜対辺《たいへん》は｜平行《へいこう》である。¦The opposite sides of a rectangle are parallel.¦2¦3mdl¦bunbuku¦CM¦対辺",
     "0zh9y\t1¦｜対向車《たいこうしゃ》に｜気《き》をつけて。¦Watch out for the oncoming traffic.¦3¦6tg0b¦small_snow¦sundown¦対向車",
     "0zhas\t1¦それを｜発明《はつめい》した｜教授《きょうじゅ》は｜大学《だいがく》から｜相当《そうとう》の｜対価《たいか》を｜受《う》ける｜権利《けんり》がある。¦The professor who invented it has the right to reasonable remuneration from the university.¦1¦1l8h¦fcbond¦fcbond¦対価",
     "0zhcq\t1¦｜漢和辞典《かんわじてん》で｜漢字《かんじ》の｜意味《いみ》を｜調《しら》べたの。¦I looked up the meaning of a kanji in a Sino-Japanese dictionary.¦1¦85xt4¦GreySquirrel¦GreySquirrel¦漢和辞典",
     "0zhey\t1¦ここにいるといやでも｜感覚《かんかく》は｜研《と》ぎ｜澄《す》まされる。¦I can't help but feel that when I come here, all my senses are sharper than usual.¦1¦4t82¦¦papabear¦研ぎ澄まされる",
-    "0zhgw\t1¦｜彼女《かのじょ》は｜大量《たいりょう》の｜本《もと》を｜読《よ》んで｜精神《せいしん》を｜陶冶《とうや》した。¦She cultivated her mind by reading many books.¦1¦1vw5¦mookeee¦mamat¦陶冶",
+    "0zhgw\t1¦｜彼女《かのじょ》は｜大量《たいりょう》の｜本《ほん》を｜読《よ》んで｜精神《せいしん》を｜陶冶《とうや》した。¦She cultivated her mind by reading many books.¦1¦1vw5¦mookeee¦mamat¦陶冶",
     "0zhhq\t1¦いさかいで｜私《わたし》たちの｜融和《ゆうわ》が｜壊《こわ》れた。¦Quarrelling spoiled our unity.¦1¦4wt5¦¦rul¦融和\t1¦どんな｜組織《そしき》であれ、｜内部《ないぶ》の｜融和《ゆうわ》と｜団結《だんけつ》はその｜組織《そしき》の｜成敗《せいばい》を｜決《き》める｜重要《じゅうよう》な｜要素《ようそ》だ。¦For any type of organisation, internal harmony and unity are important factors in deciding its success or failure.¦1¦1lo6¦fcbond¦fcbond¦融和",
     "0zhj4\t1¦｜処方箋《しょほうせん》をもらうために｜医者《いしゃ》に｜行《い》きなさい。¦Go to the doctor to get your prescription!¦¦53bc¦mookeee¦CM¦処方箋",
     "0zhjo\t1¦「｜広辞苑《こうじえん》にこう｜書《か》いてあります」と｜言《い》って、｜広辞苑《こうじえん》を｜唯一《ゆいいつ》の｜拠《よ》り｜所《どころ》に｜論陣《ろんじん》を｜張《は》る｜人《ひと》がよくいる。¦There are a lot of people who say, \"it says this in Koujien,\" and use that dictionary as the only grounds for their argument.¦1¦1neq¦mookeee¦¦拠り所",
@@ -187,7 +178,7 @@ export const PIECE: WordsPiece = {
     "0zjmo\t1¦｜自分《じぶん》たちの｜持《も》ち｜家《いえ》が｜欲《ほ》しい。¦We want a house of our own.¦¦37q1¦¦CK¦持ち家",
     "0zjn8\t1¦｜理事会《りじかい》は｜海外《かいがい》の｜持《も》ち｜株《かぶ》を｜放棄《ほうき》することを｜議決《ぎけつ》しました。¦The Board of Trustees voted to divest the organization's overseas holdings.¦1¦1oh6¦mookeee¦CK¦持ち株",
     "0zjni\t1¦ミツバチは、においのサンプルを｜巣《す》に｜持《も》ち｜帰《かえ》ることによって｜食糧《しょくりょう》のありかを｜伝《つた》える。¦Bees communicate the location of food by carrying odor samples back to the hive.¦1¦46j8¦bunbuku¦CM¦持ち帰る\t1¦｜食《た》べ｜残《のこ》しはお｜持《も》ち｜帰《かえ》りください。¦Please take any leftovers home with you.¦3¦1a9t1¦bunbuku¦CK¦持ち帰り",
-    "0zjo2\t1¦｜本《もと》は｜持《も》ち｜出《だ》しできますか。¦Can I take books out?¦4¦1qzs¦bunbuku¦CK¦持ち出し",
+    "0zjo2\t1¦｜本《ほん》は｜持《も》ち｜出《だ》しできますか。¦Can I take books out?¦4¦1qzs¦bunbuku¦CK¦持ち出し",
     "0zjoc\t2¦「｜当《あ》たって｜砕《くだ》けよ」が｜俺《おれ》の｜持《も》ち｜味《あじ》だからね。¦My strong point is my philosophy - nothing ventured nothing gained.¦¦2nrq¦small_snow¦Dejo¦持ち味",
     "0zjom\t1¦｜天才《てんさい》は｜時《とき》として｜態度《たいど》が｜粗野《そや》なことがある。¦A genius can sometimes have rude manners.¦1¦2ogz¦¦CM¦時として\t1¦｜夢《ゆめ》は｜時《とき》としてあたる。¦Dreams sometimes come true.¦3¦1qgr¦¦CK¦時として",
     "0zjow\t1¦授業は８時半に始まる。¦School begins at half past eight.¦1¦36gf¦¦CK¦時半\t1¦６時半までには、夕食の用意ができているだろう。¦Dinner will be ready by six-thirty.¦4¦51cm¦KK_kaku_¦CK¦時半",
@@ -199,5 +190,12 @@ export const PIECE: WordsPiece = {
     "0zjx8\t1¦｜講演《こうえん》は｜彼《かれ》らの｜社会運動《しゃかいうんどう》を｜支持《しじ》していた。¦The address was in favor of their social movement.¦2¦3pqf¦¦shekitten¦社会運動",
     "0zjz6\t1¦｜社会保険庁《しゃかいほけんちょう》や｜厚生労働省《こうせいろうどうしょう》への｜不信感《ふしんかん》は｜募《つの》る｜一方《いっぽう》である。¦Distrust of the Social Insurance Agency and the Ministry of Health, Labour and Welfare just keeps getting stronger.¦1¦1mof¦bunbuku¦papabear¦社会保険庁",
     "0zjzg\t1¦お｜名前《なまえ》と｜社会保障番号《しゃかいほしょうばんごう》をおっしゃって｜下《くだ》さい。¦State your name and social security number, please.¦1¦4utv¦¦CM¦社会保障",
+    "0zjzq\t1¦その｜団体《だんたい》は｜社会問題《しゃかいもんだい》を｜解決《かいけつ》しようとした。¦The group tried to solve social problems.¦2¦4gn3¦¦CM¦社会問題",
+    "0zk0k\t1¦｜今朝《けさ》｜車中《しゃちゅう》で｜偶然《ぐうぜん》｜彼《かれ》に｜会《あ》った。¦I met him by chance in the train this morning.¦3¦3ovy¦mookeee¦blay_paul¦車中",
+    "0zk28\t1¦もし｜建物《たてもの》の｜取《と》り｜壊《こわ》しが｜無制限《むせいげん》に｜行《おこな》われるなら、｜美《うつく》しい｜町《まち》が｜単《たん》なるコンクリート・ジャングルになる｜危険《きけん》があるのである。¦If the demolition of buildings is uncontrolled, a fine city is in danger of becoming nothing more than a concrete jungle.¦¦45ga¦¦AlanF_US¦取り壊し",
+    "0zk2i\t1¦｜彼《かれ》らはその｜古《ふる》い｜家《いえ》を｜取《と》り｜壊《こわ》した。¦They broke down the old house.¦1¦23kr¦small_snow¦¦取り壊した\t1¦｜町《まち》で｜最《もっと》も｜古《ふる》い｜映画館《えいがかん》が｜現在《げんざい》｜取《と》り｜壊《こわ》されています。¦The oldest movie theater in town is being pulled down now.¦1¦2pbt¦¦CK¦取り壊されています",
+    "0zk3c\t1¦｜米国《べいこく》｜連邦準備銀行《れんぽうじゅんびぎんこう》は｜銀行《ぎんこう》の｜取《と》り｜付《つ》け｜騒《さわ》ぎを｜食《く》い｜止《と》めようとしています。¦The Fed is trying to stave off a run on the banks.¦1¦1sf1¦¦¦取り付け",
+    "0zk4q\t3¦あなたの｜運命《うんめい》は｜私《わたし》の｜手《て》の｜内《うち》にあるのよ。¦Your fate is in my hands.¦3¦6bkzw¦small_snow¦AlanF_US¦手の内\t4¦｜手《て》の｜内《うち》を｜見《み》せるべきです。¦You should lay your cards out on the table.¦3¦36p0¦¦CM¦手の内",
+    "0zk5a\t1¦｜彼《か》の｜生命《せいめい》は｜私《わたし》の｜手中《しゅちゅう》にある。¦His life is in my hands.¦3¦2i1l¦¦CM¦手中",
   ],
 };

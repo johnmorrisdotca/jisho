@@ -291,7 +291,7 @@ export const PIECE: WordsPiece = {
     "ゆう\t有\tC~n03#x0zw\t¦existence\t¦possession¦having\tabbr¦limited company",
     "ゆう\t勇\t~m10#x002\t¦bravery¦courage¦heroism",
     "ゆう\t結う\tgC~i#qw20\t¦to do up (hair)¦to dress¦to arrange\t¦to tie¦to bind¦to fasten",
-    "ゆう\t優\tn#wziu\t¦Excellent (grade)¦A\t¦superiority¦excellence\t¦gentle¦graceful¦elegant\tarch¦skillful",
+    "ゆう\t優\tn#wziu^3\t¦Excellent (grade)¦A\t¦superiority¦excellence\t¦gentle¦graceful¦elegant\tarch¦skillful",
     "ゆう\t釉\t#xzrk^1\t¦glaze¦enamel",
     "ゆう\t木綿\t#1cgmy\tarch¦string made of cut steamed, soaked mulberry bark fibers",
     "ゆう\t尤\t#1ob6s\tarch¦superb¦outstanding",

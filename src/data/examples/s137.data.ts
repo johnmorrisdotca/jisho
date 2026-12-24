@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 138 of 193, from "0ycja". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 138 of 193, from "0ycju". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,7 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0ycja\t1¦たくさん｜食《た》べたので｜腹《はら》が｜膨《ふく》れた。¦I've had enough, so my stomach is full.¦1¦4d7n¦small_snow¦timmartin¦膨れた\t1¦｜炭酸《たんさん》を｜飲《の》むとすぐにお｜腹《なか》が｜膨《ふく》れる。¦When I drink carbonated water my stomach quickly starts feeling inflated.¦1¦5tlri¦small_snow¦tsp_2¦膨れる\t2¦トムってすぐ｜膨《ふく》れるよね。¦Tom gets cross easily.¦1¦5tlr9¦small_snow¦tsp_2¦膨れる\t2¦｜彼女《かのじょ》はそれで｜遊《あそ》ぶことを｜拒《こば》んで、ただ｜座《すわ》ってふくれていたのです。¦She refused to play with it, and just sat there looking angry.¦1¦1z6n¦¦sundown¦ふくれていた",
     "0ycju\t1¦｜道路《どうろ》は｜倒《たお》れた｜木《き》で｜塞《ふさ》がっていた。¦The road is blocked by fallen trees.¦¦2naw¦KK_kaku_¦¦塞がっていた\t1¦｜傷《きず》がふさがりません。¦The wound won't close.¦1¦35lc¦KK_kaku_¦¦ふさがりません\t2¦あお｜向《む》けに｜寝《ね》ると、｜舌《した》やノドチンコがノドの｜奥《おく》に｜下《さ》がるため、｜上気道《じょうきどう》が｜塞《ふさ》がりやすくなります。¦If you sleep on your back it's easier for your upper airway to be obstructed because your tongue, uvula, etc. slip towards the back of your throat.¦¦1nck¦mookeee¦¦塞がり\t2¦｜耳《みみ》がふさがっている｜感《かん》じがします。¦My ears feel plugged up.¦3¦37va¦¦¦ふさがっている\t3¦バスルームは｜今《いま》ふさがっている。¦The bathroom is occupied now.¦5¦48u1¦¦CK¦ふさがっている\t3¦この｜椅子《いす》ふさがっていますか。¦Is this seat taken?¦¦4s18¦¦CK¦ふさがっています",
     "0yck4\t1¦｜彼女《かのじょ》は｜急《きゅう》にふさぎ｜込《こ》む｜性癖《せいへき》がある。¦She is apt to fits of depression.¦1¦1xuo¦¦¦ふさぎ込む",
     "0ycke\t1¦その｜穴《あな》をふさごうよ。¦Let's plug up the hole.¦1¦4iwy¦small_snow¦CK¦ふさごう\t1¦｜部屋《へや》がとてもうるさかったので、トムは｜耳《みみ》をふさいだ。¦It was really noisy in the room so Tom covered his ears.¦3¦5497v¦bunbuku¦CK¦ふさいだ\t2¦バスが｜行《ゆ》く｜手《て》をふさいだ。¦A bus got in the way.¦4¦48yh¦small_snow¦CK¦ふさいだ\t2¦｜倒《たお》れた｜木《き》が｜道《みち》をふさいでいた。¦A fallen tree obstructed the road.¦3¦2nzm¦bunbuku¦U2FS¦ふさいでいた\t5¦｜冬《ふゆ》になると｜気《き》がふさぐ。¦I suffer from depression during the wintertime.¦4¦2nz0¦¦CM¦ふさぐ\t5¦｜彼女《かのじょ》はなぜかふさいでいる。¦She looks blue for some reason.¦3¦1yvb¦¦CM¦ふさいでいる",
@@ -65,19 +64,19 @@ export const PIECE: WordsPiece = {
     "0ydcq\t1¦｜剣《けん》を｜取《と》る｜者《もの》は｜皆《みな》｜剣《けん》で｜滅《ほろ》びる。¦All who take up the sword will perish by the sword.¦1¦3rcx¦¦¦滅びる\t1¦それは｜御子《みこ》を｜信《しん》じるものが、｜一人《ひとり》として｜滅《ほろ》びることなく、｜永遠《えいえん》の｜命《いのち》を｜持《も》つためである。¦That whoever believes in him shall not perish but have eternal life.¦1¦4eci¦¦¦滅びる",
     "0ydd0\t1¦｜多《おお》くの｜動物《どうぶつ》が｜人間《にんげん》によって｜滅《ほろ》ぼされた。¦Many animals have been destroyed by men.¦1¦2ypy¦¦¦滅ぼされた\t1¦｜核兵器《かくへいき》はわが｜地球《ちきゅう》を｜滅《ほろ》ぼすと｜思《おも》う。¦We think nuclear weapons will destroy our earth.¦1¦3yfp¦¦shekitten¦滅ぼす",
     "0yddk\t1¦それって｜本末転倒《ほんまつてんとう》だろ。¦You've got your priorities backwards.¦3¦4esd¦bunbuku¦CK¦本末転倒\t1¦あなたの言っていることは本末転倒だと思わないかい？¦Don't you think you're putting the cart before the horse?¦3¦5016¦¦sundown¦本末転倒",
-    "0yddz\t1¦｜私《わたし》たちは｜訪問客《ほうもんきゃく》で｜忙殺《ぼうさつ》された。¦We were swamped with visitors.¦3¦3jf7¦¦CM¦忙殺\t1¦｜今《いま》は｜商売《しょうばい》の｜景《かげ》｜気《き》が｜良《い》くて、｜注文《ちゅうもん》に｜忙殺《ぼうさつ》されている。¦Business is brisk now and we are up to the elbows in orders.¦3¦3p7m¦¦CM¦忙殺",
-    "0yde4\t1¦｜辞書《じしょ》を｜編《へん》さんするには｜膨大《ぼうだい》な｜時間《じかん》を｜要《よう》する。¦Compiling a dictionary demands an enormous amount of time.¦1¦37gy¦¦Eldad¦膨大な\t1¦インテル｜社《やしろ》はその｜発明《はつめい》で｜膨大《ぼうだい》な｜特許料《とっきょりょう》を｜得《え》ている。¦Intel gets a huge royalty from the invention.¦1¦4w7u¦¦¦膨大な",
+    "0yddz\t1¦｜私《わたし》たちは｜訪問客《ほうもんきゃく》で｜忙殺《ぼうさつ》された。¦We were swamped with visitors.¦3¦3jf7¦¦CM¦忙殺\t1¦｜今《いま》は｜商売《しょうばい》の｜景《けい》｜気《き》が｜良《い》くて、｜注文《ちゅうもん》に｜忙殺《ぼうさつ》されている。¦Business is brisk now and we are up to the elbows in orders.¦3¦3p7m¦¦CM¦忙殺",
+    "0yde4\t1¦｜辞書《じしょ》を｜編《へん》さんするには｜膨大《ぼうだい》な｜時間《じかん》を｜要《よう》する。¦Compiling a dictionary demands an enormous amount of time.¦1¦37gy¦¦Eldad¦膨大な\t1¦インテル｜社《しゃ》はその｜発明《はつめい》で｜膨大《ぼうだい》な｜特許料《とっきょりょう》を｜得《え》ている。¦Intel gets a huge royalty from the invention.¦1¦4w7u¦¦¦膨大な",
     "0ydfs\t1¦｜御坊《おんぼう》ちゃんに｜幸《さち》あれ。¦All our best to that little boy.¦¦3qg2¦¦¦坊ちゃん",
     "0ydg2\t1¦1989｜年《とし》1｜月《つき》｜昭和天皇《しょうわてんのう》の｜没後《ぼつご》、｜年号《ねんごう》が「｜平成《へいせい》」と｜改《あらた》まりました。¦The emperor passed away in January of 1989. Therefore, the name of the era changed from Showa to Heisei.¦1¦10il2¦Christophe¦Scott¦没後",
     "0ydhg\t1¦｜多《おお》くの｜切符《きっぷ》は｜前売《まえう》りされている。¦A number of tickets are sold in advance.¦2¦2yq8¦¦CM¦前売り\t1¦｜予約《よやく》は｜全《すべ》て｜前売《まえう》りである。¦All the seats are sold in advance.¦3¦1oxq¦¦CM¦前売り",
     "0ydhq\t1¦｜前売《まえう》り｜券《けん》をここで｜取《と》り｜扱《あつか》っていますか。¦Do you sell advance tickets here?¦1¦30qx¦bunbuku¦CK¦前売り券",
     "0ydi0\t1¦｜前払《まえばら》いしなければならない。¦You have to pay in advance.¦3¦30qu¦¦CK¦前払いし\t1¦｜前払《まえばら》いしてほしいですか。¦Do you want me to pay in advance?¦3¦30qv¦¦CK¦前払い",
-    "0ydia\t1¦｜先日《せんじつ》、｜学校《がっこう》からの｜帰《かえ》りに｜古本屋《ふるほんや》に｜立《た》ち｜寄《よ》ったところ、｜前々《まえまえ》から｜探《さが》していた｜本《もと》を｜偶然《ぐうぜん》｜見《み》つけた。¦The other day, I stopped at a secondhand bookstore on my way home from school and happened to find a book I had been looking for for a long time.¦3¦3164¦mookeee¦Luornu¦前々",
+    "0ydia\t1¦｜先日《せんじつ》、｜学校《がっこう》からの｜帰《かえ》りに｜古本屋《ふるほんや》に｜立《た》ち｜寄《よ》ったところ、｜前々《まえまえ》から｜探《さが》していた｜本《ほん》を｜偶然《ぐうぜん》｜見《み》つけた。¦The other day, I stopped at a secondhand bookstore on my way home from school and happened to find a book I had been looking for for a long time.¦3¦3164¦mookeee¦Luornu¦前々",
     "0ydik\t1¦｜前《まえ》もって｜準備《じゅんび》しておけよ。¦Get ready in advance.¦2¦30rq¦small_snow¦¦前もって\t1¦｜私《わたし》は｜前《まえ》もってあなたに｜知《し》らせる。¦I will let you know in advance.¦4¦3bx4¦¦CK¦前もって",
     "0ydj4\t1¦｜人生《じんせい》は｜長《なが》い｜曲《ま》がりくねった｜道《みち》だ。¦Life is a long and winding road.¦3¦333c¦¦ddnktr¦曲がりくねった\t1¦｜小道《こみち》は｜森《もり》の｜中《なか》を｜曲《ま》がりくねっている。¦The path winds through the woods.¦2¦35cl¦¦CM¦曲がりくねっている",
     "0ydjy\t1¦｜時々《ときどき》、｜仕事《しごと》がら｜簡易《かんい》に｜巻《ま》き｜尺《じゃく》などで｜面積《めんせき》を｜測定《そくてい》することがあります。¦In my work, I sometimes simply determine an area with a tape measure.¦1¦b866¦xtofu80¦blay_paul¦巻き尺",
     "0ydk8\t1¦｜彼女《かのじょ》は｜彼《か》の｜首《くび》の｜回《まわ》りに｜両腕《りょううで》を｜巻《ま》き｜付《つ》けた。¦She wrapped her arms around his neck.¦2¦1vd2¦¦CM¦巻き付けた",
-    "0ydks\t1¦この｜本《もと》は｜二《に》｜巻物《まきもの》です。¦This book comes in two volumes.¦2¦4pen¦¦¦巻物",
+    "0ydks\t1¦この｜本《ほん》は｜二《に》｜巻物《まきもの》です。¦This book comes in two volumes.¦2¦4pen¦¦¦巻物",
     "0ydl2\t1¦｜睡眠《すいみん》は｜薬《くすり》に｜勝《まさ》る。¦Sleep is better than medicine.¦1¦32t5¦¦CK¦勝る\t1¦｜彼《かれ》は｜数学《すうがく》で｜私《わたし》に｜優《まさ》っている。¦He is superior to me in mathematics.¦3¦27tr¦¦¦優っている\t2¦これらの｜品物《しなもの》は｜質《しつ》よりも｜量《りょう》でまさっている。¦These goods are greater in quantity than in quality.¦2¦4o1y¦¦¦まさっている",
     "0ydlc\t1¦｜彼《かれ》は｜恐怖《きょうふ》と｜驚《おどろ》きの｜混《ま》ざった｜表情《ひょうじょう》をしていた。¦He had a look that mingled fright with surprise.¦1¦2bm2¦¦¦混ざった\t1¦｜油《あぶら》と｜水《みず》は｜混《ま》ざらないんだ。¦Oil and water don't mix.¦2¦1pb2¦bunbuku¦Mouseneb¦混ざらないんだ",
     "0ydlm\t1¦少女は赤と白が混じったバラを１本私にもってきてくれた。¦The girl brought me a red and white rose.¦2¦356p¦¦CK¦混じった\t1¦｜父《ちち》は｜白髪《しらが》が｜混《ま》じってきた。¦My father is becoming gray.¦2¦1t49¦¦CK¦混じって\t2¦｜彼《かれ》はそうそうたる｜学者《がくしゃ》に｜混《ま》じって｜落《お》ち｜着《つ》かなかった。¦He felt ill at ease among prominent scholars.¦2¦2fea¦tommy__san¦CK¦混じって",
@@ -91,7 +90,7 @@ export const PIECE: WordsPiece = {
     "0ydo4\t1¦｜彼《かれ》らはみんなその｜休暇《きゅうか》を｜待《ま》ちわびた。¦They all longed for the holidays.¦1¦23c5¦¦Luornu¦待ちわびた\t1¦｜私《わたし》は｜春《はる》の｜到来《とうらい》を｜待《ま》ちわびている。¦I'm impatient for spring to arrive.¦3¦3ccc¦¦CM¦待ちわびている",
     "0ydoo\t1¦その｜物《もの》｜語《ご》の｜舞台《ぶたい》は｜明治《めいじ》｜末期《まっき》の｜日本《にほん》である。¦The setting of the story is Japan in the late Meiji period.¦3¦4fnc¦¦¦末期",
     "0ydoy\t1¦｜頭《あたま》の｜中《なか》に｜一《ひと》つのイメージが｜湧《わ》きあがる。｜不気味《ぶきみ》で｜真《ま》っ｜黒《くろ》な｜円盤《えんばん》。¦One image comes to mind: an eerie, pitch-black disk.¦1¦6kqrk¦KK_kaku_¦pip¦真っ黒な\t1¦あーあ、トーストが｜真《ま》っ｜黒《くろ》に｜焦《こ》げてしまっているよ。¦Oh, the toast is burned black.¦1¦514a¦bunbuku¦¦真っ黒に\t2¦｜休暇《きゅうか》が｜終《お》わると｜彼女《かのじょ》は｜真《しん》｜黒《くろ》に｜日焼《ひや》けしていた。¦She was very brown after her holiday.¦1¦3wyt¦¦AlanF_US¦真黒に",
-    "0ydps\t1¦これをきいたとたん、｜彼《かれ》は｜真《ま》っ｜青《さお》になった。¦On hearing this, he turned pale.¦3¦4nyu¦¦sundown¦真っ青\t1¦｜空《から》は｜真《ま》っ｜青《さお》だった。¦The sky was a deep blue.¦4¦78sp0¦small_snow¦felidad¦真っ青だった\t2¦ショウイチは｜真《ま》っ｜青《さお》になった。¦All the colour went from Shoichi's face.¦4¦1mlx¦suu¦sundown¦真っ青\t2¦｜君《きみ》は｜顔色《かおいろ》がまっ｜青《あお》だよ。¦You are as white as a sheet.¦3¦3sv3¦¦CK¦まっ青",
+    "0ydps\t1¦これをきいたとたん、｜彼《かれ》は｜真《ま》っ｜青《さお》になった。¦On hearing this, he turned pale.¦3¦4nyu¦¦sundown¦真っ青\t1¦｜空《そら》は｜真《ま》っ｜青《さお》だった。¦The sky was a deep blue.¦4¦78sp0¦small_snow¦felidad¦真っ青だった\t2¦ショウイチは｜真《ま》っ｜青《さお》になった。¦All the colour went from Shoichi's face.¦4¦1mlx¦suu¦sundown¦真っ青\t2¦｜君《きみ》は｜顔色《かおいろ》がまっ｜青《あお》だよ。¦You are as white as a sheet.¦3¦3sv3¦¦CK¦まっ青",
     "0ydq2\t1¦｜彼《かれ》らは｜町《まち》の｜騒音《そうおん》の｜真《しん》っただ｜中《なか》にいる。¦They are amid the city noises.¦1¦22hm¦¦Dejo¦真っただ中\t2¦｜彼《かれ》は｜混乱《こんらん》の｜真《ま》っ｜只中《ただなか》にあっても｜冷静《れいせい》だ。¦He is cool amid confusion.¦1¦2akm¦¦¦真っ只中\t2¦｜僕《ぼく》らは｜青春《せいしゅん》の｜真《ま》っ｜只中《ただなか》だ。¦We are in the heyday of youth.¦1¦1r1l¦small_snow¦¦真っ只中",
     "0ydqm\t1¦｜君《きみ》がいくのはまっぴらだ。¦I cannot endure your going.¦3¦3u9y¦¦BraveSentry¦まっぴら",
     "0ydqw\t1¦｜例《たと》えばジャック・パインの｜松《まつ》かさは、｜高温《こうおん》により｜影響《えいきょう》を｜受《う》けるまでは｜自《みずか》ら｜開《ひら》いて｜種子《しゅし》を｜放出《ほうしゅつ》しない。¦The cones of the jack pine, for example, do not readily open to release their seeds until they have been subjected to great heat.¦1¦1nyb¦wat¦CM¦松かさ",
@@ -135,9 +134,13 @@ export const PIECE: WordsPiece = {
     "0ye7u\t1¦あなたの｜名字《みょうじ》はどうつづるのですか。¦How do you spell your family name?¦4¦4zs9¦¦CK¦名字",
     "0ye84\t1¦アジアにはたくさんの｜民族《みんぞく》がいる。¦There are many people in Asia.¦3¦50xg¦bunbuku¦anmaretto¦民族",
     "0ye8e\t1¦その｜店《みせ》は｜通《どお》りの｜向《む》かいにあります。¦The store is across the street.¦3¦4g70¦¦CK¦向かい",
-    "0ye8o\t1¦｜私達《わたしたち》は｜向《む》かい｜合《あ》って｜座《すわ》った。¦We sat down face to face.¦3¦38xk¦¦CK¦向かい合って\t1¦ついに｜彼《かれ》らは｜面《つら》と｜向《む》かい｜合《あ》った。¦At last, they met face to face.¦3¦4cca¦¦CK¦向かい合った",
+    "0ye8o\t1¦｜私達《わたしたち》は｜向《む》かい｜合《あ》って｜座《すわ》った。¦We sat down face to face.¦3¦38xk¦¦CK¦向かい合って\t1¦ついに｜彼《かれ》らは｜面《めん》と｜向《む》かい｜合《あ》った。¦At last, they met face to face.¦3¦4cca¦¦CK¦向かい合った",
     "0ye8y\t1¦｜向《む》かい｜風《かぜ》が｜帆《ほ》に｜吹《ふ》きつけた。¦The headwind blew against the sail.¦1¦3q5z¦¦JimBreen¦向かい風",
     "0ye98\t1¦｜彼《か》の｜家《いえ》はちょうど｜道路《どうろ》の｜向《む》かい｜側《がわ》です。¦His house is just over the road.¦3¦2j1f¦¦¦向かい側",
     "0ye9s\t1¦｜一日中《いちにちじゅう》コンピューターに｜向《む》かってるから、｜結構《けっこう》｜電磁波《でんじは》｜浴《あ》びてる。¦I sit in front of a computer screen all day, so I get pretty heavily bombarded by electro-magnetic waves.¦1¦42su¦KK_kaku_¦papabear¦向かってる\t1¦いつ｜彼《かれ》を｜訪問《ほうもん》しても、｜彼《かれ》は｜机《つくえ》に｜向《む》かっているでしょう。¦Whenever you may call on him, you will find him at his desk.¦2¦4wec¦¦¦向かっている\t2¦このボートは｜港《みなと》の｜方《ほう》に｜向《む》かった。¦The boat made for the harbor.¦3¦4s7r¦¦Cainntear¦向かった\t2¦あなたは｜何処《どこ》へ｜向《む》かっているのですか。¦Where are you bound for?¦3¦4z5y¦¦¦向かっている\t3¦｜彼等《かれら》が｜敵《てき》に｜向《む》かうとはあっぱれであった。¦It was heroic of them to oppose the enemy.¦1¦1uef¦¦CM¦向かう",
+    "0yea2\t1¦むかしむかし、この｜村《むら》におじいさんがいました。¦Once upon a time, there was an old man in this village.¦2¦46dv¦¦CM¦むかしむかし",
+    "0yeac\t1¦｜私《わたし》はこの｜古《ふる》い｜麦藁帽子《むぎわらぼうし》にとても｜愛着《あいちゃく》がある。¦I am very much attached to this old straw hat.¦¦3g64¦bunbuku¦¦麦藁帽子",
+    "0yeam\t1¦わたしたちの｜学校《がっこう》は｜川《かわ》の｜向《む》こう｜側《がわ》にあります。¦Our school is across the river.¦3¦443r¦bunbuku¦CK¦向こう側",
+    "0yeb6\t1¦どうも｜虫歯《むしば》のようです。¦I think I have a decayed tooth.¦2¦4b88¦small_snow¦AlanF_US¦虫歯",
   ],
 };

@@ -113,7 +113,7 @@ export const PIECE: WordsPiece = {
     "しもんにんしょう\t指紋認証\t#1p2ij\t¦fingerprint recognition¦fingerprint authentication",
     "しゃ\t舎\tC~n09#xuvg^0b\t¦hut¦house\tabbr¦boarding house¦residence hall¦dormitory\tarch¦one day's march (approx. 12.2 km)",
     "しゃ\t紗\t#15xjm\t¦(silk) gauze",
-    "しゃ\t社\t#1773c\tabbr¦company¦firm¦office\tabbr¦(Shinto) shrine\t¦regional Chinese god of the earth (or a village built in its honour)\t¦counter for companies, shrines, etc.",
+    "しゃ\t社\t#1773c^3\tabbr¦company¦firm¦office\tabbr¦(Shinto) shrine\t¦regional Chinese god of the earth (or a village built in its honour)\t¦counter for companies, shrines, etc.",
     "しゃ\t斜\t#18ph4\t¦diagonal",
     "しゃ\t者\t#1a5uo^0b\t¦person¦-er",
     "しゃ\t沙\t#1c6xs\t¦one hundred-millionth",

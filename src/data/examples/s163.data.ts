@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 164 of 193, from "16sq". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 164 of 193, from "16tf". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,10 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "16sqe\t1¦この工場は週に２５０台の車の生産能力がある。¦This factory's productive capacity is 250 cars a week.¦3¦4ra6¦¦¦生産能力",
-    "16t8g\t1¦｜世界的《せかいてき》な｜全面核戦争《ぜんめんかくせんそう》が｜起《お》これば、｜地球規模《ちきゅうきぼ》でこの「｜核《かく》の｜冬《ふゆ》」が｜数《かず》カ｜月《げつ》｜間《あいだ》も｜続《つづ》くと｜言《い》われています。¦If there's a world-wide all-out nuclear war it's said that there will be a \"nuclear winter\" all over the planet for several months.¦¦1mm7¦mookeee¦¦全面核戦争",
-    "16t90\t1¦｜新《あたら》しい｜法律《ほうりつ》は｜組織犯罪《そしきはんざい》を｜減少《げんしょう》させるでしょう。¦The new law should take a bite out of organized crime.¦1¦344v¦¦CK¦組織犯罪",
-    "16tcm\t1¦｜騒音公害《そうおんこうがい》は、｜人々《ひとびと》が｜環境《かんきょう》にもっと｜敏感《びんかん》でありさえすれば｜避《さ》けることができるのに。¦Noise pollution could be avoided if only people were more sensitive to the environment.¦1¦307i¦¦¦騒音公害",
     "16tfy\t1¦｜太陽《たいよう》エネルギーについて｜話《はな》そう。¦Let's talk about solar energy.¦3¦2yn2¦¦CK¦太陽エネルギー\t1¦｜問題《もんだい》は、｜太陽《たいよう》エネルギーにはコストがかかりすぎるということだ。¦The problem is that solar energy costs too much.¦3¦1pm4¦mookeee¦CK¦太陽エネルギー",
     "16ti6\t1¦その｜争《あらそ》いの｜根源《こんげん》は｜二国間《にこくかん》の｜対立関係《たいりつかんけい》にある。¦The quarrel originated in rivalry between the two countries.¦1¦4gro¦¦¦対立関係",
     "16tky\t1¦アメリカ｜大恐慌《だいきょうこう》の｜際《さい》には｜多《おお》くの｜人《ひと》が｜失業《しつぎょう》してた。¦A lot of people were out of work during the Great Depression in America.¦¦4xjg¦¦CM¦大恐慌",
@@ -24,7 +20,7 @@ export const PIECE: WordsPiece = {
     "16tta\t1¦そして｜第三《だいさん》が｜地球環境《ちきゅうかんきょう》の｜保全《ほぜん》であり、｜省《しょう》エネルギー、｜省資源《しょうしげん》｜型《かた》の｜生活《せいかつ》を｜送《おく》る｜仕組《しく》みが｜必要《ひつよう》となる。¦The third is the preservation of environment. In this case, the conservation of energy and resources is needed.¦1¦4kqb¦¦papabear¦地球環境",
     "16tya\t1¦｜超音波検査《ちょうおんぱけんさ》をしましょう。¦I'd like you to have an ultrasound.¦1¦2p8d¦tommy__san¦CM¦超音波検査",
     "16u0s\t1¦中国への海外からの直接投資は昨年３０億ドルに達した。¦Foreign direct investments in China amounted to $3 billion last year.¦2¦2plk¦¦CN¦直接投資",
-    "16u1c\t1¦｜組合《くみあい》は｜経営者《けいえいしゃ》｜側《そば》と｜賃金交渉《ちんぎんこうしょう》をした。¦The union bargained with the management.¦1¦30hw¦¦CK¦賃金交渉",
+    "16u1c\t1¦｜組合《くみあい》は｜経営者《けいえいしゃ》｜側《がわ》と｜賃金交渉《ちんぎんこうしょう》をした。¦The union bargained with the management.¦1¦30hw¦¦CK¦賃金交渉",
     "16uc6\t1¦｜法律《ほうりつ》の｜変更《へんこう》で、｜電子商取引《でんししょうとりひき》におけるオンライン｜販売《はんばい》が｜脅《おど》かされている。¦Legal changes threaten online sales in digital commerce.¦1¦1rs7¦¦¦電子商取引",
     "16ue4\t1¦｜一番《いちばん》｜近《ちか》くの｜電話《でんわ》ボックスはどこですか。¦Where is the nearest telephone box?¦3¦42og¦bunbuku¦CN¦電話ボックス",
     "16ugw\t1¦｜高《たか》い｜貯蓄《ちょちく》｜率《りつ》は｜日本《にほん》の｜高《たか》い｜経済成長《けいざいせいちょう》の｜一《ひと》つの｜要因《よういん》にあげられる。それが｜豊富《ほうふ》な｜投資資金《とうししきん》が｜存在《そんざい》することを｜意味《いみ》するからだ。¦A high savings rate is cited as one factor for Japan's strong economic growth because it means the availability of abundant investment capital.¦1¦3poh¦¦¦投資資金",
@@ -58,7 +54,7 @@ export const PIECE: WordsPiece = {
     "16wzg\t1¦そのとき｜彼《かれ》らはたんぽぽをつみとって、｜彼《かれ》らの｜耳《みみ》につけました。¦Then they picked dandelions and put them in their ears.¦3¦4k9l¦¦¦そのとき",
     "16wzq\t2¦｜彼《かれ》はその｜道《みち》の｜大家《たいか》です。¦He is a recognized authority on the subject.¦3¦2esh¦¦Eldad¦その道",
     "16x00\t1¦｜結局《けっきょく》その｜日《ひ》は｜天気《てんき》になった。¦The day turned out fine after all.¦1¦3ro2¦¦¦その日",
-    "16x0a\t1¦その｜塔《とう》は｜青《あお》い｜空《から》を｜背景《はいけい》にしてそびえ｜立《た》っていた。¦The tower rose up against the blue sky.¦2¦4g4b¦¦¦そびえ立っていた",
+    "16x0a\t1¦その｜塔《とう》は｜青《あお》い｜空《そら》を｜背景《はいけい》にしてそびえ｜立《た》っていた。¦The tower rose up against the blue sky.¦2¦4g4b¦¦¦そびえ立っていた",
     "16x14\t1¦｜派手《はで》にすっ｜転《ころ》んだので｜膝《ひざ》に｜青痣《あおあざ》ができてしまいました。¦I fell down really hard and got a black bruise on my knee.¦¦2lv8¦¦CK¦青痣",
     "16x28\t1¦ウーン、どっちの｜道《みち》に｜行《おこな》っても｜迷《まよ》いそうな｜気《き》がする。¦Hmm. I have a feeling I'm going to get lost whichever road I take.¦3¦4w64¦KK_kaku_¦sundown¦ウーン\t2¦ううん、もういいよ。お｜腹《なか》いっぱい。¦No, thank you. I'm full.¦3¦4w63¦bunbuku¦CK¦ううん\t2¦ううん、｜由《よし》｜美《び》ちゃんが｜魔法瓶《まほうびん》に｜入《い》れて、｜部室《ぶしつ》に｜持《も》って｜来《き》てくれたの。¦No, Yumi put it in a thermos flask and brought it into the club room.¦1¦1nar¦¦¦ううん\t4¦うーん、いいなあ。そこへ｜行《い》こう。¦Hmm, that's a good idea. Let's go there.¦5¦4w61¦¦sundown¦うーん",
     "16x2i\t1¦｜彼《か》のつなぎ｜服《ふく》はペンキのしみだらけだった。¦His overall was covered with paint-stains.¦3¦2j9o¦¦¦つなぎ服",
@@ -100,9 +96,9 @@ export const PIECE: WordsPiece = {
     "16xuu\t1¦｜私《わたし》はテニスクラブの｜一員《いちいん》です。¦I'm a member of the tennis club.¦4¦3f0v¦¦Eldad¦テニスクラブ",
     "16xv4\t1¦｜今日《きょう》｜君《きみ》のテニスラケットを｜借《か》りてもいいかい。¦Can I borrow your tennis racket today?¦3¦3oan¦¦CK¦テニスラケット",
     "16xve\t1¦テレビアンテナが｜昨夜《ゆうべ》のあらしでとれた。¦The TV antenna broke away in last night's storm.¦3¦4bwv¦¦¦テレビアンテナ",
-    "16xvo\t1¦そのテレビドラマは｜大変《たいへん》｜人気《にんき》が｜高《たか》かったので、その｜時《とき》｜代《よ》に｜対《たい》する｜人々《ひとびと》の｜関心《かんしん》が｜高《たか》まった。¦The drama on TV was so popular that it stirred up people's interest in the period.¦3¦4kb3¦wat¦CM¦テレビドラマ",
+    "16xvo\t1¦そのテレビドラマは｜大変《たいへん》｜人気《にんき》が｜高《たか》かったので、その｜時《とき》｜代《だい》に｜対《たい》する｜人々《ひとびと》の｜関心《かんしん》が｜高《たか》まった。¦The drama on TV was so popular that it stirred up people's interest in the period.¦3¦4kb3¦wat¦CM¦テレビドラマ",
     "16xvy\t1¦ディスコダンスに｜関《かん》しては、｜私《わたし》はスーザンの｜足元《あしもと》にも｜及《およ》ばない。¦When it comes to disco dance, I can't hold a candle to Susan.¦1¦4c90¦¦¦ディスコダンス",
-    "16xw8\t1¦｜彼《かれ》は｜大《おお》きな｜本《もと》をドスンと｜机《つくえ》の｜上《うえ》に｜置《お》いた。¦He banged a big book on the desk.¦2¦272m¦¦¦ドスンと",
+    "16xw8\t1¦｜彼《かれ》は｜大《おお》きな｜本《ほん》をドスンと｜机《つくえ》の｜上《うえ》に｜置《お》いた。¦He banged a big book on the desk.¦2¦272m¦¦¦ドスンと",
     "16xxm\t1¦｜人々《ひとびと》はハンググライディングは｜危険《きけん》だと｜考《かんが》えがちである。¦There is a tendency for people to think that hang gliding is dangerous.¦3¦337t¦¦shekitten¦ハンググライディング",
     "16xxw\t1¦スパゲッティのソースにバジルを｜加《くわ》えるのが｜好《す》きです。¦I like to add basil to season my spaghetti sauce.¦3¦4lke¦¦CK¦バジル",
     "16xy6\t1¦｜私達《わたしたち》は｜買《か》い｜物《もの》に｜行《い》きたいとバスガイドに｜言《い》った。¦We told our bus guide that we preferred to go shopping.¦3¦38sm¦¦CK¦バスガイド",
@@ -202,5 +198,10 @@ export const PIECE: WordsPiece = {
     "170ac\t1¦｜彼《かれ》は｜腹《はら》立たしげに｜彼女《かのじょ》を｜見《み》た。¦He looked at her angrily.¦3¦25c6¦¦CM¦げ",
     "170b6\t1¦｜渇《かっ》した｜者《もの》に｜水《みず》を、｜飢《う》えたる｜者《もの》には｜糧《かて》を｜与《あた》えよ。¦Give water to the thirsty and food to the hungry.¦1¦9u78¦blay_paul¦blay_paul¦渇した",
     "170bg\t1¦｜子供《こども》たちは｜堤防《ていぼう》をすべりおりた。¦The children slid down the bank.¦1¦3m6n¦¦CK¦すべりおりた\t1¦アリスは｜長《なが》い｜滑《すべ》り｜台《だい》を｜滑《すべ》り｜降《お》りた。¦Alice slid down the long slide.¦1¦4xg4¦¦CN¦滑り降りた",
+    "170bq\t1¦｜私達《わたしたち》はみんな｜夜遅《よるおそ》くまで｜働《はたら》くのに｜慣《な》れっこになっている。¦We are all accustomed to working late at night.¦3¦391j¦¦CK¦慣れっこ",
+    "170c0\t1¦｜彼《かれ》が｜無実《むじつ》であることは｜間違《まちが》いない。¦That he is innocent is quite certain.¦¦2k69¦¦¦間違いない\t1¦この｜列車《れっしゃ》に｜間違《まちが》いないですか。¦Are you sure this is the right train?¦3¦4p43¦bunbuku¦CK¦間違いない\t2¦｜彼《かれ》なら｜間違《まちが》いない。¦He can be trusted.¦3¦2jxd¦bunbuku¦CK¦間違いない",
+    "170d4\t1¦｜健康上《けんこうじょう》の｜理由《りゆう》で｜仕事《しごと》を｜辞《や》めます。¦I'll quit my job for the sake of my health.¦1¦3rdh¦¦CK¦健康上の",
+    "170de\t1¦チューリップは、｜私《わたし》たちの｜県《けん》の｜県花《けんか》です。¦Tulips are our prefecture's official flower.¦2¦4clb¦¦orcrist¦県花",
+    "170do\t1¦｜天気《てんき》はテスト｜飛行《ひこう》にとって｜好条件《こうじょうけん》のように｜思《おも》えた。¦The weather seemed favorable for the test flight.¦1¦2ojh¦¦CM¦好条件",
   ],
 };

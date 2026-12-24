@@ -450,7 +450,7 @@ export const PIECE: WordsPiece = {
     "げん\t元\t#19woe\tmath¦unknown (e.g. in an equation)\tmath¦element (of a set)\t¦yuan (monetary unit of China)\t¦(Taiwan) dollar",
     "げん\t弦\t#1chp0\t¦bowstring\t¦string (of a shamisen, etc.)¦stringed instrument\tmath¦chord\trare,geom¦hypotenuse",
     "げん\t監\t#1jaz0\tarch¦special Nara-period administrative division for areas containing a detached palace (Yoshino and Izumi)\tarch¦secretary",
-    "げん\t験\t#1l36o\t¦omen¦fortune\tBuddh¦effect (e.g. of prayers; as the result of intense training)¦efficacy",
+    "げん\t験\t#1l36o^3\t¦omen¦fortune\tBuddh¦effect (e.g. of prayers; as the result of intense training)¦efficacy",
     "げん\t舷\t#1ofpu\t¦side of a boat¦gunwale",
     "げん\t限\t#1phgv^0b\t¦counter for (school) periods¦nth period",
     "ゲン\t験\t#1l36o^2\t¦omen¦fortune\tBuddh¦effect (e.g. of prayers; as the result of intense training)¦efficacy",

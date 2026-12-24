@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 159 of 193, from "14u". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 159 of 193, from "14vt". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,15 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "14u0u\t1¦田島くん・・・。君はもう少し品のいい話はできないのか？¦Tajima ... can't you talk a little bit more genteelly?¦2¦1lib¦fcbond¦fcbond¦品のいい",
-    "14u46\t1¦うちの｜息子《むすこ》は｜病気《びょうき》がちだ。¦My son is subject to ill health.¦3¦3hv7¦huizi99¦¦病気がち",
-    "14u4q\t1¦｜彼女《かのじょ》は｜重《おも》い｜病気《びょうき》にかかっている。¦She's suffering from a serious disease.¦3¦1whw¦mookeee¦CK¦病気にかかっている",
-    "14u5k\t1¦その｜男《おとこ》の｜子《こ》は｜心配《しんぱい》して｜病気《びょうき》になった。¦The boy got sick from anxiety.¦3¦4glq¦¦¦病気になった",
-    "14u8m\t1¦｜不意《ふい》を｜討《う》たれて｜私《わたし》は｜何《なに》も｜言《い》う｜事《こと》を｜思《おも》い｜付《つ》かなかった。¦Taken by surprise, I couldn't think of anything to say.¦1¦1tos¦¦CM¦不意を討たれて",
-    "14ucs\t1¦｜私《わたし》は｜彼女《かのじょ》に｜深《ふか》い｜愛情《あいじょう》を｜持《も》っている。¦I have a deep affection for her.¦3¦3abn¦¦CK¦深い愛情",
-    "14uoq\t1¦｜彼《かれ》は｜不治《ふじ》の｜病《やまい》にかかってしまった。¦He contracted an incurable disease.¦3¦25iv¦¦CS¦不治の病",
-    "14vbs\t1¦｜円安《えんやす》は｜物価高《ぶっかだか》のもとになりますか。¦Does depreciation of the yen give rise to inflation?¦1¦41on¦¦CK¦物価高",
-    "14vrw\t1¦｜弟《おとうと》は｜部屋《へや》をちらかしっぱなしにしている。¦My brother leaves his room in a mess.¦3¦2orw¦small_snow¦CK¦部屋をちらかし",
     "14vtu\t1¦その｜学生《がくせい》に、｜学校《がっこう》へはきちんと｜通《とお》っているのかと｜聞《き》いたら、｜返答《へんとう》に｜詰《つ》まってしまった。¦When I asked the college student if he regularly attended his school, he was at a loss for an answer.¦2¦4jb0¦bunbuku¦papabear¦返答に詰まって",
     "14vze\t1¦｜旅行者《りょこうしゃ》の｜便宜《べんぎ》をはかって｜高速道路《こうそくどうろ》｜沿《ぞ》いに｜多《おお》くの｜休憩《きゅうけい》｜場所《ばしょ》がある。¦There are many rest stops along the freeway for the convenience of travelers.¦1¦1oaj¦mookeee¦Zifre¦便宜をはかって",
     "14w6c\t1¦｜美《うつく》しい｜包装紙《ほうそうし》に｜包《つつ》んでもらえますか。¦Could you gift wrap it?¦2¦1u0p¦¦CK¦包装紙",
@@ -33,7 +24,7 @@ export const PIECE: WordsPiece = {
     "14wvc\t1¦｜彼《かれ》はコインの｜歴史《れきし》に｜関《かん》する｜本《ほん》を｜出《だ》した。¦He published the book about the history of coins.¦2¦2fv4¦mookeee¦CM¦本を出した",
     "14wy4\t1¦｜彼《かれ》は、｜帽子《ぼうし》を｜取《と》った。¦He took off his hat.¦2¦2h13¦mookeee¦CK¦帽子を取った",
     "14x0w\t1¦｜決《けっ》して｜暴力《ぼうりょく》に｜訴《うった》えてはいけない。¦You must never resort to violence.¦1¦3rqv¦tommy__san¦CK¦暴力に訴えて",
-    "14x84\t1¦｜曲《ま》がりなりにも｜彼《かれ》は｜原稿《げんこう》を｜書《ふみ》き｜終《お》えた。¦Though imperfectly, he finished writing his manuscript.¦1¦3uw6¦¦Sadness¦曲がりなりにも",
+    "14x84\t1¦｜曲《ま》がりなりにも｜彼《かれ》は｜原稿《げんこう》を｜書《しょ》き｜終《お》えた。¦Though imperfectly, he finished writing his manuscript.¦1¦3uw6¦¦Sadness¦曲がりなりにも",
     "14x98\t2¦｜薪割《まきわ》りを｜好《この》む｜人《ひと》が｜多《おお》いのは｜理解《りかい》できる。¦I know why there are so many people who love chopping wood.¦1¦33rn¦¦¦薪割り",
     "14xa2\t1¦｜記念式典《きねんしきてん》は｜閉会《へいかい》の｜辞《じ》で｜幕《まく》を｜閉《と》じた。¦The commemorative ceremony ended with the closing address.¦1¦3x96¦tommy__san¦shekitten¦幕を閉じた",
     "14xei\t1¦さらに｜十年《じゅうねん》がまたたく｜間《ま》に｜過《す》ぎて｜行《おこな》った。¦Another ten years went by quickly.¦3¦4n6k¦¦jakov¦またたく間に",
@@ -62,7 +53,7 @@ export const PIECE: WordsPiece = {
     "14z3m\t1¦｜彼《かれ》は｜私《わたし》たちにかなり｜多《おお》くの｜迷惑《めいわく》をかけた。¦He gave us quite a lot of trouble.¦1¦2a1z¦¦CK¦迷惑をかけた",
     "14z50\t1¦｜彼《かれ》は｜宝石《ほうせき》の｜鑑定《かんてい》には｜目《め》がきく。¦He has a sharp eye for jewels.¦1¦2579¦¦¦目がきく",
     "14z5u\t1¦めがねをかけたあの｜紳士《しんし》はどなたですか。¦Who is that gentleman in spectacles?¦1¦467e¦mookeee¦Zifre¦めがねをかけた",
-    "14z6e\t1¦この｜明《あ》かりで｜字《あざ》を｜読《よ》もうとすれば｜目《め》が｜悪《わる》くなるよ。¦You'll strain your eyes trying to read in this light.¦4¦4pc7¦¦CM¦目が悪く",
+    "14z6e\t1¦この｜明《あ》かりで｜字《じ》を｜読《よ》もうとすれば｜目《め》が｜悪《わる》くなるよ。¦You'll strain your eyes trying to read in this light.¦4¦4pc7¦¦CM¦目が悪く",
     "14zaa\t1¦そのどぎつい｜光《ひかり》は｜目《め》に｜悪《わる》い。¦The glaring light is hurtful to the eyes.¦3¦4kab¦¦¦目に悪い",
     "14zbo\t1¦｜目《め》の｜届《とど》く｜限《かぎ》り、｜麦畑《むぎばたけ》｜以外《いがい》は｜何《なに》も｜見《み》えなかった。¦As far as the eye could reach, nothing was to be seen but a field of wheat.¦¦1pp6¦¦Dejo¦目の届く限り",
     "14zc8\t1¦｜彼《かれ》は｜私《わたし》の｜目《め》をくらまそうとしたが｜無駄《むだ》であった。¦He tried in vain to pull the wool over my eyes.¦¦29jm¦¦CM¦目をくらまそう",
@@ -88,7 +79,7 @@ export const PIECE: WordsPiece = {
     "151da\t1¦｜要《かなめ》は｜母親《ははおや》たちが忙し｜過《す》ぎるということだ。¦The point is that the mothers are too busy.¦3¦1ot4¦bunbuku¦Alkrasnov¦要は",
     "151gc\t2¦とにかくメシ・・・といきたいところだが、その｜前《まえ》に｜用《よう》を｜足《た》すことにした。¦Anyhow, lunch ... is where I wanted to go but I decided to go to the toilet first.¦4¦1n1d¦mookeee¦¦用を足す",
     "151ks\t1¦車が１台横から割り込んできた。¦A car cut in.¦3¦3735¦¦CM¦横から\t2¦｜横《よこ》から｜口《くち》を｜差《さ》しはさむな。¦Don't cut in with your remarks.¦3¦41gt¦¦AlanF_US¦横から",
-    "151pi\t1¦この｜本《もと》は1,000ページ｜以上《いじょう》の｜大冊《たいさつ》ですが、｜来週《らいしゅう》の｜今日《きょう》までには｜読《よ》み｜終《お》わります。¦Though this is a bulky book of more than a thousand pages, I'll have read it all by this time next week.¦2¦4pjw¦¦sundown¦読み終わります",
+    "151pi\t1¦この｜本《ほん》は1,000ページ｜以上《いじょう》の｜大冊《たいさつ》ですが、｜来週《らいしゅう》の｜今日《きょう》までには｜読《よ》み｜終《お》わります。¦Though this is a bulky book of more than a thousand pages, I'll have read it all by this time next week.¦2¦4pjw¦¦sundown¦読み終わります",
     "151q2\t1¦｜急《いそ》いで｜書《か》かれたので、｜彼《か》の｜手紙《てがみ》は｜読《よ》みづらかった。¦Having been written in haste, his letter was hard to read.¦3¦3wv9¦¦fishda¦読みづらかった",
     "151u8\t1¦買い物の割に遅かったな。どこぞでよろしくやっていたのか？¦You're pretty late to have just gone shopping. Have you been making out someplace?¦3¦1m2w¦fcbond¦fcbond¦よろしくやっていた",
     "151w6\t1¦こんな｜会議《かいぎ》をしてもらちがあかないんじゃないかな。¦Having this meeting isn't going to do the trick, is it?¦3¦4nqf¦bunbuku¦¦らちがあかない",
@@ -129,7 +120,7 @@ export const PIECE: WordsPiece = {
     "156d0\t1¦インターネットは｜情報量《じょうほうりょう》が｜多《おお》いので、｜使《つか》えない｜情報《じょうほう》も｜沢山《たくさん》あります。¦The Internet has a lot of information and thus also a lot of useless information.¦1¦1m3s¦fcbond¦fcbond¦情報量が多い",
     "156ey\t1¦｜先行詞《せんこうし》がthis,that,these,thoseの｜場合《ばあい》はwhichを｜用《もち》いるのが｜普通《ふつう》です。¦When the antecedent is this, that, these or those it is usual to use 'which'.¦2¦1lzt¦fcbond¦fcbond¦先行詞",
     "156w6\t1¦｜彼《かれ》が｜英語《えいご》を｜話《はな》すのを｜聞《き》けば、｜母語話者《ぼごわしゃ》だと｜思《おも》うだろう。¦To hear him speak English, you would take him for a native speaker.¦3¦2l29¦¦CM¦母語話者",
-    "1570m\t1¦ボスには｜玉石混交《ぎょくせきこんこう》のグループとは｜言《い》われたけれど、｜俺《おれ》は｜玉《たま》かな、それとも｜石《こく》なのかな。¦The boss said this group is a real mixed bag. I wonder if he places me with the wheat or the chaff.¦¦47fr¦small_snow¦AlanF_US¦玉\t7¦｜王手《おうて》をかけられたほうは、｜玉《たま》を｜逃《に》げるなどの｜方法《ほうほう》で｜王手《おうて》を防がねばなりません。¦The checked player must find a way for the king to escape and block the check.¦2¦1lca¦fcbond¦fcbond¦玉",
+    "1570m\t1¦ボスには｜玉石混交《ぎょくせきこんこう》のグループとは｜言《い》われたけれど、｜俺《おれ》は｜玉《たま》かな、それとも｜石《いし》なのかな。¦The boss said this group is a real mixed bag. I wonder if he places me with the wheat or the chaff.¦¦47fr¦small_snow¦AlanF_US¦玉\t7¦｜王手《おうて》をかけられたほうは、｜玉《たま》を｜逃《に》げるなどの｜方法《ほうほう》で｜王手《おうて》を防がねばなりません。¦The checked player must find a way for the king to escape and block the check.¦2¦1lca¦fcbond¦fcbond¦玉",
     "15748\t1¦その｜少年《しょうねん》は｜盗《ぬす》みをしかねない。¦The boy is capable of robbery.¦3¦4haq¦¦¦かねない",
     "1577u\t1¦「ソフトウェア｜開発《かいはつ》」は「モノ｜作《つく》り」ではない。¦\"Software development\" isn't \"manufacture\".¦4¦1l98¦fcbond¦fcbond¦モノ作り",
     "1578e\t1¦｜正直《しょうじき》どいつもこいつもパッとしない。¦Frankly, no one really stands out.¦3¦1m0l¦fcbond¦fcbond¦パッとしない",
@@ -137,7 +128,7 @@ export const PIECE: WordsPiece = {
     "157js\t1¦たまにまる｜一日《いちにち》ぼけっとしていても｜別《べつ》に｜悪《わる》い｜事《こと》じゃない。¦It's no crime to just idle the whole day once in a while.¦4¦4cun¦mookeee¦Swift¦まる一日",
     "157k2\t1¦｜吹雪《ふぶき》はまる｜一週間《いっしゅうかん》｜荒《あ》れ｜狂《くる》った。¦The snowstorm raged for a full week.¦1¦32zt¦mookeee¦CM¦まる一週間",
     "157kw\t1¦この｜券《けん》はまる｜一年《いちねん》｜有効《ゆうこう》です。¦This ticket is available for a whole year.¦2¦4rea¦¦Lumi_alt¦まる一年",
-    "157m0\t1¦＆という記号は、ａｎｄを指す。¦The sign '&' stands for 'and'.¦3¦53bi¦mookeee¦jakov¦という\t2¦｜洪水《こうずい》で｜何百《なんびゃく》という｜畑《はたけ》が｜冠水《かんすい》した。¦Hundreds of fields were submerged in the flood.¦¦3pwq¦¦sundown¦という\t2¦｜何千《なんぜん》という｜人《ひと》が｜飢《う》えで｜死《し》んだ。¦Thousands of people died of hunger.¦1¦40kk¦¦CK¦という\t3¦｜熊《くま》は｜岩《いわ》の｜下《もと》にいる、｜肥《ふと》った｜虫《むし》をさがして、｜石《こく》という｜石《こく》をひっくりかえした。¦The bear left no stone unturned in his search for fat bugs under the rocks.¦1¦3uag¦bunbuku¦CK¦という\t3¦｜家《いえ》という｜家《いえ》が｜揺《ゆ》れ、いたる｜所《ところ》で｜警報《けいほう》が｜鳴《な》り｜響《ひび》いていた。¦All the houses were shaking and alarms were ringing everywhere.¦1¦14tcf¦Unaden¦marcelostockle¦という",
+    "157m0\t1¦＆という記号は、ａｎｄを指す。¦The sign '&' stands for 'and'.¦3¦53bi¦mookeee¦jakov¦という\t2¦｜洪水《こうずい》で｜何百《なんびゃく》という｜畑《はたけ》が｜冠水《かんすい》した。¦Hundreds of fields were submerged in the flood.¦¦3pwq¦¦sundown¦という\t2¦｜何千《なんぜん》という｜人《ひと》が｜飢《う》えで｜死《し》んだ。¦Thousands of people died of hunger.¦1¦40kk¦¦CK¦という\t3¦｜熊《くま》は｜岩《いわ》の｜下《した》にいる、｜肥《ふと》った｜虫《むし》をさがして、｜石《いし》という｜石《いし》をひっくりかえした。¦The bear left no stone unturned in his search for fat bugs under the rocks.¦1¦3uag¦bunbuku¦CK¦という\t3¦｜家《いえ》という｜家《いえ》が｜揺《ゆ》れ、いたる｜所《ところ》で｜警報《けいほう》が｜鳴《な》り｜響《ひび》いていた。¦All the houses were shaking and alarms were ringing everywhere.¦1¦14tcf¦Unaden¦marcelostockle¦という",
     "157ma\t1¦｜彼《かれ》は｜三十日《みそか》で｜太平洋《たいへいよう》を｜渡《わた》った。¦He crossed the Pacific Ocean in thirty days.¦3¦2aby¦¦CM¦三十\t1¦この｜教室《きょうしつ》には｜三十《さんじゅう》｜人《ひと》の｜学生《がくせい》しか｜入《い》れない。¦This classroom can accommodate only thirty students.¦4¦4rk6¦¦CM¦三十",
     "157mk\t1¦｜彼《かれ》は｜不成功《ふせいこう》に｜終《お》わった｜商談《しょうだん》について｜意見《いけん》を｜述《の》べた。¦He commented on his unsuccessful business negotiation.¦1¦25iu¦¦¦不",
     "157oi\t1¦彼は利害関係者の１人と考えられている。¦He is considered to be one of the interested parties.¦3¦24gk¦¦¦利害関係者",
@@ -200,5 +191,12 @@ export const PIECE: WordsPiece = {
     "15dm4\t1¦｜営業活動《えいぎょうかつどう》を｜強化《きょうか》するために｜再編成《さいへんせい》する｜必要《ひつよう》があります。¦We need to reorganize it in order to strengthen our business activities.¦2¦423s¦¦Yepthatscool¦営業活動",
     "15dn8\t1¦あの劇場では外国映画祭を１ヶ月おきに実地している。¦That theater has a foreign film festival every other month.¦2¦4yap¦¦CK¦映画祭",
     "15dni\t1¦その｜映画俳優《えいがはいゆう》にはファンが｜多《おお》い。¦That movie star has many fans.¦1¦4jqx¦bunbuku¦CM¦映画俳優",
+    "15doc\t1¦｜日本《にほん》では｜英語教育《えいごきょういく》が｜盛《さか》んである。¦English education flourishes in Japan.¦1¦2mqt¦¦Lumi_alt¦英語教育",
+    "15dqa\t1¦｜難民《なんみん》キャンプの｜衛生状態《えいせいじょうたい》はひどいものだった。¦Sanitary conditions in the refugee camps were terrible.¦1¦2n20¦¦CM¦衛生状態",
+    "15dro\t1¦｜私《わたし》はその｜演奏家《えんそうか》にフルートで｜何《なに》かもの｜悲《がな》しい｜曲《きょく》を｜吹《ふ》いて｜欲《ほ》しいとおもった。¦I wanted the musician to play some sad tune on his flute.¦1¦3foc¦¦¦演奏家",
+    "15dry\t1¦その｜演奏者《えんそうしゃ》はドラムを｜強《つよ》くたたいた。¦The musician beat his drums loudly.¦1¦4jqb¦¦CK¦演奏者",
+    "15dsi\t1¦｜男《おとこ》の｜子《こ》が｜縁石《えんせき》の｜方《ほう》へカートをゆっくり｜押《お》しやっている。¦A boy is taking his sweet time pushing the cart toward the curb.¦1¦2q71¦¦CM¦縁石",
+    "15dtc\t1¦この｜現象《げんしょう》は、いずれの｜汚染物質《おせんぶっしつ》とも｜無関係《むかんけい》であると｜結論《けつろん》づけることができる。¦We can conclude that this phenomenon is not related to either pollutant.¦¦4rcn¦¦AlanF_US¦汚染物質",
+    "15duq\t1¦ビックリしたよ、｜温泉宿《おんせんやど》がお｜魚《さかな》の｜養殖場《ようしょくじょう》になってたんだね。¦What a surprise! The onsen lodge had turned into a fish breeding farm.¦1¦1n06¦¦¦温泉宿",
   ],
 };

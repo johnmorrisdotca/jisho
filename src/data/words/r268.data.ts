@@ -544,7 +544,7 @@ export const PIECE: WordsPiece = {
     "ほう\t鵬\t#1clre\tchmyth¦peng (giant bird said to transform from a fish)",
     "ほう\t\t#1ne52\t¦oh¦ho\ton-mim¦hoo (owl call)¦toot (sound of a flute)",
     "ほう\t呆\t#1oxcv\tnet-sl¦(I'm) shocked",
-    "ほう\t包\t#1pa7m^0b\t¦counter for packaged goods (esp. powdered medicine)",
+    "ほう\t包\t#1pa7m^3b\t¦counter for packaged goods (esp. powdered medicine)",
     "ほうあん\t法案\tC~n01#winc\t¦bill (law)¦measure",
     "ほうあん\t奉安\ts#whlk\t¦enshrining",
     "ほうあん\t保安\t#18t52\thist¦Hōan era (1120.4.10-1124.4.3)",

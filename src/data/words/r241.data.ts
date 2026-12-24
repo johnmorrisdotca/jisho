@@ -103,7 +103,7 @@ export const PIECE: WordsPiece = {
     "ひ\t火\tC~ni02#pkzu\t¦fire¦flame¦blaze\t¦heat (for cooking)\t¦burning passion¦intense emotion",
     "ひ\t日\tC~ni03#vdga\t¦day¦days\t¦sun¦sunshine¦sunlight\t¦daytime¦(the) day¦daylight\t¦date¦deadline",
     "ひ\t灯\tC~ni09#xwwi\t¦light¦lamp",
-    "ひ\t碑\tC~n09#10i1a\t¦stone monument bearing an inscription (esp. memorial for future generations)¦stele¦stela",
+    "ひ\t碑\tC~n09#10i1a^3\t¦stone monument bearing an inscription (esp. memorial for future generations)¦stele¦stela",
     "ひ\t妃\tC~n14#15xx8^0b\t¦princess¦consort",
     "ひ\t比\tC~n19#vsow\t¦ratio¦proportion\t¦match¦equal¦equivalent\t¦compared with ...¦relative to ...\tabbr¦Philippines",
     "ひ\t費\tC~i#vtim^0b\t¦cost¦expense",

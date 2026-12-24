@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 154 of 193, from "12ji". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 154 of 193, from "12k". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,13 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "12jiu\t1¦｜直射日光《ちょくしゃにっこう》を｜避《よ》け、｜常温《じょうおん》で｜保存《ほぞん》してください。¦Avoid direct sunlight and store at room temperature.¦1¦1z1e7¦tommy_san¦User83551¦常温",
-    "12jjo\t1¦このようなケースは、その｜会社《かいしゃ》の｜本社《ほんしゃ》に｜連絡《れんらく》するのが｜常道《じょうどう》です。¦It is normal practice to contact the company's home office in these kinds of cases.¦2¦8fcl¦blay_paul¦blay_paul¦常道",
-    "12jl2\t1¦｜常識的《じょうしきてき》に｜考《かんが》えてみて。¦Use your common sense.¦¦6p99s¦sh5555¦Hybrid¦常識的に\t1¦ごく常識的には、客２人に対して牛肉１ポンドを用意すべきだろうね。¦As a rule of thumb, you should plan on one pound of beef for every two guests.¦¦4thb¦¦CK¦常識的に",
-    "12joy\t1¦｜関係代名詞《かんけいだいめいし》のthatは、｜主格《しゅかく》、｜目的格《もくてきかく》の2つであり、｜所有格《しょゆうかく》はありません。¦The relative pronoun 'that' has two states, a nominative case and objective case, but there is no possessive case.¦¦1lzp¦fcbond¦fcbond¦所有格",
-    "12jq2\t1¦｜所持金《しょじきん》を｜全部《ぜんぶ》あげよう。¦You shall have what money I have.¦3¦35t2¦¦¦所持金",
-    "12jsk\t1¦｜学校《がっこう》に｜対《たい》するあなたの｜寄付《きふ》は、｜所得控除《しょとくこうじょ》の｜対象《たいしょう》になる。¦Your contribution to the school is tax-deductible.¦1¦3yby¦¦CK¦所得控除",
-    "12jz8\t2¦｜簡単《かんたん》な｜曲《きょく》なら｜初見《しょけん》で｜歌《うた》えます。¦If it's a simple tune, I can sight-sing it.¦2¦1xrtx¦tommy_san¦CK¦初見",
     "12k34\t1¦｜初診《しょしん》の｜受付《うけつけ》は｜一番《いちばん》｜窓口《まどぐち》です。¦Registration for the first visit is at Counter No.1.¦1¦35tc¦¦¦初診",
     "12k3y\t1¦｜秋《あき》になると｜日《ひ》はだんだん｜短《みじか》くなり｜夜《よる》はさむくなってきました。｜彼女《かのじょ》は｜初霜《はつしも》が｜木《こ》の｜葉《は》を｜黄色《きいろ》や｜赤《あか》に｜変《か》えていくのをみていました。¦In the fall, when the days grew shorter and the nights colder, she watched the first frost turn the leaves to bright yellow and orange and red.¦1¦36d6¦¦¦初霜",
     "12k8o\t1¦その｜寝室《しんしつ》には、｜美《うつく》しい｜装飾品《そうしょくひん》がいっぱいあった。¦The bedroom was laden with beautiful ornaments.¦1¦4h64¦¦¦装飾品",
@@ -24,7 +17,7 @@ export const PIECE: WordsPiece = {
     "12kaw\t1¦｜結婚《けっこん》は｜天上《てんじょう》において｜行《ぎょう》われ、｜床入《とこい》りは｜地上《ちじょう》において｜行《おこな》われる。¦Marriages are made in heaven and consummated on earth.¦1¦3rls¦¦¦床入り",
     "12khu\t1¦｜幸福《こうふく》になりたいなら｜人生《じんせい》における｜境涯《きょうがい》に｜満足《まんぞく》することを｜学《まな》びなさい。¦If you wish to be happy, learn to be content with your condition in life.¦1¦3pzl¦¦CM¦境涯",
     "12kiy\t1¦｜経済《けいざい》は｜今《いま》｜景気循環《けいきじゅんかん》の｜頂点《ちょうてん》にある。¦The economy is at peak of a business cycle at present.¦1¦3s5u¦¦¦景気循環",
-    "12klg\t1¦｜明日《あした》から｜強化合宿《きょうかがっしゅく》に｜入《い》るんですが、｜強化《きょうか》するのは｜体力《たいりょく》｜面《つら》ではなく、メンタルの｜部分《ぶぶん》です。¦I'm going to a training camp tomorrow. However it's not the physical side that I'll be training, but the mental.¦¦8s83¦blay_paul¦blay_paul¦強化合宿",
+    "12klg\t1¦｜明日《あした》から｜強化合宿《きょうかがっしゅく》に｜入《い》るんですが、｜強化《きょうか》するのは｜体力《たいりょく》｜面《めん》ではなく、メンタルの｜部分《ぶぶん》です。¦I'm going to a training camp tomorrow. However it's not the physical side that I'll be training, but the mental.¦¦8s83¦blay_paul¦blay_paul¦強化合宿",
     "12kma\t1¦ふたをして始めは強火、沸騰したら中火にして約７分間煮ます。¦Put the lid on and start at high flame, when it boils set to medium flame and boil for about seven minutes.¦¦1l9r¦fcbond¦fcbond¦強火",
     "12kra\t1¦｜下手《へた》に｜手《て》を｜動《うご》かすと｜気付《きづ》かれてしまうという｜強迫観念《きょうはくかんねん》が｜俺《おれ》を｜襲《おそ》う。¦I was assailed by the stupid, but unshakeable, idea that if I was imprudent enough to move my hand I'd be noticed.¦¦1mvr¦mookeee¦¦強迫観念",
     "12kuc\t1¦その｜映画監督《えいがかんとく》は｜自分《じぶん》の｜権力《けんりょく》を｜使《つか》って、｜映画界《えいがかい》に｜特別《とくべつ》な｜場《ば》を｜設《もう》けました。¦The director used his power to arrange a special place in the cinema world.¦¦52ve¦e4zh1nmcz¦¦映画界",
@@ -144,7 +137,7 @@ export const PIECE: WordsPiece = {
     "12tzi\t1¦｜引用《いんよう》した｜問題《もんだい》ではありませんが、｜関係代名詞《かんけいだいめいし》と｜関係副詞《かんけいふくし》の｜使《つか》い｜分《わ》けを｜問《と》う｜問題《もんだい》がリーディングセクションにはあります。¦The problem quoted isn't one, but there are problems in the reading section that ask you to distinguish relative pronouns from relative adverbs.¦¦1lw9¦fcbond¦fcbond¦関係副詞",
     "12u34\t1¦１９０６年のある日、タッド・ドーガンという名の新聞漫画家が野球の試合を見に行った。¦One day in 1906, a newspaper cartoonist named Tad Dorgan went to a baseball game.¦1¦5216¦mookeee¦CM¦漫画家",
     "12u66\t1¦このつる｜草《くさ》は｜木《き》にからみつきます。¦This vine winds around trees.¦3¦4shv¦¦Hanga¦つる草",
-    "12u7a\t1¦｜数字《すうじ》を｜足《た》したり｜引《ひ》いたりという｜面倒臭《めんどくさ》い｜仕事《しごと》も｜一旦《いったん》｜始《はじ》めてしまえば、それはそれで｜面白《おもしろ》さがあるものだよ。¦Once you go ahead and start, even the tiresome work of adding and subtracting figures is interesting in its way.¦1¦32r8¦KK_kaku_¦papabear¦面白さ\t3¦この｜本《もと》は｜面白《おもしろ》さの｜点《てん》ではあの｜本《ほん》にまさるとも｜劣《おと》らない。¦This book is not less amusing than that one.¦1¦4pe7¦¦¦面白さ",
+    "12u7a\t1¦｜数字《すうじ》を｜足《た》したり｜引《ひ》いたりという｜面倒臭《めんどくさ》い｜仕事《しごと》も｜一旦《いったん》｜始《はじ》めてしまえば、それはそれで｜面白《おもしろ》さがあるものだよ。¦Once you go ahead and start, even the tiresome work of adding and subtracting figures is interesting in its way.¦1¦32r8¦KK_kaku_¦papabear¦面白さ\t3¦この｜本《ほん》は｜面白《おもしろ》さの｜点《てん》ではあの｜本《ほん》にまさるとも｜劣《おと》らない。¦This book is not less amusing than that one.¦1¦4pe7¦¦¦面白さ",
     "12u7k\t1¦｜面白半分《おもしろはんぶん》なら｜来《こ》ないで｜欲《ほ》しい。¦If you're doing it in fun, I'd rather you didn't come.¦¦1l9e¦fcbond¦fcbond¦面白半分",
     "12u7u\t1¦｜人生《じんせい》は｜面白《おもしろ》おかしい｜事《こと》ばかりではない。¦Life is not all beer and skittles.¦3¦3338¦¦carlosalberto¦面白おかしい",
     "12u8e\t1¦いやあ｜面目《めんぼく》ない。｜穴《あな》があったら｜入《はい》りたい｜心境《しんきょう》だよ。¦I'm so sorry about what I did. I wish I could just crawl into a hole and die.¦1¦4waz¦¦papabear¦面目ない",
@@ -159,7 +152,7 @@ export const PIECE: WordsPiece = {
     "12ut8\t1¦その｜工場《こうじょう》は｜綿製品《めんせいひん》を｜生産《せいさん》する。¦The factory produces cotton goods.¦1¦4ilm¦bajama¦CM¦綿製品",
     "12v3s\t1¦｜車庫《しゃこ》のまわりをぶらついて｜時間《じかん》をつぶしていると｜古《ふる》いトラックが｜進入路《しんにゅうろ》にさっと｜入《い》ってきた。¦I was wasting time, wandering around the garage, when an old truck swept into driveway.¦2¦36wr¦¦¦進入路",
     "12v4m\t1¦｜新《あたら》しいオイル・タンカーが｜進水《しんすい》した。¦A new oil tanker was launched.¦3¦349q¦¦CK¦進水した\t1¦｜式《しき》が｜終《お》わるとタンカーは｜進水《しんすい》した。¦The tanker was launched after the ceremony.¦3¦37gp¦¦CM¦進水した",
-    "12v56\t1¦｜進行形《しんこうけい》の｜文《ふみ》では、｜動詞《どうし》のing｜形《かたち》、つまり｜現在分詞《げんざいぶんし》となります。¦In a progressive tense sentence it becomes the -ing form verb, that is the present participle.¦¦1m02¦fcbond¦fcbond¦進行形",
+    "12v56\t1¦｜進行形《しんこうけい》の｜文《ぶん》では、｜動詞《どうし》のing｜形《かたち》、つまり｜現在分詞《げんざいぶんし》となります。¦In a progressive tense sentence it becomes the -ing form verb, that is the present participle.¦¦1m02¦fcbond¦fcbond¦進行形",
     "12v6k\t1¦｜彼《かれ》は｜過激《かげき》とは｜言《い》わないまでも｜非常《ひじょう》に｜進歩的《しんぽてき》だ。¦He is very progressive, not to say radical.¦¦2c8k¦¦¦進歩的\t1¦ホワイト｜氏《し》は｜進歩的《しんぽてき》な｜政治家《せいじか》だ。¦Mr. White is a liberal politician.¦¦4761¦¦CN¦進歩的な",
     "12v74\t1¦その｜困難《こんなん》に｜打《う》ち｜勝《か》つには｜進取《しんしゅ》の｜精神《せいしん》が｜必要《ひつよう》だ。¦We need a spirit of enterprise to overcome the difficulty.¦3¦4igr¦¦¦進取",
     "12v7o\t1¦ナポレオンの｜軍隊《ぐんたい》はモスクワに｜進軍《しんぐん》した。¦Napoleon's army has advanced to Moscow.¦1¦49lw¦¦Dejo¦進軍",
@@ -180,7 +173,7 @@ export const PIECE: WordsPiece = {
     "12x4a\t1¦｜屋根裏《やねうら》には｜十分《じゅうぶん》｜広《ひろ》い｜余地《よち》がある。¦There's ample room in the attic.¦¦41e3¦¦CK¦屋根裏",
     "12x54\t1¦｜人《ひと》の｜心臓《しんぞう》はその｜人《ひと》の｜握《にぎ》り｜拳《こぶし》とほぼ｜同《おな》じだ。¦A man's heart is about as large as his fist.¦1¦33kf¦¦adjusting¦握り拳",
     "12x6i\t1¦米航空宇宙局によれば、ガリレオ搭載のものと類似した発電機を搭載して行った宇宙飛行２２回のうち、３回の飛行で事故が発生したとのことです。¦NASA says three of 22 space missions that carried generators similar to Galileo's ended in accidents.¦1¦1sfk¦¦CM¦宇宙飛行",
-    "12xfe\t1¦ほら、健｜一《ひとつ》、そこの｜雨樋《あまどい》｜伝《つた》っておいでよ。｜引《ひ》っ｜張《ぱ》ってあげるから。¦Hey, Ken'ichi, come along that drain pipe. I'll pull you up.¦¦1mz2¦¦CP¦雨樋",
+    "12xfe\t1¦ほら、健｜一《いち》、そこの｜雨樋《あまどい》｜伝《つた》っておいでよ。｜引《ひ》っ｜張《ぱ》ってあげるから。¦Hey, Ken'ichi, come along that drain pipe. I'll pull you up.¦¦1mz2¦¦CP¦雨樋",
     "12xgs\t1¦｜突然《とつぜん》｜敵《てき》の｜爆弾《ばくだん》が｜雨《あめ》あられと｜我々《われわれ》に｜降《ふ》り｜注《そそ》いだ。¦All of a sudden, the enemy bombs came down on us like rain.¦1¦2n4n¦¦CK¦雨あられ",
     "12xhw\t1¦｜彼女《かのじょ》はしけで｜船《ふね》に｜酔《よ》った。¦She became seasick in rough seas.¦1¦1zm8¦¦¦しけ",
     "12xiq\t1¦｜彼女《かのじょ》は｜時世《じせい》が｜悪《わる》いのだと｜言《い》った。¦She cursed the times.¦3¦1wsq¦¦¦時世",
@@ -204,7 +197,14 @@ export const PIECE: WordsPiece = {
     "12z3e\t1¦これらの｜動物《どうぶつ》は｜草食動物《そうしょくどうぶつ》である。¦These animals feed on grass.¦3¦4o2d¦¦¦草食動物",
     "12zcu\t1¦｜造園《ぞうえん》のために｜庭師《にわし》が｜呼《よ》ばれた。¦A gardener was called in to design the garden.¦2¦306v¦¦CK¦造園",
     "12zio\t1¦トムはメアリーの｜幼友達《おさなともだち》です。¦Tom was Mary's childhood friend.¦2¦62fu9¦small_snow¦DJ_Saidez¦幼友達",
-    "12zj8\t1¦｜一番《いちばん》｜下《もと》の｜弟《おとうと》は｜祖母《そぼ》により｜幼年時代《ようねんじだい》｜育《そだ》てられた。¦My youngest brother was brought up by our grandmother.¦2¦42p5¦¦CK¦幼年時代",
+    "12zj8\t1¦｜一番《いちばん》｜下《した》の｜弟《おとうと》は｜祖母《そぼ》により｜幼年時代《ようねんじだい》｜育《そだ》てられた。¦My youngest brother was brought up by our grandmother.¦2¦42p5¦¦CK¦幼年時代",
     "12zr0\t1¦乗客、乗員合わせて７９名の生存者の中に操縦士が含まれていた。¦The pilots were among the 79 survivors consisting of passengers and crew.¦1¦34s3¦¦¦操縦士",
+    "12zw0\t1¦｜縞柄《しまがら》の｜服《ふく》で｜彼女《かのじょ》のほっそりした｜姿《すがた》が｜目立《めだ》つ。¦Her striped dress accentuates her slimness.¦¦3766¦¦sundown¦縞柄",
+    "12zwk\t1¦「お前、どこの子だ？」足に纏わりついてきたのは、小さな子猫だった。灰色の縞模様のふわふわした猫だ。¦\"Who do you belong to?\" Wrapped around his feet was a small cat. It was a fluffy grey striped cat.¦¦1lpm¦fcbond¦fcbond¦縞模様",
+    "12zzc\t1¦年間所得が１５００万円を越す人は毎年３月に確定申告しなければならない。¦An individual with an annual income of more than 15 million yen is required to file his or her final tax return in March.¦3¦2lzr¦¦¦確定申告",
+    "13042\t1¦｜劇中《げきちゅう》の｜俳優《はいゆう》さんが｜好《す》きな｜方《ほう》は｜買《か》って｜損《そん》はないと｜思《おも》います。¦I think those who like the actors in the play won't lose anything by buying it.¦1¦1le7¦fcbond¦fcbond¦劇中",
+    "130bk\t1¦｜以前《いぜん》に｜乳腺炎《にゅうせんえん》をわずらいました。¦I had mastitis before.¦¦43ir¦¦Dejo¦乳腺炎",
+    "130ce\t1¦｜天候《てんこう》が｜許《ゆる》せば、｜彼《かれ》らは｜森《もり》へきのこ｜狩《が》りにでかけるでしょう。¦They will go to the woods to pick mushrooms, weather permitting.¦1¦2ohv¦faleman¦CK¦きのこ狩り",
+    "130e2\t1¦｜去年《きょねん》｜緑内障《りょくないしょう》の｜手術《しゅじゅつ》をしました。¦I had an operation for glaucoma last year.¦1¦3wkn¦mookeee¦CK¦緑内障",
   ],
 };

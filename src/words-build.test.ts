@@ -3,6 +3,7 @@
 import { describe, expect, it } from "vitest";
 
 import { cut } from "../scripts/build-words.ts";
+import { markUsual, USUAL_READINGS } from "../scripts/usual-readings.ts";
 import {
   foldKana,
   formKey,
@@ -669,5 +670,48 @@ describe("the usual way a word is written", () => {
   it("gives a kanji's index the words usually written with it first", () => {
     const { kanji } = indexesOf([metre, swing, wind, rice]);
     expect(Object.fromEntries(kanji)).toMatchObject({ 米: "米\tこめ|メートル", 風: "風\tかぜ|ふり" });
+  });
+});
+
+describe("the readings chosen by hand for a kanji written alone", () => {
+  const made = (id: number, reading: string, priority: string) =>
+    rowsOfEntry(
+      `\n<ent_seq>${id}</ent_seq>\n<k_ele><keb>本</keb><ke_pri>${priority}</ke_pri></k_ele><r_ele><reb>${reading}</reb><re_pri>${priority}</re_pri></r_ele>${sense(["n"], [], [reading])}\n`,
+    )[0]!;
+
+  it("marks the row, which a lookup by the kanji then gives first", () => {
+    const rows = [made(1, "もと", "nf05"), made(2, "ほん", "ichi1")];
+    markUsual(rows, [["本", "ほん"]]);
+    expect(rows.map((row) => [row.aside, row.clean?.aside])).toEqual([
+      ["", ""],
+      ["3", "3"],
+    ]);
+    const words = { scope: "all" as const, entries: new Map([["本", rows.map((row) => readRow(packRow(row)))]]) };
+    expect(wordsOf(words as never, "本").map((word) => word.reading)).toEqual(["ほん", "もと"]);
+  });
+
+  it("names every kanji whose listed reading is not the reading of one word", () => {
+    const rows = [made(1, "もと", "nf05"), made(2, "ほん", "ichi1"), made(3, "ほん", "ichi1")];
+    expect(() =>
+      markUsual(rows, [
+        ["本", "ほん"],
+        ["本", "げん"],
+        ["本", "もと"],
+      ]),
+    ).toThrow("本 ほん (2 words), 本 げん (0 words).");
+    expect(() => markUsual(rows, [["本", "ほん", 3]])).not.toThrow();
+  });
+
+  it("puts a chosen reading that is not common in the common table", () => {
+    const rows = [made(1, "もと", "nf05"), made(2, "ほん", "nf48")];
+    const rare = rows.map((row) => ({ ...row, common: false }));
+    markUsual(rare, [["本", "ほん"]]);
+    const { common, counts } = tablesOf(rare);
+    expect(common.map((line) => readRow(line).reading)).toEqual(["ほん"]);
+    expect(counts.common).toBe(0);
+  });
+
+  it("lists each kanji once", () => {
+    expect(new Set(USUAL_READINGS.map(([kanji]) => kanji)).size).toBe(USUAL_READINGS.length);
   });
 });

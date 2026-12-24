@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 143 of 193, from "0ys6". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 143 of 193, from "0ysn". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,14 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0ys6c\t1¦あそこの｜食《た》べ｜物《もの》はうまいし｜値段《ねだん》も｜安《やす》いが、｜地《ち》の｜利《り》が｜悪《わる》いのが｜難点《なんてん》だね。¦That place's food is great, and their prices are good, but the fly in the ointment is their terrible location.¦3¦50ur¦mookeee¦shekitten¦地の利",
-    "0ys7g\t1¦｜彼《か》の｜治世《ちせい》の｜次《つぎ》の｜十年《じゅうねん》｜間《あいだ》の｜政治的《せいじてき》｜状況《じょうきょう》は、｜控《ひか》え｜目《め》に｜言《い》っても｜極度《きょくど》に｜不安定《ふあんてい》であった。¦The political situation was, to say the least, extremely unstable during the next ten years of his reign.¦¦2idj¦¦papabear¦治世",
-    "0ys80\t1¦｜彼《かれ》は｜知識欲《ちしきよく》が｜旺盛《おうせい》である。¦He is in a rage to know.¦1¦26vx¦¦¦知識欲",
-    "0ysbm\t1¦｜彼《かれ》らは｜税金《ぜいきん》を｜逃《のが》れるために｜帳《ちょう》じりをごまかした。¦They falsified the account balances to evade the tax.¦1¦22ms¦¦¦帳じり",
-    "0yseo\t1¦｜父《ちち》は｜長命《ちょうめい》だった。¦Father enjoyed a long life.¦3¦1t4u¦¦¦長命",
-    "0ysgm\t1¦｜丈《たけ》の｜長《なが》い｜黒《くろ》いコートを｜着《き》た、あの｜長身《ちょうしん》の｜男《おとこ》だった。¦It was the tall man in the long, black coat.¦¦34sv¦¦¦長身",
-    "0ysj4\t1¦｜忠犬《ちゅうけん》ハチ｜公《こう》の｜像《ぞう》は｜渋谷《しぶや》｜駅前《えきまえ》に｜立《た》っている。¦The statue of Hachiko, the faithful dog, stands in front of Shibuya Station.¦1¦2pjy¦KK_kaku_¦CK¦忠犬",
-    "0ysjo\t1¦｜所属《しょぞく》していた｜組織《そしき》に｜対《たい》する、｜長期間《ちょうきかん》に｜渡《わた》る｜忠勤《ちゅうきん》ぶりにもかかわらず、｜彼《かれ》が｜報《むく》われたのは｜僅《わず》かな｜金額《きんがく》に｜過《す》ぎなかった。¦For his length of loyal service to his organization, he was only repaid in chicken feed.¦¦35t1¦¦¦忠勤",
     "0ysnu\t2¦｜彼《か》の｜顔《かお》は｜大福《だいふく》のようだった。¦He had the face of a daifuku.¦3¦2ql52¦nonong¦mieru¦大福",
     "0ysoe\t1¦しかし、｜私《わたし》たちが｜口《くち》にする｜第一声《だいいっせい》は「こんにちは」だ。¦But the first thing we say is \"hello.\"¦1¦4mws¦¦Swift¦第一声",
     "0ysoo\t1¦｜乾《かわ》いてぼそぼそになったパンをかみながらの｜山《やま》の｜旅《たび》で、｜大蛇《だいじゃ》にあった。¦While on a mountain trip, I was chewing on some hard, stale bread when I happened upon a huge snake.¦1¦1muk¦mookeee¦papabear¦大蛇",
@@ -107,7 +99,7 @@ export const PIECE: WordsPiece = {
     "0ywdg\t1¦｜鍵《かぎ》をいただけますか。¦May I have the key?¦¦3r2x¦bunbuku¦CK¦いただけます\t1¦いつごろ｜返事《へんじ》をいただけますか。¦When will you give me your answer?¦3¦4wo9¦KK_kaku_¦CK¦いただけます\t3¦｜人《ひと》を｜叩《たた》くのはいただけないな。¦It's not nice to hit people.¦¦61pvs¦small_snow¦CK¦いただけない",
     "0ywhw\t1¦けど、｜一晩《ひとばん》｜加湿器《かしつき》つけっぱなしで｜朝《あさ》になると｜窓《まど》が｜結露《けつろ》してドボドボ・・・。¦But because the humidifier is on all night, in the morning the condensation pours off the windows.¦1¦1n8n¦mookeee¦sundown¦結露",
     "0ywk4\t1¦｜大学生《だいがくせい》です。¦I am a university student.¦5¦2y6h¦tommy_san¦CC¦です\t1¦あなたに｜頼《たの》んでもよろしいですか。¦May I request a favour of you?¦3¦50a9¦¦CM¦です",
-    "0ywky\t1¦これは｜面白《おもしろ》い｜本《もと》だよ。¦This is an interesting book.¦3¦4o9p¦bunbuku¦ilayde¦これ\t2¦これは｜兄《あに》です。かっこいいですね。¦This is my brother. Handsome, isn't he?¦4¦1l7o¦fcbond¦fcbond¦これ\t3¦｜私《わたし》はこれからは｜英語《えいご》を｜一生懸命《いっしょうけんめい》｜勉強《べんきょう》します。¦I will study English hard from now on.¦1¦3g12¦¦CM¦これ",
+    "0ywky\t1¦これは｜面白《おもしろ》い｜本《ほん》だよ。¦This is an interesting book.¦3¦4o9p¦bunbuku¦ilayde¦これ\t2¦これは｜兄《あに》です。かっこいいですね。¦This is my brother. Handsome, isn't he?¦4¦1l7o¦fcbond¦fcbond¦これ\t3¦｜私《わたし》はこれからは｜英語《えいご》を｜一生懸命《いっしょうけんめい》｜勉強《べんきょう》します。¦I will study English hard from now on.¦1¦3g12¦¦CM¦これ",
     "0ywp4\t1¦その会社には会社の付属病院が３つある。¦The company has three hospitals of its own.¦1¦4jgz¦¦¦付属病院",
     "0ywq8\t1¦その｜少年《しょうねん》の｜髪《かみ》は｜金髪《きんぱつ》でもじゃもじゃだ。¦The boy has a shock of blond hair.¦3¦2hrm¦¦CM¦もじゃもじゃ",
     "0ywqi\t1¦よりによってこんなところで｜君《きみ》に｜会《あ》うなんて。¦Of all places to meet you!¦3¦52v0¦mookeee¦Dejo¦よりによって",
@@ -164,14 +156,14 @@ export const PIECE: WordsPiece = {
     "0yygq\t1¦｜現段階《げんだんかい》ではその｜問題《もんだい》についてコメントできません。¦At this point, I'm unable to comment on that problem.¦2¦1msc¦mookeee¦CM¦現段階",
     "0yyh0\t1¦さて、｜斬首刑《ざんしゅけい》の｜時間《じかん》だ。この｜世《よ》に｜言《い》い｜残《のこ》す｜事《こと》はないか。¦Well, it's time for your decapitation. Don't you have any last words to say?¦¦1lf2¦fcbond¦fcbond¦言い残す\t2¦｜言《い》い｜残《のこ》したことはもうほとんどない。¦Little remains to be said.¦3¦3qvj¦¦¦言い残した",
     "0yyha\t1¦｜花祭《はなまつ》りは、お｜釈迦《しゃか》さまが｜生《う》まれたときに｜天《てん》から｜色《いろ》とりどりの｜花《はな》や｜甘露《かんろ》が｜降《ふ》り｜注《そそ》いだという｜言《い》い｜伝《つた》えに｜因《ちな》んでいます。¦The birthday festival is based on a legend that colorful flowers and honeydew fell from the sky when Buddha was born.¦¦ltnc¦yurusu¦yurusu¦言い伝え",
-    "0yyhu\t1¦｜美《び》というのは｜事物《じぶつ》そのものに｜内在《ないざい》する｜質《しつ》ではない。それは｜単《たん》に｜対象《たいしょう》を｜観察《かんさつ》する｜側《そば》の｜精神《せいしん》に｜存在《そんざい》するものであって、｜個々人《ここじん》の｜精神《せいしん》は｜異《こと》なった｜美《び》を｜感受《かんじゅ》する。¦Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.¦1¦k7zt¦thyc244¦Scott¦個々人",
+    "0yyhu\t1¦｜美《び》というのは｜事物《じぶつ》そのものに｜内在《ないざい》する｜質《しつ》ではない。それは｜単《たん》に｜対象《たいしょう》を｜観察《かんさつ》する｜側《がわ》の｜精神《せいしん》に｜存在《そんざい》するものであって、｜個々人《ここじん》の｜精神《せいしん》は｜異《こと》なった｜美《び》を｜感受《かんじゅ》する。¦Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.¦1¦k7zt¦thyc244¦Scott¦個々人",
     "0yyi4\t1¦｜私《わたし》は｜古新聞《ふるしんぶん》をちり｜紙《がみ》と｜交換《こうかん》した。¦I traded old newspapers for toilet paper.¦2¦3dbg¦small_snow¦AlanF_US¦古新聞",
     "0yyie\t1¦｜私《わたし》の｜名前《なまえ》が｜暗闇《くらやみ》の｜中《なか》で｜二度《にど》｜呼《よ》ばれるのが｜聞《き》こえた。¦I heard my name called twice in the dark.¦¦3hf2¦¦CK¦呼ばれる\t2¦バラは｜花《はな》の｜女王《じょおう》と｜呼《よ》ばれている。¦The rose is called the queen of flowers.¦3¦48oq¦¦jakov¦呼ばれている",
     "0yyiy\t1¦ある｜戸別訪問《こべつほうもん》のセールスマンがお｜人好《ひとよ》しの｜老婦人《ろうふじん》を｜馬鹿《ばか》にして｜大金《たいきん》を｜持《も》ち｜逃《に》げした。¦A certain door-to-door salesman made a fool of a trusting old lady and went off with a lot of her money.¦1¦4xdr¦¦¦戸別訪問",
     "0yyl6\t1¦「ごめんなさい」｜少年《しょうねん》は、ため｜息《いき》｜混《ま》じりにいいました。¦\"I am sorry,\" sighed the boy.¦2¦52kj¦mookeee¦¦混じり\t1¦｜父《ちち》の｜髪《かみ》は｜白髪交《しらがま》じりになった。¦My father's hair has become streaked with gray.¦3¦1tfh¦¦CM¦交じり",
     "0yylq\t1¦ＮＨＫは公共放送です。¦NHK is a public broadcaster.¦3¦62hfb¦small_snow¦DJ_Saidez¦公共放送",
     "0yyn4\t1¦｜公定歩合《こうていぶあい》の｜引《ひ》き｜下《さ》げは｜産業界《さんぎょうかい》を｜苦《くる》しめてきた｜厳《きび》しい｜金融逼迫《きんゆうひっぱく》を｜緩和《かんわ》するだろうと｜期待《きたい》されている。¦The bank rate cut is expected to relieve the severe financial squeeze that has hit industry.¦¦3q91¦¦CM¦公定歩合",
-    "0yyno\t1¦｜市《いち》の｜産業《さんぎょう》はみんな｜好景気《こうけいき》に｜沸《わ》いている。¦All the industries in the city are booming.¦2¦3lxa¦¦¦好景気",
+    "0yyno\t1¦｜市《し》の｜産業《さんぎょう》はみんな｜好景気《こうけいき》に｜沸《わ》いている。¦All the industries in the city are booming.¦2¦3lxa¦¦¦好景気",
     "0yyo8\t1¦｜彼《か》の｜努力《どりょく》が｜好成績《こうせいせき》に｜結《むす》びついた。¦His efforts led to good results.¦1¦2huv¦¦¦好成績",
     "0yyoi\t1¦この｜好天《こうてん》が｜続《つづ》けば｜豊作《ほうさく》になるだろう。¦We'll have a good crop if this good weather keeps up.¦2¦4rad¦bunbuku¦CK¦好天",
     "0yyqg\t1¦｜彼《かれ》は｜興奮《こうふん》して｜顔《かお》が｜紅潮《こうちょう》した。¦He was flushed with excitement.¦1¦2bkp¦¦¦紅潮",
@@ -185,7 +177,7 @@ export const PIECE: WordsPiece = {
     "0yyum\t1¦この｜降《ふ》りでは｜彼《かれ》は｜来《こ》ない。¦He won't come in a rain like this.¦3¦4r9q¦¦CK¦降り",
     "0yyuw\t1¦｜彼《かれ》は｜降格《こうかく》されたことを｜達観《たっかん》している。¦He's quite philosophical about his demotion.¦3¦2asv¦¦CK¦降格",
     "0yyw0\t1¦どの｜家《いえ》も｜人《ひと》に｜憚《はばか》る｜秘密《ひみつ》がある。¦Every family has a skeleton in the closet.¦¦4al0¦¦CK¦憚る\t2¦｜憎《にく》まれっ｜子世《こよ》に｜憚《はばか》る。¦Ill weeds grow apace.¦¦307a¦KK_kaku_¦blay_paul¦憚る",
-    "0yyxy\t1¦｜店《みせ》の｜連中《れんちゅう》がいつもあたふたしているのを｜知《し》っていたからチップをグラスの｜下《もと》に｜置《お》いたのだ。¦I put the tip under two glasses because I knew they were always in a hurry.¦3¦2og1¦¦¦あたふた",
+    "0yyxy\t1¦｜店《みせ》の｜連中《れんちゅう》がいつもあたふたしているのを｜知《し》っていたからチップをグラスの｜下《した》に｜置《お》いたのだ。¦I put the tip under two glasses because I knew they were always in a hurry.¦3¦2og1¦¦¦あたふた",
     "0yyys\t1¦いやはや、こんなにはっきりものを｜言《い》う｜秘書《ひしょ》は｜初《はじ》めてだ。¦Do you know, girl, that you're the first secretary I've ever had who stood up to me?¦1¦4waj¦bunbuku¦¦いやはや",
     "0yyzc\t1¦その｜音楽《おんがく》は｜少女《しょうじょ》たちをうっとりさせるだろう。¦The music will carry away the girls.¦4¦4jow¦¦¦うっとりさせる\t1¦｜私《わたし》は｜彼《か》の｜新車《しんしゃ》をうっとりして｜眺《なが》めていた。¦I was admiring his new car.¦1¦3apu¦¦CK¦うっとりして",
     "0yyzw\t1¦オイオイ。｜貸《か》した｜金《かね》を｜返《かえ》さないなんてそれはないだろう。¦Now just a minute there. I hope you're not trying to tell me you're not going to pay the money back.¦3¦4vt1¦¦¦オイオイ\t1¦おいおい、｜一枚看板《いちまいかんばん》のお｜前《まえ》が｜来《く》れないんじゃ、｜今日《きょう》の｜合《ごう》コン｜盛《も》り｜上《あ》がらないよ。¦We're counting on you to be the life of the party. It'll bomb if you don't come.¦1¦4vt2¦¦papabear¦おいおい\t2¦｜犬《いぬ》が｜死《し》んだ｜時《とき》｜彼《かれ》はおいおいと｜泣《な》いた。¦When his dog died, he cried his heart out.¦1¦3rax¦bunbuku¦CM¦おいおいと",
@@ -197,5 +189,13 @@ export const PIECE: WordsPiece = {
     "0yz2e\t1¦｜彼《かれ》は｜私《わたし》の｜冗談《じょうだん》を｜面白《おもしろ》がった。¦He was amused at my joke.¦1¦29md¦¦¦がった\t1¦｜私《わたし》が｜早《はや》く｜去《さ》るので｜彼《かれ》らは｜残念《ざんねん》がった。¦My leaving early made them feel sorry.¦3¦3lbn¦¦¦がった\t2¦何で強がるの？¦Why are you pretending to be tough?¦4¦5arwx¦dotheduyet1999¦sebCurti¦がる",
     "0yz38\t5¦ほらっ、キリキリ歩くっ！¦Come on, get walking!¦4¦1m8f¦fcbond¦fcbond¦キリキリ",
     "0yz4m\t1¦｜彼《かれ》は｜太《ふと》っているくせに｜声《こえ》は｜細《ほそ》い。¦His voice is thin even though he is fat.¦2¦274p¦¦¦くせに\t1¦｜警官《けいかん》のくせに｜泥棒《どろぼう》を｜怖《こわ》がるなんて。¦Even though he's a policeman, he's afraid of thieves.¦2¦3s3b¦small_snow¦CM¦くせに",
+    "0yz5g\t1¦｜標高《ひょうこう》がぐんと｜高《たか》くなると｜呼吸困難《こきゅうこんなん》を｜感《かん》じる。¦In high altitudes, people find it hard to breathe.¦1¦1twi¦¦CM¦ぐんと",
+    "0yz60\t1¦｜定価《ていか》で｜売《う》ってる｜店《みせ》なんて、ここらじゃ｜見《み》たことない。¦I've never seen a store around here that sells them at list price.¦1¦6jsv6¦KK_kaku_¦pip¦ここら\t1¦ちょいとここらで｜河岸《かわぎし》をかえましょうや。¦Let's get out of here.¦2¦4cl9¦KK_kaku_¦CK¦ここら\t2¦ここらで１０分、休憩しようじゃないか。¦Why don't we take a 10-minute break here?¦¦4t14¦KK_kaku_¦JimBreen¦ここら",
+    "0yz74\t1¦｜刺激《しげき》を｜受《う》け｜続《つづ》けると｜肌《はだ》の｜保護《ほご》｜作用《さよう》により｜角質《かくしつ》が｜肥厚《ひこう》して、ゴワゴワしたり｜硬《かた》くなって、｜毛穴《けあな》が｜目立《めだ》ってきます。¦If it continues to be stimulated the skin's protective function causes thickening and it becomes stiff and hard with pores that stand out.¦1¦1mq1¦¦¦ゴワゴワ",
+    "0yz7y\t1¦ざあっと｜雨《あめ》が｜降《ふ》ってきた。¦Down came the rain in torrents.¦3¦4nd1¦¦sundown¦ざあっと",
+    "0yz8i\t1¦その｜知《し》らせを｜聞《き》いて、｜皆《みな》シーンとしてしまった。¦A blanket of silence fell over everyone when they heard the disappointing announcement.¦3¦4gg3¦¦CM¦シーンと",
+    "0yz92\t1¦｜背筋《せすじ》をしゃんと｜伸《の》ばして｜歩《ある》きなさい。¦Carry your head high.¦1¦2lsf¦¦Zifre¦しゃんと",
+    "0yz9c\t1¦ニクソンはオフィスに｜盗聴器《とうちょうき》をしかけておきながらシラを｜切《き》ったので｜見付《みつ》かった。¦Nixon was caught lying because he bugged his own office.¦1¦49e0¦¦CM¦シラを切った",
+    "0yz9m\t1¦シンと｜静《しず》まった｜部室《ぶしつ》。｜響《ひび》くのは、クロッキー｜帳《ちょう》に｜擦《こす》れる｜鉛筆《えんぴつ》の｜音《おと》だけ。¦The club room returned to quiet. All that could be heard was the sound of pencil on sketchpad.¦1¦1n5q¦¦papabear¦シンと",
   ],
 };

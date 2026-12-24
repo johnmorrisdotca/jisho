@@ -749,7 +749,7 @@ export const PIECE: WordsPiece = {
     "めい\t銘\t#18xgc\t¦inscription¦epitaph\t¦(manufacturer's) engraved signature\t¦motto¦maxim¦precept",
     "めい\t名\t#1a5vi^0b\thon¦counter for people (usu. seating, reservations and such)\t¦first name\t¦famous¦great\t¦name",
     "メイ\t\t#1awd4\t¦May",
-    "めい\t明\t#1bbf2\t¦brightness\t¦discernment¦insight¦an eye (for)\t¦eyesight¦vision\tabbr¦nth year in the Meiji era (1868.9.8-1912.7.30)",
+    "めい\t明\t#1bbf2^3\t¦brightness\t¦discernment¦insight¦an eye (for)\t¦eyesight¦vision\tabbr¦nth year in the Meiji era (1868.9.8-1912.7.30)",
     "めい\t盟\t#1oylk\tobs¦alliance\t¦aimag¦league",
     "めい\t茗\t#1oymz\t¦tea (esp. picked late)",
     "めいあん\t明暗\tC~ni12#wue4\t¦light and darkness¦light and shade",

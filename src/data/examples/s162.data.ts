@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 163 of 193, from "16gb". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 163 of 193, from "16ge". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,11 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "16gbg\t1¦｜真昼《まひる》の｜太陽《たいよう》がテニスコートを｜目《め》も｜眩《くら》むほどに照らしあげた。¦The noonday sun beat down with dazzling brightness on the tennis court.¦¦1lg1¦fcbond¦fcbond¦眩む",
-    "16gbq\t1¦トムの｜話《はな》し｜方《かた》は｜私《わたし》の｜癇《かん》にさわる。¦Tom's way of speaking gets on my nerves.¦¦4afj¦¦CK¦癇",
-    "16gck\t1¦｜彼《かれ》はわきの｜下《した》に｜本《もと》を｜抱《かか》えている。¦He is holding his books under his arm.¦3¦2d3c¦¦CK¦わきの下",
-    "16gcu\t1¦気苦労で彼女は１０歳もふけこんだ。¦Worry has made her look ten years older.¦3¦3xda¦mookeee¦shekitten¦ふけこんだ",
-    "16gd4\t1¦｜猫《ねこ》は｜生《い》きたネズミをもて｜遊《あそ》んでいた。¦The cat was playing with a live mouse.¦3¦2m39¦¦CM¦もて遊んでいた\t2¦あなたは｜彼《か》の｜気持《きも》ちを｜弄《もてあそ》んではいけない。¦You should not trifle with his feelings.¦¦4yqz¦¦¦弄んで\t3¦｜私《わたし》は｜数奇《すうき》な｜運命《うんめい》にもてあそばれてきた。¦I have lived a life of a puppet of fortune.¦1¦3c26¦¦¦もてあそばれて",
     "16ges\t1¦｜昔《むかし》は｜長電話《ながでんわ》して、よく｜怒《おこ》られたものだ。¦I used to get yelled at for hogging the phone.¦3¦31v6¦¦CN¦長電話",
     "16gf2\t1¦いとこは｜私《わたし》を｜町中《まちなか》｜案内《あんない》してくれた。¦My cousin took me around the town.¦1¦4wdq¦¦CK¦町中",
     "16ggg\t1¦｜私《わたし》は｜電話《でんわ》を｜切《き》って、もう｜一度《いちど》｜彼女《かのじょ》にかけなおした。¦I hung up and called her again.¦3¦3bj2¦¦blay_paul¦かけなおした",
@@ -55,7 +50,7 @@ export const PIECE: WordsPiece = {
     "16hu6\t1¦｜私《わたし》の｜顔《かお》に｜誰《だれ》かの｜息《いき》がかかって、｜気持《きも》ち｜悪《わる》いわ。¦Somebody's breathing on my face. It's disgusting.¦¦3igg¦bunbuku¦¦気持ち悪い\t1¦なんかそれ、ブヨブヨしていて｜気持《きも》ち｜悪《わる》いね。¦Oooh, gross! What is that stuff? It's all spongy.¦4¦49kb¦tommy__san¦stephenmk¦気持ち悪い\t2¦いやな｜匂《にお》いで｜私《わたし》｜気持《きも》ち｜悪《わる》くなった。¦The bad smell sickened me.¦¦4wak¦¦CK¦気持ち悪く\t2¦まだ気持ち悪い？¦Are you still feeling sick?¦4¦56zw4¦bunbuku¦CK¦気持ち悪い",
     "16hug\t1¦｜私《わたし》はインターネットに｜関《かん》するよい｜入門書《にゅうもんしょ》を｜探《さが》しています。¦I'm on the lookout for a good introductory book about the Internet.¦2¦3ghb¦¦CK¦入門書",
     "16hyc\t1¦｜顧客《こきゃく》を｜惹《ひ》きつけるようなサイトを｜作《つく》りたいと｜思《おも》っています。¦I want to build my corporate site to attract customers.¦¦3qln¦¦¦惹き",
-    "16hzg\t1¦うちの｜会社《かいしゃ》は、いればいるだけ｜残業代《ざんぎょうだい》がもらえるからね。¦The longer you stay, the more overtime pay you'll get.¦3¦4w3f¦bunbuku¦CM¦代\t2¦あの｜会社《かいしゃ》との｜取《と》り｜引《ひ》きは｜父《ちち》の｜代《よ》から｜糸《いと》を｜引《ひ》くように｜切《き》れない。¦Our transactions with that firm have continued unbroken since my father's generation.¦2¦4ycs¦¦¦代\t6¦２０代の若い女性の中には、夏休みに海外旅行にでたいと思う人も多い。¦Many young women in their 20s plan to go abroad during their summer holidays.¦3¦51rs¦e4zh1nmcz¦CM¦代\t7¦安倍内閣は、第９０代の内閣総理大臣に指名された安倍晋三が２００６年９月２６日に発足させた内閣である。¦The Abe Cabinet is the Cabinet inaugurated on September 26, 2006 by Shinzo Abe, who was appointed as Japan's 90th Prime Minister.¦1¦1mx1¦mookeee¦¦代",
+    "16hzg\t1¦うちの｜会社《かいしゃ》は、いればいるだけ｜残業代《ざんぎょうだい》がもらえるからね。¦The longer you stay, the more overtime pay you'll get.¦3¦4w3f¦bunbuku¦CM¦代\t2¦あの｜会社《かいしゃ》との｜取《と》り｜引《ひ》きは｜父《ちち》の｜代《だい》から｜糸《いと》を｜引《ひ》くように｜切《き》れない。¦Our transactions with that firm have continued unbroken since my father's generation.¦2¦4ycs¦¦¦代\t6¦２０代の若い女性の中には、夏休みに海外旅行にでたいと思う人も多い。¦Many young women in their 20s plan to go abroad during their summer holidays.¦3¦51rs¦e4zh1nmcz¦CM¦代\t7¦安倍内閣は、第９０代の内閣総理大臣に指名された安倍晋三が２００６年９月２６日に発足させた内閣である。¦The Abe Cabinet is the Cabinet inaugurated on September 26, 2006 by Shinzo Abe, who was appointed as Japan's 90th Prime Minister.¦1¦1mx1¦mookeee¦¦代",
     "16hzq\t1¦｜実際《じっさい》、｜馬車馬《ばしゃうま》のように｜働《はたら》いたもの。¦In reality, I used to work like a dog.¦3¦378f¦¦¦馬車馬",
     "16i00\t2¦｜人《ひと》の｜尻馬《しりうま》などに｜乗《の》るな。¦Don't follow anybody blindly.¦¦33kj¦¦¦尻馬",
     "16i0a\t1¦アメリカの｜尻馬《しりうま》に｜乗《の》るなというセリフに｜正面《しょうめん》から｜反論《はんろん》するのが、どれほどしんどいことだったことか。¦Just how tiresome was it to argue straight against the phrase \"Don't blindly follow America's lead!\"¦¦1nbv¦mookeee¦¦尻馬に乗る\t2¦｜自民党《じみんとう》が｜小《しょう》｜泉《いずみ》｜人気《にんき》の｜尻馬《しりうま》に｜乗《の》った。¦The LDP rode on the wave of Koizumi's popularity.¦¦1lq3¦fcbond¦fcbond¦尻馬に乗った",
@@ -191,5 +186,9 @@ export const PIECE: WordsPiece = {
     "16shs\t1¦共産主義はソビエト社会主義共和国の政治体制だったが、１９９３年に崩壊した。¦Communism was the political system in the Union of Soviet Socialist Republics, but that stopped in 1993.¦1¦3vd9¦¦Stalwartlover¦政治体制",
     "16sic\t1¦｜新《あたら》しい｜共和国《きょうわこく》の｜指導者《しどうしゃ》は｜政治的圧力《せいじてきあつりょく》につぶされそうです。¦The leader of the new republic is buckling under political pressures.¦¦347u¦¦¦政治的圧力",
     "16siw\t1¦この｜問題《もんだい》は｜両国間《りょうこくかん》で｜政治的解決《せいじてきかいけつ》を｜見《み》た。¦The two countries came to a political settlement over this dispute.¦¦4p91¦¦¦政治的解決",
+    "16sqe\t1¦この工場は週に２５０台の車の生産能力がある。¦This factory's productive capacity is 250 cars a week.¦3¦4ra6¦¦¦生産能力",
+    "16t8g\t1¦｜世界的《せかいてき》な｜全面核戦争《ぜんめんかくせんそう》が｜起《お》これば、｜地球規模《ちきゅうきぼ》でこの「｜核《かく》の｜冬《ふゆ》」が｜数《かず》カ｜月《げつ》｜間《あいだ》も｜続《つづ》くと｜言《い》われています。¦If there's a world-wide all-out nuclear war it's said that there will be a \"nuclear winter\" all over the planet for several months.¦¦1mm7¦mookeee¦¦全面核戦争",
+    "16t90\t1¦｜新《あたら》しい｜法律《ほうりつ》は｜組織犯罪《そしきはんざい》を｜減少《げんしょう》させるでしょう。¦The new law should take a bite out of organized crime.¦1¦344v¦¦CK¦組織犯罪",
+    "16tcm\t1¦｜騒音公害《そうおんこうがい》は、｜人々《ひとびと》が｜環境《かんきょう》にもっと｜敏感《びんかん》でありさえすれば｜避《さ》けることができるのに。¦Noise pollution could be avoided if only people were more sensitive to the environment.¦1¦307i¦¦¦騒音公害",
   ],
 };

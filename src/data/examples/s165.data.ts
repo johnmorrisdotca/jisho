@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 166 of 193, from "172qy". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 166 of 193, from "172t". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,12 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "172qy\t1¦｜彼《かれ》は｜僕《ぼく》の｜肩《かた》をぽつんとたたいた。¦He patted me on the shoulder.¦1¦2546¦¦CK¦ぽつんと",
-    "172ri\t1¦まさかの｜時《とき》の｜友《とも》こそ｜真《しん》の｜友《とも》。¦A friend in need is a friend indeed.¦4¦46zf¦¦Zifre¦まさかの時\t1¦まさかのときに｜備《そな》えて｜貯蓄《ちょちく》せよ。¦Keep something for a rainy day.¦1¦46zg¦small_snow¦CM¦まさかのとき",
-    "172rs\t1¦｜私《わたし》はギターを｜弾《はじ》くことはできない。ましてやバイオリンは｜弾《はじ》けない。¦I can't play the guitar, much less the violin.¦1¦3gcd¦¦jakov¦ましてや",
-    "172s2\t1¦｜母《はは》は｜私《わたし》に｜真《ま》っ｜白《しろ》いドレスを｜作《つく》ってくれた。¦Mother made me a pure white dress.¦4¦1s0h¦¦CM¦真っ白い",
-    "172sm\t1¦｜凍結《とうけつ》した｜道路《どうろ》が｜日光《にっこう》を｜浴《あ》びてまばゆく｜光《ひか》った。¦The icy road sparkled in the sunlight.¦1¦2nxn¦KK_kaku_¦CM¦まばゆく",
-    "172sw\t1¦｜私《わたし》の｜妻《つま》は｜料理《りょうり》がまるきりへたです。¦My wife is anything but a good cook.¦3¦3i8d¦¦¦まるきり",
     "172t6\t1¦｜涙《なみだ》にむせんで｜何《なに》も｜言《い》えなかった。¦She was choked with tears and was unable to speak.¦2¦1nz5¦mookeee¦CM¦むせんで",
     "172tg\t1¦｜彼女《かのじょ》は｜新《あたら》しいドレスを｜着《き》てめかしこんだ。¦She got herself up in a new dress.¦3¦1wcc¦¦¦めかしこんだ",
     "172tq\t1¦｜多《おお》くの｜障害《しょうがい》にもめげず｜前進《ぜんしん》した。¦He went forward in the face of many obstacles.¦1¦2yrd¦¦Dejo¦めげず",
@@ -37,10 +31,10 @@ export const PIECE: WordsPiece = {
     "173gi\t1¦｜私《わたし》たちはまず、あなたの｜義理《ぎり》のお｜兄《にい》さんに｜手紙《てがみ》を｜書《か》いて、もてなしていただいたお｜礼《れい》を｜言《い》うべきでしょう。¦The first thing we should do is write and thank your brother-in-law for his hospitality.¦1¦3k8w¦¦CK¦義理のお兄さん",
     "173h2\t1¦｜義理《ぎり》の｜姉《あね》は｜五《ご》｜年間《ねんかん》で｜四《し》｜人《ひと》の｜子《こ》｜供《とも》を｜生《う》んだ。¦My sister-in-law had four children in five years.¦1¦3x4q¦mookeee¦CK¦義理の姉",
     "173hc\t1¦｜私《わたし》の｜義理《ぎり》の｜父《ちち》、｜弁護士《べんごし》なんだ。¦My father-in-law is a lawyer.¦1¦5gtq4¦small_snow¦Espi¦義理の父",
-    "173i6\t1¦この｜儀式《ぎしき》は｜幾世《いくよ》｜代《よ》にもわたって｜伝《つた》わってきた。¦This ceremony has been handed down from generation to generation.¦1¦4rlu¦¦¦幾世",
+    "173i6\t1¦この｜儀式《ぎしき》は｜幾世《いくよ》｜代《だい》にもわたって｜伝《つた》わってきた。¦This ceremony has been handed down from generation to generation.¦1¦4rlu¦¦¦幾世",
     "173ig\t1¦｜急《せ》いては｜事《こと》をし｜損《そん》ずる。¦Hurrying leads to mistakes being made.¦2¦8k8e¦blay_paul¦blay_paul¦急いて",
     "173j0\t1¦ちょっとした｜景気《けいき》づけですよ。¦It's a shot in the arm.¦3¦4ci8¦bunbuku¦CM¦景気づけ",
-    "173ja\t1¦｜実地《じっち》は｜理論《りろん》と｜同様《どうよう》に｜大切《たいせつ》であるが、われわれは｜理論《りろん》を｜重《おも》んじ、｜実地《じっち》を｜軽《かろ》んずる｜傾向《けいこう》がある。¦Practice is as important as theory, but we are apt to value the latter and despise the former.¦2¦376w¦¦papabear¦軽んずる",
+    "173ja\t1¦｜実地《じっち》は｜理論《りろん》と｜同様《どうよう》に｜大切《たいせつ》であるが、われわれは｜理論《りろん》を｜重《じゅう》んじ、｜実地《じっち》を｜軽《かろ》んずる｜傾向《けいこう》がある。¦Practice is as important as theory, but we are apt to value the latter and despise the former.¦2¦376w¦¦papabear¦軽んずる",
     "173jk\t1¦その｜男《おとこ》は｜自分《じぶん》の｜脳《のう》を｜撃《う》ち｜抜《ぬ》いた。¦The man blew out his own brains.¦¦4giy¦¦CK¦撃ち抜いた",
     "173ju\t1¦こんな｜結《むす》び｜方《かた》ではほどけちゃうよ。¦This knot will not hold.¦1¦4npz¦small_snow¦¦結び方",
     "173k4\t1¦この｜現象《げんしょう》は、いずれの｜汚染物質《おせんぶっしつ》とも｜無関係《むかんけい》であると｜結論《けつろん》づけることができる。¦We can conclude that this phenomenon is not related to either pollutant.¦¦4rcn¦¦AlanF_US¦結論づける",
@@ -137,7 +131,7 @@ export const PIECE: WordsPiece = {
     "174hg\t1¦このコーヒー｜店《てん》には｜芸術家《げいじゅつか》を｜志《こころざ》すものが｜足《あし》しげく｜通《かよ》う。¦This coffee shop is frequented by aspiring artists.¦1¦4sol¦¦sundown¦足しげく通う",
     "174hq\t1¦あの｜政治家《せいじか》に｜会《あ》うつもりなら、｜袖《そで》の｜下《した》を｜使《つか》わない｜限《かぎ》り｜駄目《だめ》だね。¦That politician won't meet you unless you grease his palm.¦¦4xzv¦¦¦袖の下",
     "174i0\t1¦お｜名前《なまえ》はよく｜存《ぞん》じあげています。¦I am familiar with your name.¦3¦4utl¦bunbuku¦CK¦存じあげています",
-    "174ia\t1¦トムによって、メアリー｜様《よう》は｜利益《りえき》を｜約束《やくそく》する｜略奪《りゃくだつ》の｜尊師《そんし》の｜一《ひと》つしかありません。¦According to Tom, Mary is just a predatory guru who promises gain.¦1¦1ohp¦¦¦尊師",
+    "174ia\t1¦トムによって、メアリー｜様《さま》は｜利益《りえき》を｜約束《やくそく》する｜略奪《りゃくだつ》の｜尊師《そんし》の｜一《ひと》つしかありません。¦According to Tom, Mary is just a predatory guru who promises gain.¦1¦1ohp¦¦¦尊師",
     "174iu\t1¦もっと｜運動《うんどう》しなさい、さもないと｜太《ふと》り｜過《す》ぎになりますよ。¦Do more exercise, or you'll get too fat.¦3¦455e¦¦Dejo¦太り過ぎ",
     "174je\t1¦｜定期《ていき》｜雑誌《ざっし》｜類《るい》は｜閲覧室《えつらんしつ》より｜帯出禁止《たいしゅつきんし》。¦Periodicals may not be removed from the reading room.¦1¦2ovb¦¦¦帯出",
     "174jo\t1¦｜転石苔《てんせきこけ》むさず。¦A rolling stone gathers no moss.¦¦2oeu¦KK_kaku_¦CM¦苔むさず",
@@ -192,7 +186,7 @@ export const PIECE: WordsPiece = {
     "1753o\t1¦｜彼《かれ》らはこの｜品物《しなもの》を｜海外《かいがい》で｜安《やす》く｜買《か》い｜付《つ》け、｜国内《こくない》で｜高《たか》い｜値段《ねだん》をつけて｜売《う》る。¦They buy these goods cheaply overseas and then mark them up to resell at home.¦3¦23o9¦¦CK¦買い付け",
     "17548\t1¦おじいさんが｜彼《かれ》に、その｜高《たか》いおもちゃを｜買《か》い｜与《あた》えた。¦His grandfather bought him the expensive toy.¦3¦4vq9¦¦CK¦買い与えた",
     "1754i\t1¦｜商人《しょうにん》は｜商品《しょうひん》を｜売《う》り｜買《か》いする｜人《ひと》だ。¦A merchant is a person who buys and sells goods.¦3¦35jd¦¦CK¦売り買い",
-    "1754s\t1¦マルさんはテーブルの｜下《もと》から｜這《は》い｜出《だ》した。¦Maru crawled out from under the table.¦¦4c6o¦¦CN¦這い出した",
+    "1754s\t1¦マルさんはテーブルの｜下《した》から｜這《は》い｜出《だ》した。¦Maru crawled out from under the table.¦¦4c6o¦¦CN¦這い出した",
     "1755m\t1¦トルストイは｜世界的《せかいてき》｜名声《めいせい》を｜博《はく》した。¦Tolstoy achieved worldwide fame.¦¦4a2v¦¦CM¦博した",
     "1755w\t1¦｜肌《はだ》あれがひどいのです。¦I have a serious skin problem.¦2¦2lmq¦mookeee¦CK¦肌あれ",
     "17566\t1¦｜非《ひ》の｜打《う》ち｜所《どころ》がない｜計画《けいかく》は、｜窮屈《きゅうくつ》だなあ。¦A faultless plan is stifling, isn't it?¦1¦1l90¦fcbond¦fcbond¦非の打ち所がない",
@@ -200,13 +194,13 @@ export const PIECE: WordsPiece = {
     "17570\t1¦その｜女《おんな》の｜子《こ》はひどく｜不美人《ふびじん》というほどではなかった。¦The girl was not downright homely.¦3¦4hkb¦¦¦不美人",
     "1757k\t1¦｜封切《ふうき》られたばかりの｜映画《えいが》はなんですか。¦What movies just opened?¦2¦1sve¦¦¦封切られた",
     "1757u\t1¦｜彼《かれ》は｜風《かぜ》の｜音《おと》に｜耳《みみ》を｜澄《す》ましながら、｜長《なが》い｜間《あいだ》｜座《すわ》っていた。¦He sat for a long time, listening to the sound of the wind.¦1¦25da¦¦CM¦風の音",
-    "1758e\t1¦その｜市《いち》は｜一週間《いっしゅうかん》｜後《のち》に｜平穏《へいおん》に｜復《ふく》した。¦The city was restored to tranquility after a week.¦1¦4i3u¦¦¦復した",
+    "1758e\t1¦その｜市《し》は｜一週間《いっしゅうかん》｜後《のち》に｜平穏《へいおん》に｜復《ふく》した。¦The city was restored to tranquility after a week.¦1¦4i3u¦¦¦復した",
     "1758o\t1¦｜奴《やつ》は｜腹《はら》の｜中《なか》で｜笑《わら》っているに｜違《ちが》いない。¦I know he's laughing up his sleeve.¦1¦2o0s¦¦¦腹の中で笑っている",
     "17598\t1¦ほとんどの｜物書《ものか》きは｜批評《ひひょう》に｜敏感《びんかん》である。¦Most writers are sensitive to criticism.¦1¦47c0¦¦CM¦物書き",
     "175a2\t1¦｜彼《かれ》は、｜隣《となり》の｜人《ひと》が｜飼《か》い｜犬《いぬ》が｜彼《か》の｜庭《にわ》に｜走《はし》り｜込《こ》んでくるのを｜放《ほう》りっぱなししているのに｜腹《はら》を｜立《た》てた。¦He was furious at his neighbor for allowing their dog to run into his yard.¦1¦2h0l¦¦Zifre¦放りっぱなし",
     "175ac\t2¦リプレーする｜度《たび》に｜彼女《かのじょ》の｜反応《はんのう》にいちいち｜萌《も》えてしまいます。¦I find myself being enthralled by her reaction each time I replay it.¦1¦1lke¦fcbond¦fcbond¦萌えて",
     "175am\t1¦｜私《わたし》はおばあさんの｜顔《かお》をもう｜忘《わす》れかけている。¦I am already forgetting my grandmother's face.¦3¦3gfx¦¦CK¦忘れかけている",
-    "175aw\t3¦｜太陽《たいよう》は｜地平線《ちへいせん》｜下《もと》に｜没《もっ》した。¦The sun went below the horizon.¦1¦2yjn¦¦CM¦没した",
+    "175aw\t3¦｜太陽《たいよう》は｜地平線《ちへいせん》｜下《した》に｜没《もっ》した。¦The sun went below the horizon.¦1¦2yjn¦¦CM¦没した",
     "175b6\t1¦｜本状《ほんじょう》には｜微妙《びみょう》な｜情報《じょうほう》が｜含《ふく》まれており、｜気分《きぶん》を｜害《がい》することがあるかもしれない。¦This letter contains sensitive information that may offend some people.¦¦1qy6¦¦CM¦本状",
     "175bg\t1¦｜私《わたし》は｜急《いそ》いで｜運転《うんてん》することで｜時《とき》｜間《ま》がないのを｜埋《う》め｜合《あ》わさなければならない。¦I must make up for lost time by driving fast.¦2¦3do3¦¦CK¦埋め合わさ",
     "175c0\t1¦｜最近《さいきん》まではわれわれは｜石油《せきゆ》を｜当然視《とうぜんし》していた。¦Until recently we took oil for granted.¦1¦3noc¦¦CM¦視していた",
@@ -218,5 +212,11 @@ export const PIECE: WordsPiece = {
     "175ie\t1¦１マイル歩くか歩かないうちに雷が鳴りだした。¦I had hardly walked a mile when it began to thunder.¦1¦51yn¦e4zh1nmcz¦CC¦鳴りだした",
     "175io\t1¦｜肉体《にくたい》は｜滅《ほろ》んでいく。¦The flesh is mortal.¦1¦2mvy¦¦rul¦滅んで",
     "175js\t1¦あの｜野暮《やぼ》ったい｜服《ふく》を｜幾《いく》らで｜買《か》ったのかと｜聞《き》いただけで、｜彼女《かのじょ》は｜逆上《ぎゃくじょう》して｜私《わたし》にくってかかってきた。¦I only asked her what she paid for that dull-looking dress and she flew off the handle at me.¦2¦4xsq¦¦papabear¦野暮ったい",
+    "175km\t1¦｜彼《かれ》は｜友愛会《ゆうあいかい》の｜会員《かいいん》だ。¦He is a member of the fraternity.¦3¦24n6¦bunbuku¦CK¦友愛会",
+    "175l6\t1¦｜子供《こども》たちは｜遊《あそ》び｜回《まわ》っていた。¦The children were playing about.¦3¦3m6b¦¦¦遊び回っていた",
+    "175lg\t1¦｜夕空《ゆうぞら》に｜映《は》えて｜塔《とう》が｜美《うつく》しく｜見《み》える。¦The tower looks beautiful against the evening sky.¦2¦1p1x¦arnab¦CM¦夕空",
+    "175lq\t1¦｜今日《きょう》は｜私達《わたしたち》の｜記念日《きねんび》なので、｜夕御飯《ゆうごはん》もスペシャルでいこう。¦Today is our anniversary so let's make this a special dinner.¦3¦3oex¦¦CM¦夕御飯",
+    "175m0\t1¦｜彼《かれ》は｜私《わたし》に｜悪態《あくたい》を｜浴《あ》びせかけた。¦He flung a stream of abuse at me.¦1¦29vw¦¦CM¦浴びせかけた",
+    "175mk\t1¦｜国《くに》の｜財政《ざいせい》は｜税収《ぜいしゅう》の｜落《お》ち｜込《こ》みできわめて｜逼迫《ひっぱく》している。¦The government finances are severely constrained because of falling tax revenues.¦¦3pkr¦¦¦落ち込み",
   ],
 };

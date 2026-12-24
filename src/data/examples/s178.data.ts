@@ -11,7 +11,7 @@ import type { WordsPiece } from "../../words.types.ts";
 export const PIECE: WordsPiece = {
   rows: [
     "1atp0\t1¦｜家《いえ》へ｜着《つ》くとすぐに｜彼《かれ》はコンピューターゲームをはじめた。¦As soon as he got home, he began to play a computer game.¦3¦40af¦¦CK¦コンピューターゲーム",
-    "1atpa\t1¦ガーデニングの｜本《もと》を｜見《み》てたら、ドクロマークのついたのがいっぱいあって｜驚《おどろ》きました。¦When I looked in a gardening book I was surprised by how many were marked poisonous.¦1¦1law¦fcbond¦fcbond¦ガーデニング",
+    "1atpa\t1¦ガーデニングの｜本《ほん》を｜見《み》てたら、ドクロマークのついたのがいっぱいあって｜驚《おどろ》きました。¦When I looked in a gardening book I was surprised by how many were marked poisonous.¦1¦1law¦fcbond¦fcbond¦ガーデニング",
     "1atpu\t1¦ふくれっ｜面《つら》してないで、｜機嫌《きげん》を｜直《なお》して｜笑《わら》ってごらんよ。¦Quit pouting. Smile and cheer up.¦1¦485e¦¦Jesse¦機嫌を直して",
     "1ats2\t1¦｜私《わたし》たちの｜手紙《てがみ》は｜行《い》き｜違《ちが》いになった。¦Our letters crossed each other.¦3¦3kte¦¦Scott¦行き違いになった",
     "1atsc\t1¦みつなは｜綺麗好《きれいず》きだから、よく｜自《みずか》ら｜進《すす》んで｜掃除《そうじ》をしています。¦Mitsuna is very tidy so she often cleans up without being asked.¦1¦1my8¦mookeee¦CN¦綺麗好き",
@@ -126,7 +126,7 @@ export const PIECE: WordsPiece = {
     "1b62u\t1¦もし｜要求《ようきゅう》｜事《こと》をする｜場合《ばあい》、ここではちゃんと｜筋《すじ》を｜通《とお》さないと｜決《けっ》して｜出世《しゅっせ》はしない。¦You'll never get ahead in this place unless you go through the proper channels.¦1¦458j¦¦CM¦筋を通さない",
     "1b634\t1¦｜儲《もう》けようとする｜投機筋《とうきすじ》に｜操《あやつ》られているのです。¦It's being manipulated by investors trying to make it rich.¦¦1l8a¦fcbond¦fcbond¦投機筋",
     "1b63e\t1¦｜彼《かれ》がそんな｜筋《すじ》の｜通《とお》らないことを｜言《い》ったはずはない。¦He cannot have said such an unreasonable thing.¦1¦2l89¦¦CM¦筋の通らない",
-    "1b6a2\t1¦これは｜現代英語《げんだいえいご》の｜慣用法《かんようほう》についての｜本《もと》です。¦This is a book on modern English usage.¦3¦4ojd¦¦gracefully¦慣用法",
+    "1b6a2\t1¦これは｜現代英語《げんだいえいご》の｜慣用法《かんようほう》についての｜本《ほん》です。¦This is a book on modern English usage.¦3¦4ojd¦¦gracefully¦慣用法",
     "1b6ac\t1¦あなたの｜寄附《きふ》は｜小児病院《しょうにびょういん》を｜建設《けんせつ》する｜補助《ほじょ》として、｜大《おお》いに｜役立《やくだ》つでしょう。¦Your gift will go far towards helping to build the children's hospital.¦1¦5037¦¦CM¦小児病院",
     "1b6ck\t1¦これは｜世界《せかい》の｜常識《じょうしき》であり、｜資源管理《しげんかんり》の｜大原則《だいげんそく》だ。¦This is international common sense, the great principle of resource management.¦1¦1le1¦fcbond¦fcbond¦大原則",
     "1b6dy\t1¦その｜会社《かいしゃ》は｜市場《いちば》を｜拡大《かくだい》するために｜最近《さいきん》の｜製品《せいひん》の｜多角化《たかくか》を｜図《はか》った。¦The firm has recently diversified its products so as to extend its market.¦1¦4jfg¦¦¦多角化",
@@ -151,7 +151,7 @@ export const PIECE: WordsPiece = {
     "1b77e\t1¦｜残念《ざんねん》ながら｜昨日《きのう》はご｜覧《らん》の｜通《とお》りの｜結果《けっか》となりました。¦Unfortunately, the results yesterday were as you see.¦1¦1llg¦fcbond¦fcbond¦ご覧の通り",
     "1b788\t1¦「あっ。あたし生卵！」「一個でいいですか？」「うん。足りなくなったらまた注ぎ足すから」¦\"Ah, a raw egg for me!\" \"Is one enough?\" \"Yep, if I need more I'll top it up.\"¦2¦1ngf¦mookeee¦¦注ぎ足す",
     "1b7ag\t1¦クリック：マウスの「左側」のボタンを素早く「一回」プチッと押す事です。¦Click: Quickly pushing the mouse's left hand side button once.¦1¦1n8s¦mookeee¦¦プチッと\t2¦お｜金《かね》がないので、プチッと｜旅行《りょこう》。¦As I don't have the money, it'll just be a short trip.¦4¦1n9s¦¦Shiawase¦プチッと",
-    "1b7c4\t1¦フラフラと｜歩《ある》き｜回《まわ》る｜様《よう》は、あまりにデンジャラスだ。¦The way she dizzily moves around is far too dangerous.¦3¦1mzv¦mookeee¦¦デンジャラス",
+    "1b7c4\t1¦フラフラと｜歩《ある》き｜回《まわ》る｜様《さま》は、あまりにデンジャラスだ。¦The way she dizzily moves around is far too dangerous.¦3¦1mzv¦mookeee¦¦デンジャラス",
     "1b7cy\t1¦ネット｜上《じょう》のマナーやら｜常識《じょうしき》の｜無《む》さやうんちゃらかんちゃらにうんざりしっぱなしです。¦I'm aghast at the lack of manners, common sense and so on and so forth on the net.¦¦1llz¦fcbond¦fcbond¦うんちゃらかんちゃら",
     "1b7fg\t1¦むしろ｜彼《か》の｜思《おも》うがままにさせてやりたい。¦I would rather let him have his own way.¦3¦46dl¦¦CK¦思うがまま",
     "1b7fq\t1¦｜首相《しゅしょう》が｜政敵《せいてき》の｜挑戦《ちょうせん》と｜真《ま》っ｜向《こう》から｜対決《たいけつ》しました。¦The prime minister directly confronted the challenges of his political opponents.¦1¦1mo4¦¦¦真っ向から",

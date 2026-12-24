@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 155 of 193, from "12zw". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 155 of 193, from "130y". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,13 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "12zw0\t1¦｜縞柄《しまがら》の｜服《ふく》で｜彼女《かのじょ》のほっそりした｜姿《すがた》が｜目立《めだ》つ。¦Her striped dress accentuates her slimness.¦¦3766¦¦sundown¦縞柄",
-    "12zwk\t1¦「お前、どこの子だ？」足に纏わりついてきたのは、小さな子猫だった。灰色の縞模様のふわふわした猫だ。¦\"Who do you belong to?\" Wrapped around his feet was a small cat. It was a fluffy grey striped cat.¦¦1lpm¦fcbond¦fcbond¦縞模様",
-    "12zzc\t1¦年間所得が１５００万円を越す人は毎年３月に確定申告しなければならない。¦An individual with an annual income of more than 15 million yen is required to file his or her final tax return in March.¦3¦2lzr¦¦¦確定申告",
-    "13042\t1¦｜劇中《げきちゅう》の｜俳優《はいゆう》さんが｜好《す》きな｜方《ほう》は｜買《か》って｜損《そん》はないと｜思《おも》います。¦I think those who like the actors in the play won't lose anything by buying it.¦1¦1le7¦fcbond¦fcbond¦劇中",
-    "130bk\t1¦｜以前《いぜん》に｜乳腺炎《にゅうせんえん》をわずらいました。¦I had mastitis before.¦¦43ir¦¦Dejo¦乳腺炎",
-    "130ce\t1¦｜天候《てんこう》が｜許《ゆる》せば、｜彼《かれ》らは｜森《もり》へきのこ｜狩《が》りにでかけるでしょう。¦They will go to the woods to pick mushrooms, weather permitting.¦1¦2ohv¦faleman¦CK¦きのこ狩り",
-    "130e2\t1¦｜去年《きょねん》｜緑内障《りょくないしょう》の｜手術《しゅじゅつ》をしました。¦I had an operation for glaucoma last year.¦1¦3wkn¦mookeee¦CK¦緑内障",
     "130yw\t1¦｜穂木《ほぎ》を｜台木《だいぎ》に｜差《さ》し｜込《こ》む｜際《さい》、｜形成層《けいせいそう》を｜重《かさ》ね｜合《あ》わせるようにします。¦When inserting the budwood into the root stock, make the cambium layers overlap.¦1¦1mf4¦¦¦形成層",
     "1315k\t1¦｜彼《かれ》は｜幸運児《こううんじ》であったと｜言《い》われるのももっともだ。¦He may well be said to have been a fortunate man.¦2¦2aur¦¦¦幸運児",
     "13196\t1¦｜納屋《なや》のドアは｜不注意《ふちゅうい》にも｜掛《か》け｜金《きん》がはずれたままになっていた。¦The barn door had been carelessly left unlatched.¦1¦2lxl¦¦CM¦掛け金",
@@ -28,7 +21,7 @@ export const PIECE: WordsPiece = {
     "131lo\t1¦｜離着陸《りちゃくりく》の｜際《さい》にはシートベルトをしめて｜下《くだ》さい。¦Please secure your seat belt during takeoff and landing.¦1¦1ofr¦mookeee¦CM¦離着陸",
     "131nc\t1¦｜去《さ》る｜者《もの》は｜日々《ひび》に｜疎《うと》しだな。お｜互《たが》いに｜離《はな》ればなれになると、｜自然《しぜん》と｜疎遠《そえん》になるよね。¦Out of sight out of mind. When you're separated you lose touch.¦1¦3wmq¦¦acell¦離ればなれ\t1¦離ればなれにちょうど２週間過ごしたところです。¦We've just spent two weeks apart.¦1¦1og0¦mookeee¦CK¦離ればなれ",
     "131z0\t1¦「ひょっとして、｜今《いま》まで｜気《き》づいてなかったのですか」「いや、まぁ・・・。｜想像《そうぞう》の｜埒外《らちがい》だったもんで・・・」¦\"Did you possibly not notice until just now?\" \"Er, well ... it was just so beyond my imagination that ...\"¦¦1nf6¦mookeee¦¦埒外",
-    "1320y\t1¦｜小《ちい》さな｜裸電球《はだかでんきゅう》が｜唯一《ゆいいつ》の｜明《みょう》りだった。¦A small, naked bulb gave the only illumination.¦1¦35ez¦¦¦裸電球",
+    "1320y\t1¦｜小《ちい》さな｜裸電球《はだかでんきゅう》が｜唯一《ゆいいつ》の｜明《めい》りだった。¦A small, naked bulb gave the only illumination.¦1¦35ez¦¦¦裸電球",
     "13218\t1¦マネがこの｜絵《え》を｜描《か》くまで、｜女性《じょせい》の｜裸像《らぞう》は｜女神《めがみ》に｜限《かぎ》られていました。¦Until Manet painted this picture, his female nudes were limited to goddesses.¦1¦1l95¦fcbond¦¦裸像",
     "13222\t1¦｜汚《きたな》い｜手《て》で｜会社《かいしゃ》を｜乗《の》っ｜取《と》ったものの、｜腹心《ふくしん》だと｜思《おも》っていた｜部下《ぶか》に｜裏《うら》｜切《せつ》られ、｜因果応報《いんがおうほう》だね。¦When the trusted confidant of the person who conducted a hostile takeover of the company betrayed him, it was a sort of retributive justice.¦1¦41i7¦¦shekitten¦因果応報",
     "1325y\t1¦その｜洞窟《どうくつ》が｜私《わたし》たちの｜隠《かく》れ｜家《が》になった。¦The cave did for our hiding place.¦¦4g26¦¦¦隠れ家\t2¦その｜俳優《はいゆう》にはコロラドに｜隠《かく》れ｜家《が》があった。¦The actor has a hideaway in Colorado.¦1¦4fxb¦¦¦隠れ家",
@@ -86,7 +79,7 @@ export const PIECE: WordsPiece = {
     "136gy\t1¦｜複雑骨折《ふくざつこっせつ》の｜痛《いた》みはほとんど｜耐《た》え｜難《がた》かった。¦The pain from the compound fracture was almost intolerable.¦1¦1spa¦¦¦複雑骨折",
     "136n2\t1¦｜脳《のう》しんとうを｜起《お》こしました。¦I had concussion.¦2¦2lx7¦small_snow¦sundown¦脳しんとう",
     "136nc\t1¦｜私《わたし》は｜脳挫傷《のうざしょう》を｜起《お》こした。¦I had a cerebral contusion.¦¦lk0b¦mookeee¦¦脳挫傷",
-    "136uu\t1¦｜乙姫《おとひめ》｜様《よう》は｜浦島太郎《うらしまたろう》に｜美《うつく》しい｜玉手箱《たまてばこ》をくれました。¦Lady Otohime gave Urashima Taro a beautiful Tamate-box.¦1¦41dp¦¦Teangloir¦玉手箱",
+    "136uu\t1¦｜乙姫《おとひめ》｜様《さま》は｜浦島太郎《うらしまたろう》に｜美《うつく》しい｜玉手箱《たまてばこ》をくれました。¦Lady Otohime gave Urashima Taro a beautiful Tamate-box.¦1¦41dp¦¦Teangloir¦玉手箱",
     "1370e\t2¦ども、｜愚弟《ぐてい》がお｜世話《せわ》になってるようで。¦Thanks, I hear you've been taking care of my little brat of a brother.¦1¦1n1b¦mookeee¦magnificentgoddess¦愚弟",
     "1370o\t1¦ぐずは｜時間《じかん》の｜盗人《ぬすびと》。¦Procrastination is the thief of time.¦3¦4u53¦¦timmartin¦ぐず",
     "1371i\t1¦｜君子《くんし》が｜恐《おそ》れて｜踏《ふ》み｜込《こ》まぬ｜所《ところ》へも｜愚者《ぐしゃ》は｜突入《とつにゅう》する。¦Fools rush in where angels fear to tread.¦1¦3sds¦¦CK¦愚者",
@@ -157,7 +150,7 @@ export const PIECE: WordsPiece = {
     "13bzu\t1¦｜水《みず》も｜空気《くうき》も｜両方《りょうほう》とも｜流動体《りゅうどうたい》である。¦Water and air are both fluids.¦3¦32wf¦¦¦流動体",
     "13c0o\t1¦｜万物《ばんぶつ》は｜流転《るてん》する。¦Everything flows.¦3¦1dmiz¦tommy_san¦niceguydave¦流転する",
     "13c4k\t1¦｜彼《かれ》は｜暗《くら》いところで｜何《なに》か｜捜《さが》し｜物《もの》をしていた。¦He was looking for something in the dark.¦2¦2d0s¦xtofu80¦CK¦捜し物\t2¦探し物は見つかった？¦Did you find what you were looking for?¦3¦56yfv¦small_snow¦CK¦探し物",
-    "13c4u\t1¦｜捜索隊《そうさくたい》は｜彼《かれ》が｜崖《がけ》の｜下《もと》で｜倒《たお》れているのを｜発見《はっけん》した。¦The search party found him lying at the foot of a cliff.¦¦30h7¦KK_kaku_¦CK¦捜索隊",
+    "13c4u\t1¦｜捜索隊《そうさくたい》は｜彼《かれ》が｜崖《がけ》の｜下《した》で｜倒《たお》れているのを｜発見《はっけん》した。¦The search party found him lying at the foot of a cliff.¦¦30h7¦KK_kaku_¦CK¦捜索隊",
     "13c8q\t1¦｜豆《まめ》のかき｜揚《あ》げが｜好《す》きです。¦I like pea pods in my stir fry.¦1¦46pa¦small_snow¦Dejo¦かき揚げ",
     "13ce0\t1¦｜留守中《るすちゅう》いい｜子《こ》でいるんですよ。¦Behave yourself during my absence.¦3¦1od5¦mookeee¦CM¦いい子",
     "13cek\t1¦｜好天《こうてん》｜気《き》が｜長《なが》く｜続《つづ》いている。¦We've had a long spell of fine weather.¦3¦3q27¦¦CM¦好天気",
@@ -207,5 +200,12 @@ export const PIECE: WordsPiece = {
     "13f60\t1¦「ガリバー｜旅行記《りょこうき》」を｜読《よ》んだことがありますか。¦Have you ever read Gulliver's Travels?¦3¦52l6¦mookeee¦CK¦旅行記",
     "13fc4\t1¦あの｜工場《こうじょう》では｜古《ふる》い｜食用油《しょくようあぶら》で｜石鹸《せっけん》をつくっている。¦They make used cooking oil into soap at that factory.¦¦4y9m¦¦CK¦食用油",
     "13fdi\t1¦｜食虫植物《しょくちゅうしょくぶつ》は、｜昆虫《こんちゅう》を｜捕《と》らえるための｜様々《さまざま》な｜種類《しゅるい》の｜罠《わな》を｜備《そな》えている。¦Insect-eating plants are equipped with various kinds of traps to catch insects.¦¦34hw¦KK_kaku_¦¦食虫植物",
+    "13fgk\t1¦この｜近所《きんじょ》には｜食品店《しょくひんてん》はない。¦There are no food stores in the immediate area.¦3¦4rix¦tommy__san¦CM¦食品店",
+    "13fhe\t1¦｜食料品商《しょくりょうひんしょう》をやっている。¦I am in the grocery line.¦3¦34gq¦¦¦食料品商",
+    "13fkg\t1¦あのさ恭｜平《ひら》、この｜問題《もんだい》・・・｜食塩水《しょくえんすい》のやつなんだけど・・・。¦You see, Kyohei, this question ... it's about saline solution but ...¦1¦1nc7¦¦¦食塩水",
+    "13fl0\t1¦｜食《く》い｜意地《いじ》のはった｜少年《しょうねん》は｜料理《りょうり》を｜全部《ぜんぶ》たいらげた。¦The greedy little child ate all the food.¦3¦34lw¦¦CM¦食い意地",
+    "13flk\t1¦｜食事療法《しょくじりょうほう》にきちんと｜従《したが》うように。¦It's important to follow a strict diet.¦1¦34i8¦bunbuku¦CK¦食事療法",
+    "13fni\t1¦「ねこまっしぐら」というのは、｜飼《か》い｜猫《ねこ》がエサに｜向《む》かってまいしんする｜様子《ようす》を｜表《ひょう》している。¦The phrase \"make a bee line for\" expresses the look of how a bee heads straight for food with speed and energy.¦1¦1nf7¦mookeee¦¦飼い猫",
+    "13fo2\t1¦インコやオウムと｜仲良《なかよ》く｜楽《たの》しく｜健《すこ》やかに｜暮《く》らすために、｜飼鳥《かいどり》の｜行動学《こうどうがく》やペットロスについて｜考《かんが》える。¦In order to live happily and healthily with parakeets or parrots, you should understand the science of animal behavior for domesticated birds, and consider the emotional effect of eventually losing them.¦1¦1nau¦mookeee¦AlanF_US¦飼鳥",
   ],
 };

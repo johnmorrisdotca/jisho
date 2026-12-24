@@ -812,7 +812,7 @@ export const PIECE: WordsPiece = {
     "しぞこなう\tし損なう|仕損なう|為損なう\tgU#y664^022\tuk¦to blunder¦to fail¦to make a mistake",
     "しぞめ\t仕初め|仕初|為初め|為初\t#1j3lq^0111\t¦outset¦beginning¦starting (things)\t¦resuming work after the New Year's vacation",
     "した\t舌\tC~ni11#tq82\t¦tongue\t¦tongue-like object¦clapper (of a bell)¦talon (of a lock)",
-    "した\t下\tC~i#pdos\t¦below¦down¦under\t¦bottom\t¦beneath¦underneath\t¦just after¦right after",
+    "した\t下\tC~i#pdos^3\t¦below¦down¦under\t¦bottom\t¦beneath¦underneath\t¦just after¦right after",
     "した\t簧\t#1bssw\t¦reed (of a musical instrument)",
     "したあご\t下顎|下あご\t#pe2o^01\t¦lower jaw¦mandible",
     "したあじ\t下味\t~m34#10uay\t¦seasoning added to ingredients before cooking¦preliminary seasoning",

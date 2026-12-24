@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 150 of 193, from "10s". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 150 of 193, from "10sl". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,14 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "10s10\t1¦ルイ14｜世《よ》はフランス｜絶対王政《ぜったいおうせい》の｜最盛期《さいせいき》を｜現出《げんしゅつ》し、「｜太陽王《たいようおう》」と｜呼《よ》ばれた。¦Louis the 14th, known as the \"Sun King\", brought about the golden age of the French absolute monarchy.¦1¦1lory¦tommy_san¦WestofEden¦現出し",
-    "10s1u\t1¦｜京都《きょうと》では｜古《ふる》い｜建物《たてもの》と｜現代的《げんだいてき》な｜建物《たてもの》の｜両方《りょうほう》が｜見《み》られる。¦In Kyoto, you can see both old and modern buildings.¦¦3wfv¦¦CK¦現代的な\t1¦｜彼女《かのじょ》の｜家《いえ》はたいへん｜現代的《げんだいてき》です。¦Her house is very modern.¦¦2101¦¦CK¦現代的",
-    "10s2y\t1¦｜現在完了《げんざいかんりょう》は、｜過去《かこ》〜｜現在《げんざい》という｜長《なが》いスパンを｜表現《ひょうげん》するものです。¦The present perfect expresses the long span from past to present.¦2¦1m12¦fcbond¦fcbond¦現在完了",
-    "10s4w\t1¦その｜瞬間《しゅんかん》、｜私《わたし》は｜現実感《げんじつかん》を｜失《うしな》った。¦I lost my sense of reality at that moment.¦1¦4hkz¦¦¦現実感",
-    "10sew\t1¦｜今《いま》｜肩慣《かたな》らししているところです。¦I am just warming up now.¦2¦3p24¦¦CK¦肩慣らし",
-    "10sho\t1¦｜小包《こづつみ》を｜速達《そくたつ》で｜送《おく》ると｜割《わ》り｜増《ま》し｜料金《りょうきん》がいります。¦There is an extra charge for mailing packages by express.¦2¦35bz¦¦CM¦割り増し料金",
-    "10sjw\t1¦｜実業家《じつぎょうか》として｜成功《せいこう》なさったやり｜口《くち》を｜教《おし》えてください。¦Tell me about your successes in business.¦1¦3795¦¦CM¦やり口",
-    "10skq\t1¦その｜弁護士《べんごし》は｜大変《たいへん》なやり｜手《て》なので｜依頼人《いらいにん》が｜多《おお》い。¦Because of his great professional skill, the lawyer has a large number of clients.¦1¦4fkv¦¦CM¦やり手",
     "10slk\t1¦この｜仕事《しごと》にはあまりやりがいを｜感《かん》じない。¦I don't get enough challenge in this job.¦3¦4r64¦KK_kaku_¦¦やりがい",
     "10sme\t1¦｜宿題《しゅくだい》をやりかけにしておいた。¦The boy left his homework half-finished.¦3¦363c¦¦CK¦やりかけ",
     "10smo\t1¦この｜遣《や》り｜場《ば》なき｜怒《いか》りをどこにぶつければいいのか。¦Where can I find an outlet for all my anger?¦1¦4rcv¦¦CM¦遣り場",
@@ -96,7 +88,7 @@ export const PIECE: WordsPiece = {
     "10yak\t1¦お｜返《かえ》しに｜微積分《びせきぶん》のノートを｜貸《か》してあげるわ。¦I'll pay you back with my calculus notes.¦¦4uwd¦¦¦微積分",
     "10yj6\t1¦｜突然《とつぜん》｜火災警報《かさいけいほう》｜機《き》が｜鳴《な》った。¦All of a sudden, the fire alarm went off.¦1¦2n55¦bunbuku¦CK¦火災警報",
     "10ykk\t1¦｜火事場《かじば》はやじ｜馬《うま》で｜大変《たいへん》だった。¦A big crowd gathered at the scene of the fire.¦3¦4010¦¦CK¦火事場",
-    "10ynw\t1¦これから｜火葬場《かそうば》へ｜移動《いどう》しますので、｜小川《おがわ》｜様《よう》と｜君《きみ》は｜車《くるま》へ。¦We are now going to move to the crematorium so if Mr. Ogawa and you would enter the car ...¦1¦1m97¦wakatyann630¦¦火葬場",
+    "10ynw\t1¦これから｜火葬場《かそうば》へ｜移動《いどう》しますので、｜小川《おがわ》｜様《さま》と｜君《きみ》は｜車《くるま》へ。¦We are now going to move to the crematorium so if Mr. Ogawa and you would enter the car ...¦1¦1m97¦wakatyann630¦¦火葬場",
     "10yqe\t1¦｜中東《ちゅうとう》は｜今《いま》でも｜危険《きけん》な｜火薬庫《かやくこ》と｜呼《よ》ばれている。¦The Middle East is still called a powder keg.¦2¦2pkd¦¦al_ex_an_der¦火薬庫",
     "10yx2\t1¦もっと｜古典的《こてんてき》な｜顔立《かおだ》ちなのかと｜思《おも》いきや、｜今《いま》の｜時代《じだい》でも｜充分《じゅうぶん》｜通用《つうよう》する｜美形《びけい》です。¦I expected more classical features, but hers is a beauty that would do well even in this age.¦¦1lg8¦fcbond¦fcbond¦美形\t2¦「あれが生徒会長？」「かっこよくない？」「つーか、美形？」¦\"That's the new head of the student council?\" \"Cool, isn't he?\" \"Rather, pretty boy?\"¦3¦1ngb¦mookeee¦¦美形",
     "10yxm\t1¦その｜歌手《かしゅ》は｜美声《びせい》の｜持《も》ち｜主《ぬし》だ。¦The singer has a beautiful voice.¦3¦1dieg¦tommy_san¦¦美声",
@@ -212,5 +204,15 @@ export const PIECE: WordsPiece = {
     "117o2\t1¦あなたの船荷は、２４時間以内に運ばれるでしょう。¦Your shipment should be delivered within twenty-four hours.¦2¦4zvn¦¦CK¦船荷",
     "117ss\t1¦｜船積《ふなづ》みの｜予定日《よていび》をご｜連絡《れんらく》ください。¦Would you please inform me of the expected shipping date?¦2¦30un¦¦CM¦船積み\t1¦｜船積《ふなづ》みの｜時《とき》｜壊《こわ》れたに｜違《ちが》いない。¦It must have been broken during shipping.¦1¦30uo¦¦CC¦船積み",
     "117t2\t1¦｜船頭《せんどう》｜多《おお》くして｜船《ふね》、｜山《やま》に｜登《のぼ》る。¦Too many cooks spoil the broth.¦3¦30u7¦mookeee¦Shishir¦船頭",
+    "117uq\t1¦｜彼女《かのじょ》が｜彼《かれ》を｜助《たす》ける｜巡《めぐ》り｜合《あ》わせになった。¦The lot fell to her to help him.¦1¦21hn¦¦¦巡り合わせ",
+    "117zg\t1¦｜私達《わたしたち》は｜彼《か》の｜術中《じゅっちゅう》にはまらないように｜注意《ちゅうい》しなければならない。¦We'll have to be careful not to play into his hands.¦3¦38rz¦¦CM¦術中",
+    "1185k\t1¦｜蓮《はす》は、｜水生植物《すいせいしょくぶつ》でとても｜大《おお》きな｜葉《は》と｜花《はな》をつけます。¦The lotus is an aquatic plant with very large leaves and flowers.¦1¦5ykg9¦small_snow¦carlosalberto¦水生植物",
+    "118be\t1¦｜水泳大会《すいえいたいかい》が｜中止《ちゅうし》になった。¦The swimming event was called off.¦3¦32v4¦bunbuku¦CK¦水泳大会",
+    "118h8\t1¦この｜河《かわ》で｜水浴《すいよく》するのは｜危険《きけん》だ。¦It is dangerous to bathe in this river.¦2¦4rvl¦¦¦水浴",
+    "118ku\t1¦｜彼《かれ》は｜水彩絵具《すいさいえのぐ》を｜短《みじか》くほぼ｜直角《ちょっかく》の｜筆使《ふでづか》いで｜用《もち》いた。¦He used watercolors in short vertical brush-strokes.¦1¦27un¦¦¦水彩絵具",
+    "118ly\t1¦｜私《わたし》は｜高校生《こうこうせい》の｜頃《ころ》、｜体育《たいいく》の｜授業《じゅぎょう》で｜水球《すいきゅう》をした。¦When I was in high school, I played water polo in gym class.¦¦70k6r¦Catedral¦CK¦水球",
+    "118t6\t1¦「トム、水鉄砲返してよ」「自分で奪ってみろ！」¦\"Give me back my water gun, Tom!\" \"Get it yourself!\"¦¦62w24¦small_snow¦DJ_Saidez¦水鉄砲",
+    "118y6\t1¦｜大気《たいき》と｜水質《すいしつ》の｜汚染《おせん》の｜問題《もんだい》は｜住民《じゅうみん》の｜増加《ぞうか》によってひどくなるだろう。¦The problems of air and water pollution will be intensified by the growth of inhabitants.¦1¦2y5x¦¦¦水質",
+    "118yq\t1¦｜水《みず》ぶくれがかさぶたになってきました。¦The blisters have formed scabs.¦5¦32wg¦small_snow¦CM¦水ぶくれ",
   ],
 };

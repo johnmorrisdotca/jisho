@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 141 of 193, from "0yj4". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 141 of 193, from "0yj7". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,11 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0yj48\t1¦｜彼《かれ》は｜一晩中《ひとばんじゅう》｜寝返《ねがえ》りをうった。¦He tossed and turned all night.¦3¦2crv¦bunbuku¦CK¦寝返り\t1¦｜彼女《かのじょ》がベッドで｜寝返《ねがえ》りばかりうっている。¦She is tossing and turning in bed.¦3¦21qp¦¦sundown¦寝返り",
-    "0yj4i\t1¦その｜取《と》っ｜手《て》を｜右《みぎ》にねじると｜箱《はこ》は｜開《ひら》きます。¦Twist that knob to the right and the box will open.¦3¦4ho1¦¦CK¦ねじる",
-    "0yj4s\t1¦｜私《わたし》は｜寝過《ねす》ごしてバスに｜乗《の》れなかった。¦I overslept and was not able to catch the bus.¦3¦3c6w¦bunbuku¦CK¦寝過ごして\t1¦あしたの｜朝《あさ》は｜寝過《ねす》ごさないようにしなさい。¦Do not oversleep tomorrow morning.¦3¦50x4¦bunbuku¦CK¦寝過ごさない",
-    "0yj5m\t1¦あなたは｜私《わたし》の｜夢《ゆめ》を、｜残《のこ》らず｜実現《じつげん》させてくれた。¦You have made all my dreams come true.¦3¦4yys¦mookeee¦CK¦残らず\t1¦｜彼《かれ》は｜有《あ》り｜金《がね》を｜残《のこ》らず｜奪《うば》われた。¦He was robbed of all his money.¦1¦24lh¦¦CK¦残らず",
-    "0yj5w\t1¦｜今日《きょう》は、ばーさんのお｜使《つか》いを｜兼《か》ねて｜街《まち》で｜買《か》い｜物《もの》。¦Today I'm shopping in town as well as running an errand for my grandmother.¦1¦1ltw¦fcbond¦fcbond¦ばーさん\t2¦「｜店《みせ》のばーさんは、すげー｜愛想《あいそ》｜悪《わる》いんだけどさー」「｜大《だい》輝、｜聞《き》こえとるぞ」「げっ・・・」¦\"The old lady of this shop is very unsociable but ...\" \"Taiki, I can hear you!\" \"Ack!\"¦1¦1m6s¦fcbond¦fcbond¦ばーさん",
     "0yj70\t1¦｜彼《かれ》はまったくの｜恥知《はじし》らずだ。¦He is dead to all sense of shame.¦3¦2dhf¦¦¦恥知らず\t1¦｜恥知《はじし》らずな｜嘘《うそ》つきは｜笑《わら》って｜嘘《うそ》をいう。¦A shameless liar speaks smilingly.¦¦2pu8¦¦¦恥知らずな",
     "0yj7k\t1¦｜始《はじ》まりがうまければ｜半《なか》ばうまくいったもおなじ。¦Well begun is half done.¦4¦3md6¦¦CK¦始まり",
     "0yj84\t1¦｜右上《みぎうえ》にある「バッテン」のボタンが、ウィンドウを｜消《け》すボタンだよ。¦The \"X\" button in the top right shuts the window.¦3¦1mwk¦mookeee¦¦バッテン",
@@ -72,7 +67,7 @@ export const PIECE: WordsPiece = {
     "0yjpw\t1¦｜善悪《ぜんあく》の｜見分《みわ》けをつけるのはやさしいことではない。¦It is not easy to distinguish good from evil.¦¦30qi¦¦CM¦見分け",
     "0yjq6\t1¦この｜島《しま》ではたいていのヘビは｜無害《むがい》である。¦Most snakes on this island are harmless.¦¦4q0e¦¦CK¦無害\t1¦この｜除草剤《じょそうざい》は｜人間《にんげん》には｜無害《むがい》だ。¦This weed killer does not harm human beings.¦¦4qo6¦¦CM¦無害",
     "0yjqg\t1¦｜試合《しあい》は｜無期限《むきげん》に｜延期《えんき》となった。¦The game has been postponed indefinitely.¦¦oi8s¦mookeee¦CK¦無期限\t1¦｜組合《くみあい》は｜無期限《むきげん》ストに｜入《い》った。¦The union went out on a strike for an indefinite period.¦¦30hv¦¦¦無期限",
-    "0yjqq\t1¦｜石《こく》は｜無機物《むきぶつ》である。¦A stone is dead matter.¦¦31u1¦¦¦無機物",
+    "0yjqq\t1¦｜石《いし》は｜無機物《むきぶつ》である。¦A stone is dead matter.¦¦31u1¦¦¦無機物",
     "0yjr0\t1¦無性に泣きたくなる時ってない？¦Aren't there times when you overwhelmingly want to cry?¦¦65g3h¦small_snow¦terrywallwork¦無性に\t1¦｜無性《むしょう》にお｜菓子《かし》が｜食《た》べたい。¦I very much want to eat something sweet.¦¦6ltcm¦small_snow¦terrywallwork¦無性に",
     "0yjra\t2¦｜気《き》づいたら、できたて｜料理《りょうり》をただ｜無心《むしん》で｜口《くち》にかっこんでいた。¦I caught myself mindlessly scarfing down the freshly made food.¦¦6kd7q¦small_snow¦pip¦無心",
     "0yjrk\t1¦クリスはとても｜失礼《しつれい》で｜無神経《むしんけい》だから｜私《わたし》は｜彼《かれ》が｜嫌《きら》いなの。¦I dislike Chris because he is very rude and insensitive.¦¦4tzo¦¦CN¦無神経\t1¦｜彼女《かのじょ》は｜葬式《そうしき》で｜笑《わら》うほど｜無神経《むしんけい》な｜女《おんな》の｜子《こ》ではない。¦She is not so insensitive a girl as to laugh at a funeral.¦¦1w10¦¦¦無神経な",
@@ -116,14 +111,14 @@ export const PIECE: WordsPiece = {
     "0yk9m\t1¦｜間違《まちが》いをしないようによくよく｜注意《ちゅうい》しよう。¦Let's take the utmost caution against errors.¦3¦3xs3¦¦CM¦よくよく\t2¦そんな｜話《はなし》にだまされるなんて、よくよくおめでたいね。¦You must be very naive to be taken in by such a story.¦5¦4df6¦¦JimBreen¦よくよく",
     "0yka6\t1¦｜水《みず》の｜淀《よど》む｜所《ところ》には｜汚物《おぶつ》が｜溜《たま》る。¦Standing pools gather filth.¦¦32y4¦¦¦淀む",
     "0ykag\t1¦この｜先《さき》｜生《なま》は「おじさん」という｜呼《よ》び｜名《な》で｜通《とお》っている。¦This teacher goes by the name of \"Pops.\"¦3¦4qeh¦¦¦呼び名",
-    "0ykb0\t1¦あちこちに｜穴《あな》があいていた。¦I found holes here and there.¦1¦50ts¦bunbuku¦CM¦あちこち\t1¦｜本《もと》が｜部屋《へや》のあちこちに｜散《ち》らばっていた。¦There were books lying about the room.¦3¦1r0h¦mookeee¦¦あちこち",
+    "0ykb0\t1¦あちこちに｜穴《あな》があいていた。¦I found holes here and there.¦1¦50ts¦bunbuku¦CM¦あちこち\t1¦｜本《ほん》が｜部屋《へや》のあちこちに｜散《ち》らばっていた。¦There were books lying about the room.¦3¦1r0h¦mookeee¦¦あちこち",
     "0ykba\t1¦｜彼《か》の｜言《い》うことはあながち｜間違《まちが》っていない。¦He is not altogether wrong.¦3¦2irk¦KK_kaku_¦CM¦あながち\t1¦トムの｜主張《しゅちょう》もあながち｜見当外《けんとうはず》れではない｜気《き》がする。¦I have a feeling Tom's claim isn't entirely wrong.¦1¦1m7um¦tommy_san¦tsp_2¦あながち",
     "0ykbk\t1¦あのね、マジで頭大丈夫？！¦Hey, are you remotely sane?!¦¦djam¦saeb¦papabear¦あのね\t1¦「どうしたの？」「あのね、植木の枝の剪定をして欲しかったのよ」¦\"What is it?\" \"Well, you see, I wanted the shrubs pruned.\"¦¦1le2¦fcbond¦fcbond¦あのね",
     "0ykbu\t1¦｜彼《かれ》はいつもあれこれと｜文句《もんく》をつける。¦He is always complaining of this and that.¦1¦2gg2¦¦¦あれこれ\t1¦｜彼《かれ》らはあれこれと｜話《はなし》をしています。¦They are talking about this and that.¦3¦23s4¦¦CK¦あれこれ\t2¦かれこれ１時間以上、笑いっぱなしよ。¦I've been laughing at that for over an hour now.¦3¦6fiva¦small_snow¦shekitten¦かれこれ\t2¦もうかれこれ１０時です。¦It is almost ten o'clock.¦5¦462f¦small_snow¦CC¦かれこれ",
     "0ykc4\t1¦その｜問題《もんだい》をうやむやにしておくことはできない。¦We shouldn't leave the matter unsettled.¦4¦4f90¦¦CK¦うやむや\t1¦｜労使《ろうし》｜間《あいだ》の｜話《はな》し｜合《あ》いはうやむやに｜終《お》わった。¦The talk between labor and management yielded no definite results.¦3¦1npo¦arnab¦CM¦うやむや",
     "0ykce\t1¦お｜歳暮《せいぼ》は｜日本独自《にほんどくじ》の｜習慣《しゅうかん》の｜一《ひと》つである。¦Sending year-end gifts is one of the customs peculiar to Japan.¦1¦4v9a¦mookeee¦¦お歳暮",
     "0ykco\t1¦｜感謝祭《かんしゃさい》のお｜休《やす》み、｜楽《たの》しんでね。¦Have a nice Thanksgiving!¦1¦3xww¦¦CE¦お休み\t3¦お｜休《やす》み、いい｜夢《ゆめ》たくさん｜見《み》てね。¦Good night and sweet dreams.¦3¦4vdy¦¦Eldad¦お休み\t3¦｜彼女《かのじょ》はお｜母《かあ》さんにおやすみのキスをした。¦She kissed her mother good night.¦3¦1zt7¦small_snow¦CK¦おやすみ",
-    "0ykcy\t1¦｜当店《とうてん》にはいろいろな｜種類《しゅるい》の｜本《もと》がございます。¦We have a wide choice of books.¦3¦2nnm¦bunbuku¦CK¦ございます\t1¦お｜預《あず》けになる｜荷物《にもつ》はございますか。¦Do you have any bags to check?¦2¦4usq¦bunbuku¦CK¦ございます",
+    "0ykcy\t1¦｜当店《とうてん》にはいろいろな｜種類《しゅるい》の｜本《ほん》がございます。¦We have a wide choice of books.¦3¦2nnm¦bunbuku¦CK¦ございます\t1¦お｜預《あず》けになる｜荷物《にもつ》はございますか。¦Do you have any bags to check?¦2¦4usq¦bunbuku¦CK¦ございます",
     "0ykd8\t1¦｜彼《かれ》は、｜彼《かれ》らに｜親切《しんせつ》そのものだった。¦He was kindness itself to them.¦3¦261t¦¦¦そのもの",
     "0ykdi\t1¦｜私《わたし》は｜古新聞《ふるしんぶん》をちり｜紙《がみ》と｜交換《こうかん》した。¦I traded old newspapers for toilet paper.¦2¦3dbg¦small_snow¦AlanF_US¦ちり紙\t1¦｜私《わたし》はいつもポケットに｜十分《じゅうぶん》なちり｜紙《がみ》を｜持《も》っています。¦I always have a good supply of tissues in my pockets.¦¦3gj7¦¦CM¦ちり紙",
     "0ykds\t1¦お｜見送《みおく》りくださってどうもありがとう。¦It's nice of you to see me off.¦4¦4vat¦bunbuku¦CM¦どうもありがとう\t1¦おいしいコーヒー、どうもありがとう。¦Thank you very much for the excellent coffee.¦5¦4vsy¦small_snow¦Lumi¦どうもありがとう",
@@ -153,7 +148,15 @@ export const PIECE: WordsPiece = {
     "0ykm4\t1¦オープン｜戦《せん》が｜終《お》わり、いよいよ｜開幕《かいまく》だ。¦The exhibition games are over and the regular season finally begins.¦1¦4vqy¦¦¦オープン戦",
     "0ykme\t1¦カトリック｜教会《きょうかい》は｜離婚《りこん》に｜反対《はんたい》している。¦The Catholic Church is opposed to divorce.¦1¦4umj¦arnab¦CM¦カトリック教会",
     "0ykmo\t1¦カリブ｜海《かい》には｜島《しま》が｜多《おお》い。¦The Caribbean abounds with islands.¦2¦4uie¦¦¦カリブ海",
-    "0ykni\t1¦このようなスラム｜街《がい》は｜市《いち》の｜恥《はじ》だ。¦These slums are a disgrace to the city.¦1¦4s57¦¦¦スラム街",
+    "0ykni\t1¦このようなスラム｜街《がい》は｜市《し》の｜恥《はじ》だ。¦These slums are a disgrace to the city.¦1¦4s57¦¦¦スラム街",
     "0ykns\t1¦チェコスロバキア｜製《せい》のセーターが｜買《か》いたいのです。¦I want to buy a Czech sweater.¦1¦4cnk¦¦CN¦チェコスロバキア",
+    "0ykoc\t1¦｜警官隊《けいかんたい》はデモ｜隊《たい》と｜乱闘《らんとう》になった。¦The police brawled with the demonstrators.¦1¦1lud¦fcbond¦fcbond¦デモ隊",
+    "0ykq0\t1¦｜子供《こども》たちがビー｜玉《だま》で｜遊《あそ》んでるよ。¦The children are playing marbles.¦2¦5ypty¦small_snow¦Hybrid¦ビー玉",
+    "0ykqa\t1¦フライ｜級《きゅう》チャンピオンは｜強《つよ》い｜挑戦者《ちょうせんしゃ》と｜戦《たたか》った。¦The flyweight champion contended with a strong challenger.¦1¦482z¦¦AlanF_US¦フライ級",
+    "0ykr4\t1¦「ワインは飲みません」「ユダヤ教なんですか？」「違いますよ。ムスリムです」¦\"I don't drink wine.\" \"Are you Jewish?\" \"No. I'm Muslim.\"¦3¦7ouyp¦small_snow¦Amastan¦ユダヤ教",
+    "0ykry\t1¦｜夜《よる》の｜静《しず》けさの｜中《なか》にいると、｜平和《へいわ》で｜安《やす》らいだ｜気持《きも》ちになる。¦In the still of the night I find peace and contentment.¦3¦1pie¦¦¦安らいだ",
+    "0yks8\t1¦｜彼《かれ》と｜一緒《いっしょ》だと｜安心感《あんしんかん》がある。¦I feel secure with him.¦3¦2jzn¦¦CK¦安心感",
+    "0ykss\t1¦おやおや。いかな｜体育《たいいく》の｜授業《じゅぎょう》といえど・・・｜真剣勝負《しんけんしょうぶ》の｜意気込《いきご》みで｜臨《のぞ》まなければ、いざ｜実戦《じっせん》と｜言《い》う｜時《とき》に｜役《やく》に｜立《た》ちませんよ。¦Well, even if it is just P.E. class, if you don't take it seriously, it won't do you any good in a real match.¦1¦1n9u¦mookeee¦pip¦意気込み",
+    "0ykt2\t1¦禎｜子《こ》の｜友人《ゆうじん》｜達《たち》は、｜彼女《かのじょ》と｜原爆《げんばく》でなくなったすべての｜子供達《こどもたち》の｜慰霊碑《いれいひ》を｜建《た》てたいと｜思《おも》った。¦Sadako's friends wanted to build a monument to her and all children who were killed by the atomic bomb.¦1¦2orf¦¦¦慰霊",
   ],
 };

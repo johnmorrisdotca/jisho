@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 157 of 193, from "13qau". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 157 of 193, from "13qo". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,17 +10,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "13qau\t1¦｜私《わたし》たちは｜長年《ながねん》｜親《した》しくしている。¦We've been close friends for many years.¦4¦3jmy¦¦CK¦親しく",
-    "13qdw\t1¦「ハナミズキ」は、1915｜年《とし》アメリカ｜合衆国《がっしゅうこく》ワシントンD.C.から｜苗木《なえぎ》が贈られ｜日本《にほん》で｜植栽《しょくさい》されるようになった。¦In 1915, the flowering dogwood had its seedlings imported from Washington D.C, USA, and is now grown in Japan.¦1¦54ddy¦small_snow¦tsp_2¦植栽される",
-    "13qeg\t1¦｜貧乏《びんぼう》は｜彼女《かのじょ》の｜性《しょう》に｜合《あ》わない。¦Poverty is alien to her nature.¦1¦1tp6¦¦¦性に合わない",
-    "13qf0\t1¦そして｜第三《だいさん》が｜地球環境《ちきゅうかんきょう》の｜保全《ほぜん》であり、｜省《しょう》エネルギー、｜省資源《しょうしげん》｜型《かた》の｜生活《せいかつ》を｜送《おく》る｜仕組《しく》みが｜必要《ひつよう》となる。¦The third is the preservation of environment. In this case, the conservation of energy and resources is needed.¦1¦4kqb¦¦papabear¦省資源",
-    "13qgo\t1¦ついに、インディアンの｜二人《ふたり》の｜酋長《しゅうちょう》は｜和睦《わぼく》することに｜決《き》めた。¦At long last, the two chiefs of the Indian tribes have decided to make peace.¦¦4ce4¦¦CK¦酋長",
-    "13qjq\t1¦「なあ、そこの姉さん」「え？」「ちょっと相談に乗ってくれないか？」¦\"Say, you, the lady over there.\" \"Eh?\" \"Could you give me a bit of advice?\"¦3¦1l6z¦fcbond¦fcbond¦相談に乗って",
-    "13qnw\t1¦あの民宿なら、素泊まり５千円だよ。¦That inn is 5,000 yen a night, meals excluded.¦1¦4xta¦¦¦素泊まり",
     "13qo6\t1¦｜自由《じゆう》は｜優《まさ》れて｜根源的《こんげんてき》なものだから｜重要性《じゅうようせい》は｜幾《いく》ら｜強調《きょうちょう》してもし｜過《す》ぎない。¦Freedom is so fundamental that its importance cannot be overemphasized.¦¦37hx¦¦Dejo¦優れて",
     "13qpa\t1¦｜旦那《だんな》が｜帰《かえ》ってきたら、すかさず｜聞《き》いてみるつもりよ。¦I intend to ask my husband the moment he comes back.¦1¦6klcq¦small_snow¦newtonlkh¦すかさず\t1¦｜彼《かれ》はすかさず｜共和国《きょうわこく》への｜次《つぎ》の｜攻撃《こうげき》を｜開始《かいし》した。¦He immediately started the next attack on the republic.¦1¦ahoy¦xtofu80¦blay_paul¦すかさず",
     "13qpk\t1¦彼女は妻？あなたも隅に置けないわねえ。¦She's your wife? There's more to you than meets the eye.¦2¦1mg3¦kamojun¦¦隅に置けない",
-    "13qsm\t1¦｜警棒《けいぼう》で｜空《から》をなぐりつけ、よろめいて｜体勢《たいせい》をたてなおしたガードマンは、｜自分《じぶん》に｜向《む》かって｜突進《とっしん》してくる｜金網《かなあみ》づくりのクズカゴを｜見《み》た。¦The guard's truncheon hit air. Off balance, he regained his posture to see a metal-mesh rubbish bin flying towards him.¦¦1msv¦mookeee¦AlanF_US¦体勢",
+    "13qsm\t1¦｜警棒《けいぼう》で｜空《そら》をなぐりつけ、よろめいて｜体勢《たいせい》をたてなおしたガードマンは、｜自分《じぶん》に｜向《む》かって｜突進《とっしん》してくる｜金網《かなあみ》づくりのクズカゴを｜見《み》た。¦The guard's truncheon hit air. Off balance, he regained his posture to see a metal-mesh rubbish bin flying towards him.¦¦1msv¦mookeee¦AlanF_US¦体勢",
     "13qtq\t1¦｜食料《しょくりょう》の｜蓄《たくわ》えはその｜時《とき》まで｜持《も》たないだろう。¦The food supplies will not hold out till then.¦1¦34gy¦¦CM¦蓄え",
     "13qu0\t1¦｜短期間《たんきかん》で｜英語《えいご》を｜習得《しゅうとく》することはできない。¦You can not master English in a short time.¦2¦2qa0¦¦CM¦短期間",
     "13qxw\t1¦｜天網恢恢疎《てんもうかいかいそ》にして｜漏《も》らさずの｜言葉通《ことばどお》り、｜天罰覿面《てんばつてきめん》だ。¦They say fate will catch up with you. That was God's way of punishing him.¦¦2ogg¦KK_kaku_¦¦天網恢恢疎にして漏らさず",
@@ -31,7 +24,7 @@ export const PIECE: WordsPiece = {
     "13r4k\t2¦｜追試《ついし》を｜受《う》けなくてはいけません。¦I have to take the test again.¦3¦2ozl¦¦CK¦追試",
     "13r54\t1¦お｜通《つう》じがよくなりますよ。¦It moves the bowels.¦4¦4v0g¦bunbuku¦¦通じ",
     "13r5y\t1¦｜書類《しょるい》は｜内《うち》ポケットにしまっておけ。¦Keep the paper in the inside pocket.¦3¦35qe¦¦¦内ポケット",
-    "13r6i\t1¦｜点滴《てんてき》｜石《こく》を｜穿《うが》つ。¦Constant dripping wears away a stone.¦¦2oem¦KK_kaku_¦shekitten¦穿つ",
+    "13r6i\t1¦｜点滴《てんてき》｜石《いし》を｜穿《うが》つ。¦Constant dripping wears away a stone.¦¦2oem¦KK_kaku_¦shekitten¦穿つ",
     "13r7c\t1¦あの２人はとてもうまが合います。¦Those two really hit it off.¦3¦4yj7¦¦CM¦うまが合います",
     "13r7m\t2¦その｜生《う》みの｜国《くに》であるドイツでは、ホット・ドッグは「フランクフルター」と｜呼《よ》ばれていた。¦In its home country of Germany, the hot dog was called the frankfurter.¦3¦4h0f¦¦shekitten¦生み",
     "13r7w\t1¦｜最高《さいこう》の｜運《うん》が｜向《む》きますように｜祈《いの》っています。¦The best of luck to you.¦2¦3nla¦¦alpucca¦運が向きます",
@@ -96,7 +89,7 @@ export const PIECE: WordsPiece = {
     "13v46\t1¦｜彼《かれ》がいつまでもぶらぶらしていては｜亡《な》くなったお｜父《とう》さんも｜浮《う》かばれないよ。¦If he keeps drifting aimlessly, his late father will turn over in his grave.¦3¦2lfb¦¦CM¦浮かばれない",
     "13v5k\t1¦そのテレビコマーシャルの｜受《う》けがよい。¦The TV commercial is drawing well.¦3¦4kb4¦¦¦受けがよい",
     "13v96\t1¦｜金《かね》は｜打《ぶ》ち延ばされ｜薄《うす》い｜板《いた》になった。¦The gold was beaten into thin plates.¦2¦3uo9¦¦Zifre¦薄い板",
-    "13ve6\t1¦うちの｜会社《かいしゃ》は｜頭《あたま》でっかちだ。¦Our company is too top-heavy.¦3¦4w3d¦¦Lumi¦うちの会社\t1¦うちの｜会社《かいしゃ》には｜空《から》きがない。¦There is no opening in our firm.¦4¦4w3i¦¦¦うちの会社",
+    "13ve6\t1¦うちの｜会社《かいしゃ》は｜頭《あたま》でっかちだ。¦Our company is too top-heavy.¦3¦4w3d¦¦Lumi¦うちの会社\t1¦うちの｜会社《かいしゃ》には｜空《そら》きがない。¦There is no opening in our firm.¦4¦4w3i¦¦¦うちの会社",
     "13vh8\t1¦｜腕《うで》をふるって｜料理《りょうり》をしましょう。¦I'll try my hand at cooking.¦2¦1ni6¦mookeee¦CM¦腕をふるって",
     "13vp0\t1¦｜泥棒《どろぼう》は｜警官《けいかん》の｜裏《うら》をかいて｜盗品《とうひん》を｜持《も》って｜逃《に》げた。¦The thief outwitted the police and got away with his loot.¦2¦2oq2¦¦CM¦裏をかいて",
     "13vqo\t1¦｜海外旅行《かいがいりょこう》をすれば｜得《う》るところがありますよ。¦You will benefit from a trip abroad.¦3¦3ysb¦¦bekindtoall¦得るところがあります",
@@ -104,7 +97,7 @@ export const PIECE: WordsPiece = {
     "13w6i\t1¦｜平野《へいや》を｜横切《よこぎ》って｜水路《すいろ》が｜枝分《えだわ》かれしている。¦The waterways branch out across the plain.¦¦1sgr¦KK_kaku_¦kebukebu¦枝分かれ",
     "13wd6\t1¦あの｜女《おんな》の｜子《こ》はお｜金《かね》に｜縁《えん》がなく｜育《そだ》ったが、｜結婚《けっこん》してからは｜浪費家《ろうひか》になった。¦The girl had grown up without any money and when she married she became a spendthrift.¦1¦4y5m¦¦CM¦縁がなく",
     "13whc\t1¦｜私《わたし》たちは｜火《ひ》の｜周《まわ》りに｜円《えん》を｜描《えが》いて｜座《すわ》った。¦We sat around the fire in a circle.¦1¦3k3n¦¦CK¦円を描いて\t2¦｜私《わたし》はコンパスで｜円《えん》を｜描《えが》いた。¦I drew a circle with compasses.¦1¦3fzb¦bunbuku¦¦円を描いた",
-    "13whm\t1¦ああいう｜男《おとこ》とは｜縁《ふち》を｜切《き》れ。¦Break up with a guy like that.¦1¦5141¦Blanka_Meduzo¦¦縁を切れ",
+    "13whm\t1¦ああいう｜男《おとこ》とは｜縁《えん》を｜切《き》れ。¦Break up with a guy like that.¦1¦5141¦Blanka_Meduzo¦¦縁を切れ",
     "13wju\t1¦｜私達《わたしたち》は｜経験《けいけん》によって｜多《おお》くを｜学《まな》ぶ。¦We learn much by experience.¦3¦38yh¦¦¦多く\t1¦イギリスは｜多《おお》くの｜植民地《しょくみんち》を｜設《もう》けた。¦Britain established many colonies.¦2¦4wvs¦¦CM¦多く\t1¦｜米《こめ》は｜世界《せかい》の｜多《おお》くの｜地域《ちいき》で｜作《つく》られています。¦Rice is grown in many parts of the world.¦2¦1sfp¦¦CK¦多く\t2¦｜大学生《だいがくせい》の｜多《おお》くは、レポートを｜書《か》くのにパソコンを｜使《つか》います。¦Most college students use computers mainly for writing papers.¦4¦4dct¦small_snow¦¦多く",
     "13wqi\t1¦｜彼《かれ》はなんて｜大食《おおぐ》らいなんだろう。¦What a big eater he is!¦3¦2dy4¦mookeee¦CM¦大食らい",
     "13wqs\t1¦｜山《やま》の｜上《うえ》で｜大声《おおごえ》を｜出《で》せ。¦Shout it from the mountaintops.¦3¦3mq7¦¦¦大声を出せ",
@@ -212,5 +205,15 @@ export const PIECE: WordsPiece = {
     "148pc\t1¦このような｜仕事《しごと》で｜怖《こわ》い｜顔《かお》をしたら、お｜客《きゃく》さんはいらっしゃらないでしょう。¦In this line of work, if you make a grim face the customers won't come.¦3¦1lmt¦fcbond¦fcbond¦怖い顔",
     "148ra\t1¦ニンジンやカブは｜食用《しょくよう》｜根菜《こんさい》です。¦Carrots and turnips are edible roots.¦2¦49ak¦¦CM¦根菜",
     "148um\t1¦あまり｜根《こん》を｜詰《つ》めるのは｜体《からだ》に｜良《い》くないよ。¦If you push yourself too hard, you'll make yourself ill.¦2¦4xpy¦small_snow¦Jesse¦根を詰める",
+    "14910\t1¦しかし、イエスは、｜御《ご》｜自身《じしん》を｜彼《かれ》らにお｜任《まか》せにならなかった。¦But Jesus would not entrust himself to them.¦¦4mxw¦¦¦御自身",
+    "14924\t1¦｜御成功《ごせいこう》をお｜祝《いわ》いします。¦I congratulate you on your success.¦1¦3qgi¦¦Scott¦御成功",
+    "14956\t1¦初詣、ご利益があるのはどこの神社？¦New Year shrine visit; which shrines are potent?¦¦1lna¦fcbond¦fcbond¦ご利益",
+    "1495q\t1¦あなたは｜御両親《ごりょうしん》の｜期待《きたい》に｜応《こた》えるべきだ。¦You ought to live up to your parents' hopes.¦1¦4z2r¦¦Lumi_alt¦御両親",
+    "149b0\t1¦どの｜先生《せんせい》も｜最善《さいぜん》を｜尽《つ》くす。¦Every teacher does their best.¦1¦4aje¦¦MarijnKp¦最善を尽くす",
+    "149bk\t1¦｜適切《てきせつ》な｜話題《わだい》の｜最《さい》たるものは｜天気《てんき》です。¦Top among suitable topics is the weather.¦3¦2oo6¦¦¦最たるもの",
+    "149v0\t1¦その｜殺人犯《さつじんはん》はまだ｜逮捕《たいほ》されていない。¦The murderer is still at large.¦1¦4iey¦bunbuku¦CK¦殺人犯",
+    "14aaa\t1¦｜川沿《かわぞ》いにきれいな｜散歩道《さんぽみち》がある。¦There's a beautiful walk along the river.¦1¦312e¦¦sundown¦散歩道",
+    "14ae6\t1¦｜財《ざい》を｜成《な》すため、｜彼《かれ》は｜地位《ちい》を｜利用《りよう》した。¦He exploited his position to build up his fortune.¦3¦3ncf¦KK_kaku_¦AlanF_US¦財を成す",
+    "14ah8\t1¦この｜本《ほん》は｜我々《われわれ》｜英学《えいがく》｜生《なま》にとっては｜正《まさ》に｜座右《ざゆう》の｜書《しょ》である。¦This book is a must for every student studying English.¦1¦4phn¦¦¦座右の書",
   ],
 };

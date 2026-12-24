@@ -161,10 +161,12 @@ const FURTHER_SPELLING = 10_000;
 const STEP = 1_000_000;
 
 /**
- * Where a written form puts a word, lower being first: its rank, with `FURTHER_SPELLING` added for a further spelling (mark
- * "1") of a ranked word; every word with no rank after those, and a rare form or reading (mark "2") after them all.
+ * Where a written form puts a word, lower being first: its rank. A ranked word under one of its other spellings (mark "1")
+ * has `FURTHER_SPELLING` added; every word with no rank comes after the ranked ones, and a rare form or reading (mark "2")
+ * after them all. The reading chosen by hand for a kanji written alone (mark "3") is first.
  */
 export function formPlace(rank: number, mark: string): number {
+  if (mark === "3") return -1;
   const step = mark === "2" ? 2 : rank >= UNRANKED ? 1 : 0;
   return step * STEP + rank + (mark === "1" && rank < UNRANKED ? FURTHER_SPELLING : 0);
 }
@@ -184,9 +186,9 @@ export function wordAs(row: WordRow, written: string): Word {
 }
 
 /**
- * Orders the words one written form has, by `formPlace`: a word it is a further spelling of counts as less common than it is,
- * one that rarely is written so comes last, and of two ranked words in one place a suffix, a prefix or a counter comes second. Words found
- * by their reading are ordered by rank alone.
+ * Orders the words one written form has, by `formPlace`. A word ranks lower under its other spellings, and last under a rare
+ * one; of two ranked words in one place, a suffix, a prefix or a counter comes second. A kanji written alone has first the
+ * reading chosen by hand for it, where one is. Words found by their reading are ordered by rank alone.
  */
 export function usualFirst(a: Word, b: Word): number {
   return (PLACES.get(a) ?? placeOf(a.rank, "0", false)) - (PLACES.get(b) ?? placeOf(b.rank, "0", false));

@@ -113,7 +113,7 @@ export const PIECE: WordsPiece = {
     "0xq0q\t1¦ひとたび｜躊躇《ちゅうちょ》したら、｜君《きみ》はおしまいだ。¦Once you hesitate, you are lost.¦¦48e3¦¦AlanF_US¦躊躇\t1¦｜彼《かれ》はちゅうちょなく｜自分《じぶん》の｜車《くるま》を｜売《う》った。¦He sold his own car without hesitation.¦¦2edx¦¦CK¦ちゅうちょ",
     "0xq10\t1¦スーツにそんなにお｜金《かね》をかけるにはためらいがある。¦I hesitate to pay so much for a suit.¦5¦4ly4¦¦CM¦ためらい",
     "0xq1a\t1¦｜彼《かれ》は｜答《こた》える｜前《まえ》にためらった。¦He hesitated before answering.¦3¦26hk¦¦CK¦ためらった\t1¦｜質問《しつもん》するのをためらわないでください。¦Don't hesitate to ask questions.¦4¦37d2¦¦CK¦ためらわないで",
-    "0xq1k\t1¦｜私《わたし》は｜石《こく》につまずいて、｜足《あし》｜首《くび》をひねってしまった。¦I tripped on a stone, twisting my ankle.¦3¦3c07¦mookeee¦AlanF_US¦つまずいて\t1¦｜家《いえ》に｜入《い》るとき、｜私《わたし》はマットにつまずいた。¦Entering the house, I tripped over the mat.¦4¦40dk¦small_snow¦CM¦つまずいた\t2¦こんな｜初歩的《しょほてき》なところでつまずいてるようじゃ｜先《さき》が｜思《おも》いやられるよ。¦If I'm already struggling with basic things like this, I can't imagine what it's going to be like later on.¦¦1o1ug¦tommy_san¦DJ_Saidez¦つまずいてる",
+    "0xq1k\t1¦｜私《わたし》は｜石《いし》につまずいて、｜足《あし》｜首《くび》をひねってしまった。¦I tripped on a stone, twisting my ankle.¦3¦3c07¦mookeee¦AlanF_US¦つまずいて\t1¦｜家《いえ》に｜入《い》るとき、｜私《わたし》はマットにつまずいた。¦Entering the house, I tripped over the mat.¦4¦40dk¦small_snow¦CM¦つまずいた\t2¦こんな｜初歩的《しょほてき》なところでつまずいてるようじゃ｜先《さき》が｜思《おも》いやられるよ。¦If I'm already struggling with basic things like this, I can't imagine what it's going to be like later on.¦¦1o1ug¦tommy_san¦DJ_Saidez¦つまずいてる",
     "0xq1u\t1¦｜男《おとこ》の｜子《こ》へのしつけは｜可能《かのう》である。¦Boys can be trained to behave.¦¦2q6r¦bunbuku¦CK¦しつけ",
     "0xq24\t1¦この｜犬《いぬ》は｜見知《みし》らぬ｜人《ひと》にほえるようにしつけられている。¦This dog is conditioned to bark at strangers.¦4¦4rdg¦¦AlanF_US¦しつけられている",
     "0xq2o\t1¦テーブルがきしむほど｜食物《しょくもつ》がたくさんあった。¦The table was groaning with food.¦4¦4c73¦¦AlanF_US¦きしむ",

@@ -498,7 +498,7 @@ export const PIECE: WordsPiece = {
     "ヨーロピアン・シーバス\t\t#1ikwe\t¦European seabass (Dicentrarchus labrax)",
     "ヨーロピアン・プラン\t\t#odrg\t¦European plan",
     "ら\t等\tCU~s#18bi2^0b\tuk¦pluralizing suffix\tuk¦or so\tuk¦nominalizing suffix",
-    "ら\t羅\t#108em^1\t¦lightweight fabric or clothing¦silk gauze¦thin silk",
+    "ら\t羅\t#108em^3\t¦lightweight fabric or clothing¦silk gauze¦thin silk",
     "ラ\t\t#17i4k\tmusic¦la (6th note of a major scale in movable-do solfège)¦lah\tmusic¦A (note in the fixed-do system)",
     "ら\t螺\tU#1g9z4\tuk¦small spiral-shelled snail¦spiral shellfish",
     "ら\t羅\t#1p7tg\tabbr¦Latin (language)",

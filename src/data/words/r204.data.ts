@@ -703,7 +703,7 @@ export const PIECE: WordsPiece = {
     "とだなぶろ\t戸棚風呂\t#1jj2y\tarch¦public bath (Edo period)",
     "とだれ\t戸垂れ\t#1aop0\t¦kanji \"door\" radical",
     "とち\t土地\tC~ni01#uzby\t¦plot of land¦lot¦soil\t¦locality¦region¦place",
-    "とち\t橡|栃|杼\tU#1573e^011\tuk¦Japanese horse chestnut (Aesculus turbinata)",
+    "とち\t橡|栃|杼\tU#1573e^031\tuk¦Japanese horse chestnut (Aesculus turbinata)",
     "とちいた\t栩板\t#1jc7g\t¦thick roof shingle (1-3 cm thick, used for shrine buildings and noh stages)",
     "とちおとめ\t\t#1p6fj\t¦tochiotome (Fragaria x ananassa)",
     "とちかいかく\t土地改革\t#10hei\t¦land reform",

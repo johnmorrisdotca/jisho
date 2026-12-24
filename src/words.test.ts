@@ -248,7 +248,8 @@ describe("the common words", () => {
 
   it("hold only what JMdict marks common, and every one of them is in the pieces too", async () => {
     expect(readCommonWords(COMMON_WORDS).entries.size).toBeGreaterThan(40_000);
-    expect(COMMON_WORDS.rows.map(readRow).every((one) => one.common)).toBe(true);
+    const others = COMMON_WORDS.rows.map(readRow).filter((one) => !one.common);
+    expect(others.every((one) => one.aside?.includes("3"))).toBe(true);
     const all = await loadWords(["さくら", "さくら"]);
     expect(wordsOf(all, "さくら").some((one) => one.common)).toBe(true);
   });

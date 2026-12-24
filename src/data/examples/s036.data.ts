@@ -103,7 +103,7 @@ export const PIECE: WordsPiece = {
     "0q5tu\t1¦｜試験《しけん》｜期日《きじつ》を｜照会《しょうかい》してみる｜必要《ひつよう》がある。¦We need to make inquiries about the date of the examination.¦2¦38k8¦KK_kaku_¦¦期日\t2¦お｜支払《しはら》いの｜期日《きじつ》を｜二《に》｜ヶ月《かげつ》｜間《あいだ》｜延長《えんちょう》していただけませんでしょうか。¦May we therefore ask you for a two months' extension of credit?¦2¦4v8j¦¦¦期日",
     "0q5u4\t1¦｜期末《きまつ》レポートははかどってますか。¦How is your term paper coming along?¦3¦3xi1¦¦CK¦期末",
     "0q5ue\t1¦やっと｜期末試験《きまつしけん》が｜終《お》わった。¦At last, the end-of-term exams are over.¦3¦44z4¦tommy__san¦orcrist¦期末試験",
-    "0q5uo\t1¦｜若《わか》い｜棋士《きし》が｜多少《たしょう》、｜尊大《そんだい》な｜感《かん》じになるのはよくあることで、 そういうことは｜将棋《しょうぎ》｜界《さかい》に｜限《かぎ》った｜話《はなし》ではないでしょう。¦It often happens that young shogi players become a little self-important, but I don't think that's something limited to the shogi world.¦1¦1lc8¦fcbond¦fcbond¦棋士",
+    "0q5uo\t1¦｜若《わか》い｜棋士《きし》が｜多少《たしょう》、｜尊大《そんだい》な｜感《かん》じになるのはよくあることで、 そういうことは｜将棋《しょうぎ》｜界《かい》に｜限《かぎ》った｜話《はなし》ではないでしょう。¦It often happens that young shogi players become a little self-important, but I don't think that's something limited to the shogi world.¦1¦1lc8¦fcbond¦fcbond¦棋士",
     "0q5uy\t1¦｜将棋《しょうぎ》の｜棋譜《きふ》には｜著作権《ちょさくけん》があるのか、といったことはいろいろなところで｜議論《ぎろん》されています。¦The question \"Do records of shogi games have copyright?\" has been discussed in many places.¦1¦1mnn¦mookeee¦¦棋譜",
     "0q5vi\t1¦｜今度《こんど》の｜選挙《せんきょ》は｜棄権《きけん》するつもりだ。¦I don't plan to vote at the upcoming election.¦1¦3otv¦¦¦棄権する\t1¦いざ｜投票《とうひょう》という｜時《とき》、｜彼《かれ》は｜棄権《きけん》した。¦When it was time to vote, he abstained.¦1¦4wst¦¦CM¦棄権",
     "0q5y0\t1¦｜私《わたし》の｜祖母《そぼ》ははたを｜織《お》るのが｜好《す》きだ。¦My grandmother likes to weave things.¦1¦3hvx¦¦CK¦はた",

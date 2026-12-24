@@ -593,7 +593,7 @@ export const PIECE: WordsPiece = {
     "ばっぽんかいかく\t抜本改革\t#1l4ay\t¦fundamental reform¦dramatic overhaul",
     "ばっぽんそくげん\t抜本塞源\t#17zfc\tyoji¦eradication of (sources of) evil¦laying the ax to the root of evil",
     "ばっぽんてき\t抜本的\tnC~n05#vonw\t¦drastic¦radical",
-    "ばつ\t罰\tC~i#voh8\t¦punishment¦penalty",
+    "ばつ\t罰\tC~i#voh8^3\t¦punishment¦penalty",
     "ばつ\t閥\tC~mt39#voo6\t¦clique¦clan¦faction",
     "ばつ\tｘ\tU#1b3by\tuk¦x (mark)¦cross\tuk,sl¦MDMA¦ecstasy¦molly",
     "バツ\tｘ\tU#1b3by\tuk¦x (mark)¦cross\tuk,sl¦MDMA¦ecstasy¦molly",

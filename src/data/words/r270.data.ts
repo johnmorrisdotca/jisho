@@ -63,7 +63,7 @@ export const PIECE: WordsPiece = {
     "ホエール・ウォッチング\t\t#1h278\t¦whale watching",
     "ホエール・ウオッチング\t\t#1h278\t¦whale watching",
     "ほお\t頬|頰\tC~mi32#xycg^01\t¦cheek (of the face)",
-    "ほお\t朴|厚朴\t#1c84u^01\t¦Japanese bigleaf magnolia (Magnolia obovata)",
+    "ほお\t朴|厚朴\t#1c84u^31\t¦Japanese bigleaf magnolia (Magnolia obovata)",
     "ホオアカ\t\tU#1pghk\tuk¦chestnut-eared bunting (Emberiza fucata)¦grey-headed bunting",
     "ほおあか\t頬赤\tU#1pghk\tuk¦chestnut-eared bunting (Emberiza fucata)¦grey-headed bunting",
     "ほおい\t\t#1nbim\t¦hey!¦over here!\tcol,fam¦OK¦gotcha¦yep",

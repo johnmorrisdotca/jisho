@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 160 of 193, from "15do". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 160 of 193, from "15dy". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,13 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "15doc\t1¦｜日本《にほん》では｜英語教育《えいごきょういく》が｜盛《さか》んである。¦English education flourishes in Japan.¦1¦2mqt¦¦Lumi_alt¦英語教育",
-    "15dqa\t1¦｜難民《なんみん》キャンプの｜衛生状態《えいせいじょうたい》はひどいものだった。¦Sanitary conditions in the refugee camps were terrible.¦1¦2n20¦¦CM¦衛生状態",
-    "15dro\t1¦｜私《わたし》はその｜演奏家《えんそうか》にフルートで｜何《なに》かもの｜悲《がな》しい｜曲《きょく》を｜吹《ふ》いて｜欲《ほ》しいとおもった。¦I wanted the musician to play some sad tune on his flute.¦1¦3foc¦¦¦演奏家",
-    "15dry\t1¦その｜演奏者《えんそうしゃ》はドラムを｜強《つよ》くたたいた。¦The musician beat his drums loudly.¦1¦4jqb¦¦CK¦演奏者",
-    "15dsi\t1¦｜男《おとこ》の｜子《こ》が｜縁石《えんせき》の｜方《ほう》へカートをゆっくり｜押《お》しやっている。¦A boy is taking his sweet time pushing the cart toward the curb.¦1¦2q71¦¦CM¦縁石",
-    "15dtc\t1¦この｜現象《げんしょう》は、いずれの｜汚染物質《おせんぶっしつ》とも｜無関係《むかんけい》であると｜結論《けつろん》づけることができる。¦We can conclude that this phenomenon is not related to either pollutant.¦¦4rcn¦¦AlanF_US¦汚染物質",
-    "15duq\t1¦ビックリしたよ、｜温泉宿《おんせんやど》がお｜魚《さかな》の｜養殖場《ようしょくじょう》になってたんだね。¦What a surprise! The onsen lodge had turned into a fish breeding farm.¦1¦1n06¦¦¦温泉宿",
     "15dyc\t1¦それは｜毒性《どくせい》のある｜化学物質《かがくぶっしつ》が｜含《ふく》まれていた。¦It contained harmful chemicals.¦2¦4e5b¦¦CM¦化学物質",
     "15dzq\t1¦｜人種差別《じんしゅさべつ》｜問題《もんだい》に｜関《かん》する｜重要《じゅうよう》な｜点《てん》は、それぞれのグループの｜価値体系《かちたいけい》を｜明《あき》らかにすることである。¦The significant point as regards the segregation problem is to clarify the value system of each group.¦1¦339b¦¦papabear¦価値体系",
     "15e0k\t1¦｜夏期休暇《かききゅうか》が｜楽《たの》しみだな。¦I look forward to the summer vacation.¦1¦40fw¦small_snow¦timmartin¦夏期休暇",
@@ -86,12 +79,12 @@ export const PIECE: WordsPiece = {
     "15glw\t1¦｜我々《われわれ》は｜今《いま》や｜原子力時代《げんしりょくじだい》にある。¦We are in the era of atomic energy.¦1¦3zee¦¦CN¦原子力時代",
     "15gm6\t1¦その｜原子力船《げんしりょくせん》はかなりの｜費用《ひよう》をかけて｜建造《けんぞう》された。¦The nuclear ship was built at a considerable expense.¦2¦4iqw¦¦¦原子力船",
     "15gnu\t1¦｜母《かあ》さんは、｜女《おんな》だてらに｜男《おとこ》だらけの｜中《なか》、｜建設会社《けんせつがいしゃ》で｜現場監督《げんばかんとく》をしている。¦Mum, a mere woman surrounded by men, works in a construction company as a site foreman.¦1¦1lgt¦fcbond¦fcbond¦現場監督",
-    "15goe\t1¦これは｜現代英語《げんだいえいご》の｜慣用法《かんようほう》についての｜本《もと》です。¦This is a book on modern English usage.¦3¦4ojd¦¦gracefully¦現代英語",
+    "15goe\t1¦これは｜現代英語《げんだいえいご》の｜慣用法《かんようほう》についての｜本《ほん》です。¦This is a book on modern English usage.¦3¦4ojd¦¦gracefully¦現代英語",
     "15goo\t1¦｜私《わたし》は｜現代劇《げんだいげき》を｜見《み》にその｜劇場《げきじょう》へ｜行《おこな》った。¦I went to the theater to see a modern drama.¦2¦3dc0¦¦CK¦現代劇",
     "15gps\t1¦｜開拓者《かいたくしゃ》｜達《たち》は｜現地人《げんちじん》たちから｜毛皮《けがわ》を｜物々交換《ぶつぶつこうかん》で｜手《て》に｜入《い》れた。¦The colonists bartered with the natives for fur.¦1¦3yom¦¦CK¦現地人",
     "15gsk\t1¦｜個体発生《こたいはっせい》は｜系統発生《けいとうはっせい》を｜繰《く》り｜返《かえ》す。¦Ontogeny recapitulates phylogeny.¦1¦1m3z¦fcbond¦fcbond¦個体発生",
     "15gv2\t1¦企業の顧問弁護士団は合併手続きを完了するために、２４時間通しで働いています。¦Company attorneys are working around the clock to complete the merger.¦1¦3xog¦¦CK¦顧問弁護士",
-    "15gvm\t1¦この｜市《いち》にはたくさんの｜娯楽施設《ごらくしせつ》がある。¦There are many amusements in the city.¦1¦4r3t¦¦¦娯楽施設",
+    "15gvm\t1¦この｜市《し》にはたくさんの｜娯楽施設《ごらくしせつ》がある。¦There are many amusements in the city.¦1¦4r3t¦¦¦娯楽施設",
     "15gw6\t1¦たばこをお吸いの｜方《ほう》は｜後部座席《こうぶざせき》にお｜坐《すわ》り｜下《くだ》さい。¦Smokers are asked to occupy the rear seats.¦¦4cy9¦¦fadi¦後部座席",
     "15gx0\t1¦｜彼女《かのじょ》は｜語学力《ごがくりょく》を｜活《い》かせる｜仕事《しごと》を｜探《さが》している。¦She is looking for a job where she can make use of her foreign language ability.¦3¦10eyk¦mookeee¦CK¦語学力",
     "15gxk\t1¦フランツ・リストは「｜交響詩《こうきょうし》」という｜概念《がいねん》を｜創始《そうし》した。｜交響詩《こうきょうし》とは、｜音楽《おんがく》｜外《そと》の｜内容《ないよう》を｜音楽《おんがく》によって｜描写《びょうしゃ》するオーケストラ｜作品《さくひん》のことである。そこでは｜人々《ひとびと》、｜伝説《でんせつ》｜上《うえ》の｜人《ひと》｜物《もの》、｜風景《ふうけい》、｜絵画《かいが》などが｜描写《びょうしゃ》される。¦Franz Liszt created the concept of the \"symphonic poem\". This is a composition for orchestra that uses music to describe nonmusical content. This could include, for example, people, legendary figures, landscapes, or paintings.¦1¦1bnuq¦tommy_san¦AlanF_US¦交響詩",
@@ -157,7 +150,7 @@ export const PIECE: WordsPiece = {
     "15ivu\t1¦スポーツは｜社会生活《しゃかいせいかつ》の｜中《なか》で｜重要《じゅうよう》な｜役割《やくわり》を｜果《は》たす。¦Sports play an important role in social life.¦3¦4ldo¦¦shekitten¦社会生活",
     "15iwo\t1¦その｜社会奉仕《しゃかいほうし》｜家《いえ》はスチブンソン｜家《いえ》に｜関《かん》する｜情報《じょうほう》をあくまでも｜追跡《ついせき》するよう｜求《もと》められた。¦The social worker was asked to follow up the information about the Stevenson family.¦1¦4hq8¦¦CN¦社会奉仕",
     "15j14\t1¦｜日本《にほん》では｜助産師《じょさんし》｜国家試験《こっかしけん》の｜受験資格《じゅけんしかく》は｜女性《じょせい》のみとなっている。¦In Japan, only women are entitled to take the national obstetrics exam.¦3¦1lh1¦fcbond¦fcbond¦受験資格",
-    "15j32\t1¦ちょっとお｜待《ま》ちください、｜受領書《じゅりょうしょ》をお｜書《ふみ》きします。¦Please wait a moment while I write out your receipt.¦2¦4cip¦¦CM¦受領書",
+    "15j32\t1¦ちょっとお｜待《ま》ちください、｜受領書《じゅりょうしょ》をお｜書《しょ》きします。¦Please wait a moment while I write out your receipt.¦2¦4cip¦¦CM¦受領書",
     "15j4q\t1¦｜彼《かれ》はちょっとした｜切手収集家《きってしゅうしゅうか》だ。¦He is something of a stamp collector.¦3¦2ed8¦mookeee¦CK¦収集家",
     "15j50\t1¦｜公立学校《こうりつがっこう》では｜宗教教育《しゅうきょうきょういく》が｜禁止《きんし》されている。¦Religious education is prohibited at a public school.¦1¦3q8d¦¦Lumi_alt¦宗教教育",
     "15j5k\t1¦｜就職活動《しゅうしょくかつどう》の｜時期《じき》は｜早《はや》まる｜傾向《けいこう》にあり、マスコミ｜各社《かくしゃ》の｜面接《めんせつ》がその｜先《さき》｜頭《あたま》にたっている。¦The job-seeking season is starting earlier each year and it's the mass media that are causing that trend by moving up their job interview schedule.¦1¦36du¦¦¦就職活動",
@@ -206,5 +199,12 @@ export const PIECE: WordsPiece = {
     "15kju\t1¦この｜橋《はし》の｜上流《じょうりゅう》に｜水車小屋《すいしゃごや》がある。¦There is a water mill above the bridge.¦2¦4rk2¦¦Jesse¦水車小屋",
     "15kko\t1¦水道料金を滞納すると給水を停止されるということをお聞きしましたが本当ですか？¦I've heard that if you default on the water rates your water supply will be suspended, is that true?¦1¦1lif¦fcbond¦fcbond¦水道料金",
     "15kl8\t1¦｜機《き》は｜急角度《きゅうかくど》で｜上昇《じょうしょう》し、それから｜海岸《かいがん》を｜離《はな》れるにつれて｜水平飛行《すいへいひこう》に｜移《うつ》った。¦The plane rose sharply before leveling off as it left the coast.¦1¦3xhs¦¦CK¦水平飛行",
+    "15km2\t1¦｜睡眠時間《すいみんじかん》が｜十分《じゅうぶん》あればいいのに。¦I wish I had enough time to sleep.¦¦32t2¦¦CK¦睡眠時間",
+    "15knq\t1¦｜彼女《かのじょ》は｜世界一周旅行《せかいいっしゅうりょこう》をしている。¦She is traveling around the world.¦2¦1w7w¦¦CK¦世界一周旅行",
+    "15ko0\t1¦｜水泳《すいえい》で｜世界記録《せかいきろく》に｜挑戦《ちょうせん》するつもりだ。¦I am going to establish a new world record for swimming.¦1¦32vi¦¦CM¦世界記録",
+    "15koa\t1¦｜世界経済《せかいけいざい》はすぐには｜回復《かいふく》できないだろう。¦The world economy will not recover anytime soon.¦2¦32nb¦KK_kaku_¦CM¦世界経済",
+    "15kok\t1¦この｜雑誌《ざっし》のおかげで｜私《わたし》は｜世界情勢《せかいじょうせい》に｜遅《おく》れずにいられる。¦This magazine helps me to keep up with what's happening in the world.¦2¦4r7b¦¦CM¦世界情勢",
+    "15kou\t1¦「スーパーソニック」は｜世界制覇《せかいせいは》すると｜思《おも》うかい。¦Do you think the Supersonics will go all the way to the world championships?¦1¦52iy¦mookeee¦CN¦世界制覇",
+    "15kp4\t1¦彼は世界選手権で４連覇を成し遂げた。¦He won four successive world championships.¦1¦27sp¦mookeee¦CK¦世界選手権",
   ],
 };

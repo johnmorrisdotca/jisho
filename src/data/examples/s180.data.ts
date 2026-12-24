@@ -191,7 +191,7 @@ export const PIECE: WordsPiece = {
     "1bvjs\t1¦｜自分《じぶん》の｜責任《せきにん》を｜認《みと》めて｜自腹《じばら》をきりなさい。¦You have to dig down and pay for it.¦¦37l0¦¦¦自腹をきり",
     "1bvk2\t1¦「お｜先《さき》に｜失礼《しつれい》しま〜す」「お、なんだ、また｜定時上《ていじあ》がりかよ」¦\"Bye, see you tomorrow.\" \"Oh, what's this? Leaving on the dot again?\"¦3¦1m55¦fcbond¦fcbond¦定時上がり",
     "1bvkm\t1¦ハッキリ｜言《い》って、この「｜陰謀説《いんぼうせつ》」はナンセンスだと｜思《おも》う。¦To be frank, I think this 'conspiracy theory' is nonsense.¦1¦1ltn¦fcbond¦fcbond¦陰謀説",
-    "1bvl6\t1¦｜投稿一覧《とうこういちらん》の｜下《もと》の｜凡例《はんれい》を｜見《み》て｜原因《げんいん》が｜分《わ》かりました。¦When I looked at the explanatory notes under the posts list I realized what was causing it.¦¦1m53¦fcbond¦fcbond¦投稿一覧",
+    "1bvl6\t1¦｜投稿一覧《とうこういちらん》の｜下《した》の｜凡例《はんれい》を｜見《み》て｜原因《げんいん》が｜分《わ》かりました。¦When I looked at the explanatory notes under the posts list I realized what was causing it.¦¦1m53¦fcbond¦fcbond¦投稿一覧",
     "1bvmk\t1¦｜天文学者《てんもんがくしゃ》が｜局部《きょくぶ》｜超銀河団《ちょうぎんがだん》の｜存在《そんざい》を｜推定《すいてい》しました。¦Astronomers inferred the existence of a local supercluster.¦1¦1m4s¦fcbond¦fcbond¦超銀河団",
     "1bvn4\t1¦十八禁なので要注意！¦WARNING - 18+ ONLY.¦2¦1m50¦fcbond¦fcbond¦十八禁",
     "1bvno\t1¦お｜待《ま》たせしました。お｜子様《こさま》セットとクリームソーダです。¦Thank you for waiting. One kid's meal and an ice cream soda.¦3¦1m4x¦fcbond¦fcbond¦お子様セット",

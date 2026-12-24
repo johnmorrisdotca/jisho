@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 133 of 193, from "0y37g". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 133 of 193, from "0y38". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,8 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0y37g\t1¦その｜花壇《かだん》は｜水《みず》をやる｜必要《ひつよう》がある。¦The flower garden needs watering.¦1¦4jis¦¦CM¦花壇",
-    "0y37q\t1¦これは、｜画期的《かっきてき》な｜発明《はつめい》だから｜教科書《きょうかしょ》に｜載《の》るかもよ。¦This invention is so revolutionary, it might make it into the textbooks.¦¦6kd7e¦small_snow¦pip¦画期的な\t1¦｜当時《とうじ》としちゃ｜画期的《かっきてき》な｜発明《はつめい》だったね。¦It was a groundbreaking invention at the time.¦¦6kfel¦bunbuku¦pip¦画期的な",
     "0y380\t1¦あの｜少年《しょうねん》は｜格好《かっこう》がいい。¦The young man is a handsome figure.¦3¦4y47¦¦¦格好\t2¦｜彼女《かのじょ》しゃれた｜格好《かっこう》してるね。¦She's smartly dressed.¦3¦21ex¦bunbuku¦CM¦格好\t4¦｜彼《か》の｜演技《えんぎ》は｜格好《かっこう》の｜批判《ひはん》の｜対象《たいしょう》だった。¦His performance was fair game for criticism.¦1¦2j3x¦¦¦格好の\t4¦ここは｜時間潰《じかんつぶ》しに｜格好《かっこう》の｜場所《ばしょ》である。¦Here is a fit space for whiling away.¦¦4t2k¦¦¦格好の",
     "0y38u\t1¦エミリーは｜茶道《さどう》と｜花道《はなみち》にたいへん｜興味《きょうみ》を｜持《も》っています。¦Emily is very interested in tea ceremony and flower arrangement.¦1¦4vva¦small_snow¦CN¦花道",
     "0y394\t1¦｜今《いま》はこちらの｜機械《きかい》は｜稼働《かどう》していないんです。¦These machines aren't working now.¦1¦61791¦bunbuku¦CK¦稼働して\t1¦｜工場《こうじょう》はフル｜稼動《かどう》している。¦The factory is running at full capacity.¦1¦3q1q¦bunbuku¦CK¦稼動",
@@ -22,7 +20,7 @@ export const PIECE: WordsPiece = {
     "0y3b2\t1¦さらに、｜人類《じんるい》の｜最善《さいぜん》の｜努力《どりょく》が｜神々《かみがみ》の｜宇宙《うちゅう》｜的《てき》｜御業《みわざ》を｜補助《ほじょ》するのに｜必要《ひつよう》であった。¦The best efforts of the human race, in addition, were necessary to assist the gods in their cosmic task.¦¦4n78¦¦papabear¦神々",
     "0y3bc\t1¦どの｜科目《かもく》が｜一番《いちばん》｜好《す》きですか。¦Which subject do you like best?¦3¦4akz¦small_snow¦CK¦科目",
     "0y3bw\t1¦｜蚊帳《かや》が｜破《やぶ》けちゃった。¦The mosquito net was torn.¦1¦5re9i¦small_snow¦Cabo¦蚊帳",
-    "0y3cg\t1¦この｜鶏《とり》の｜唐揚《からあ》げをそのままにしておくのですか。¦Are you going to let this fried chicken go begging?¦¦4rfy¦¦¦唐揚げ",
+    "0y3cg\t1¦この｜鶏《にわとり》の｜唐揚《からあ》げをそのままにしておくのですか。¦Are you going to let this fried chicken go begging?¦¦4rfy¦¦¦唐揚げ",
     "0y3du\t1¦｜踊《おど》り｜手《て》たちは｜舞台《ぶたい》を｜横切《よこぎ》って｜軽々《かるがる》と｜踊《おど》っていった。¦The dancers tripped lightly across the stage.¦2¦1osn¦¦¦軽々と\t1¦あれだけ｜重《おも》かった｜貯金箱《ちょきんばこ》も｜今《いま》では｜片手《かたて》で｜軽々《かるがる》と｜上《あ》げ｜下《さ》げできる。¦The savings box that was that heavy can now be lifted easily with one hand.¦2¦5rvxl¦Sim5634¦tsp_2¦軽々",
     "0y3e4\t1¦この｜問題《もんだい》は｜軽々《かるがる》しく｜扱《あつか》ってはならない。¦This matter must not be trifled with.¦1¦4p9z¦¦¦軽々しく",
     "0y3ee\t1¦カルタを｜配《くば》ってください。¦Please deal the cards.¦3¦4uib¦¦Eldad¦カルタ",
@@ -38,7 +36,7 @@ export const PIECE: WordsPiece = {
     "0y3i0\t1¦このなぞの｜答《こた》えを｜考《かんが》えつきますか。¦Can you guess this riddle?¦4¦4se1¦¦¦考えつきます",
     "0y3ia\t1¦｜乾季《かんき》がまもなく｜始《はじ》まる。¦The dry season will set in soon.¦2¦3y0n¦¦CK¦乾季",
     "0y3iu\t1¦｜肝心《かんじん》なのは｜何《なに》を｜読《よ》むかではなくて、どう｜読《よ》むかだ。¦It is not what you read but how you read it that counts.¦1¦3xu6¦¦Zifre¦肝心な\t1¦なんであれ｜物事《ものごと》の｜本体《ほんたい》を｜捕《と》らえる｜事《こと》が｜肝心《かんじん》だ。¦No matter what the problem is, it's essential to get at the heart of the matter.¦1¦49ic¦¦AlanF_US¦肝心",
-    "0y3j4\t2¦4つのレジスタは、｜呼《よ》び｜出《だ》された｜関数《かんすう》｜側《そば》が｜保存《ほぞん》する。¦The contents of the four registers are preserved by the called subroutine.¦1¦1l73¦fcbond¦fcbond¦関数",
+    "0y3j4\t2¦4つのレジスタは、｜呼《よ》び｜出《だ》された｜関数《かんすう》｜側《がわ》が｜保存《ほぞん》する。¦The contents of the four registers are preserved by the called subroutine.¦1¦1l73¦fcbond¦fcbond¦関数",
     "0y3jo\t1¦「ああ」は｜感嘆詞《かんたんし》だ。¦\"Ah\" is an interjection.¦1¦533g¦mookeee¦CK¦感嘆詞",
     "0y3l2\t1¦ご｜健康《けんこう》を｜祝《しゅく》して｜乾杯《かんぱい》。¦Here's to your health!¦1¦4nkf¦¦CM¦乾杯\t2¦｜今夜《こんや》の｜主賓《しゅひん》に｜乾杯《かんぱい》しよう。¦Let's toast the guest of honor!¦1¦3o28¦¦¦乾杯\t2¦｜彼《か》の｜成功《せいこう》を｜祈《いの》って｜乾杯《かんぱい》しよう。¦Let's drink to his success.¦1¦2i2a¦¦CH¦乾杯しよう",
     "0y3lm\t1¦｜君《きみ》は｜完璧《かんぺき》な｜仕事《しごと》をしてくれた。¦You've done a perfect job.¦¦3sv8¦¦CK¦完璧な\t1¦｜君《きみ》の｜英語《えいご》は｜完璧《かんぺき》だ。¦Your English is perfect.¦¦3tp4¦mookeee¦CK¦完璧",
@@ -55,7 +53,7 @@ export const PIECE: WordsPiece = {
     "0y3qc\t1¦この｜民族《みんぞく》の｜起源《きげん》は｜神秘《しんぴ》につつまれている。¦The origins of these people is shrouded in mystery.¦1¦4pce¦¦CM¦起源",
     "0y3qm\t1¦｜突然《とつぜん》｜悲鳴《ひめい》が｜聞《き》こえた。¦All at once, I heard a scream.¦3¦2n4c¦small_snow¦¦聞こえた\t1¦｜妙《みょう》な｜音《おと》が｜聞《き》こえた。¦I heard a strange sound.¦1¦1qj0¦tommy_san¦CK¦聞こえた\t2¦この｜話《はなし》は、｜変《へん》に｜聞《き》こえるかもしれないが、｜全《まった》く｜本当《ほんとう》です。¦This story may sound strange, but it's absolutely true.¦3¦4p36¦¦CK¦聞こえる\t2¦｜彼《か》の｜意見《いけん》は｜馬鹿《ばか》げて｜聞《き》こえます。¦His ideas sound crazy.¦1¦2j5v¦¦CK¦聞こえます\t3¦｜清廉潔白《せいれんけっぱく》できこえた｜彼《かれ》が、｜汚職《おしょく》なんかに｜手《て》を｜染《そ》めるわけない。¦He has a reputation as being straight as an arrow. He'd never get involved in corruption.¦1¦328c¦¦CM¦きこえた",
     "0y3qw\t1¦その｜建物《たてもの》は｜老朽化《ろうきゅうか》の｜兆《きざ》しを｜見《み》せている。¦The building exhibits signs of dilapidation.¦1¦4itt¦¦¦兆し",
-    "0y3s0\t1¦｜何百《なんびゃく》｜羽《わ》とキジを｜撃《う》った。¦We shot pheasants by the hundred.¦1¦40j4¦¦CM¦キジ",
+    "0y3s0\t1¦｜何百《なんびゃく》｜羽《はね》とキジを｜撃《う》った。¦We shot pheasants by the hundred.¦1¦40j4¦¦CM¦キジ",
     "0y3sa\t1¦あいての｜基準《きじゅん》を｜受《う》け｜入《い》れるのは、そのあいての｜力《ちから》に｜服従《ふくじゅう》することだ。¦Accepting the other's norms is submitting to the other's power.¦1¦5107¦¦¦基準",
     "0y3su\t1¦｜彼《か》のほおの｜傷《きず》あとは｜今《いま》ではほとんどわからない。¦The scar on his cheek hardly shows now.¦1¦2j8h¦¦CK¦傷あと",
     "0y3t4\t1¦｜傷《きず》ついた｜鳥《とり》が｜地面《じめん》に｜落《お》ちた。¦The injured bird fell to the ground.¦1¦35l8¦¦CK¦傷ついた\t1¦｜我々《われわれ》は｜傷《きず》ついた｜人《ひと》を｜草《くさ》の｜上《うえ》に｜横《よこ》たえた。¦We laid the injured man on the grass.¦1¦3zcm¦¦CK¦傷ついた\t2¦｜私《わたし》の｜言葉《ことば》であなたが｜傷《きず》ついたらごめんなさい。¦I'm sorry if my words hurt you.¦1¦3iat¦¦CK¦傷ついたら\t2¦｜彼《か》の｜言葉《ことば》に｜傷《きず》ついたわ。¦What he said really hurt me.¦1¦441l¦small_snow¦CH¦傷ついた",
@@ -80,10 +78,10 @@ export const PIECE: WordsPiece = {
     "0y448\t1¦マーテイン・ルーサー・キング・ジュニアは｜暗殺者《あんさつしゃ》の｜凶弾《きょうだん》で｜命《いのち》を｜落《お》としたのである。¦Martin Luther King, Jr., a man of peace, was killed by an assassin's bullet.¦1¦4734¦¦AlanF_US¦凶弾",
     "0y44s\t1¦｜私《わたし》は｜彼《かれ》らと｜共同《きょうどう》してそれを｜研究《けんきゅう》している。¦I am studying it in cooperation with them.¦3¦3alt¦¦¦共同して\t1¦｜私《わたし》たちはその｜店《みせ》を｜共同《きょうどう》で｜経営《けいえい》している。¦We run the store jointly.¦2¦3kd4¦bunbuku¦CM¦共同\t2¦｜私《わたし》は｜妹《いもうと》と｜共同《きょうどう》で｜部屋《へや》を｜使《つか》っている。¦I share the room with my sister.¦3¦39vt¦¦CK¦共同\t2¦｜彼女《かのじょ》はアパートを、｜友達《ともだち》と｜共同《きょうどう》で｜使《つか》っていた。¦She shared the apartment with her friends.¦3¦202w¦¦CK¦共同",
     "0y45c\t1¦あなたの犬って凶暴？¦Is your dog mean?¦1¦nt87¦mookeee¦CK¦凶暴",
-    "0y45m\t1¦この｜本《もと》は｜興味津々《きょうみしんしん》たるものがあって｜飽《あ》きない。¦This book is so absorbing that I can't put it down.¦1¦4phh¦¦¦興味津々たる",
+    "0y45m\t1¦この｜本《ほん》は｜興味津々《きょうみしんしん》たるものがあって｜飽《あ》きない。¦This book is so absorbing that I can't put it down.¦1¦4phh¦¦¦興味津々たる",
     "0y466\t1¦かつては｜恐竜《きょうりゅう》が｜地球《ちきゅう》を｜支配《しはい》していた。¦Dinosaurs used to rule the earth.¦1¦4un0¦tommy_san¦CK¦恐竜",
     "0y46g\t1¦ご｜協力《きょうりょく》に｜感謝《かんしゃ》します。¦I appreciate your cooperation.¦1¦4nks¦bunbuku¦CK¦協力\t1¦｜彼《かれ》らは｜鎮火《ちんか》するために｜互《たが》いに｜協力《きょうりょく》した。¦They worked together to put out the fire.¦1¦22h7¦¦CK¦協力した",
-    "0y470\t1¦たくさんの｜星《ほし》が｜空《から》にきらめいている。¦Many stars are twinkling in the sky.¦2¦4d87¦¦Swift¦きらめいている",
+    "0y470\t1¦たくさんの｜星《ほし》が｜空《そら》にきらめいている。¦Many stars are twinkling in the sky.¦2¦4d87¦¦Swift¦きらめいている",
     "0y484\t1¦｜数分《すうふん》｜話《はな》してみたところ、トムはあまりフランス｜語《ご》が｜得意《とくい》ではないと｜分《わ》かったので、メアリーは｜英語《えいご》に｜切《き》り｜替《か》えた。¦After talking to Tom for a few minutes, it became obvious that his French wasn't very good, so Mary switched to English.¦¦22lns¦arnab¦CK¦切り替えた",
     "0y48e\t1¦でも、｜私《わたし》には｜何《なに》も｜残《のこ》ってない、ただの｜古《ふる》い｜切《き》り｜株《かぶ》です。¦But I have nothing left. I am just an old stump.¦1¦4by6¦¦Zifre¦切り株",
     "0y48o\t1¦マユコは｜指《ゆび》に｜切《き》り｜傷《きず》を｜作《つく》った。¦Mayuko got a cut on her finger.¦1¦46mf¦¦slyfin¦切り傷",
@@ -106,7 +104,7 @@ export const PIECE: WordsPiece = {
     "0y4j8\t1¦くすぶっていた｜薪《まき》が｜突然《とつぜん》｜燃《も》え｜上《あ》がった。¦The smoldering firewood burst into flame.¦1¦4u52¦¦CK¦くすぶっていた",
     "0y4js\t1¦その｜不当《ふとう》な｜扱《あつか》いを｜口々《くちぐち》に｜訴《うった》えた。¦Everyone complained about the unfair treatment.¦1¦73jdg¦JimBreen¦JimBreen¦口々に",
     "0y4kw\t1¦｜私《わたし》は｜彼女《かのじょ》の｜要求《ようきゅう》に｜屈服《くっぷく》した。¦I gave in to her demands.¦1¦3a8b¦bunbuku¦CK¦屈服した\t1¦とうとう｜彼《かれ》らは｜敵《てき》に｜屈伏《くっぷく》した。¦Finally they gave in to their enemy.¦1¦4b9a¦¦AlanF_US¦屈伏",
-    "0y4l6\t1¦その｜王《おう》がその｜国《くに》を｜治《おさ》めていた。¦The king governed the country.¦3¦41gc¦¦CK¦国\t2¦『｜北《きた》の｜国《くに》から』は、｜北海道《ほっかいどう》｜富《とみ》｜良《りょう》｜野《の》｜市《いち》を｜舞台《ぶたい》にしたフジテレビジョン｜制作《せいさく》のテレビドラマ。¦\"From the North Country\" is a TV drama produced by Fuji TV and set in Furano in Hokkaido.¦3¦1l4f¦fcbond¦fcbond¦国\t3¦｜彼《かれ》らは｜国《くに》を｜相手取《あいてど》って｜損害賠償《そんがいばいしょう》の｜訴《うった》えを｜起《お》こした。¦They sued the government for damages.¦1¦22yp¦¦CK¦国\t4¦その｜科学者《かがくしゃ》は｜国《くに》の｜内外《ないがい》で｜有名《ゆうめい》である。¦The scientist is famous both at home and abroad.¦3¦4jlj¦¦CK¦国",
+    "0y4l6\t1¦その｜王《おう》がその｜国《くに》を｜治《おさ》めていた。¦The king governed the country.¦3¦41gc¦¦CK¦国\t2¦『｜北《きた》の｜国《くに》から』は、｜北海道《ほっかいどう》｜富《とみ》｜良《りょう》｜野《の》｜市《し》を｜舞台《ぶたい》にしたフジテレビジョン｜制作《せいさく》のテレビドラマ。¦\"From the North Country\" is a TV drama produced by Fuji TV and set in Furano in Hokkaido.¦3¦1l4f¦fcbond¦fcbond¦国\t3¦｜彼《かれ》らは｜国《くに》を｜相手取《あいてど》って｜損害賠償《そんがいばいしょう》の｜訴《うった》えを｜起《お》こした。¦They sued the government for damages.¦1¦22yp¦¦CK¦国\t4¦その｜科学者《かがくしゃ》は｜国《くに》の｜内外《ないがい》で｜有名《ゆうめい》である。¦The scientist is famous both at home and abroad.¦3¦4jlj¦¦CK¦国",
     "0y4lg\t1¦｜我々《われわれ》の｜国《くに》はいくつかの｜国《くに》｜々《のま》と｜境《さかい》を｜接《せっ》している。¦Our country borders on several countries.¦1¦3zqb¦¦Swift¦国々",
     "0y4lq\t1¦その｜首《くび》と｜頭部《とうぶ》はとてもやわらかかった。¦Its neck and head were very soft.¦3¦4hmj¦¦¦首\t2¦｜鳥《とり》は｜首《くび》をひょいと｜水《みず》に｜浸《ひた》した。¦The bird dipped its head into the water.¦1¦2p26¦¦fekundulo¦首\t3¦あなたの｜首《くび》は｜風前《ふうぜん》のともし｜火《ひ》だ。¦Your job hangs by a thread.¦3¦4zxx¦¦rul¦首",
     "0y4m0\t1¦その｜部屋《へや》をすみずみまできれいにしましょう。¦I'll give the room a good cleaning.¦3¦4fob¦¦CK¦すみずみ",
@@ -116,7 +114,7 @@ export const PIECE: WordsPiece = {
     "0y4ny\t1¦｜決勝戦《けっしょうせん》で｜負《ま》けるほど｜悔《くや》しいものはない。¦Nothing is more disappointing than to lose in the finals.¦1¦3rqg¦¦CM¦悔しい",
     "0y4pm\t2¦｜往復《おうふく》びんたを｜食《く》らった。¦I got slapped on both cheeks.¦1¦41h9¦Blanka_Meduzo¦CK¦食らった\t2¦そのボクサーはボディーに｜一撃《いちげき》｜食《く》らった。¦The boxer received a blow to the body.¦1¦4k2a¦¦¦食らった\t3¦渋滞で３０分の足止めを食らっちゃって、それで到着が遅れたんだ。¦We were held up for half an hour in the traffic and so we arrived late.¦¦6pi5m¦bunbuku¦CK¦食らっちゃって\t3¦銀行強盗すると懲役１０年食らうぞ。¦Bank robbery will cost you ten years in prison.¦1¦3ujn¦KK_kaku_¦piksea¦食らう",
     "0y4pw\t1¦｜今日《きょう》はクラゲがいるから｜気《き》をつけて。¦There are jellyfish out there today, so watch out.¦5¦3ok2¦small_snow¦¦クラゲ",
-    "0y4q6\t1¦ページの｜下《もと》の｜合計額《ごうけいがく》は｜繰《く》り｜越《こ》しになっている。¦The total at the bottom of the page is carried forward.¦1¦47w5¦¦AlanF_US¦繰り越し",
+    "0y4q6\t1¦ページの｜下《した》の｜合計額《ごうけいがく》は｜繰《く》り｜越《こ》しになっている。¦The total at the bottom of the page is carried forward.¦1¦47w5¦¦AlanF_US¦繰り越し",
     "0y4ra\t1¦｜島《しま》は｜月光《げっこう》の｜中《なか》に｜黒々《くろぐろ》と｜見《み》えた。¦The island showed black in the moonlight.¦2¦2nxb¦¦¦黒々と",
     "0y4s4\t1¦｜時計《とけい》の｜具合《ぐあい》が｜悪《わる》い。¦Something is the matter with my watch.¦3¦384k¦small_snow¦CC¦具合\t2¦｜彼《かれ》はこの｜数年間《すうねんかん》ずっと｜身体《からだ》の｜具合《ぐあい》が｜良《よ》くない。¦He has not been in good health for some years.¦¦2frq¦¦CM¦具合\t3¦｜事態《じたい》はしばらくそんな｜具合《ぐあい》に｜進《すす》んだ。¦That is the way things went for a while.¦1¦38cc¦¦¦具合\t4¦いい｜具合《ぐあい》に｜彼《かれ》に｜会《あ》った。¦I met him by happy accident.¦3¦4wzb¦¦¦具合",
     "0y4se\t1¦｜群衆《ぐんしゅう》が｜現場《げんば》に｜群《むら》がった。¦A crowd gathered at the scene.¦1¦3scq¦bunbuku¦CK¦群衆",
@@ -141,5 +139,7 @@ export const PIECE: WordsPiece = {
     "0y556\t1¦あの｜交差点《こうさてん》で｜何《なに》が｜起《お》こったのか。¦What happened at that crossing?¦3¦4y9o¦¦¦交差点",
     "0y55g\t1¦｜毎朝《まいあさ》、｜雌牛《めうし》は｜仔牛《こうし》に｜乳《ちち》をやる。¦Cows give their calves milk every morning.¦¦1qrj¦¦¦仔牛",
     "0y55q\t1¦｜執行部《しっこうぶ》の｜交替《こうたい》で｜彼《かれ》は｜失職《しっしょく》した。¦Owing to a change of administrations, he lost his job.¦1¦37gb¦¦¦交替\t1¦｜我々《われわれ》は｜交替《こうたい》で｜車《くるま》を｜運転《うんてん》した。¦We took turns driving the car.¦1¦3zey¦¦CK¦交替",
+    "0y57e\t1¦｜小売商《こうりしょう》｜人《ひと》は｜卸《おろ》しで｜仕入《しい》れて｜小売《こう》りで｜売《う》る。¦A retail merchant buys wholesale and sells retail.¦1¦35cf¦¦AlanF_US¦小売",
+    "0y57y\t1¦｜地球人《ちきゅうじん》の｜一人《ひとり》として、｜私《わたし》は｜文化《ぶんか》の｜壁《かべ》を｜越《こ》える｜方法《ほうほう》を｜知《し》っています。¦As a citizen of the world, I know ways of overcoming cultural barriers.¦1¦2pxt¦¦CK¦越える\t1¦｜彼《かれ》らは｜国境《こっきょう》を｜越《こ》えて｜行《おこな》った。¦They passed across the border.¦2¦22ym¦¦¦越えて\t2¦｜昨年《さくねん》は｜輸入《ゆにゅう》が｜輸出《ゆしゅつ》を｜超《こ》えた。¦Imports exceeded exports last year.¦2¦3n01¦¦CK¦超えた\t2¦６５歳を超えるアメリカ人は全人口の１２．５％を構成している。¦Americans who are over sixty-five make up 12.5% of the total population.¦2¦51e7¦e4zh1nmcz¦CN¦超える",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 169 of 193, from "17ht". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 169 of 193, from "17ia". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,12 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "17htq\t1¦｜輸入量《ゆにゅうりょう》の｜急激《きゅうげき》な｜増加《ぞうか》に｜我々《われわれ》は｜驚《おどろ》いた。¦The rapid increase of imports surprised us.¦1¦1paf¦KK_kaku_¦CK¦輸入量",
-    "17hua\t1¦｜場合《ばあい》によりけりだと｜思《おも》います。¦I think it depends.¦3¦34q2¦KK_kaku_¦sundown¦よりけり",
-    "17hv4\t1¦えっへんと｜大《おお》いばりでアリスは｜胸《むね》を｜張《は》った。¦\"A-hem!\" Alice boasted, puffing up with pride.¦1¦1nad¦mookeee¦¦胸を張った",
-    "17hxm\t1¦｜前髪《まえがみ》は｜短《みじか》く｜切《き》りすぎないでください。¦Don't cut it too short in the front.¦2¦30qw¦bunbuku¦CM¦切りすぎないで",
-    "17hxw\t1¦｜明日《あした》になればきっと｜天候《てんこう》もよくなるだろう。¦The weather is bound to get better tomorrow.¦3¦1q6f¦¦CM¦よくなる",
-    "17i90\t1¦｜意思疎通《いしそつう》がうまくいかない｜所《ところ》では、｜活動《かつどう》もうまくいかない。¦Where communications fail, so do activities.¦1¦43ex¦¦DuosDragonPolyglot¦意思疎通",
     "17iae\t1¦｜君《きみ》がそれを｜知《し》らないのは｜遺憾千万《いかんせんばん》だ。¦It is a great pity that you don't know it.¦1¦3u81¦¦J_S¦遺憾千万",
     "17id6\t1¦なんで｜俺《おれ》だけが｜文句《もんく》｜言《い》われるのかな。｜一罰百戒《いちばつひゃっかい》のつもりでスケープゴートにされたんじゃかなわないよ。¦Why am I the only one they complain about? They're just making an example out of me and using me as a scapegoat.¦¦49h2¦¦jakov¦一罰百戒",
     "17imm\t1¦ボスの｜経費《けいひ》チェックは｜厳《きび》しいね。まさに、｜眼光紙背《がんこうしはい》に｜徹《てっ》す、だよ。¦When the boss checks our expenses it can be pretty dicey. He knows how to read between the lines.¦1¦47fn¦KK_kaku_¦AlanF_US¦眼光紙背",
@@ -94,7 +88,7 @@ export const PIECE: WordsPiece = {
     "17ofi\t1¦｜聖霊《しょうりょう》がある｜方《ほう》の｜上《うえ》に｜下《くだ》って、その｜上《うえ》にとどまられるのが｜見《み》えたなら、その｜方《かた》こそ｜聖霊《しょうりょう》によってバプテスマを｜授《さず》ける｜方《ほう》である。¦The man on whom you see the Spirit come down and remain is he who will baptize with the Holy Spirit.¦1¦322b¦¦¦バプテスマ",
     "17ofs\t1¦｜私《わたし》たち、うまくやっていけると｜思《おも》うの。¦I think we can get along well.¦4¦3l4g¦¦CK¦うまくやっていける",
     "17og2\t1¦お｜前《まえ》ならもっとうまくやれるよ。¦I know you can make it better.¦5¦4v4r¦¦CK¦うまくやれる",
-    "17ohg\t1¦｜世界的《せかいてき》に｜過大《かだい》に｜評価《ひょうか》された｜中国《ちゅうごく》｜書《ふみ》といえば、『｜孫子《まごこ》』ですかね。¦When it comes to Chinese books that are overvalued worldwide I suppose it's Sun Tzu, isn't it?¦¦1mm6¦mookeee¦¦書",
+    "17ohg\t1¦｜世界的《せかいてき》に｜過大《かだい》に｜評価《ひょうか》された｜中国《ちゅうごく》｜書《しょ》といえば、『｜孫子《まごこ》』ですかね。¦When it comes to Chinese books that are overvalued worldwide I suppose it's Sun Tzu, isn't it?¦¦1mm6¦mookeee¦¦書",
     "17oi0\t1¦きのうここで結婚式が２組あった。¦There were two marriages here yesterday.¦1¦4ud5¦¦Jesse¦２組",
     "17oia\t1¦ほとんどの｜日本《にほん》の｜大会社《だいがいしゃ》は、｜輸出《ゆしゅつ》に｜頼《たよ》っている。¦Most big Japanese companies depend on exports.¦2¦47c6¦¦CK¦大会社",
     "17olc\t1¦｜建築家《けんちくか》は｜芸術家《げいじゅつか》ぶってはならない。¦An architect should not pretend to be an artist.¦2¦3rc3¦¦CM¦ぶって",
@@ -104,7 +98,7 @@ export const PIECE: WordsPiece = {
     "17onk\t1¦それは｜秘密《ひみつ》です。｜誰《だれ》にももらすことがあってはいけません。¦It's a secret; don't give it away to anyone.¦¦4e3s¦¦¦誰にも\t2¦ホームズは｜誰《だれ》にも｜気付《きづ》かれずに｜部屋《へや》から｜出《で》ていった。¦Holmes went out of the room without being noticed by anyone.¦¦47n5¦¦CK¦誰にも\t2¦その｜巨人《きょじん》は｜誰《だれ》にも｜愛《あい》されなかった。¦The giant was not loved by anybody.¦¦4j5d¦¦shekitten¦誰にも\t3¦｜誰《だれ》にも｜知的《ちてき》な｜願《ねが》いがある。¦Everyone has his intellectual desire.¦¦2xim¦¦¦誰にも\t3¦｜幸福《こうふく》を｜求《もと》める｜権利《けんり》は｜誰《だれ》にもある。¦Everybody has the right to seek happiness.¦¦3pz6¦mookeee¦CK¦誰にも",
     "17op8\t2¦温泉に行ってまったりしたい！¦I just want to go to a hot spring and relax.¦2¦6pf6m¦bunbuku¦DJ_Saidez¦まったりしたい",
     "17opi\t1¦タケオは｜彼《かれ》なりに｜良《よ》いやつだ。¦Takeo is quite a good fellow in his way.¦3¦4d61¦arnab¦¦なりに\t1¦｜初心者《しょしんしゃ》なりによくやった。¦He did well for a beginner.¦3¦1mnr¦mookeee¦CK¦なりに",
-    "17oq2\t1¦あの｜大名《だいみょう》は｜十万《じゅうまん》｜石《こく》を｜領《りょう》している。¦That daimyo holds a fief yielding 100,000 koku of rice.¦2¦1nc1¦TheDQN¦¦領している",
+    "17oq2\t1¦あの｜大名《だいみょう》は｜十万《じゅうまん》｜石《いし》を｜領《りょう》している。¦That daimyo holds a fief yielding 100,000 koku of rice.¦2¦1nc1¦TheDQN¦¦領している",
     "17oqm\t1¦この｜新《あら》たな｜投資《とうし》が｜利益《りえき》｜増《ぞう》につながるだろう。¦This new investment will multiply our profit.¦1¦4qjv¦¦¦増",
     "17oqw\t1¦船上の人々はその島に５人の人影を見てびっくりしました。¦The men on board were surprised to see five men on the island.¦1¦30ut¦¦CK¦船上",
     "17or6\t1¦｜二《に》｜隻《せき》の｜船《ふね》が｜同時《どうじ》に｜沈《しず》んだ。¦The two ships went down at once.¦2¦2my6¦¦¦隻",
@@ -142,7 +136,7 @@ export const PIECE: WordsPiece = {
     "17sue\t1¦どーお？童貞卒業した翌朝は気分爽快？¦So? Feeling refreshed, the morning after graduating from virginity?¦¦1n1m¦¦jakov¦気分爽快",
     "17tki\t1¦｜南《みなみ》｜諸島《しょとう》のコミュニティの｜中《なか》にはまったくの｜正反対《せいはんたい》の｜血縁関係《けつえんかんけい》のパターンが｜観察《かんさつ》されるであろう。¦A diametrically opposed kinship pattern is to be observed among certain South Sea Island communities.¦1¦2n29¦¦shekitten¦血縁関係",
     "17tna\t1¦｜彼《かれ》らはエアロビクスで｜元気《げんき》はつらつとしている。¦They keep up their spirits by doing aerobics.¦3¦23r2¦¦Zifre¦元気はつらつ",
-    "17too\t1¦｜地球《ちきゅう》｜側《そば》の｜圧政《あっせい》に｜苦《くる》しむコロニーの｜人々《ひとびと》の｜中《なか》で、テロによる｜現状打破《げんじょうだは》を｜目論《もくろ》む｜勢力《せいりょく》が｜誕生《たんじょう》。¦Among the people of the colonies suffering under Earth's tyranny a force emerges intending to overthrow the status quo through terrorism.¦1¦1lyg¦fcbond¦fcbond¦現状打破",
+    "17too\t1¦｜地球《ちきゅう》｜側《がわ》の｜圧政《あっせい》に｜苦《くる》しむコロニーの｜人々《ひとびと》の｜中《なか》で、テロによる｜現状打破《げんじょうだは》を｜目論《もくろ》む｜勢力《せいりょく》が｜誕生《たんじょう》。¦Among the people of the colonies suffering under Earth's tyranny a force emerges intending to overthrow the status quo through terrorism.¦1¦1lyg¦fcbond¦fcbond¦現状打破",
     "17trq\t1¦この｜恋人同士《こいびとどうし》は｜情熱的《じょうねつてき》な｜文通《ぶんつう》を｜続《つづ》けた。¦This pair of lovers were carrying on an ardent correspondence.¦¦4p3o¦¦¦恋人同士",
     "17ude\t1¦｜彼《かれ》は｜一時的《いちじてき》に｜精神《せいしん》が｜錯乱状態《さくらんじょうたい》になった。¦He became temporarily deranged.¦¦1n92¦¦rul¦錯乱状態",
     "17uzm\t1¦｜君《きみ》の｜態度《たいど》は｜失礼千万《しつれいせんばん》じゃないか。¦Aren't you being very rude?¦1¦3tgm¦¦CK¦失礼千万",
@@ -153,7 +147,7 @@ export const PIECE: WordsPiece = {
     "17w46\t1¦｜容姿端麗《ようしたんれい》、｜頭脳明晰《ずのうめいせき》、｜運動神経《うんどうしんけい》｜抜群《ばつぐん》、｜家《いえ》は｜金持《かねも》ちで、ついでに｜学生会《がくせいかい》の｜副会長《ふくかいちょう》をしてたりもする、いわゆるパーフェクトな｜奴《やつ》だ。¦Looks, brains, reflexes, rich family and, for good measure, vice president of the student committee - in other words he's 'perfect'.¦¦1me4¦bunbuku¦¦頭脳明晰",
     "17wjq\t1¦バス｜通学《つうがく》と｜積極的《せっきょくてき》｜差別《さべつ》｜是正措置《ぜせいそち》などが｜論争《ろんそう》の｜多《おお》い｜話題《わだい》だった。¦School busing and taking a proactive stance against discrimination were hotly debated topics.¦¦1nl5¦nanbanjin¦nanbanjin¦是正措置",
     "17wm8\t1¦｜絶対安静《ぜったいあんせい》が｜必要《ひつよう》です。¦You should have absolute rest.¦3¦31in¦small_snow¦¦絶対安静",
-    "17wrs\t1¦｜文《ふみ》の｜前後関係《ぜんごかんけい》から｜単語《たんご》の｜意味《いみ》を｜知《し》る。¦Get the meaning of a word from its context.¦3¦1skr¦¦¦前後関係",
+    "17wrs\t1¦｜文《ぶん》の｜前後関係《ぜんごかんけい》から｜単語《たんご》の｜意味《いみ》を｜知《し》る。¦Get the meaning of a word from its context.¦3¦1skr¦¦¦前後関係",
     "17x4k\t1¦なるべく｜姉《ねえ》ちゃんにも｜周《まわ》りにも｜迷惑《めいわく》をかけずに、｜事態《じたい》の｜早期解決《そうきかいけつ》をなんとか｜頼《たの》むぞ。¦I want you to somehow resolve the situation as soon as possible, causing the least amount of trouble for my sister and those around us.¦1¦1mak¦mookeee¦jakov¦早期解決",
     "17x5e\t1¦｜両国間《りょうこくかん》の｜文化交流《ぶんかこうりゅう》が｜進《すす》むにしたがって、｜相互理解《そうごりかい》も｜一段《いちだん》と｜深《ふか》まっていった。¦As cultural exchange continued between the two countries, their mutual understanding became even deeper.¦3¦1ly5¦fcbond¦fcbond¦相互理解",
     "17x7c\t1¦ブラウンさんは｜我々《われわれ》の｜財政《ざいせい》｜上《うえ》の｜相談相手《そうだんあいて》です。¦Mr Brown is our financial adviser.¦1¦482n¦¦Swift¦相談相手",
@@ -161,11 +155,11 @@ export const PIECE: WordsPiece = {
     "17y9e\t1¦くれぐれも｜浄水器《じょうすいき》の｜悪質《あくしつ》｜訪問販売《ほうもんはんばい》｜業者《ぎょうしゃ》や｜無料《むりょう》｜点検商法《てんけんしょうほう》にはご｜注意《ちゅうい》ください。¦Please exercise every caution against cowboy salesmen of water purifiers and fraudulent-test sales.¦¦1lbz¦fcbond¦fcbond¦点検商法",
     "17yps\t1¦｜突貫作業《とっかんさぎょう》だったから、サイズが｜合《あ》わないかもしれません。¦It was a rush job, so it might not be a good fit.¦1¦1mik¦mookeee¦sundown¦突貫作業",
     "17zpw\t1¦あれ？私たちって、もしかして誹謗中傷されてる？¦Huh? Could it be that we are being slandered?¦¦5znqa¦small_snow¦tsp_2¦誹謗中傷されてる",
-    "17zvg\t1¦この｜本《もと》はアメリカの｜風俗習慣《ふうぞくしゅうかん》についての｜本《もと》です。¦This book is on the manners and customs of America.¦1¦4pjb¦¦¦風俗習慣",
+    "17zvg\t1¦この｜本《ほん》はアメリカの｜風俗習慣《ふうぞくしゅうかん》についての｜本《ほん》です。¦This book is on the manners and customs of America.¦1¦4pjb¦¦¦風俗習慣",
     "1804c\t1¦｜彼《かれ》は｜二言三言《ふたことみこと》｜述《の》べると｜行《おこな》ってしまった。¦He said two or three words and left.¦2¦26cl¦¦CK¦二言三言",
     "1805q\t1¦それができない｜人《ひと》はトップには｜不適任者《ふてきにんしゃ》なのである。¦People who can't do that aren't suited for the top.¦3¦1n43¦¦¦不適任者",
     "180jw\t1¦チャルズは｜若《わか》い｜時《とき》に｜放蕩生活《ほうとうせいかつ》に｜耽溺《たんでき》していました。¦Charles lived a life of debauchery when he was young.¦¦36tv¦¦CP¦放蕩生活",
-    "180l0\t1¦｜食糧不足《しょくりょうぶそく》のため｜市《いち》の｜至《いた》る｜所《ところ》で｜暴力沙汰《ぼうりょくざた》が｜突発《とっぱつ》した。¦Violence erupted all over the city because of the food shortages.¦1¦34gh¦¦CK¦暴力沙汰",
+    "180l0\t1¦｜食糧不足《しょくりょうぶそく》のため｜市《し》の｜至《いた》る｜所《ところ》で｜暴力沙汰《ぼうりょくざた》が｜突発《とっぱつ》した。¦Violence erupted all over the city because of the food shortages.¦1¦34gh¦¦CK¦暴力沙汰",
     "180ry\t1¦｜彼《かれ》は｜身分相応《みぶんそうおう》な｜生活《せいかつ》をしている。¦He lives within his means.¦¦27xx¦¦CM¦身分相応な",
     "1816o\t1¦この｜手《て》｜続《つづ》きにはお｜役所仕事《やくしょしごと》がだいぶからんでいます。¦There's a lot of red tape involved in this procedure.¦3¦4qra¦¦CM¦役所仕事",
     "181d2\t1¦ジム・ウォラーが｜営業部《えいぎょうぶ》｜長《なが》のポストの｜有力候補《ゆうりょくこうほ》です。¦Jim Waller is a strong candidate for the post of sales manager.¦2¦4mpn¦¦CN¦有力候補",
@@ -177,7 +171,7 @@ export const PIECE: WordsPiece = {
     "1825e\t1¦さいさき｜良《よ》ければ｜半《なか》ば｜成功《せいこう》。¦Well begun is half done.¦1¦4nbw¦¦CK¦さいさき",
     "1826s\t1¦ころんでこえだめに｜落《お》ち、｜頭《あたま》からどっぷりと｜浸《つ》かってしまった。¦He fell into the cesspool and got covered from head to toe.¦1¦1n6v¦bunbuku¦CK¦どっぷりと",
     "18272\t1¦おやじは｜合間合間《あいまあいま》に｜庭《にわ》いじりをする。¦Father does gardening whenever he gets a chance.¦3¦4viy¦¦¦庭いじり",
-    "1827w\t1¦ハーツ｜社《やしろ》とエイビィス｜社《やしろ》はカーレンタルの｜業界《ぎょうかい》でしのぎを｜削《けず》っている。¦Hertz and Avis are head to head competitors in the car rental business.¦1¦496r¦¦protondonor¦しのぎを削っている",
+    "1827w\t1¦ハーツ｜社《しゃ》とエイビィス｜社《しゃ》はカーレンタルの｜業界《ぎょうかい》でしのぎを｜削《けず》っている。¦Hertz and Avis are head to head competitors in the car rental business.¦1¦496r¦¦protondonor¦しのぎを削っている",
     "182b8\t1¦｜文法《ぶんぽう》なんかくそくらえだ。¦Grammar be hanged.¦3¦1sjv¦¦rul¦くそくらえ",
     "182c2\t1¦｜祖父《そふ》は｜祖母《そぼ》がぽっくり逝ってから｜急《きゅう》に｜老《ふ》け｜込《こ》みました。¦After Grandma's sudden death, Grandpa began to age rapidly.¦1¦1mkt¦mookeee¦CM¦ぽっくり",
     "182fy\t3¦その｜島《しま》の｜飛行場《ひこうじょう》は、｜今《いま》では｜草《くさ》がぼうぼうだ。¦The airfield on the island is now covered with weeds.¦2¦4g3o¦¦orcrist¦ぼうぼう",
@@ -195,5 +189,9 @@ export const PIECE: WordsPiece = {
     "182ww\t1¦あの｜人《ひと》に｜頼《たの》むのはちょっと｜気《き》が｜進《すす》まない。¦I'm rather hesitant about asking him a favor.¦3¦4y26¦small_snow¦Lumi_alt¦気が進まない",
     "182xg\t1¦｜気《き》が｜散《ち》るからテレビを｜消《け》してくれ。¦Turn off the television. I can't concentrate.¦3¦3xf8¦bunbuku¦CK¦気が散る",
     "182xq\t1¦｜最終電車《さいしゅうでんしゃ》に｜遅《おく》れはしないかと｜気《き》が｜気《き》でなっかった。¦I was impatient with fear of missing last train.¦3¦3nkh¦bunbuku¦¦気が気でなっかった",
+    "182y0\t1¦｜彼女《かのじょ》の｜恐怖《きょうふ》は｜非常《ひじょう》なものだったので｜気《き》が｜遠《とお》くなるところだった。¦She was on the verge of fainting out of sheer terror.¦3¦20xh¦¦¦気が遠くなる\t2¦それは｜気《き》が｜遠《とお》くなるような｜計画《けいかく》だ。¦It is a stupendous project.¦3¦4ee9¦bunbuku¦AlanF_US¦気が遠くなる",
+    "18308\t1¦その｜条件《じょうけん》は｜空文《くうぶん》｜化《か》している。¦The treaty is now a dead letter.¦1¦4h78¦¦fekundulo¦化",
+    "1832q\t1¦その｜運河《うんが》は150,000｜重量《じゅうりょう》トンの｜大《おお》きさの｜船《ふね》を｜収容《しゅうよう》できる。¦The canal can accommodate ships as large as 150,000 dead weight tons.¦2¦1n4k¦tatoebane¦¦重量トン",
+    "18330\t1¦先日、パソコンショップでＳＩＭＭの掴み取りをやっていた。いくらなんでもマニアックすぎる。¦I grabbed as much SIMM as possible in the computer shop the other day. Say what you like, it was more than just enthusiasm.¦¦3165¦¦¦いくらなんでも",
   ],
 };

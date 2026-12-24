@@ -354,7 +354,7 @@ export const PIECE: WordsPiece = {
     "ホワンチュー\t\tU#1c5xo\tuk¦huangjiu",
     "ほをすすめる\t歩を進める\ti#14wqc\t¦to walk¦to move forward\t¦to make progress",
     "ほをはく\t哺を吐く\tg#1oyli\tobs¦to be eager to meet someone",
-    "ほん\t本\tC~i#wmhy\t¦book¦volume¦script\t¦this¦present¦current\t¦main¦head¦principal\t¦real¦genuine¦regular",
+    "ほん\t本\tC~i#wmhy^3\t¦book¦volume¦script\t¦this¦present¦current\t¦main¦head¦principal\t¦real¦genuine¦regular",
     "ホン\t\t#nt5i\t¦phon (unit of loudness)",
     "ほん\t品\t#1krse\t¦court rank\tBuddh¦level¦grade\tBuddh¦chapter¦section¦volume",
     "ほんあい\t本藍\t#1p9dz\t¦natural indigo¦true indigo dye",

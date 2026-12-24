@@ -98,7 +98,7 @@ export const PIECE: WordsPiece = {
     "はん\t犯\t#18m2c^0b\t¦perpetrators of (some) crime¦(some type of) crime",
     "はん\t\t#19nw0\tksb¦Mr¦Mrs¦Ms",
     "ハン\t\t#1ce7g\t¦khan (medieval ruler of a Tatary tribe)",
-    "ハン\t翻|飜\t#1oq5o^01b\tmahj¦han¦fan",
+    "ハン\t翻|飜\t#1oq5o^31b\tmahj¦han¦fan",
     "はん\t繁\t#1p3ch\t¦complexity¦frequency¦trouble\tabbr¦traditional Chinese character¦unsimplified Chinese character",
     "はん\t阪\t#1phrs\tabbr¦Osaka",
     "はんあい\t汎愛\ts#14s7k\t¦philanthropy",

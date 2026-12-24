@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 139 of 193, from "0yea". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 139 of 193, from "0yebq". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,10 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0yea2\t1¦むかしむかし、この｜村《むら》におじいさんがいました。¦Once upon a time, there was an old man in this village.¦2¦46dv¦¦CM¦むかしむかし",
-    "0yeac\t1¦｜私《わたし》はこの｜古《ふる》い｜麦藁帽子《むぎわらぼうし》にとても｜愛着《あいちゃく》がある。¦I am very much attached to this old straw hat.¦¦3g64¦bunbuku¦¦麦藁帽子",
-    "0yeam\t1¦わたしたちの｜学校《がっこう》は｜川《かわ》の｜向《む》こう｜側《がわ》にあります。¦Our school is across the river.¦3¦443r¦bunbuku¦CK¦向こう側",
-    "0yeb6\t1¦どうも｜虫歯《むしば》のようです。¦I think I have a decayed tooth.¦2¦4b88¦small_snow¦AlanF_US¦虫歯",
     "0yebq\t1¦｜先生《せんせい》というよりむしろ｜学者《がくしゃ》だ。¦He is not so much a teacher as a scholar.¦4¦31dt¦¦¦むしろ\t1¦｜今日《きょう》はむしろ｜外出《がいしゅつ》したくない。¦I would rather not go out today.¦5¦3ohx¦¦adjusting¦むしろ",
     "0yeca\t1¦｜彼女《かのじょ》はきれいな｜目《め》をしている。¦She has beautiful eyes.¦3¦1zqh¦mookeee¦blay_paul¦目\t2¦ヘレン・ケラーは｜目《め》と｜耳《みみ》と｜口《くち》が｜不自由《ふじゆう》だった。¦Helen Keller was blind, deaf and mute.¦3¦47r8¦tommy__san¦CK¦目\t3¦｜彼《かれ》は｜崇拝《すうはい》の｜眼《め》で｜彼女《かのじょ》を｜眺《なが》めた。¦He regarded her with worship in his eyes.¦1¦27u7¦¦¦眼\t4¦｜壁《かべ》の｜絵《え》が｜彼《か》の｜目《め》に｜留《と》まった。¦His eye fell on the picture on the wall.¦1¦1se6¦¦¦目\t5¦｜彼《かれ》はいろいろと｜不幸《ふこう》な｜目《め》に｜遭《あ》っている。¦He's had many bad experiences.¦1¦2g9r¦mookeee¦CM¦目\t6¦｜若《わか》い｜世代《せだい》の｜人《ひと》たちは、｜物事《ものごと》を｜違《ちが》った｜目《め》で｜見《み》る。¦The younger generation looks at things differently.¦3¦36sx¦¦CK¦目\t7¦｜彼《かれ》は｜絵《え》には｜目《め》が｜利《き》く。¦He has a sharp eye for painting.¦3¦2c3i¦¦¦目\t10¦｜目《め》の｜細《こま》かい｜織《お》りのカーペットが｜一般的《いっぱんてき》には｜価値《かち》が｜高《たか》い。¦Tightly-knit carpets are generally more valuable.¦¦1pp9¦¦CM¦目\t17¦２つ目の角を右に曲がりなさい。¦Turn right at the second corner.¦2¦51qk¦e4zh1nmcz¦CK¦目",
     "0yede\t1¦｜日本《にほん》は｜戦後《せんご》｜目覚《めざ》ましい｜産業《さんぎょう》の｜進歩《しんぽ》をとげた。¦Japan achieved a remarkable development in industrial technology after the war.¦3¦2mh0¦¦¦目覚ましい\t1¦｜近年《きんねん》における｜医学《いがく》の｜進歩《しんぽ》はめざましい。¦Recent advances in medicine are remarkable.¦3¦3uq2¦bunbuku¦Zifre¦めざましい",
@@ -81,14 +77,14 @@ export const PIECE: WordsPiece = {
     "0yf74\t1¦｜彼《かれ》はよく｜夜更《よふ》かしをする。¦He often stays up late at night.¦3¦2d5z¦bunbuku¦CK¦夜更かし\t1¦そんなに｜夜《よる》ふかしをするべきではない。¦You ought not to sit up so late.¦4¦4dky¦¦¦夜ふかし",
     "0yf7e\t1¦｜我々《われわれ》は｜夜更《よふ》けまで｜語《かた》り｜合《あ》った。¦We talked late into the night.¦1¦3z55¦small_snow¦CK¦夜更け",
     "0yf7o\t1¦｜春《はる》の｜雨《あめ》が｜花《はな》に｜生気《せいき》をよみがえらせた。¦A spring rain revived the flower.¦4¦35wn¦¦¦よみがえらせた\t2¦｜昔《むかし》の｜懐《なつ》かしい｜思《おも》い｜出《で》が｜次々《つぎつぎ》と｜私《わたし》の｜胸《むね》によみがえった。¦Memories of the good old days came flooding back one after another.¦1¦31wb¦bunbuku¦CK¦よみがえった\t2¦｜彼女《かのじょ》の｜顔《かお》が｜記憶《きおく》にまざまざとよみがえった。¦Her face came back vividly to my memory.¦1¦20z6¦KK_kaku_¦¦よみがえった",
-    "0yf92\t1¦この｜本《もと》は｜面白《おもしろ》い｜読《よ》み｜物《もの》です。¦This book makes pleasant reading.¦3¦4pe9¦mookeee¦¦読み物",
+    "0yf92\t1¦この｜本《ほん》は｜面白《おもしろ》い｜読《よ》み｜物《もの》です。¦This book makes pleasant reading.¦3¦4pe9¦mookeee¦¦読み物",
     "0yf9m\t1¦これらの｜話《はなし》は｜代々《だいだい》｜語《かた》りつがれてきた。¦These tales have been passed on from generation to generation.¦4¦4o03¦¦CM¦代々\t1¦この｜伝統《でんとう》は｜代々《だいだい》｜受《う》け｜継《つ》がれている。¦This tradition has been passed down from generation to generation.¦1¦4q20¦tommy__san¦CK¦代々",
     "0yfa6\t1¦｜彼《かれ》は｜疲《つか》れたので｜壁《かべ》に｜寄《よ》りかかった。¦He leaned against the wall as he was tired.¦1¦25qy¦¦¦寄りかかった\t1¦｜彼《かれ》は｜手《て》すりに｜寄《よ》りかかっていました。¦He was leaning against the rail.¦3¦28mw¦¦CK¦寄りかかっていました\t2¦｜彼《かれ》にはあなたがよりかかれる｜丈夫《じょうぶ》な｜肩《かた》がある。¦He has a strong shoulder for you to lean on.¦¦2ju0¦¦CK¦よりかかれる",
     "0yfb0\t1¦｜我々《われわれ》はお｜互《たが》いに｜喜《よろこ》びをわかちあった。¦We partook in each other's joy.¦1¦3zlz¦¦Swift¦喜び",
     "0yfba\t1¦｜世論《よろん》は｜非常《ひじょう》に｜重要《じゅうよう》である。¦Public opinion counts for much.¦3¦32lk¦¦¦世論",
     "0yfbu\t1¦その｜弱々《よわよわ》しい｜患者《かんじゃ》は｜胃癌《いがん》に｜苦《くる》しんでいる。¦The feeble patient is suffering from stomach cancer.¦¦4ho5¦¦¦弱々しい\t1¦｜彼女《かのじょ》は｜弱々《よわよわ》しい｜声《こえ》で｜話《はな》した。¦She spoke in a weak voice.¦2¦1wjy¦¦CM¦弱々しい",
     "0yfds\t1¦｜彼《かれ》はその｜理屈《りくつ》がわからないほどばかではない。¦He is too wise not to see the reason.¦1¦2eni¦¦¦理屈",
-    "0yfe2\t1¦｜政府《せいふ》｜役人《やくにん》の｜豪邸《ごうてい》が｜略奪《りゃくだつ》された。¦A government official's stately mansion was looted.¦1¦32ds¦mookeee¦CM¦略奪\t1¦トムによって、メアリー｜様《よう》は｜利益《りえき》を｜約束《やくそく》する｜略奪《りゃくだつ》の｜尊師《そんし》の｜一《ひと》つしかありません。¦According to Tom, Mary is just a predatory guru who promises gain.¦1¦1ohp¦¦¦略奪",
+    "0yfe2\t1¦｜政府《せいふ》｜役人《やくにん》の｜豪邸《ごうてい》が｜略奪《りゃくだつ》された。¦A government official's stately mansion was looted.¦1¦32ds¦mookeee¦CM¦略奪\t1¦トムによって、メアリー｜様《さま》は｜利益《りえき》を｜約束《やくそく》する｜略奪《りゃくだつ》の｜尊師《そんし》の｜一《ひと》つしかありません。¦According to Tom, Mary is just a predatory guru who promises gain.¦1¦1ohp¦¦¦略奪",
     "0yfew\t1¦この｜件《けん》についてのあなたのお｜求《もと》めを｜了承《りょうしょう》します。¦Your request of this matter has been accepted.¦2¦4rf2¦¦¦了承\t1¦｜振込《ふりこみ》｜手数料《てすうりょう》はお｜客様《きゃくさま》のご｜負担《ふたん》となりますのでご｜了承《りょうしょう》ください。¦The customer is responsible for bank transfer processing fees. We thank you for your understanding.¦1¦1rgl8¦tommy_san¦jea310¦了承",
     "0yfg0\t1¦｜性能《せいのう》のよさとデザインの｜優美《ゆうび》さが｜両々《りょうりょう》｜相《あい》まって｜本機《ほんき》｜種《たね》の｜声価《せいか》を｜高《たか》めてきた。¦The high performance and the elegant design of this model have combined to give it a high reputation.¦1¦1mm3¦¦papabear¦両々",
     "0yfhe\t1¦各種の性格類型が概略図の形で図１に示されている。¦The different character typologies are represented schematically in figure one.¦1¦3ygf¦¦SoleilDJ¦類型",
@@ -107,7 +103,7 @@ export const PIECE: WordsPiece = {
     "0yfp6\t1¦わが｜家《や》の｜近《ちか》くに｜教会《きょうかい》がある。¦There is a church near my house.¦4¦4468¦¦CK¦わが家",
     "0yfpg\t1¦｜宇宙飛行士《うちゅうひこうし》｜達《たち》は｜自然《しぜん》と｜湧《わ》き｜起《お》こった｜拍手《はくしゅ》で｜迎《むか》えられた。¦The astronauts were greeted with spontaneous applause.¦1¦42hz¦¦CK¦湧き起こった",
     "0yfpq\t1¦｜地面《じめん》から｜水《みず》が｜沸《わ》き｜出《で》ている。¦The water is welling up from the ground.¦2¦2pv3¦small_snow¦sundown¦沸き出ている\t2¦その｜女《おんな》の｜子《こ》の｜目《め》から｜涙《なみだ》がわきでた。¦Tears welled up in the girl's eyes.¦2¦4hkh¦¦CM¦わきでた\t3¦｜人間《にんげん》の｜胸《むね》に｜希望《きぼう》は｜永遠《えいえん》にわき｜出《で》る。¦Hope springs eternal in the human breast.¦2¦33ds¦¦¦わき出る",
-    "0yfq0\t1¦｜彼女《かのじょ》はお｜茶《ちゃ》を｜入《い》れる｜前《まえ》にお｜湯《ゆ》が｜沸《わ》くまで｜待《ま》った。¦She waited until the water boiled before making the tea with it.¦2¦1ztg¦¦¦沸く\t1¦｜薬缶《やかん》のお｜湯《ゆ》が｜沸《わ》いている。¦The kettle is boiling.¦2¦1pbj¦bunbuku¦CK¦沸いている\t2¦｜勝利《しょうり》の｜知《し》らせに｜国中《くにじゅう》が｜喜《よろこ》びに｜沸《わ》いた。¦On hearing of the victory, the whole nation shouted for joy.¦2¦35k0¦tommy__san¦CM¦沸いた\t2¦｜市《いち》の｜産業《さんぎょう》はみんな｜好景気《こうけいき》に｜沸《わ》いている。¦All the industries in the city are booming.¦2¦3lxa¦¦¦沸いている",
+    "0yfq0\t1¦｜彼女《かのじょ》はお｜茶《ちゃ》を｜入《い》れる｜前《まえ》にお｜湯《ゆ》が｜沸《わ》くまで｜待《ま》った。¦She waited until the water boiled before making the tea with it.¦2¦1ztg¦¦¦沸く\t1¦｜薬缶《やかん》のお｜湯《ゆ》が｜沸《わ》いている。¦The kettle is boiling.¦2¦1pbj¦bunbuku¦CK¦沸いている\t2¦｜勝利《しょうり》の｜知《し》らせに｜国中《くにじゅう》が｜喜《よろこ》びに｜沸《わ》いた。¦On hearing of the victory, the whole nation shouted for joy.¦2¦35k0¦tommy__san¦CM¦沸いた\t2¦｜市《し》の｜産業《さんぎょう》はみんな｜好景気《こうけいき》に｜沸《わ》いている。¦All the industries in the city are booming.¦2¦3lxa¦¦¦沸いている",
     "0yfq5\t2¦｜彼女《かのじょ》の｜目《め》には｜涙《なみだ》が｜湧《わ》きあふれていた。¦Her eyes gushed with tears.¦1¦20g4¦¦¦湧き\t3¦いざとなれば｜勇気《ゆうき》が｜湧《わ》いてくる。¦Your courage will come out in a crisis.¦1¦4wsw¦¦¦湧いて\t3¦｜新鮮《しんせん》な｜伊勢《いせ》エビを｜見《み》たら、｜食欲《しょくよく》がわいた。¦The sight of fresh lobster gave me an appetite.¦1¦342i¦¦¦わいた\t4¦｜肉《にく》にはウジがわいていた。¦The meat was crawling with maggots.¦4¦2mwk¦¦CM¦わいていた",
     "0yfqa\t2¦ここでの｜問題《もんだい》は、｜社会《しゃかい》のトレンドを｜概観《がいかん》できるような｜枠組《わくぐ》みを｜創出《そうしゅつ》することである。¦The question here is one of creating the framework with which we can outline the social trend.¦1¦4tc1¦¦shekitten¦枠組み",
     "0yfqk\t1¦お｜互《たが》いに｜利益《りえき》の｜分《わ》け｜前《まえ》にあずかることにしよう。¦Let's agree to share in the profits.¦¦4vaa¦¦CK¦分け前",
@@ -138,12 +134,16 @@ export const PIECE: WordsPiece = {
     "0yg46\t1¦それはもっと｜低温《ていおん》で｜保存《ほぞん》しなさい。¦Keep it at a lower temperature.¦1¦4egk¦¦CK¦低温",
     "0yg64\t1¦この｜靴《くつ》はきつすぎてはけない。¦These shoes are too tight to get into.¦3¦4rhz¦¦Jesse¦はけない\t1¦｜彼《かれ》はジーンズをはいていた。¦He had jeans on.¦3¦2fo0¦¦CK¦はいていた",
     "0yg6o\t1¦｜彼女《かのじょ》の｜亡夫《ぼうふ》はピアニストであった。¦Her late husband was a pianist.¦3¦20hl¦¦CM¦亡夫",
-    "0yg7i\t1¦｜二《に》｜羽《わ》のからすが｜空《そら》を｜飛《と》んでいます。¦Two crows are flying in the sky.¦2¦2n0z¦¦CM¦羽\t1¦｜大《おお》きな｜森《もり》に、｜白《しろ》と｜黒《くろ》の｜小《ちい》さなうさぎが2｜羽《わ》｜住《す》んでいました。¦Two small rabbits, a white rabbit and a black rabbit, lived in a large forest.¦2¦7k85f¦small_snow¦Hybrid¦羽",
+    "0yg7i\t1¦｜二《に》｜羽《はね》のからすが｜空《そら》を｜飛《と》んでいます。¦Two crows are flying in the sky.¦2¦2n0z¦¦CM¦羽\t1¦｜大《おお》きな｜森《もり》に、｜白《しろ》と｜黒《くろ》の｜小《ちい》さなうさぎが2｜羽《はね》｜住《す》んでいました。¦Two small rabbits, a white rabbit and a black rabbit, lived in a large forest.¦2¦7k85f¦small_snow¦Hybrid¦羽",
     "0ygb4\t1¦｜毎朝《まいあさ》｜彼女《かのじょ》の｜歌声《うたごえ》が｜聞《き》こえてくる。¦You can hear her singing every morning.¦3¦1qr8¦¦CH¦歌声",
     "0ygbe\t1¦昭和天皇が靖国神社で７５年までに戦後計８回参拝した。¦In the post-War period, up until 1975, Emperor Showa prayed at the Yasukuni Shrine a total of 8 times.¦1¦1mnb¦¦papabear¦戦後",
     "0ygdc\t1¦｜演奏《えんそう》は｜終《お》わりかけていた。¦The performance was almost over.¦1¦41nm¦tommy__san¦CK¦演奏\t1¦｜楽団《がくだん》は｜行進曲《こうしんきょく》を｜何《なに》｜曲《きょく》か｜演奏《えんそう》した。¦The band played several marches.¦1¦3y2n¦¦CK¦演奏した",
     "0ygf0\t1¦｜学校《がっこう》では｜学園《がくえん》｜音楽祭《おんがくさい》の｜準備《じゅんび》をしています。¦My school is getting ready for the campus music festival.¦2¦3yci¦¦Zifre¦音楽祭",
     "0ygg4\t1¦まもなく｜音楽《おんがく》コンクールがあります。¦We will have a music contest soon.¦4¦46or¦bunbuku¦CC¦音楽コンクール",
     "0ygh8\t1¦あいつ、｜自分《じぶん》が｜音痴《おんち》だってこと｜知《し》らないんだよ。¦He doesn't realise that he's tone deaf.¦¦1ncq¦small_snow¦BE¦音痴",
+    "0ygnc\t1¦｜彼女《かのじょ》は｜近代音楽《きんだいおんがく》の｜典型的《てんけいてき》な｜例《れい》を｜挙《あ》げた。¦She took a typical example of modern music.¦¦1xrm¦¦¦近代音楽",
+    "0ygoq\t1¦｜最近《さいきん》、｜銀行《ぎんこう》の｜貸《か》し｜渋《しぶ》りで｜倒産《とうさん》する｜会社《かいしゃ》が｜増《ふ》えている。¦A lot of companies are going under lately because banks are so tight with their money.¦1¦3nqu¦¦CK¦貸し渋り",
+    "0ygpu\t1¦｜彼《かれ》は｜思《おも》い｜違《ちが》いをしているらしい。¦It appears that he is mistaken.¦3¦2a6b¦¦CH¦思い違い",
+    "0ygqe\t1¦｜静《しず》かな｜水面《すいめん》は、｜鏡《かがみ》のように｜彼女《かのじょ》の｜顔立《かおだ》ちを｜映《うつ》し｜出《だ》していた。¦The calm surface reflected her features like a mirror.¦1¦31zi¦KK_kaku_¦Dejo¦映し出していた\t1¦｜月《つき》が｜湖《みずうみ》に｜映《うつ》し｜出《だ》されていた。¦The moon was reflected in the lake.¦2¦3rjz¦¦sundown¦映し出されていた\t3¦｜手《て》は｜我々《われわれ》の｜内《うち》なる｜感情《かんじょう》を｜明《あき》らかに｜映《うつ》し｜出《だ》す。¦Hands reveal our inward emotions.¦1¦36ow¦¦¦映し出す\t3¦｜子供《こども》は｜家族《かぞく》の｜雰囲気《ふんいき》を｜映《うつ》し｜出《だ》す。¦Children reflect the family atmosphere.¦1¦3m1x¦¦¦映し出す",
   ],
 };

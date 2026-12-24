@@ -370,7 +370,7 @@ export const PIECE: WordsPiece = {
     "ハヌカー\t\t#1oom4\t¦Hanukkah¦Chanukah¦Festival of Lights",
     "はぬけ\t歯抜け|歯脱け\t#11xvy^01\t¦having missing teeth¦toothlessness",
     "はぬけ\t羽抜け\t#1oars\t¦molting¦moulting",
-    "はね\t羽|羽根\tC~ni18#p42o\t¦feather¦plume¦down\t¦wing\t¦blade (of a fan, propeller, etc.)\t¦shuttlecock (in badminton)",
+    "はね\t羽|羽根\tC~ni18#p42o^30\t¦feather¦plume¦down\t¦wing\t¦blade (of a fan, propeller, etc.)\t¦shuttlecock (in badminton)",
     "はね\t跳ね|撥ね\t~m40#un3e^01\t¦(a) jump\t¦splashes (usu. of mud)\t¦upward turn at the bottom (e.g. of a vertical stroke of a kanji or of a hairdo)\t¦close (e.g. of a theatrical performance)¦breakup",
     "ハネ\t\t~m40#un3e\t¦(a) jump\t¦splashes (usu. of mud)\t¦upward turn at the bottom (e.g. of a vertical stroke of a kanji or of a hairdo)\t¦close (e.g. of a theatrical performance)¦breakup",
     "はね\t刎\t#xj3u^0b\tarch¦counter for helmets, etc.",

@@ -482,7 +482,7 @@ export const PIECE: WordsPiece = {
     "でわ\t出羽\t#1ozcz\thist¦Dewa (former province located in present-day Yamagata and Akita prefectures)",
     "でわでわ\t\t#1p8w3\tcol¦then¦well¦so\tcol¦bye then¦bye bye",
     "でわのかみ\t出羽守\t#1p8jf\thist¦director of Dewa province\tsl,joc¦person who frequently makes comparisons with other countries, industries, etc. when complaining about an issue or situation",
-    "でん\t伝\t#uwiu\t¦legend¦tradition\t¦biography¦life\t¦method¦way\t¦horseback transportation and communication relay system used in ancient Japan",
+    "でん\t伝\t#uwiu^3\t¦legend¦tradition\t¦biography¦life\t¦method¦way\t¦horseback transportation and communication relay system used in ancient Japan",
     "デン\tＤＥＮ\t#1ou6f\t¦den¦small room",
     "デン\t\t#1ou6v\t¦den¦wild animal dwelling\t¦den (e.g. of thieves)¦hiding place¦hideout\t¦den¦small snug room",
     "でん\t殿\t#1pamo^0b\t¦hall",

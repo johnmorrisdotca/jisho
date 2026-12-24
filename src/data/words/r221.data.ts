@@ -667,7 +667,7 @@ export const PIECE: WordsPiece = {
     "にわづめ\t庭詰\t#1joew\tBuddh¦waiting in front of a temple to be accepted for training (in Zen Buddhism)",
     "ニワトコ\t\tU#zdo8\tuk¦red-berried elder (Sambucus racemosa subsp. sieboldiana)¦Japanese elderberry",
     "にわとこ\t接骨木|庭常\tU#zdo8^02\tuk¦red-berried elder (Sambucus racemosa subsp. sieboldiana)¦Japanese elderberry",
-    "にわとり\t鶏\tC~ni14#quta\t¦chicken (Gallus gallus domesticus)¦domestic chicken\t¦chicken meat",
+    "にわとり\t鶏\tC~ni14#quta^3\t¦chicken (Gallus gallus domesticus)¦domestic chicken\t¦chicken meat",
     "ニワトリ\t\tC~ni14#quta\t¦chicken (Gallus gallus domesticus)¦domestic chicken\t¦chicken meat",
     "にわとりごや\t鶏小屋\t#1i1c8\t¦henhouse¦chicken coop",
     "にわど\t庭土\t#1iztc\t¦garden soil¦soil used in a garden",

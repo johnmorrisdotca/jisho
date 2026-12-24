@@ -624,7 +624,7 @@ export const PIECE: WordsPiece = {
     "し\t詩\tC~n04#15d5q\t¦poem¦poetry¦verse\t¦Chinese poem",
     "し\t氏\tC~n07#1918q^0b\thon¦Mr¦Mrs¦Ms\t¦clan\thon¦he¦him\thon¦counter for people",
     "し\t誌\tC~n09#s4te^0b\tabbr¦magazine¦journal",
-    "し\t市\tC~i#s1bu\t¦city",
+    "し\t市\tC~i#s1bu^3\t¦city",
     "し\t巳\tC~i#wr5g\t¦the Snake (sixth sign of the Chinese zodiac)¦the Serpent\tobs¦hour of the Snake (around 10am, 9-11am, or 10am-12 noon)\tobs¦south-southeast\tobs¦fourth month of the lunar calendar",
     "し\t史\tC~s#18lms\t¦history",
     "し\t\tC~s#18q28\t¦and¦besides¦moreover\t¦because¦since\t¦the thing is¦for one thing",

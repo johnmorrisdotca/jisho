@@ -357,7 +357,7 @@ export const PIECE: WordsPiece = {
     "かい\t下意\t#pdys\t¦the feelings of the people",
     "かい\t改\t#17a1q^0b\t¦revision",
     "かい\t解\t#18i80\tmath¦solution (of an equation, inequality, etc.)¦root (e.g. of a polynomial)\t¦solution (to a given problem)¦answer\t¦explanation¦interpretation",
-    "かい\t界\t#18m3g^0b\t¦community¦circles¦world\tbiol¦kingdom\tgeol¦erathem\t¦field (electrical)",
+    "かい\t界\t#18m3g^3b\t¦community¦circles¦world\tbiol¦kingdom\tgeol¦erathem\t¦field (electrical)",
     "カイ\tΧ|χ\t#1alc6^01\t¦chi",
     "かい\t戒\t#1cnay\tBuddh¦admonition¦commandment\t¦sila (precept)",
     "かい\t快\t#1iapq\t¦pleasure¦delight¦enjoyment\tabbr¦rapid (train)",

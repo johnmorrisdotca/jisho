@@ -265,7 +265,7 @@ export const PIECE: WordsPiece = {
     "みうけきん\t身請け金|身請金\t#196rw^01\t¦money needed to buy a geisha or prostitute out of bondage",
     "みうり\t身売り\ts~m40#10k9u\t¦selling oneself (into bondage; esp. of a prostitute)\t¦selling out (to a competitor)¦selling off",
     "みこすりはん\tみこすり半|三擦り半\t#1pfia^01\tsl¦premature ejaculation",
-    "みこと\t尊|命\t#ye0c^01\t¦Lord¦Highness\tarch,derog¦you",
+    "みこと\t尊|命\t#ye0c^31\t¦Lord¦Highness\tarch,derog¦you",
     "みこと\t御言|命\t#10ba8^01\thon¦the spoken words of the emperor or a noble",
     "みこと\t三言\t#177fk\t¦three words",
     "ミストレス\t\t#1hda4\t¦mistress",

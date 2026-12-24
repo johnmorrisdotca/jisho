@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 165 of 193, from "170bq". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 165 of 193, from "170dy". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,11 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "170bq\t1¦｜私達《わたしたち》はみんな｜夜遅《よるおそ》くまで｜働《はたら》くのに｜慣《な》れっこになっている。¦We are all accustomed to working late at night.¦3¦391j¦¦CK¦慣れっこ",
-    "170c0\t1¦｜彼《かれ》が｜無実《むじつ》であることは｜間違《まちが》いない。¦That he is innocent is quite certain.¦¦2k69¦¦¦間違いない\t1¦この｜列車《れっしゃ》に｜間違《まちが》いないですか。¦Are you sure this is the right train?¦3¦4p43¦bunbuku¦CK¦間違いない\t2¦｜彼《かれ》なら｜間違《まちが》いない。¦He can be trusted.¦3¦2jxd¦bunbuku¦CK¦間違いない",
-    "170d4\t1¦｜健康上《けんこうじょう》の｜理由《りゆう》で｜仕事《しごと》を｜辞《や》めます。¦I'll quit my job for the sake of my health.¦1¦3rdh¦¦CK¦健康上の",
-    "170de\t1¦チューリップは、｜私《わたし》たちの｜県《けん》の｜県花《けんか》です。¦Tulips are our prefecture's official flower.¦2¦4clb¦¦orcrist¦県花",
-    "170do\t1¦｜天気《てんき》はテスト｜飛行《ひこう》にとって｜好条件《こうじょうけん》のように｜思《おも》えた。¦The weather seemed favorable for the test flight.¦1¦2ojh¦¦CM¦好条件",
     "170dy\t1¦｜高金利《こうきんり》で｜金《かね》を｜借《か》りた。¦We borrowed money at high interest.¦3¦3pnk¦¦¦高金利",
     "170ei\t1¦｜国際連盟《こくさいれんめい》は｜平和《へいわ》に｜寄与《きよ》しなかった。¦The League of Nations did not make for peace.¦1¦3pit¦¦¦国際連盟",
     "170es\t1¦｜国民党《こくみんとう》は、｜簡潔《かんけつ》に｜言《い》うと、｜政治《せいじ》が｜崩壊《ほうかい》する｜前《まえ》に｜政府《せいふ》を｜離脱《りだつ》する｜必要《ひつよう》があった。¦The People's party, to put it briefly, needed to leave the government before the government fell.¦1¦3phw¦¦¦国民党",
@@ -105,11 +100,11 @@ export const PIECE: WordsPiece = {
     "171kg\t1¦｜難民《なんみん》がごみごみした｜裏町《うらまち》に｜住《す》んでいました。¦The refugees were living in a narrow, squalid backstreet.¦2¦1lgv¦fcbond¦fcbond¦ごみごみ",
     "171kq\t1¦｜小鳥《ことり》の｜囀《さえず》りが｜聞《き》こえます。¦We can hear the bird sing.¦¦3jsm¦KK_kaku_¦Manfredo¦囀り",
     "171l0\t1¦さしあたって、ここで｜待《ま》つべきです。¦We should wait here for the moment.¦4¦4nb4¦¦CK¦さしあたって",
-    "171la\t1¦こんなにすばらしい｜本《もと》を｜書《か》くとは、｜著者《ちょしゃ》はさぞかしりっぱな｜学者《がくしゃ》だろう。¦What a good scholar the author must be to write such a splendid book!¦2¦4ns5¦bunbuku¦CM¦さぞかし",
+    "171la\t1¦こんなにすばらしい｜本《ほん》を｜書《か》くとは、｜著者《ちょしゃ》はさぞかしりっぱな｜学者《がくしゃ》だろう。¦What a good scholar the author must be to write such a splendid book!¦2¦4ns5¦bunbuku¦CM¦さぞかし",
     "171lu\t2¦さてはまた｜帰《かえ》ってきたね。¦So you are back again.¦4¦4n95¦¦CC¦さては",
     "171m4\t1¦｜急《いそ》ぎなさい、さもなければ｜遅《おく》れますよ。¦Make haste, or you will be late.¦3¦3wul¦mookeee¦AlanF_US¦さもなければ",
     "171me\t1¦なあに、しがないサラリーマンですよ。¦Me? I'm a plain old salaryman.¦5¦49tq¦¦RoyalBee¦しがない",
-    "171mo\t1¦｜本《もと》をしこたま｜持《も》っている。¦He has books galore.¦4¦1qzl¦¦shekitten¦しこたま",
+    "171mo\t1¦｜本《ほん》をしこたま｜持《も》っている。¦He has books galore.¦4¦1qzl¦¦shekitten¦しこたま",
     "171n8\t1¦｜全員《ぜんいん》、｜死者《ししゃ》にしばし｜黙《もく》とうを｜捧《ささ》げた。¦The whole company stood in silence for a few moments, as a tribute to the dead.¦¦30o6¦¦CK¦しばし",
     "171ni\t1¦｜彼女《かのじょ》はしまいには｜入院《にゅういん》するはめになった。¦She ended up in the hospital.¦3¦1zlq¦¦CK¦しまいに",
     "171o2\t1¦｜彼女《かのじょ》は｜門《もん》のところにしゃがみこんだ。¦She crouched down by the gate.¦2¦1uqk¦bunbuku¦CK¦しゃがみこんだ",
@@ -218,6 +213,12 @@ export const PIECE: WordsPiece = {
     "172pk\t1¦｜彼女《かのじょ》は｜背《せ》が｜高《たか》く、ほっそりとした｜金髪《きんぱつ》の｜女性《じょせい》だった。¦She was a tall, slender blonde.¦3¦1vkc¦bunbuku¦CK¦ほっそりと",
     "172pu\t1¦私は１日中街をほっつき歩いた。¦I wandered about the streets all day.¦1¦3h0m¦¦marcelostockle¦ほっつき",
     "172q4\t1¦お｜手伝《てつだ》いさんは｜毎日《まいにち》の｜家事《かじ》にはほとほとうんざりしていた。¦The maid was dead tired of her household chores.¦3¦4v6y¦¦¦ほとほと",
-    "172qe\t1¦｜雲《くも》が｜空《から》にぽっかりと｜浮《う》かんでいた。¦A cloud floated across the sky.¦2¦424g¦bunbuku¦CK¦ぽっかりと",
+    "172qe\t1¦｜雲《くも》が｜空《そら》にぽっかりと｜浮《う》かんでいた。¦A cloud floated across the sky.¦2¦424g¦bunbuku¦CK¦ぽっかりと",
+    "172qy\t1¦｜彼《かれ》は｜僕《ぼく》の｜肩《かた》をぽつんとたたいた。¦He patted me on the shoulder.¦1¦2546¦¦CK¦ぽつんと",
+    "172ri\t1¦まさかの｜時《とき》の｜友《とも》こそ｜真《しん》の｜友《とも》。¦A friend in need is a friend indeed.¦4¦46zf¦¦Zifre¦まさかの時\t1¦まさかのときに｜備《そな》えて｜貯蓄《ちょちく》せよ。¦Keep something for a rainy day.¦1¦46zg¦small_snow¦CM¦まさかのとき",
+    "172rs\t1¦｜私《わたし》はギターを｜弾《はじ》くことはできない。ましてやバイオリンは｜弾《はじ》けない。¦I can't play the guitar, much less the violin.¦1¦3gcd¦¦jakov¦ましてや",
+    "172s2\t1¦｜母《はは》は｜私《わたし》に｜真《ま》っ｜白《しろ》いドレスを｜作《つく》ってくれた。¦Mother made me a pure white dress.¦4¦1s0h¦¦CM¦真っ白い",
+    "172sm\t1¦｜凍結《とうけつ》した｜道路《どうろ》が｜日光《にっこう》を｜浴《あ》びてまばゆく｜光《ひか》った。¦The icy road sparkled in the sunlight.¦1¦2nxn¦KK_kaku_¦CM¦まばゆく",
+    "172sw\t1¦｜私《わたし》の｜妻《つま》は｜料理《りょうり》がまるきりへたです。¦My wife is anything but a good cook.¦3¦3i8d¦¦¦まるきり",
   ],
 };

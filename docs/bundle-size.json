@@ -24,9 +24,9 @@
       "gzip": 3685,
       "chunks": {
         "count": 199,
-        "minified": 15956253,
-        "gzip": 3983498,
-        "largestGzip": 22202
+        "minified": 15955357,
+        "gzip": 3982951,
+        "largestGzip": 22191
       }
     },
     "./grades": {
@@ -56,22 +56,22 @@
       }
     },
     "./words": {
-      "minified": 71434,
-      "gzip": 22783,
+      "minified": 71500,
+      "gzip": 22811,
       "chunks": {
         "count": 645,
-        "minified": 68388225,
-        "gzip": 15378708,
-        "largestGzip": 951888
+        "minified": 68394536,
+        "gzip": 15381710,
+        "largestGzip": 954862
       }
     },
     "./words-common": {
-      "minified": 3049167,
-      "gzip": 951855
+      "minified": 3055986,
+      "gzip": 954825
     },
     "./words-common-extra": {
-      "minified": 33782,
-      "gzip": 11938
+      "minified": 33879,
+      "gzip": 11983
     }
   }
 }

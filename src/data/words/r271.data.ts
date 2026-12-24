@@ -524,7 +524,7 @@ export const PIECE: WordsPiece = {
     "ほとおりぼし\t星宿|ほとおり星\t#11jm2^01\tastron¦constellation\tarch,astron¦mansion (any of the Chinese constellations used to divide the ecliptic into 28 positions)\tastron¦Chinese \"star\" constellation (one of the 28 mansions)",
     "ほとぎ\t缶\t#1aqte\t¦fat-bodied, small-mouthed earthenware jar for carrying water\t¦water vessel used for a baby's first bath",
     "ほとぎへん\t缶偏\t#1aqto\t¦kanji \"jar\" radical at left",
-    "ほとけ\t仏\tC~i#w6rk\t¦Buddha¦Shakyamuni\t¦Buddhist image¦figure of Buddha\t¦the dead¦dead person¦departed soul\t¦merciful person",
+    "ほとけ\t仏\tC~i#w6rk^3\t¦Buddha¦Shakyamuni\t¦Buddhist image¦figure of Buddha\t¦the dead¦dead person¦departed soul\t¦merciful person",
     "ホトケ\t仏\t#w6rk^2\t¦Buddha¦Shakyamuni\t¦Buddhist image¦figure of Buddha\t¦the dead¦dead person¦departed soul\t¦merciful person",
     "ほとけがお\t仏顔\t#w6vg\t¦gentle face",
     "ほとけぎ\t仏気\t#w6w0\t¦compassionate heart",

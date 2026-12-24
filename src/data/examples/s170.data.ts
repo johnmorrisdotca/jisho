@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 171 of 193, from "18f". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 171 of 193, from "18fi". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,12 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "18f38\t1¦このクラブはライブバンドですか、ＤＪですか。¦Is there a live band or a DJ in this club?¦5¦4spu¦¦CK¦ＤＪ",
-    "18f7o\t1¦ドップラー｜効果《こうか》はまた、｜一般《いっぱん》に｜光《ひかり》と｜放射《ほうしゃ》エネルギーにおいても｜見《み》られる。¦The Doppler effect is also observed with light and with radiant energy in general.¦1¦4auc¦¦CM¦ドップラー効果",
-    "18fco\t1¦ノルマン人は１０６６年にイングランドを征服した。¦The Normans conquered England in 1066.¦1¦4979¦wat¦CN¦ノルマン人",
-    "18fem\t1¦バッターのイチローは、目の覚めるような２塁打を打った。¦Ichiro hit an eye-popping double.¦1¦48r0¦¦orcrist¦バッター",
-    "18fh4\t1¦きみの｜意見《いけん》は｜私《わたし》にとって｜取《と》るに｜足《た》りない。¦Your opinion means nothing to me.¦3¦4ubj¦¦voxbubnya¦取るに足りない",
-    "18fhy\t1¦ほふく前進はもっと素早くゴキブリのように這え！¦Crawl forward is done much more agilely - scuttle like a cockroach!¦¦1m73¦fcbond¦fcbond¦ほふく前進",
     "18fii\t1¦そのあたりは、｜一面《いちめん》に｜割《わ》れたガラスで｜埋《う》もれているんですって。¦The place is deep in broken glass.¦2¦4ko7¦¦¦そのあたり",
     "18fj2\t1¦そこらへんは、｜男子《だんし》と｜女子《じょし》とでは｜違《ちが》うんだってば。¦Obviously that's different for men and women.¦3¦1luy¦fcbond¦fcbond¦そこらへん",
     "18fkg\t1¦｜彼《かれ》とはツーと｜言《い》えばカーの｜仲《なか》だよ。｜以心伝心《いしんでんしん》の｜仲《なか》とでも｜言《い》っておこう。¦He and I have a near-telepathic understanding of each other. No sooner does one of us say something than the other is already responding.¦2¦2k08¦bunbuku¦CM¦ツーと言えばカー",
@@ -35,7 +29,7 @@ export const PIECE: WordsPiece = {
     "18gs2\t1¦その｜子《こ》は｜猫《ねこ》をボール｜箱《ばこ》の｜中《なか》へ｜閉《と》じ｜込《こ》めた。¦That child shut up a cat in the carton.¦3¦538i¦mookeee¦¦ボール箱",
     "18guk\t1¦今日、朝一でポートレートの予約が入っているんだが・・・どうだ？試しにやってみるか？¦First thing today there's an appointment for a portrait ... what do you say? Will you try doing it as a test?¦3¦1m8n¦fcbond¦fcbond¦ポートレート",
     "18gvo\t1¦私はポップコーンを２袋買った。¦I bought two bags of popcorn.¦2¦3emt¦bunbuku¦CK¦ポップコーン",
-    "18gxw\t1¦｜警棒《けいぼう》で｜空《から》をなぐりつけ、よろめいて｜体勢《たいせい》をたてなおしたガードマンは、｜自分《じぶん》に｜向《む》かって｜突進《とっしん》してくる｜金網《かなあみ》づくりのクズカゴを｜見《み》た。¦The guard's truncheon hit air. Off balance, he regained his posture to see a metal-mesh rubbish bin flying towards him.¦¦1msv¦mookeee¦AlanF_US¦空",
+    "18gxw\t1¦｜警棒《けいぼう》で｜空《そら》をなぐりつけ、よろめいて｜体勢《たいせい》をたてなおしたガードマンは、｜自分《じぶん》に｜向《む》かって｜突進《とっしん》してくる｜金網《かなあみ》づくりのクズカゴを｜見《み》た。¦The guard's truncheon hit air. Off balance, he regained his posture to see a metal-mesh rubbish bin flying towards him.¦¦1msv¦mookeee¦AlanF_US¦空",
     "18h18\t1¦マリーゴールドは｜太陽《たいよう》とともに｜起《お》きる。¦The marigold rises with the sun.¦3¦46lm¦mookeee¦Jesse¦マリーゴールド",
     "18h5o\t1¦｜彼《かれ》はモナリザを｜見《み》るためにはるばる｜九州《きゅうしゅう》から｜来《き》た。¦He came all the way from Kyushu to see the Mona Lisa.¦2¦2daf¦¦CN¦モナリザ",
     "18hdq\t1¦そのレスラーはおそろしいほどの｜握力《あくりょく》がある。¦The wrestler has a formidable grip.¦1¦4jwl¦¦¦レスラー",
@@ -78,7 +72,7 @@ export const PIECE: WordsPiece = {
     "18j4s\t1¦その服役囚は２ヶ月間刑務所にいた。¦The prisoner was behind bars for two months.¦1¦4fnm¦¦CK¦服役囚",
     "18j6g\t1¦スレタイ｜間違《まちが》ってるぞ。¦The thread title's wrong.¦3¦1n5c¦mookeee¦rul¦スレタイ",
     "18j7u\t1¦｜幸《しあわ》せで｜実《みの》りある｜新年《しんねん》を｜迎《むか》えられますように。¦Best wishes for a happy and prosperous New Year.¦3¦3q0r¦¦¦実りある",
-    "18jac\t1¦｜可算名詞《かさんめいし》か｜不可算名詞《ふかさんめいし》かどちらかを｜従《したが》えている｜表現《ひょうげん》を2つ｜書《ふみ》け。¦Write two expressions that are followed by either count or non-count nouns in conversation.¦¦1m3k¦fcbond¦fcbond¦可算名詞",
+    "18jac\t1¦｜可算名詞《かさんめいし》か｜不可算名詞《ふかさんめいし》かどちらかを｜従《したが》えている｜表現《ひょうげん》を2つ｜書《しょ》け。¦Write two expressions that are followed by either count or non-count nouns in conversation.¦¦1m3k¦fcbond¦fcbond¦可算名詞",
     "18jam\t1¦カメラのシャッターはカシャッという｜音《おと》がするまで｜押《お》さえてください。¦Hold the button down until you hear the shutter make a clicking sound.¦3¦4uk1¦arnab¦CN¦カシャッ",
     "18jcu\t1¦｜鋭《するど》い｜舌《した》は｜絶《た》えず｜用《もち》いることによって、ますます｜鋭利《えいり》になる｜片刃《かたば》の｜道具《どうぐ》である。¦A sharp tongue is the only edged tool that grows keener with constant use.¦1¦41t2¦¦Luornu¦片刃の",
     "18jei\t1¦｜子供《こども》がおもちゃをカチャカチャいじっている。¦The kid is clanging away with his toy.¦3¦3ma3¦¦¦カチャカチャ",
@@ -120,7 +114,7 @@ export const PIECE: WordsPiece = {
     "18k7e\t1¦｜小企業《しょうきぎょう》は｜大会社《だいがいしゃ》にしばしば｜吸収《きゅうしゅう》される。¦Small business are often absorbed by a major company.¦1¦35el¦¦¦小企業",
     "18k7o\t1¦｜私《わたし》はコートを｜広間《ひろま》の｜小部屋《こべや》にかけた。¦I hung my coat in the hall closet.¦3¦3gal¦¦CK¦小部屋",
     "18k7y\t1¦｜最近《さいきん》は｜小家族化《しょうかぞくか》の｜傾向《けいこう》がある。¦There's a trend these days towards small families.¦2¦3nok¦¦CM¦小家族化",
-    "18k88\t1¦｜母親《ははおや》の｜象《しょう》は｜川《かわ》の｜中《なか》で｜小象《こぞう》の｜体《からだ》をあらってやります。¦The mother elephant bathes her baby in the river.¦2¦1rwf¦¦CM¦小象",
+    "18k88\t1¦｜母親《ははおや》の｜象《ぞう》は｜川《かわ》の｜中《なか》で｜小象《こぞう》の｜体《からだ》をあらってやります。¦The mother elephant bathes her baby in the river.¦2¦1rwf¦¦CM¦小象",
     "18k9m\t1¦｜彼《かれ》は｜側転《そくてん》をしました。¦He did a cartwheel.¦3¦1mgs¦mookeee¦CK¦側転",
     "18kc4\t1¦｜彼《かれ》はあの｜堂々《どうどう》たる｜大邸宅《だいていたく》に｜住《す》んでいる。¦He lives in that stately mansion.¦1¦2gnb¦¦¦大邸宅",
     "18kcy\t1¦｜安全《あんぜん》で｜美味《おい》しいとのことでオーガニック｜野菜《やさい》は｜人気《にんき》がある。¦Organic vegetables are popular because they're safe and tasty.¦2¦43mj¦¦CM¦オーガニック",
@@ -179,7 +173,7 @@ export const PIECE: WordsPiece = {
     "18lgo\t1¦石油を２、３リッターばかり融通してもらえますか。¦Can you spare me a few liters of petrol?¦1¦31t2¦¦¦リッター",
     "18lgy\t1¦リプレーする｜度《たび》に｜彼女《かのじょ》の｜反応《はんのう》にいちいち｜萌《も》えてしまいます。¦I find myself being enthralled by her reaction each time I replay it.¦1¦1lke¦fcbond¦fcbond¦リプレー",
     "18lh8\t1¦２つのキャブレターを装備したことで、そのレーシング狂はエンジンをすこぶる強力にした。¦By installing two carburetors that racing-car enthusiast souped up his motor considerably.¦1¦51r2¦e4zh1nmcz¦¦レーシング",
-    "18lhi\t1¦｜彼《かれ》は｜木《き》から｜一《ひとつ》｜枝《えだ》をきりとった。¦He cut off a branch from the tree.¦2¦24t4¦¦CK¦枝",
+    "18lhi\t1¦｜彼《かれ》は｜木《き》から｜一《いち》｜枝《えだ》をきりとった。¦He cut off a branch from the tree.¦2¦24t4¦¦CK¦枝",
     "18lhs\t1¦｜両《りょう》｜地域《ちいき》は｜宗教《しゅうきょう》と｜文化《ぶんか》が｜違《ちが》っている。¦The two regions differ in religion and culture.¦1¦1o62¦mookeee¦CM¦両\t2¦この｜列車《れっしゃ》は｜七《しち》｜両《りょう》｜編成《へんせい》です。¦This train is made up of seven cars.¦2¦4p3u¦¦¦両",
     "18li2\t1¦読売ジャイアンツ・中日ドラゴンズ戦のナイターの券が２枚あるんだけど見に行かない？¦I have two tickets to the Yomiuri Giants - Chunichi Dragons night game. Want to go?¦2¦3wkd¦¦Zifre¦戦",
     "18lic\t1¦２は１６の４乗根です。¦Two is the fourth root of sixteen.¦2¦51qg¦e4zh1nmcz¦¦乗根",
@@ -216,5 +210,9 @@ export const PIECE: WordsPiece = {
     "18ltg\t1¦｜私《わたし》の｜家《いえ》は2｜階建《かいだ》てです。¦My house is a two-story affair.¦2¦3ija¦small_snow¦¦階建て",
     "18lu0\t1¦みんなソックスを｜引《ひ》っ｜張《ぱ》り｜上《あ》げて。¦Everybody pulled their socks up, yeah.¦1¦46g6¦¦¦引っ張り上げて",
     "18lua\t1¦｜当《とう》ホテルでの｜御《ご》｜宿泊《しゅくはく》をごゆっくり｜御《ご》｜楽《たの》しみください。¦Please enjoy your stay at this hotel.¦2¦2nrj¦¦CK¦当",
+    "18luk\t1¦あなたのご｜親切《しんせつ》に｜対《たい》し｜深《ふか》く｜感謝《かんしゃ》の｜意《い》を｜表《ひょう》します。¦I wish to express my deep appreciation for your kindness.¦1¦5076¦¦CM¦意\t2¦｜私《わたし》は｜彼《かれ》らの｜沈黙《ちんもく》を｜承諾《しょうだく》の｜意《い》にとった。¦I interpreted their silence as consent.¦1¦3aky¦¦CM¦意",
+    "18lv4\t1¦｜人生《じんせい》はビールと｜九柱戯《きゅうちゅうぎ》ばかりではない。¦Life is not all beer and skittles.¦1¦333q¦¦carlosalberto¦九柱戯",
+    "18lve\t1¦｜講演者《こうえんしゃ》は｜自分《じぶん》の｜論題《ろんだい》がわかっていなかったし、｜話《はなし》もうまくなかった、｜手短《てみじか》に｜言《い》うと、｜彼《かれ》にはがっかりさせられた。¦The speaker didn't know his subject, nor did he speak well; in short, he was disappointing.¦¦3pq4¦¦¦手短に",
+    "18lvo\t1¦シンガポールでは｜罪人《ざいにん》を｜鞭打《むちう》ちで｜処罰《しょばつ》する。¦In Singapore, one way to punish criminals is to whip them.¦¦4m17¦¦¦鞭打ち",
   ],
 };

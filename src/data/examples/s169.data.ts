@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 170 of 193, from "182y". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 170 of 193, from "1837". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,10 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "182y0\t1¦｜彼女《かのじょ》の｜恐怖《きょうふ》は｜非常《ひじょう》なものだったので｜気《き》が｜遠《とお》くなるところだった。¦She was on the verge of fainting out of sheer terror.¦3¦20xh¦¦¦気が遠くなる\t2¦それは｜気《き》が｜遠《とお》くなるような｜計画《けいかく》だ。¦It is a stupendous project.¦3¦4ee9¦bunbuku¦AlanF_US¦気が遠くなる",
-    "18308\t1¦その｜条件《じょうけん》は｜空文《くうぶん》｜化《か》している。¦The treaty is now a dead letter.¦1¦4h78¦¦fekundulo¦化",
-    "1832q\t1¦その｜運河《うんが》は150,000｜重量《じゅうりょう》トンの｜大《おお》きさの｜船《ふね》を｜収容《しゅうよう》できる。¦The canal can accommodate ships as large as 150,000 dead weight tons.¦2¦1n4k¦tatoebane¦¦重量トン",
-    "18330\t1¦先日、パソコンショップでＳＩＭＭの掴み取りをやっていた。いくらなんでもマニアックすぎる。¦I grabbed as much SIMM as possible in the computer shop the other day. Say what you like, it was more than just enthusiasm.¦¦3165¦¦¦いくらなんでも",
     "1837q\t1¦あなたの｜訳《わけ》を｜彼《か》の｜訳《わけ》と｜比《くら》べてみなさい。¦Compare your translation with his.¦1¦4zrp¦¦CK¦訳",
     "1839o\t1¦｜彼《かれ》は｜彼女《かのじょ》の｜気《き》を｜引《ひ》こうとした。¦He tried to attract her attention.¦3¦25vi¦¦CK¦気を引こう",
     "183cg\t1¦｜彼《かれ》は｜潮《しお》の｜流《なが》れに｜逆《さか》らって｜泳《およ》ごうとした。¦He tried to swim against the tide.¦1¦26s0¦¦CK¦潮の流れ",
@@ -68,7 +64,7 @@ export const PIECE: WordsPiece = {
     "186go\t1¦｜彼方任《あなたまか》せにしないで、｜自分《じぶん》で｜責任《せきにん》をもってやってください。¦Instead of leaving it to others, take responsibility yourself.¦¦1mg0¦mookeee¦¦彼方任せ",
     "186gy\t1¦うわぁ、｜観光客《かんこうきゃく》だらけ。¦Wow, it's swarming with tourists!¦3¦4vzn¦small_snow¦rul¦うわぁ",
     "186h8\t1¦流言飛語に惑わされるべからず、とはいうものの、言うは易く行うは難し、と思わない？¦They say you shouldn't take rumors seriously, but that's easier said than done.¦1¦1odr¦mookeee¦CM¦難し",
-    "186ic\t1¦｜優《やさ》｜紀《き》｜子《こ》は｜年端《としは》も｜行《い》かない｜無邪気《むじゃき》な｜少女《しょうじょ》です。¦Yukiko is an innocent girl of tender years.¦¦1mec¦mookeee¦¦年端も行かない",
+    "186ic\t1¦｜優《ゆう》｜紀《き》｜子《こ》は｜年端《としは》も｜行《い》かない｜無邪気《むじゃき》な｜少女《しょうじょ》です。¦Yukiko is an innocent girl of tender years.¦¦1mec¦mookeee¦¦年端も行かない",
     "186oq\t1¦リラックスできる｜癒《いや》し｜系《けい》の｜音楽《おんがく》をよく｜聞《き》いている。¦I often listen to soothing music in order to relax.¦1¦8fvj¦blay_paul¦blay_paul¦癒し系",
     "186p0\t1¦ぶっちゃけた話、これっていくらぐらいしたの？¦Sorry to be so direct, but how much did you pay for this?¦5¦484n¦bunbuku¦CM¦ぶっちゃけた",
     "186rs\t1¦１年前に比べれば価格は大きく落ち込んでいる。¦Compared with the level of a year ago, the price is sharply lower.¦1¦51uf¦e4zh1nmcz¦¦１年前",
@@ -87,14 +83,14 @@ export const PIECE: WordsPiece = {
     "1881w\t1¦｜現在《げんざい》の｜税制度《ぜいせいど》のもとでは｜正直《しょうじき》にやっていると｜割《わり》に｜合《あ》わない。¦Honesty doesn't pay under the current tax system.¦2¦3qyc¦¦¦税制度",
     "188ia\t1¦｜彼《かれ》ならいざ｜知《し》らず、｜私《わたし》ではその｜試験《しけん》には｜合格《ごうかく》できっこない。¦For him it may be possible, but I'd never pass the test.¦3¦1mhk¦mookeee¦CM¦いざ知らず",
     "188ik\t1¦｜彼《かれ》ならいざ｜知《し》らず、｜私《わたし》ではその｜試験《しけん》には｜合格《ごうかく》できっこない。¦For him it may be possible, but I'd never pass the test.¦3¦1mhk¦mookeee¦CM¦できっこない",
-    "188iu\t3¦すっかり｜春《はる》｜奈《からなし》のお｜天気《てんき》モードのおかげで｜香《きょう》の｜気勢《きせい》が｜殺《そ》げているな。¦Thanks to Haruna's \"weather mode\" Kaori's fervour was greatly dampened.¦1¦1n5h¦¦¦殺げている",
+    "188iu\t3¦すっかり｜春《はる》｜奈《からなし》のお｜天気《てんき》モードのおかげで｜香《こう》の｜気勢《きせい》が｜殺《そ》げているな。¦Thanks to Haruna's \"weather mode\" Kaori's fervour was greatly dampened.¦1¦1n5h¦¦¦殺げている",
     "188je\t1¦そんなことは｜言《い》わずもがなだ。¦That goes without saying.¦4¦1n3m¦small_snow¦CM¦言わずもがな",
     "188jo\t1¦｜私《わたし》は｜清水《きよみず》の｜舞台《ぶたい》から｜飛《と》び｜降《お》りる｜気持《きも》ちで｜南米《なんべい》に｜渡《わた》ります。¦I am going to take a big chance by migrating to South America.¦2¦3c15¦¦¦清水の舞台から飛び降りる",
     "188k8\t1¦｜彼《かれ》は｜商才《しょうさい》にたけている。¦He is able in business.¦3¦28ed¦bunbuku¦¦たけている",
     "188ki\t1¦シェフが｜腕《うで》によりをかけて｜作《つく》った｜料理《りょうり》というわりにはたいしたことない｜味《あじ》だね。¦It doesn't taste all that great for all the effort and technique the chef put into it.¦2¦4myr¦bunbuku¦¦腕によりをかけて",
     "188ks\t1¦あいつはいつも｜親《おや》に｜金《かね》を｜無心《むしん》している。¦That guy is always asking his parents for money.¦¦511s¦¦Eldad¦金を無心している",
     "188l2\t1¦｜言外《げんがい》の｜意味《いみ》を｜読《よ》み｜取《と》るならば、この｜手《て》｜紙《かみ》はお｜金《かね》の｜無心《むしん》です。¦If you read between the lines, this letter is a request for money.¦¦3qty¦¦CM¦金の無心",
-    "188lc\t1¦玲｜子《こ》のオススメという｜本《もと》を、その｜場《ば》で｜軽《かる》く｜流《なが》し｜読《よ》みしてみる。¦I'll try giving the book \"Reiko's Recommended\" a quick skim read on the spot.¦1¦1mdl¦mookeee¦¦流し読み",
+    "188lc\t1¦玲｜子《こ》のオススメという｜本《ほん》を、その｜場《ば》で｜軽《かる》く｜流《なが》し｜読《よ》みしてみる。¦I'll try giving the book \"Reiko's Recommended\" a quick skim read on the spot.¦1¦1mdl¦mookeee¦¦流し読み",
     "188oy\t1¦｜多数《たすう》の｜申込者《もうしこみしゃ》の｜中《なか》から｜彼《かれ》が｜選《えら》ばれた。¦He was chosen out of a number of applicants.¦3¦2yow¦¦¦申込者",
     "18902\t1¦そんな｜事件《じけん》はざらにある。¦Such incidents are quite common.¦3¦4dhh¦small_snow¦CK¦ざらにある",
     "1891g\t1¦｜私《わたし》の｜娘《むすめ》は｜人形《にんぎょう》を｜集《あつ》め｜始《はじ》めた。¦My daughter has taken up doll collecting.¦3¦3hf9¦mookeee¦menaud¦集め始めた",
@@ -109,7 +105,7 @@ export const PIECE: WordsPiece = {
     "189g6\t1¦みんなが｜私《わたし》をのけ｜者《もの》にしたの。¦I was left out in the cold by everyone.¦4¦46fy¦small_snow¦AlanF_US¦のけ者にした",
     "189k2\t1¦｜彼《かれ》はロック｜音楽《おんがく》に｜夢中《むちゅう》だが、｜彼女《かのじょ》のほうはそれに｜輪《わ》をかけて｜夢中《むちゅう》だ。¦He is keen on rock music, but she is even more so.¦2¦2d49¦¦¦輪をかけて",
     "189no\t1¦１３人？たったそんだけかよ。¦Just 13 people? That's all?¦5¦1ndv¦mookeee¦CM¦そんだけ",
-    "189os\t1¦けい｜子《こ》と｜一《ひとつ》朗が｜納得《なっとく》ずくで｜別《わか》れた。¦Keiko and Ichiro parted with mutual consent.¦1¦1n8p¦mookeee¦¦納得ずく",
+    "189os\t1¦けい｜子《こ》と｜一《いち》朗が｜納得《なっとく》ずくで｜別《わか》れた。¦Keiko and Ichiro parted with mutual consent.¦1¦1n8p¦mookeee¦¦納得ずく",
     "18a2o\t1¦｜警察《けいさつ》は｜彼《かれ》に｜目《め》をつけている。¦The cops are keeping tabs on him.¦3¦1lq9¦fcbond¦fcbond¦目をつけている",
     "18a8i\t1¦｜彼《かれ》はしきりと｜一財産《ひとざいさん》｜作《つく》りたがっている。¦He is burning to make a fortune.¦3¦2fnn¦¦¦一財産",
     "18a9c\t1¦ここだけの｜話《はなし》だが、｜彼《かれ》はいささか｜間《ま》が｜抜《ぬ》けている。¦Between you and me, he is rather stupid.¦3¦4tde¦¦Zifre¦間が抜けている",
@@ -176,7 +172,7 @@ export const PIECE: WordsPiece = {
     "18cx6\t1¦ちなみにホイールマウスのホイールにも｜対応《たいおう》しているんだ。¦By the way, it also works with the wheel of a wheel mouse.¦1¦1n2t¦mookeee¦¦ホイールマウス",
     "18cxg\t4¦・・・はぁ、どう｜状況《じょうきょう》を｜受《う》け｜止《と》めればいいのかしら。¦... Aaah, just how am I supposed to cope with this I wonder?¦2¦1mb8¦mookeee¦¦はぁ",
     "18cya\t1¦アンタ本当に器用ねっ。主夫とか向いてるんじゃない？¦You're really handy, aren't you? Don't you think you'd make a good house-husband?¦1¦1nbh¦mookeee¦CM¦主夫",
-    "18cz4\t1¦｜日本《にほん》シンクロ｜界《さかい》の｜悲願《ひがん》である｜金《かね》には、あと｜一歩《いっぽ》で｜届《とど》かなかった。¦The 'gold' yearned for by the Japanese synchronized swimming world was not quite reached.¦2¦1mia¦bunbuku¦CM¦あと一歩",
+    "18cz4\t1¦｜日本《にほん》シンクロ｜界《かい》の｜悲願《ひがん》である｜金《かね》には、あと｜一歩《いっぽ》で｜届《とど》かなかった。¦The 'gold' yearned for by the Japanese synchronized swimming world was not quite reached.¦2¦1mia¦bunbuku¦CM¦あと一歩",
     "18cze\t1¦シャーペンの芯２・３本もらえるかな。¦Could you lend me a few mechanical pencil leads?¦¦4mlb¦small_snow¦¦シャーペン",
     "18d08\t1¦パンがふんわり｜焼《や》けた。¦The bread was baked light and fluffy.¦2¦1n0d¦mookeee¦¦ふんわり",
     "18d0s\t2¦｜監督《かんとく》はチームをトーナメント｜優勝《ゆうしょう》に｜今一歩《いまいっぽ》という｜所《ところ》までもっていったのに｜悔《くや》しいことだった。¦It was annoying, as the manager took his team to a near-miss in the tournament.¦1¦1mue¦kamojun¦¦今一歩",
@@ -203,5 +199,11 @@ export const PIECE: WordsPiece = {
     "18epw\t1¦ダイバー｜達《たち》は｜海底《かいてい》に｜難破船《なんぱせん》を｜見《み》つけた。¦The divers found a wreck on the sea-bed.¦2¦4dc6¦¦Swift¦ダイバー",
     "18et8\t1¦チータは｜他《た》のどの｜動物《どうぶつ》にも｜劣《おと》らず｜速《はや》く｜走《はし》る。¦A cheetah runs as fast as any animal.¦1¦4cns¦¦CM¦チータ",
     "18ezw\t1¦チンパンジーは｜簡単《かんたん》な｜問題《もんだい》なら｜解《と》く｜事《こと》ができる｜知的《ちてき》な｜動物《どうぶつ》である。¦The chimpanzee is an intelligent creature, capable of solving simple problems.¦¦4cel¦¦Swift¦チンパンジー",
+    "18f38\t1¦このクラブはライブバンドですか、ＤＪですか。¦Is there a live band or a DJ in this club?¦5¦4spu¦¦CK¦ＤＪ",
+    "18f7o\t1¦ドップラー｜効果《こうか》はまた、｜一般《いっぱん》に｜光《ひかり》と｜放射《ほうしゃ》エネルギーにおいても｜見《み》られる。¦The Doppler effect is also observed with light and with radiant energy in general.¦1¦4auc¦¦CM¦ドップラー効果",
+    "18fco\t1¦ノルマン人は１０６６年にイングランドを征服した。¦The Normans conquered England in 1066.¦1¦4979¦wat¦CN¦ノルマン人",
+    "18fem\t1¦バッターのイチローは、目の覚めるような２塁打を打った。¦Ichiro hit an eye-popping double.¦1¦48r0¦¦orcrist¦バッター",
+    "18fh4\t1¦きみの｜意見《いけん》は｜私《わたし》にとって｜取《と》るに｜足《た》りない。¦Your opinion means nothing to me.¦3¦4ubj¦¦voxbubnya¦取るに足りない",
+    "18fhy\t1¦ほふく前進はもっと素早くゴキブリのように這え！¦Crawl forward is done much more agilely - scuttle like a cockroach!¦¦1m73¦fcbond¦fcbond¦ほふく前進",
   ],
 };

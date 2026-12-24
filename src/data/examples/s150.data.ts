@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 151 of 193, from "117u". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 151 of 193, from "119". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,16 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "117uq\t1¦｜彼女《かのじょ》が｜彼《かれ》を｜助《たす》ける｜巡《めぐ》り｜合《あ》わせになった。¦The lot fell to her to help him.¦1¦21hn¦¦¦巡り合わせ",
-    "117zg\t1¦｜私達《わたしたち》は｜彼《か》の｜術中《じゅっちゅう》にはまらないように｜注意《ちゅうい》しなければならない。¦We'll have to be careful not to play into his hands.¦3¦38rz¦¦CM¦術中",
-    "1185k\t1¦｜蓮《はす》は、｜水生植物《すいせいしょくぶつ》でとても｜大《おお》きな｜葉《は》と｜花《はな》をつけます。¦The lotus is an aquatic plant with very large leaves and flowers.¦1¦5ykg9¦small_snow¦carlosalberto¦水生植物",
-    "118be\t1¦｜水泳大会《すいえいたいかい》が｜中止《ちゅうし》になった。¦The swimming event was called off.¦3¦32v4¦bunbuku¦CK¦水泳大会",
-    "118h8\t1¦この｜河《かわ》で｜水浴《すいよく》するのは｜危険《きけん》だ。¦It is dangerous to bathe in this river.¦2¦4rvl¦¦¦水浴",
-    "118ku\t1¦｜彼《かれ》は｜水彩絵具《すいさいえのぐ》を｜短《みじか》くほぼ｜直角《ちょっかく》の｜筆使《ふでづか》いで｜用《もち》いた。¦He used watercolors in short vertical brush-strokes.¦1¦27un¦¦¦水彩絵具",
-    "118ly\t1¦｜私《わたし》は｜高校生《こうこうせい》の｜頃《ころ》、｜体育《たいいく》の｜授業《じゅぎょう》で｜水球《すいきゅう》をした。¦When I was in high school, I played water polo in gym class.¦¦70k6r¦Catedral¦CK¦水球",
-    "118t6\t1¦「トム、水鉄砲返してよ」「自分で奪ってみろ！」¦\"Give me back my water gun, Tom!\" \"Get it yourself!\"¦¦62w24¦small_snow¦DJ_Saidez¦水鉄砲",
-    "118y6\t1¦｜大気《たいき》と｜水質《すいしつ》の｜汚染《おせん》の｜問題《もんだい》は｜住民《じゅうみん》の｜増加《ぞうか》によってひどくなるだろう。¦The problems of air and water pollution will be intensified by the growth of inhabitants.¦1¦2y5x¦¦¦水質",
-    "118yq\t1¦｜水《みず》ぶくれがかさぶたになってきました。¦The blisters have formed scabs.¦5¦32wg¦small_snow¦CM¦水ぶくれ",
     "1195y\t1¦｜追《お》い｜剥《は》ぎが｜通行人《つうこうにん》から｜金《かね》を｜奪《うば》った。¦A highwayman robbed a foot passenger of his money.¦¦2ozs¦¦¦追い剥ぎ",
     "119b8\t1¦｜庭《にわ》は｜木《こ》の｜葉《は》が｜落《お》ちてとび｜色《いろ》だ。¦The garden is bare and brown.¦3¦2otp¦¦Dejo¦とび色",
     "119gs\t1¦バッターのイチローは、目の覚めるような２塁打を打った。¦Ichiro hit an eye-popping double.¦1¦48r0¦¦orcrist¦塁打",
@@ -55,7 +45,7 @@ export const PIECE: WordsPiece = {
     "11cem\t1¦｜彼《かれ》は｜世界平和《せかいへいわ》のために｜超人的《ちょうじんてき》な｜努力《どりょく》をした。¦He made superhuman efforts to maintain world peace.¦¦27sg¦¦¦超人的な",
     "11ci8\t1¦その｜老人《ろうじん》は｜俗世界《ぞくせかい》から｜超然《ちょうぜん》としている。¦The old man stands aloof from this world.¦1¦4f18¦¦¦超然と",
     "11cis\t1¦｜従業員《じゅうぎょういん》たちは｜超過勤務《ちょうかきんむ》をするのに｜異議《いぎ》を｜唱《とな》えた。¦The employees demurred at working overtime.¦1¦367o¦¦¦超過勤務",
-    "11cj2\t1¦｜労働者《ろうどうしゃ》｜側《そば》の｜要求《ようきゅう》は｜超過勤務手当《ちょうかきんむてあて》のことが｜中心《ちゅうしん》となった。¦The workers' demands centered around overtime pay.¦2¦1nox¦mookeee¦CM¦超過勤務手当",
+    "11cj2\t1¦｜労働者《ろうどうしゃ》｜側《がわ》の｜要求《ようきゅう》は｜超過勤務手当《ちょうかきんむてあて》のことが｜中心《ちゅうしん》となった。¦The workers' demands centered around overtime pay.¦2¦1nox¦mookeee¦CM¦超過勤務手当",
     "11cm4\t1¦｜蔵書《ぞうしょ》の｜半分《はんぶん》｜以上《いじょう》が｜昨夜《ゆうべ》の｜火事《かじ》で｜焼失《しょうしつ》してしまった。¦More than half of my books were destroyed by the fire last night.¦¦3078¦tommy__san¦CK¦焼失して\t1¦１０軒の家がその火事で焼失した。¦The fire burned down ten houses.¦2¦5259¦mookeee¦blay_paul¦焼失",
     "11cmo\t1¦｜彼《かれ》は｜上着《うわぎ》に｜焼《や》け｜穴《あな》をあけた。¦He burned a hole in his coat.¦1¦288v¦¦CK¦焼け穴",
     "11cn8\t1¦いまさら｜焦《あせ》っても｜焼《や》け｜石《いし》に｜水《みず》じゃないの。¦No matter how much you hurry your effort is just a drop in the bucket.¦1¦4wcp¦¦¦焼け石",
@@ -96,7 +86,7 @@ export const PIECE: WordsPiece = {
     "11fbw\t1¦｜国文法《こくぶんぽう》の｜現在形《げんざいけい》はこれからのことを｜示《しめ》す｜用法《ようほう》が｜多《おお》い。¦There are many uses of the 'present tense' of Japanese grammar which indicate things yet to happen.¦3¦1lyh¦fcbond¦fcbond¦国文法",
     "11fdk\t1¦｜彼《かれ》は｜国民的《こくみんてき》ヒーローになった。¦He became a national hero.¦¦2ar3¦mookeee¦CK¦国民的\t1¦この｜建物《たてもの》は｜国民的《こくみんてき》｜遺産《いさん》として｜保存《ほぞん》すべきだ。¦This building should be kept as a national heritage.¦¦4rdy¦¦AlanF_US¦国民的",
     "11fg2\t1¦この｜国立公園《こくりつこうえん》には｜景色《けしき》のいい｜所《ところ》がたくさんある。¦This national park is full of beautiful scenery.¦3¦4r8a¦bunbuku¦CM¦国立公園",
-    "11fhq\t1¦｜共産主義《きょうさんしゅぎ》の｜下《もと》では、｜生産手段《せいさんしゅだん》は｜国有化《こくゆうか》される。¦In communism, the means of production are owned by the state.¦1¦3vdb¦¦shekitten¦国有化",
+    "11fhq\t1¦｜共産主義《きょうさんしゅぎ》の｜下《した》では、｜生産手段《せいさんしゅだん》は｜国有化《こくゆうか》される。¦In communism, the means of production are owned by the state.¦1¦3vdb¦¦shekitten¦国有化",
     "11fn0\t1¦｜国家主義《こっかしゅぎ》と｜愛国心《あいこくしん》とを｜混同《こんどう》してはならない。¦Nationalism is not to be confused with patriotism.¦1¦3pk3¦¦CM¦国家主義",
     "11fnk\t1¦｜国家《こっか》の｜名誉《めいよ》は｜最高《さいこう》の｜価値《かち》ある｜国家的《こっかてき》｜財産《ざいさん》である。¦National honor is national property of the highest value.¦¦3pkb¦¦¦国家的",
     "11fqm\t1¦国連憲章は１９４５年に署名された。¦The United Nations Charter was signed in 1945.¦1¦3phm¦¦CK¦国連憲章",
@@ -119,7 +109,7 @@ export const PIECE: WordsPiece = {
     "11gji\t1¦｜姫君《ひめぎみ》は｜皇帝《こうてい》に｜寛恕《かんじょ》を｜請《こ》いました。¦The princess begged forgiveness from the emperor.¦1¦1mfx¦mookeee¦CK¦寛恕",
     "11gma\t1¦あぶく｜銭《ぜに》を｜稼《かせ》ごうとする｜開発《かいはつ》｜業者《ぎょうしゃ》たちよ。¦They're some developers who aim to make a fast buck!¦1¦4xrx¦¦¦あぶく銭",
     "11gpw\t1¦｜彼《かれ》は｜社長《しゃちょう》の｜鞄持《かばんも》ちだ。¦He is the boss's private secretary.¦¦28rs¦bunbuku¦CK¦鞄持ち",
-    "11gqg\t1¦｜空《から》はあくまでも｜青《あお》い。¦The sky is as blue as blue can be.¦4¦3ugb¦mookeee¦papabear¦あくまでも\t1¦｜我々《われわれ》はあくまでも｜闘《たたか》う。¦We will fight to the last.¦1¦3zn1¦¦CC¦あくまでも\t2¦あくまでも｜見積《みつ》もりです。¦It's only an estimate.¦3¦74uwi¦small_snow¦shekitten¦あくまでも\t2¦あくまでも｜個人《こじん》の｜感想《かんそう》です。¦It is nothing more than an individual's opinion.¦2¦q3a2¦AlanRominger¦AlanRominger¦あくまでも",
+    "11gqg\t1¦｜空《そら》はあくまでも｜青《あお》い。¦The sky is as blue as blue can be.¦4¦3ugb¦mookeee¦papabear¦あくまでも\t1¦｜我々《われわれ》はあくまでも｜闘《たたか》う。¦We will fight to the last.¦1¦3zn1¦¦CC¦あくまでも\t2¦あくまでも｜見積《みつ》もりです。¦It's only an estimate.¦3¦74uwi¦small_snow¦shekitten¦あくまでも\t2¦あくまでも｜個人《こじん》の｜感想《かんそう》です。¦It is nothing more than an individual's opinion.¦2¦q3a2¦AlanRominger¦AlanRominger¦あくまでも",
     "11gt8\t1¦｜保安官《ほあんかん》は、その｜町《まち》の｜秩序《ちつじょ》を｜確立《かくりつ》した。¦The sheriff established order in the town.¦1¦1s8f¦¦¦保安官",
     "11guc\t1¦｜彼女《かのじょ》の｜保健体育《ほけんたいいく》の｜講義《こうぎ》はさっぱり｜理解《りかい》できない。¦I can't make head nor tail of her lecture on health and physical education.¦1¦20i7¦bunbuku¦¦保健体育",
     "11h1k\t1¦どうせ、｜時間《じかん》に｜関《かか》わらず、｜俺《おれ》が｜先《さき》に｜来《き》てなかったら、さっさとネカフェへ｜行《い》く｜腹積《はらづ》もりだったんだろう。¦No doubt, regardless of the time, she was planning to go to the net café without me if I hadn't arrived first.¦¦1n1t¦mookeee¦¦腹積もり",
@@ -207,5 +197,15 @@ export const PIECE: WordsPiece = {
     "11n64\t1¦このような｜言《い》い｜争《あらそ》いはやめよう。¦We must put an end to this kind of quarrel.¦3¦4s4z¦¦¦言い争い",
     "11n82\t1¦｜忙《いそが》しいからその｜仕《し》｜事《こと》ができないというのは｜単《たん》なる｜言《い》い｜逃《のが》れじゃないか。¦Saying you can't do the job because you're too busy is just a cop out.¦3¦1ror¦¦CM¦言い逃れ",
     "11n8c\t1¦それにもかかわらず｜彼女《かのじょ》は｜私《わたし》たちの｜言《い》い｜値《ね》を｜受《う》け｜入《い》れた。¦She accepted our offer notwithstanding.¦3¦4eoh¦¦¦言い値",
+    "11nb4\t1¦「｜盲人《もうじん》」を「｜目《め》の｜不自由《ふじゆう》な｜人《ひと》」とする｜言《い》い｜換《か》えが｜提案《ていあん》された。¦It was proposed that the term \"blind person\" be replaced with the term \"visually impaired person\".¦1¦1ne4¦mookeee¦¦言い換え",
+    "11nby\t1¦お｜礼《れい》の｜言《い》いようもありません。¦I don't know how to thank you enough.¦3¦4usg¦¦CK¦言いよう",
+    "11ng4\t1¦｜論《ろん》じるまでもなく｜基本的人権《きほんてきじんけん》は｜尊重《そんちょう》されなければならない。¦Needless to say, fundamental human rights should be respected.¦¦1nla¦mookeee¦CM¦基本的人権",
+    "11ngo\t1¦あなたの｜給与《きゅうよ》は｜一定《いってい》の｜基本給《きほんきゅう》に｜販売《はんばい》｜手数料《てすうりょう》が｜加算《かさん》されます。¦You will be paid a stable base salary plus commissions on sale.¦1¦502z¦¦¦基本給",
+    "11nhs\t1¦｜鉄鋼《てっこう》は｜基幹産業《きかんさんぎょう》である。¦Steel is a key industry.¦1¦2oms¦¦¦基幹産業",
+    "11njg\t1¦｜基礎体温《きそたいおん》をつけています。¦I'm keeping a record of basal body temperature.¦1¦3xm1¦small_snow¦fishda¦基礎体温",
+    "11njq\t1¦｜概《がい》して、｜真理《しんり》が｜基礎的《きそてき》なものであればあるほど、その｜実《じつ》｜用《よう》の｜可能性《かのうせい》も｜大《おお》きくなる。¦As a rule, the more fundamental a new truth, the greater will be its practical possibilities.¦¦3yie¦¦SadeN¦基礎的な",
+    "11nk0\t1¦５０万円の個人基礎控除がある。¦You have a personal tax exemption of 500,000 yen.¦1¦51gf¦e4zh1nmcz¦CK¦基礎控除",
+    "11nl4\t1¦もし｜期限切《きげんぎ》れになったら、｜大変《たいへん》なことになるよ。¦There will be hell to pay if I don't make this deadline.¦3¦45hn¦¦AlanF_US¦期限切れ",
+    "11nn2\t2¦｜旗本《はたもと》の｜屋敷《やしき》で、｜歌留多《かるた》の｜会《かい》が｜催《もよお》された。¦A karuta gathering was being held at the hatamoto's estate.¦1¦jiid¦Scott¦Scott¦旗本",
   ],
 };

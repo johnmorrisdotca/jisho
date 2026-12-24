@@ -605,7 +605,7 @@ export const PIECE: WordsPiece = {
     "ゾゥァラジカル\t\t#1b6vg\t¦zoological",
     "ゾゥアラジィ\t\t#1b6v6\t¦zoology",
     "ぞう\t像\tC~n13#u2na\t¦image¦figure¦statue\t¦figure¦form¦shape\tphysics,math¦image",
-    "ぞう\t象\tC~i#sz2u\t¦elephant (Elephantidae spp.)",
+    "ぞう\t象\tC~i#sz2u^3\t¦elephant (Elephantidae spp.)",
     "ゾウ\t\tC~i#sz2u\t¦elephant (Elephantidae spp.)",
     "ぞう\t臓\tC~mt27#u2xa\t¦viscera¦bowels",
     "ぞう\t判官\t~m27#votq\tarch¦3rd grade official (ritsuryō system)¦assistant district officer¦inspector",

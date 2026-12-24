@@ -48,7 +48,7 @@ export const PIECE: WordsPiece = {
     "いし\t医師\tC~ni02#ov0a\t¦doctor¦physician",
     "いし\t意志\tC~ni14#oseo\t¦will¦volition¦intention",
     "いし\t遺志\tC~n14#ouii\t¦wishes of a deceased person¦dying wish",
-    "いし\t石\tC~i#tmp4\t¦stone¦rock¦pebble\t¦jewel¦precious stone\t¦flint (in a lighter)\t¦stone (in go, etc.)¦(round) game piece¦disc (in Othello)",
+    "いし\t石\tC~i#tmp4^3\t¦stone¦rock¦pebble\t¦jewel¦precious stone\t¦flint (in a lighter)\t¦stone (in go, etc.)¦(round) game piece¦disc (in Othello)",
     "いし\t遺子\t#oui8\tarch¦orphan",
     "いし\t遺址\t#outm\t¦(historic) ruins",
     "いし\t倚子\t#xidq\t¦traditional square chair with armrests and a torii-shaped back (used by the emperor, etc. during ceremonies)",

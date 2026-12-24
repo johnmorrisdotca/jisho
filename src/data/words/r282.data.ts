@@ -493,7 +493,7 @@ export const PIECE: WordsPiece = {
     "みこしをかつぐ\t御輿を担ぐ|みこしを担ぐ|神輿を担ぐ|神輿をかつぐ\tg#1jczs^0111\t¦to wheedle a person into doing something\t¦to carry a portable shrine",
     "みこしをすえる\tみこしを据える|御輿を据える\ti#1jczi^01\tid¦to ensconce oneself (e.g. in a chair)¦to settle oneself down¦to plant oneself",
     "みこす\t見越す\tg~m29#qzpe\t¦to anticipate¦to foresee\t¦to look over (e.g. a barrier)¦to see over¦to look across",
-    "みこと\t尊|命\t#ye0c^01\t¦Lord¦Highness",
+    "みこと\t尊|命\t#ye0c^31\t¦Lord¦Highness",
     "みこと\t御言|命\t#10ba8^01\thon¦the spoken words of the emperor or a noble",
     "みこと\t三言\t#177fk\t¦three words",
     "みことのり\t詔|勅|御言宣\tC~mis36#ye0m^001\t¦imperial decree¦imperial edict",

@@ -36,6 +36,10 @@ function byKey(entries: readonly (readonly [string, string])[]) {
 const same = (a: readonly string[], b: readonly string[]) =>
   a.length === b.length && a.every((one, at) => one === b[at]);
 
+/** Whether a row is in the common table: a common word, or the chosen reading of a kanji written alone. */
+export const inCommonTable = (row: Pick<WordRow, "common"> & Partial<Pick<WordRow, "aside">>) =>
+  row.common || (row.aside?.includes("3") ?? false);
+
 /**
  * The tables of a list of rows, commonest first.
  *
@@ -50,12 +54,13 @@ export function tablesOf(rows: readonly WordRow[]) {
   const full = rows.map(packRow);
   const clean = rows.map(packClean);
 
+  // With them, the reading chosen by hand for a kanji written alone (mark "3"), which the reader of the table finds by the kanji only.
   // The common words, and the patch that turns them back into everything: "n", "r" (replace what is there) or "i" (insert), the line.
   const common = [];
   const commonPatch = [];
   let n = 0;
   for (const [at, row] of rows.entries()) {
-    if (!row.common) continue;
+    if (!inCommonTable(row)) continue;
     const line = clean[at] as string | null;
     if (line !== null) common.push(line);
     if (line !== full[at]) commonPatch.push(`${n}\t${line === null ? "i" : "r"}\t${full[at]}`);
@@ -98,7 +103,7 @@ export function tablesOf(rows: readonly WordRow[]) {
     counts: {
       rows: rows.length,
       cleanRows: readings.length,
-      common: common.length,
+      common: rows.filter((row) => row.common && row.clean !== null).length,
       commonAll: rows.filter((row) => row.common).length,
     },
   };

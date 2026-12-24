@@ -584,7 +584,7 @@ export const PIECE: WordsPiece = {
     "しものけ\t下の毛\t#1oyao\tcol¦pubic hair",
     "しゃ\t舎\tC~n09#xuvg^0b\t¦hut¦house\tabbr¦boarding house¦residence hall¦dormitory\tarch¦one day's march (approx. 12.2 km)",
     "しゃ\t紗\t#15xjm\t¦(silk) gauze",
-    "しゃ\t社\t#1773c\tabbr¦company¦firm¦office\tabbr¦(Shinto) shrine\t¦regional Chinese god of the earth (or a village built in its honour)\t¦counter for companies, shrines, etc.",
+    "しゃ\t社\t#1773c^3\tabbr¦company¦firm¦office\tabbr¦(Shinto) shrine\t¦regional Chinese god of the earth (or a village built in its honour)\t¦counter for companies, shrines, etc.",
     "しゃ\t斜\t#18ph4\t¦diagonal",
     "しゃ\t者\t#1a5uo^0b\t¦person¦-er\tabbr,arch¦expert¦geisha¦prostitute",
     "しゃ\t汝\t#1alsa\tarch,vulg¦you",

@@ -387,7 +387,7 @@ export const PIECE: WordsPiece = {
     "ズールーぞく\tズールー族\t#1fjn2\t¦Zulu tribe",
     "ズーレー\t\t#1p08m\tsl¦lesbian",
     "せ\t瀬|湍\tC~n06#tggo^01\t¦shallows¦shoal\t¦rapids¦current¦torrent\t¦position¦place\t¦chance¦opportunity",
-    "せ\t背|脊\tC~s#1a1ee^02\t¦back\t¦reverse¦rear side¦back (e.g. of a chair)\t¦height¦stature\t¦ridge (of a mountain)",
+    "せ\t背|脊\tC~s#1a1ee^32\t¦back\t¦reverse¦rear side¦back (e.g. of a chair)\t¦height¦stature\t¦ridge (of a mountain)",
     "せ\t畝\t#tgim\tobs¦se (Japanese unit of area equal to 30 tsubo, approx. 99.174 m.sq.)",
     "せ\t諾\t#1jsw0\tarch¦yes¦all right¦OK",
     "せ\t狭\t#1mibs\t¦narrowness¦being cramped¦being almost full",

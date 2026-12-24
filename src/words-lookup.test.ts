@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { USUAL_READINGS } from "../scripts/usual-readings.ts";
 import { MANIFEST } from "./data/words/manifest.data.ts";
 import {
   allWords,
@@ -274,5 +275,35 @@ describe("the usual word of a written form, in the dictionary itself", () => {
     expect((await readText("彼は来た。")).tokens[0]?.reading).toBe("かれ");
     expect((await readText("風")).tokens[0]?.reading).toBe("かぜ");
     expect((await wordsWithKanji("詩"))[0]?.reading).toBe("し");
+  });
+});
+
+describe("a kanji of the hand-made list, asked for alone", () => {
+  it("gives the listed reading first, with the meaning asked for where several words have it", async () => {
+    const words = await loadWords(USUAL_READINGS.map(([kanji]) => kanji));
+    expect(USUAL_READINGS).toHaveLength(78);
+    for (const [kanji, reading] of USUAL_READINGS)
+      expect(`${kanji} ${wordsOf(words, kanji)[0]?.reading}`).toBe(`${kanji} ${reading}`);
+    for (const [kanji, meaning] of Object.entries({
+      石: "stone",
+      背: "back",
+      象: "elephant",
+      相: "aspect",
+      香: "incense",
+      市: "city",
+      朱: "vermil",
+      羅: "gauze",
+    }))
+      expect(meaningOf(words, kanji)).toContain(meaning);
+  });
+
+  it("is first among the words with the kanji, in a text that is read and in the common words that hold it", async () => {
+    expect((await wordsWithKanji("石"))[0]?.reading).toBe("いし");
+    expect((await readText("本")).tokens[0]?.reading).toBe("ほん");
+    expect(meaningOf(await loadCommonWords(), "下")).toContain("below");
+    const common = await loadCommonWords();
+    for (const [kanji, reading] of USUAL_READINGS)
+      expect(`${kanji} ${wordsOf(common, kanji)[0]?.reading}`).toBe(`${kanji} ${reading}`);
+    expect(wordsOf(common, "しゃ").map((word) => word.written)).not.toContain("社");
   });
 });

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 167 of 193, from "175k". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 167 of 193, from "175n". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,12 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "175km\t1¦｜彼《かれ》は｜友愛会《ゆうあいかい》の｜会員《かいいん》だ。¦He is a member of the fraternity.¦3¦24n6¦bunbuku¦CK¦友愛会",
-    "175l6\t1¦｜子供《こども》たちは｜遊《あそ》び｜回《まわ》っていた。¦The children were playing about.¦3¦3m6b¦¦¦遊び回っていた",
-    "175lg\t1¦｜夕空《ゆうぞら》に｜映《は》えて｜塔《とう》が｜美《うつく》しく｜見《み》える。¦The tower looks beautiful against the evening sky.¦2¦1p1x¦arnab¦CM¦夕空",
-    "175lq\t1¦｜今日《きょう》は｜私達《わたしたち》の｜記念日《きねんび》なので、｜夕御飯《ゆうごはん》もスペシャルでいこう。¦Today is our anniversary so let's make this a special dinner.¦3¦3oex¦¦CM¦夕御飯",
-    "175m0\t1¦｜彼《かれ》は｜私《わたし》に｜悪態《あくたい》を｜浴《あ》びせかけた。¦He flung a stream of abuse at me.¦1¦29vw¦¦CM¦浴びせかけた",
-    "175mk\t1¦｜国《くに》の｜財政《ざいせい》は｜税収《ぜいしゅう》の｜落《お》ち｜込《こ》みできわめて｜逼迫《ひっぱく》している。¦The government finances are severely constrained because of falling tax revenues.¦¦3pkr¦¦¦落ち込み",
     "175n4\t1¦｜私《わたし》たちはお｜互《たが》い｜理解《りかい》し｜合《あ》えた。¦We could understand each other.¦3¦3kj4¦¦CK¦理解し合えた",
     "175o8\t1¦２粒の涙が彼女のほおを流れ落ちた。¦Two tears fell down her cheeks.¦2¦51mk¦e4zh1nmcz¦CK¦流れ落ちた",
     "175oi\t1¦｜彼《かれ》らは｜定期《ていき》｜旅客船《りょかくせん》に｜乗《の》り｜込《こ》んだ。¦They went on board a liner.¦3¦22h0¦¦sundown¦旅客船",
@@ -23,7 +17,7 @@ export const PIECE: WordsPiece = {
     "175p2\t1¦｜貿易《ぼうえき》は｜商品《しょうひん》の｜両方向《りょうほうこう》の｜流《なが》れ、すなわち｜輸出《ゆしゅつ》と｜輸入《ゆにゅう》からなる。¦Foreign trade consists of a two-way flow of commodities: export and import.¦2¦1rn1¦¦¦両方向の",
     "175pc\t1¦｜彼女《かのじょ》はその｜話《はなし》に｜感動《かんどう》して｜涙《なみだ》した。¦She was moved to tears by the story.¦2¦1z6y¦bunbuku¦CK¦涙した",
     "175pm\t1¦｜彼《かれ》は｜突然《とつぜん》｜本当《ほんとう》の｜事《こと》を｜話《はな》し｜出《だ》した。¦He suddenly came out with the truth.¦3¦26db¦¦CK¦話し出した",
-    "175pw\t1¦｜帯《たい》に｜短《たん》し、｜襷《たすき》に｜長《ちょう》し。¦Too much spoils, too little is nothing.¦¦2yfx¦bunbuku¦¦襷",
+    "175pw\t1¦｜帯《おび》に｜短《たん》し、｜襷《たすき》に｜長《ちょう》し。¦Too much spoils, too little is nothing.¦¦2yfx¦bunbuku¦¦襷",
     "175qq\t1¦｜雨《あめ》には｜降《ふ》られるわ、デートに｜遅刻《ちこく》するわ、｜財布《さいふ》を｜落《お》とすわ、｜今日《きょう》は｜踏《ふ》んだり｜蹴《け》ったりだよ。¦I get caught in the rain, I'm late for my date, and I lose my pocketbook. It's just one thing after another today.¦¦42be¦small_snow¦auxitt¦踏んだり蹴ったり",
     "175u2\t1¦｜富士山《ふじさん》に｜登《のぼ》るのに｜丸一晩《まるひとばん》かかった。¦It took all night to climb Mt Fuji.¦1¦1mfo¦mookeee¦CK¦丸一晩",
     "175uw\t1¦｜今月《こんげつ》のお｜小遣《こづか》いもう｜全部《ぜんぶ》｜使《つか》っちゃった。¦I've already spent all my pocket money for this month.¦1¦3p2t¦tommy__san¦CK¦ちゃった\t1¦あのセーターもう編んじゃった？¦Have you finished knitting that sweater?¦2¦4yhd¦mookeee¦CK¦じゃった\t1¦｜彼女《かのじょ》にばっちりキスされちゃったよ。¦She kissed me full on the lips.¦3¦21aw¦¦CK¦ちゃった\t2¦ごめんなさい、テーブルクロスにコーヒーをこぼしちゃったわ。¦I'm afraid I spilled coffee on the tablecloth.¦5¦4p12¦bunbuku¦CM¦ちゃった\t2¦あ、｜上書《うわが》きしちゃった。¦Uh oh, I saved over it.¦5¦515e¦Sim5634¦¦ちゃった",
@@ -44,7 +38,7 @@ export const PIECE: WordsPiece = {
     "176wo\t1¦｜彼《かれ》は｜背水《はいすい》の｜陣《じん》で｜闘《たたか》った。¦He fought a last-ditch battle.¦1¦2ls8¦xtofu80¦xtofu80¦背水の陣",
     "176yw\t1¦｜先生《せんせい》に｜怒《おこ》られたってへっちゃらだい。¦I couldn't care less if the teacher is mad at me.¦3¦31d7¦bunbuku¦CM¦へっちゃら",
     "1772i\t1¦｜儂《わし》の｜目《め》もガタがきたかの。¦Have my eyes also started to fail?¦¦1mdf¦mookeee¦CM¦儂の",
-    "1773c\t1¦｜消息筋《しょうそくすじ》によると、○○｜社《やしろ》は｜東証一部《とうしょういちぶ》への｜上場《じょうじょう》を｜準備《じゅんび》している。¦According to informed sources, ____ Ltd. is preparing for the move up to the first section of the Tokyo Stock exchange.¦1¦1lgz¦fcbond¦fcbond¦社",
+    "1773c\t1¦｜消息筋《しょうそくすじ》によると、○○｜社《しゃ》は｜東証一部《とうしょういちぶ》への｜上場《じょうじょう》を｜準備《じゅんび》している。¦According to informed sources, ____ Ltd. is preparing for the move up to the first section of the Tokyo Stock exchange.¦1¦1lgz¦fcbond¦fcbond¦社",
     "17750\t1¦鳥類の発声において真に驚異的な点は、鳴管の２つの側面が独立して動くことができるということである。¦The truly remarkable feature of sound production by birds is that the two sides of the syrinx can act independently.¦¦2p1i¦¦papabear¦鳴管",
     "1776y\t1¦｜彼《かれ》は｜偽小切手《ぎこぎって》をつかまされた。¦He was cheated into accepting the forged check.¦1¦2br1¦¦¦偽小切手",
     "1777s\t1¦私は給与の５分の１を税金で取られてしまう。¦One-fifth of my wages go to taxes.¦¦3dnl¦¦¦５分の１",
@@ -138,7 +132,7 @@ export const PIECE: WordsPiece = {
     "178zy\t1¦そんなんじゃいつまで経っても奨励賞止まりだぞ？¦With that sort of attitude you'll never get past the honourable-mention prizes.¦1¦1m8o¦fcbond¦fcbond¦奨励賞",
     "17926\t1¦「状況報告を」「現在目標は目視４。最大７か。小口径火器を所有」¦\"Situation report.\" \"At present 4 in sight. At most probably 7. Holding small calibre arms.\"¦1¦1mbn¦wakatyann630¦¦目視",
     "1792g\t1¦｜何故《なぜ》か｜鷹派《たかは》と｜目《もく》される｜人《ひと》たちが、ことごとく｜苦手《にがて》。¦For some reason, I don't cope well with those recognized as hardliners.¦1¦1mvg¦mookeee¦¦目される",
-    "1793k\t1¦｜使用許諾契約《しようきょだくけいやく》｜書《ふみ》の｜条項《じょうこう》に｜同意《どうい》されない｜場合《ばあい》は、｜未開封《みかいふう》のメディアパッケージを｜速《すみ》やかにABC｜社《やしろ》に｜返送《へんそう》していただければ、｜商品《しょうひん》｜代金《だいきん》を｜全額《ぜんがく》｜払《はら》い｜戻《もど》し｜致《いた》します。¦In the case of not agreeing to the conditions of the usage consent contract, promptly return the unopened media package to ABC for a full refund.¦1¦1mq2¦mookeee¦¦未開封",
+    "1793k\t1¦｜使用許諾契約《しようきょだくけいやく》｜書《しょ》の｜条項《じょうこう》に｜同意《どうい》されない｜場合《ばあい》は、｜未開封《みかいふう》のメディアパッケージを｜速《すみ》やかにABC｜社《しゃ》に｜返送《へんそう》していただければ、｜商品《しょうひん》｜代金《だいきん》を｜全額《ぜんがく》｜払《はら》い｜戻《もど》し｜致《いた》します。¦In the case of not agreeing to the conditions of the usage consent contract, promptly return the unopened media package to ABC for a full refund.¦1¦1mq2¦mookeee¦¦未開封",
     "1794y\t1¦この｜鍋物《なべもの》はえぐいよ。¦This stew tastes acrid.¦¦1n7b¦¦rul¦えぐい",
     "1795i\t1¦どこもかしこも｜人《ひと》が｜混《こ》んでいるようだ。¦Everywhere seems to be crowded.¦2¦4azv¦¦CK¦どこもかしこも",
     "1797q\t1¦｜私《わたし》はその｜記事《きじ》を｜旅行《りょこう》｜専門誌《せんもんし》に｜採用《さいよう》してもらった。¦I had the article accepted by a travel magazine.¦2¦3fn1¦¦CK¦専門誌",
@@ -208,5 +202,9 @@ export const PIECE: WordsPiece = {
     "17et4\t1¦もう｜行《い》かなくちゃ。じゃ、またね。¦It's high time to go. See you later.¦5¦45uq¦small_snow¦AlanF_US¦またね",
     "17evw\t1¦｜何《なに》かが｜私《わたし》の｜腕《うで》をはい｜上《あ》がってくるのを｜感《かん》じた。¦I felt something crawling up my arm.¦2¦415k¦bunbuku¦CK¦はい上がって",
     "17exk\t1¦ちょっとそこまでコーヒーを｜飲《の》みに｜行《い》く。¦Come round the corner for coffee.¦4¦1n2m¦¦sundown¦ちょっとそこまで",
+    "17f02\t1¦コンピューターのマニュアルを｜読《よ》むだけでは｜所詮《しょせん》｜畳《たたみ》の｜上《うえ》の｜水練《すいれん》だ。¦Just reading a computer manual is like practicing swimming on dry land.¦¦1n6q¦¦¦畳の上の水練",
+    "17f7k\t1¦その｜場《ば》しのぎの｜対策《たいさく》では｜麻薬中毒《まやくちゅうどく》｜問題《もんだい》に｜切《き》り｜込《こ》むことはできないでしょう。¦Stopgap measures won't make a dent in drug addiction.¦1¦4h8c¦KK_kaku_¦CM¦その場しのぎの",
+    "17fei\t1¦ネタバレは｜禁止《きんし》です。¦No spoilers, please!¦2¦1n0r¦small_snow¦rul¦ネタバレ",
+    "17fo8\t1¦いいのよ。それより、｜早《はや》く｜行《い》かないとタイムセール｜終《お》わっちゃう。¦Never mind that. More importantly, if we don't go soon the time-limited sales will finish.¦4¦1m6n¦fcbond¦fcbond¦それより\t1¦「それよりそのカッコ・・・水着！？」「そうよ。イケてるでしょー！？ムラムラする〜？」¦\"Never mind that, what's with that get up ... a swimming suit!?\" \"That's right. Sexy isn't it? Feeling horny?\"¦4¦1nfj¦¦buster_blu¦それより",
   ],
 };

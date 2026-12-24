@@ -634,7 +634,7 @@ export const PIECE: WordsPiece = {
     "シー・ユー・アイ\tＣＵＩ\t#1daro\tcomp¦character-based user interface¦CUI",
     "シー・ユー・ジー\tＣＵＧ\t#1dasi\tcomp¦closed user group¦CUG",
     "シー・レーン\t\t#mpo4\t¦sea lane",
-    "じ\t字\tC~i#s6re\t¦character (esp. kanji)¦letter¦written text\t¦handwriting¦penmanship\t¦the ... word (e.g. \"the L word\" = \"love\")",
+    "じ\t字\tC~i#s6re^3\t¦character (esp. kanji)¦letter¦written text\t¦handwriting¦penmanship\t¦the ... word (e.g. \"the L word\" = \"love\")",
     "じ\t時\tC~s#17b60^0b\t¦hour¦o'clock\t¦when ...¦(specified) time¦during ...",
     "じ\t痔\tC~ms39#15xis\t¦hemorrhoids¦piles",
     "ジ\t\t#mp1w\t¦the",

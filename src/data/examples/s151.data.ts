@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 152 of 193, from "11nb". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 152 of 193, from "11np". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,16 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "11nb4\t1¦「｜盲人《もうじん》」を「｜目《め》の｜不自由《ふじゆう》な｜人《ひと》」とする｜言《い》い｜換《か》えが｜提案《ていあん》された。¦It was proposed that the term \"blind person\" be replaced with the term \"visually impaired person\".¦1¦1ne4¦mookeee¦¦言い換え",
-    "11nby\t1¦お｜礼《れい》の｜言《い》いようもありません。¦I don't know how to thank you enough.¦3¦4usg¦¦CK¦言いよう",
-    "11ng4\t1¦｜論《ろん》じるまでもなく｜基本的人権《きほんてきじんけん》は｜尊重《そんちょう》されなければならない。¦Needless to say, fundamental human rights should be respected.¦¦1nla¦mookeee¦CM¦基本的人権",
-    "11ngo\t1¦あなたの｜給与《きゅうよ》は｜一定《いってい》の｜基本給《きほんきゅう》に｜販売《はんばい》｜手数料《てすうりょう》が｜加算《かさん》されます。¦You will be paid a stable base salary plus commissions on sale.¦1¦502z¦¦¦基本給",
-    "11nhs\t1¦｜鉄鋼《てっこう》は｜基幹産業《きかんさんぎょう》である。¦Steel is a key industry.¦1¦2oms¦¦¦基幹産業",
-    "11njg\t1¦｜基礎体温《きそたいおん》をつけています。¦I'm keeping a record of basal body temperature.¦1¦3xm1¦small_snow¦fishda¦基礎体温",
-    "11njq\t1¦｜概《がい》して、｜真理《しんり》が｜基礎的《きそてき》なものであればあるほど、その｜実《じつ》｜用《よう》の｜可能性《かのうせい》も｜大《おお》きくなる。¦As a rule, the more fundamental a new truth, the greater will be its practical possibilities.¦¦3yie¦¦SadeN¦基礎的な",
-    "11nk0\t1¦５０万円の個人基礎控除がある。¦You have a personal tax exemption of 500,000 yen.¦1¦51gf¦e4zh1nmcz¦CK¦基礎控除",
-    "11nl4\t1¦もし｜期限切《きげんぎ》れになったら、｜大変《たいへん》なことになるよ。¦There will be hell to pay if I don't make this deadline.¦3¦45hn¦¦AlanF_US¦期限切れ",
-    "11nn2\t2¦｜旗本《はたもと》の｜屋敷《やしき》で、｜歌留多《かるた》の｜会《かい》が｜催《もよお》された。¦A karuta gathering was being held at the hatamoto's estate.¦1¦jiid¦Scott¦Scott¦旗本",
     "11npa\t1¦１９６０年代に日本の大学生は政府に対して示威運動を起こした。¦In the 1960's, Japanese college students demonstrated against their government.¦1¦520s¦mookeee¦CK¦示威運動",
     "11ns2\t1¦｜空輸《くうゆ》のおかげで｜食《た》べ｜物《もの》に｜季節感《きせつかん》を｜感《かん》じなくなったというお｜話《はなし》です。¦It's talking about how, thanks to air transport, we've lost the sense of 'season' for foodstuffs.¦1¦1m2u¦fcbond¦fcbond¦季節感",
     "11ntq\t1¦｜僕《ぼく》は｜器楽曲《きがくきょく》が｜好《す》きだ。¦I like instrumental music.¦1¦1r8w¦tommy_san¦CK¦器楽曲",
@@ -68,8 +58,8 @@ export const PIECE: WordsPiece = {
     "11r2o\t1¦その｜名《な》の｜人《ひと》は｜学籍簿《がくせきぼ》に｜載《の》ってません。¦No person by that name is listed in the register of the school.¦1¦4fe6¦¦AlanF_US¦学籍簿",
     "11r2y\t1¦こんな｜天気《てんき》にかれが｜来《く》るかどうかおぼつかないと｜思《おも》う。¦I have some doubts about his coming in this weather.¦4¦4not¦¦CK¦おぼつかない",
     "11r4w\t1¦｜教会堂《きょうかいどう》の｜鐘《かね》が｜鳴《な》っている。¦The church bells are ringing.¦1¦3v20¦¦CK¦教会堂",
-    "11r7e\t1¦｜彼《か》の｜教育法《きょういくほう》には、｜良《よ》い｜面《つら》と｜悪《わる》い｜面《つら》の｜両方《りょうほう》ある。¦I think his method of teaching cuts both ways.¦3¦2iv9¦¦¦教育法",
-    "11r7o\t1¦テレビの｜漫画《まんが》は、それなりに｜教育的《きょういくてき》だと｜言《い》う｜人《ひと》もいる。¦Some people say that cartoons on television are educational in themselves.¦¦4bv0¦¦¦教育的\t1¦その｜会社《かいしゃ》は｜教育的《きょういくてき》な｜本《もと》を｜出版《しゅっぱん》する。¦The firm publishes educational books.¦¦4jfo¦¦mailohilohi¦教育的な",
+    "11r7e\t1¦｜彼《か》の｜教育法《きょういくほう》には、｜良《よ》い｜面《めん》と｜悪《わる》い｜面《めん》の｜両方《りょうほう》ある。¦I think his method of teaching cuts both ways.¦3¦2iv9¦¦¦教育法",
+    "11r7o\t1¦テレビの｜漫画《まんが》は、それなりに｜教育的《きょういくてき》だと｜言《い》う｜人《ひと》もいる。¦Some people say that cartoons on television are educational in themselves.¦¦4bv0¦¦¦教育的\t1¦その｜会社《かいしゃ》は｜教育的《きょういくてき》な｜本《ほん》を｜出版《しゅっぱん》する。¦The firm publishes educational books.¦¦4jfo¦¦mailohilohi¦教育的な",
     "11r92\t1¦｜教育産業《きょういくさんぎょう》に｜関《かん》する｜情報《じょうほう》を｜掲載《けいさい》したインターネットサイトには｜以下《いか》のようなものがあります。¦Among the Internet sites that publish information on education related businesses are those given below.¦1¦1lap¦fcbond¦fcbond¦教育産業",
     "11rag\t1¦テープレコーダーは｜有用《ゆうよう》な｜教具《きょうぐ》です。¦The tape recorder is a useful aid to teaching.¦3¦4c5f¦¦shekitten¦教具",
     "11rco\t1¦｜教授会《きょうじゅかい》は｜学部長《がくぶちょう》の｜提案《ていあん》を｜採用《さいよう》した。¦The faculty meeting adopted the dean's proposal.¦1¦3v01¦¦mahdiye¦教授会",
@@ -144,7 +134,7 @@ export const PIECE: WordsPiece = {
     "11x14\t1¦｜雪《ゆき》がしんしんと｜降《ふ》り｜積《つ》もる・・・オレの｜体《からだ》に。¦Snow falls silently and piles up ... on top of me.¦3¦1mlc¦mookeee¦¦しんしんと",
     "11x5a\t1¦｜雨《あめ》が｜降《ふ》って｜土《つち》に｜湿《しめ》り｜気《き》があると｜草《くさ》は｜取《と》りやすくなる。¦When rain's fallen and the soil is moist, it becomes easier to pull out weeds.¦2¦1lma¦fcbond¦fcbond¦湿り気",
     "11xau\t1¦｜鶏口《けいこう》となるも｜牛後《ぎゅうご》となるなかれ。¦Better be the head of a dog than the tail of a lion.¦1¦3ru0¦mookeee¦CM¦鶏口",
-    "11xjg\t1¦｜科学的《かがくてき》｜研究《けんきゅう》は｜機械的《きかいてき》な｜決《き》まりきった｜仕事《しごと》ではなく、｜科学者《かがくしゃ》の｜側《そば》の｜継続的《けいぞくてき》な｜努力《どりょく》である。¦Scientific research is not a mechanical routine, but a continuing struggle on the part of the scientist.¦¦405p¦¦papabear¦継続的な",
+    "11xjg\t1¦｜科学的《かがくてき》｜研究《けんきゅう》は｜機械的《きかいてき》な｜決《き》まりきった｜仕事《しごと》ではなく、｜科学者《かがくしゃ》の｜側《がわ》の｜継続的《けいぞくてき》な｜努力《どりょく》である。¦Scientific research is not a mechanical routine, but a continuing struggle on the part of the scientist.¦¦405p¦¦papabear¦継続的な",
     "11xnc\t1¦｜待《ま》ち｜時間《じかん》はどのくらいですか。¦How long do you think we'll have to wait?¦4¦2yfo¦small_snow¦CK¦待ち時間",
     "11xoq\t1¦我々の同社における持分は、６０％です。¦Our ownership in the company is 60%.¦¦3zon¦¦CK¦持分",
     "11xpk\t1¦｜少《すこ》しはお｜金《かね》の｜持《も》ち｜合《あ》わせがある。¦I have a little money with me.¦3¦3ca1¦¦CK¦持ち合わせ\t2¦｜金《かね》の｜持《も》ち｜合《あ》わせがない。¦I have no money on me.¦3¦3up0¦small_snow¦FSLian¦持ち合わせ\t3¦ささやかながら｜持《も》ち｜合《あ》わせのお｜金《かね》を｜全部《ぜんぶ》｜寄附《きふ》させてください。¦Let me donate what little money I have with me.¦1¦4nb6¦¦¦持ち合わせ",
@@ -159,7 +149,7 @@ export const PIECE: WordsPiece = {
     "11xyg\t1¦｜市場価格《しじょうかかく》の｜暴落《ぼうらく》で｜一文無《いちもんな》しになってしまった。¦The market drop has cleaned me out.¦¦3lwc¦¦¦市場価格",
     "11xz0\t1¦｜市議会《しぎかい》は｜遠慮《えんりょ》なく｜意見《いけん》をいえる｜大事《だいじ》な｜場所《ばしょ》だ。¦The city council meeting is a great place to sound off.¦1¦3lwl¦¦¦市議会",
     "11y0o\t1¦｜彼《かれ》はまた｜持論《じろん》についてトクトクと｜話《はなし》をした。¦He lectured us about his pet theories again.¦3¦2dim¦¦¦トクトクと",
-    "11y1i\t1¦｜得意顔《とくいがお》の｜新《あたら》しい｜父親《ちちおや》として、｜私《わたし》は｜最初《さいしょ》の｜子供《こども》に｜本《もと》をたくさん｜与《あた》えた。¦As a proud new father, I gave my first child plenty of books.¦3¦2na7¦¦CM¦得意顔",
+    "11y1i\t1¦｜得意顔《とくいがお》の｜新《あたら》しい｜父親《ちちおや》として、｜私《わたし》は｜最初《さいしょ》の｜子供《こども》に｜本《ほん》をたくさん｜与《あた》えた。¦As a proud new father, I gave my first child plenty of books.¦3¦2na7¦¦CM¦得意顔",
     "11y4a\t1¦｜英国《えいこく》｜王《おう》アルフレッドは、｜偉大《いだい》な｜統治者《とうちしゃ》であるとともに｜偉大《いだい》な｜学者《がくしゃ》であった。¦Alfred, King of England, was a great scholar as well as a great ruler.¦1¦41tw¦¦auxitt¦統治者",
     "11y7m\t1¦｜道中《どうちゅう》｜御《ご》｜無事《ぶじ》を｜祈《いの》ります。¦I wish you a good journey.¦¦2nbu¦¦glossboss¦道中\t2¦私達はニュージーランドへの道中、ロサンゼルスに２泊した。¦We stopped over in Los Angeles for two nights on the way to New Zealand.¦2¦7i0ym¦bunbuku¦CK¦道中",
     "11y8q\t1¦｜彼《かれ》らはみな｜道化師《どうけし》みたいなかっこうをしていた。¦They were all done up like clowns.¦3¦23cc¦¦¦道化師",
@@ -214,5 +204,15 @@ export const PIECE: WordsPiece = {
     "122w8\t1¦｜打球《だきゅう》がインかアウトかを｜判定《はんてい》するのは｜難《むずか》しいことが｜多《おお》い。¦It is often difficult to see if a ball is in or out.¦3¦2yi0¦bunbuku¦CK¦打球",
     "1232c\t1¦｜今夜《こんや》はとてもおもしろい｜番組《ばんぐみ》があるから、テレビの｜前《まえ》にくぎづけだろう。¦I'll be glued to the TV tonight watching a really exciting program.¦3¦3o1u¦¦CM¦くぎづけ",
     "123c2\t1¦｜定期的《ていきてき》に｜歯医者《はいしゃ》に｜行《い》くのがいちばんいいよ。¦It's best to go to the dentist at regular intervals.¦¦2ov7¦¦¦定期的に\t1¦｜彼女《かのじょ》は｜定期的《ていきてき》に｜私《わたし》をたずねてきたものだった。¦She used to visit me regularly.¦¦1vrf¦¦CK¦定期的に",
+    "123cw\t1¦｜定期船《ていきせん》は、｜火曜日《かようび》に｜神戸《こうべ》｜港《みなと》に｜寄港《きこう》するでしょう。¦The liner will call at Kobe on Tuesday.¦2¦2ov9¦¦¦定期船",
+    "123d6\t1¦私は金を銀行に３年定期預金に入れた。¦I put the money in a three-year time deposit at the bank.¦2¦3dks¦¦CM¦定期預金",
+    "123gs\t1¦｜彼《かれ》は｜昇進《しょうしん》を｜目指《めざ》して｜策動《さくどう》している。¦He is angling for promotion.¦1¦28ad¦¦CM¦策動",
+    "123j0\t1¦｜子供《こども》は｜積《つ》み｜木《き》で｜遊《あそ》ぶ。¦Children play with blocks.¦3¦3m18¦¦CK¦積み木",
+    "123l8\t1¦｜積荷《つみに》のバランスが｜取《と》れなくて｜船《ふね》は｜転覆《てんぷく》した。¦Due to a lack of balance the ship turned over.¦1¦31sw¦¦¦積荷",
+    "123t0\t1¦｜君《きみ》は｜彼《か》の｜奇行《きこう》を｜気《き》にしないほうがよい。¦It's better to ignore his eccentricities.¦1¦3sjx¦bunbuku¦AlanF_US¦奇行",
+    "123tu\t1¦「野田恵って子知っていますよね」「のだ？」「『はぎゃ』とか『ふぎ』とか奇声を発する」¦\"You know a kid called Megumi Noda, right?\" \"Noda?\" \"Makes weird sounds like 'Hagya', 'Fugi'.\"¦1¦1ne3¦mookeee¦¦奇声",
+    "123ze\t1¦｜高額《こうがく》｜品《しな》の｜値下《ねさ》げなどときれいごとをいっても、｜結局《けっきょく》のところ｜新《しん》｜消費税《しょうひぜい》への｜風当《かぜあ》たりを｜和《やわ》らげる｜口実《こうじつ》にすぎない。¦The reduced price of luxury goods is just window dressing to make the new consumption tax look better.¦1¦3pnu¦¦papabear¦きれいごと",
+    "124bm\t1¦｜彼《かれ》は｜苛立《いらだ》たしい｜表現《ひょうげん》で｜答《こた》えた。¦He answered with a look of annoyance.¦¦2c8v¦¦sundown¦苛立たしい",
+    "124cq\t1¦｜硬貨《こうか》に「あび」がついてるからよ。¦Because there's a red-throated loon on the coin.¦2¦3pvt¦¦¦あび",
   ],
 };

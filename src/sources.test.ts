@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-
 import { jmdict } from "../data-sources/sources.json" with { type: "json" };
+import { readRow } from "./words-rows.ts";
 
 describe("the data's sources", () => {
   const notice = readFileSync("NOTICE.md", "utf8");
@@ -90,7 +90,9 @@ describe("the README and data reference numbers", () => {
     const { COMMON_WORDS } = await import("./data/words/common.data.ts");
     const { MANIFEST } = await import("./data/words/manifest.data.ts");
     const words = (n: number) => n.toLocaleString("en-US");
-    expect(data).toContain(`${words(COMMON_WORDS.rows.length)} of those are common`);
+    expect(data).toContain(
+      `${words(COMMON_WORDS.rows.filter((row) => readRow(row).common).length)} of those are common`,
+    );
     expect(data).toContain(`${words(MANIFEST.rowCount)} rows`);
     expect(data).toContain(`${words(MANIFEST.readings.starts.length)} pieces`);
     expect(data).toContain(`JMdict of ${MANIFEST.release}`);

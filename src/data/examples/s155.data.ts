@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 156 of 193, from "13fg". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 156 of 193, from "13fy". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,13 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "13fgk\t1¦この｜近所《きんじょ》には｜食品店《しょくひんてん》はない。¦There are no food stores in the immediate area.¦3¦4rix¦tommy__san¦CM¦食品店",
-    "13fhe\t1¦｜食料品商《しょくりょうひんしょう》をやっている。¦I am in the grocery line.¦3¦34gq¦¦¦食料品商",
-    "13fkg\t1¦あのさ恭｜平《ひら》、この｜問題《もんだい》・・・｜食塩水《しょくえんすい》のやつなんだけど・・・。¦You see, Kyohei, this question ... it's about saline solution but ...¦1¦1nc7¦¦¦食塩水",
-    "13fl0\t1¦｜食《く》い｜意地《いじ》のはった｜少年《しょうねん》は｜料理《りょうり》を｜全部《ぜんぶ》たいらげた。¦The greedy little child ate all the food.¦3¦34lw¦¦CM¦食い意地",
-    "13flk\t1¦｜食事療法《しょくじりょうほう》にきちんと｜従《したが》うように。¦It's important to follow a strict diet.¦1¦34i8¦bunbuku¦CK¦食事療法",
-    "13fni\t1¦「ねこまっしぐら」というのは、｜飼《か》い｜猫《ねこ》がエサに｜向《む》かってまいしんする｜様子《ようす》を｜表《ひょう》している。¦The phrase \"make a bee line for\" expresses the look of how a bee heads straight for food with speed and energy.¦1¦1nf7¦mookeee¦¦飼い猫",
-    "13fo2\t1¦インコやオウムと｜仲良《なかよ》く｜楽《たの》しく｜健《すこ》やかに｜暮《く》らすために、｜飼鳥《かいどり》の｜行動学《こうどうがく》やペットロスについて｜考《かんが》える。¦In order to live happily and healthily with parakeets or parrots, you should understand the science of animal behavior for domesticated birds, and consider the emotional effect of eventually losing them.¦1¦1nau¦mookeee¦AlanF_US¦飼鳥",
     "13fym\t1¦｜警察《けいさつ》は｜彼女《かのじょ》を｜留置場《りゅうちじょう》に｜送《おく》ると｜脅《おど》した。¦The police threatened to send her to jail.¦1¦3rvo¦¦jakov¦留置場",
     "13fzg\t1¦このバーは｜学生《がくせい》のたまり｜場《ば》として｜知《し》られている。¦This bar is a popular student hangout.¦4¦4sd2¦¦CK¦たまり場",
     "13g2i\t1¦｜老女《ろうじょ》は｜御《ご》｜客《きゃく》をじろじろ｜見《み》た。¦The old woman studied the visitor carefully.¦3¦1nnq¦mookeee¦CK¦老女",
@@ -52,7 +45,7 @@ export const PIECE: WordsPiece = {
     "13iyy\t1¦｜彼《か》の｜風変《ふうが》わりな｜行《ぎょう》｜為《ため》を｜見《み》て｜笑《わら》わないでいられる｜人《ひと》はいない。¦Nobody can help laughing at his eccentric behavior.¦1¦2hnu¦¦¦風変わりな\t1¦その｜少年《しょうねん》にはどこか｜風変《ふうが》わりなところがあるように｜思《おも》われる。¦There seems to be something peculiar about the boy.¦3¦4hdr¦¦CM¦風変わりな",
     "13izi\t1¦あなたの｜首《くび》は｜風前《ふうぜん》のともし｜火《ひ》だ。¦Your job hangs by a thread.¦3¦4zxx¦¦rul¦風前のともし火",
     "13j34\t1¦セザンヌは｜風景画《ふうけいが》で｜有名《ゆうめい》だ。¦Cezanne is famous for his landscapes.¦3¦4l5p¦tommy__san¦orcrist¦風景画",
-    "13j7a\t1¦｜彼《かれ》は｜仕事《しごと》を｜終《お》えると、｜炉辺《ろへん》で｜本《もと》を｜読《よ》み｜勉強《べんきょう》したものだった。¦After he had finished his work, he would read and study by the fireside.¦1¦2a9i¦¦CM¦炉辺",
+    "13j7a\t1¦｜彼《かれ》は｜仕事《しごと》を｜終《お》えると、｜炉辺《ろへん》で｜本《ほん》を｜読《よ》み｜勉強《べんきょう》したものだった。¦After he had finished his work, he would read and study by the fireside.¦1¦2a9i¦¦CM¦炉辺",
     "13j9s\t1¦｜今《いま》｜日《ひ》の｜出《で》勤は｜早出《はやで》なんだよ。¦I must go to work early today.¦3¦q24h¦bunbuku¦CK¦早出",
     "13jdo\t1¦｜当時《とうじ》の｜習慣《しゅうかん》ではあったが、｜彼《かれ》は｜早婚《そうこん》だった。¦As was the custom in those days, he married young.¦3¦2nqm¦¦¦早婚",
     "13jfm\t1¦｜早飯《はやめし》の｜人《ひと》は｜仕事《しごと》が｜早《はや》い。¦Quick at meal, quick at work.¦4¦30e3¦¦¦早飯",
@@ -70,7 +63,7 @@ export const PIECE: WordsPiece = {
     "13kaq\t1¦｜彼《かれ》はそうそうたる｜学者《がくしゃ》に｜混《ま》じって｜落《お》ち｜着《つ》かなかった。¦He felt ill at ease among prominent scholars.¦2¦2fea¦tommy__san¦CK¦そうそうたる",
     "13kba\t1¦ジェット｜機《き》は｜離陸《りりく》する｜時《とき》に｜轟《とどろ》｜音《おと》を｜立《た》てた。¦The jet roared during takeoff.¦¦4myw¦¦¦轟音",
     "13klk\t2¦｜窮地《きゅうち》から｜足掻《あが》き｜出《で》る。¦He will wriggle out of the fix.¦¦3wpt¦¦anushka¦足掻き",
-    "13kqa\t1¦ネットワークの｜発達《はったつ》で、かつてないほど｜大量《たいりょう》の｜文《ふみ》が｜世界中《せかいじゅう》を｜駆《か》け｜巡《めぐ》っています。¦With the development of networks a huge and unprecedented volume of messages flies around the world.¦1¦1m5m¦fcbond¦fcbond¦駆け巡っています",
+    "13kqa\t1¦ネットワークの｜発達《はったつ》で、かつてないほど｜大量《たいりょう》の｜文《ぶん》が｜世界中《せかいじゅう》を｜駆《か》け｜巡《めぐ》っています。¦With the development of networks a huge and unprecedented volume of messages flies around the world.¦1¦1m5m¦fcbond¦fcbond¦駆け巡っています",
     "13kt2\t1¦｜日本《にほん》は｜経済《けいざい》の｜建《た》て｜直《なお》しをはからなければならない。¦Japan has to reconstruct its economy.¦3¦2mi9¦¦CM¦建て直し",
     "13ku6\t1¦トムなら｜地図《ちず》に｜見入《みい》ってるわ。¦Tom is looking closely at the map.¦4¦5f71b¦small_snow¦CK¦見入ってる",
     "13kvu\t1¦｜私《わたし》はあの｜人《ひと》が｜将来《しょうらい》｜偉《えら》くなると｜見取《みと》った。¦I discerned the potential of great things in him.¦2¦3go3¦¦¦見取った",
@@ -203,6 +196,13 @@ export const PIECE: WordsPiece = {
     "13q6o\t1¦｜仕事《しごと》を｜済《す》ませて｜数分《すうふん》して、｜彼《かれ》は｜寝《ね》についた。¦A few minutes after he finished his work, he went to bed.¦¦3mfz¦¦Eldad¦寝についた",
     "13q6y\t1¦｜我々《われわれ》の｜真《しん》の｜国籍《こくせき》は｜人類《じんるい》である。¦Our true nationality is mankind.¦1¦3zpi¦¦Zifre¦真の\t1¦この｜交響曲《こうきょうきょく》は｜真《しん》の｜傑作《けっさく》だ。¦This symphony is a real masterpiece.¦1¦4raz¦¦CK¦真の",
     "13q9g\t1¦｜私《わたし》は｜白《しろ》い｜物《もの》が｜空《そら》を｜飛《と》んでいるのを｜見《み》て、その｜結果《けっか》、｜天使《てんし》の｜存在《そんざい》を｜信《しん》じるようになった。¦I saw something white flying in the sky, so that I came to believe in angels.¦1¦3bb3¦¦¦白い物",
-    "13qaa\t1¦｜物《もの》を｜視覚的《しかくてき》に｜覚《おぼ》える｜器官《きかん》は｜視床下部《ししょうかぶ》の｜下《もと》にある。¦The sight memory organ is below the hypothalamus.¦¦1soh¦¦¦視床",
+    "13qaa\t1¦｜物《もの》を｜視覚的《しかくてき》に｜覚《おぼ》える｜器官《きかん》は｜視床下部《ししょうかぶ》の｜下《した》にある。¦The sight memory organ is below the hypothalamus.¦¦1soh¦¦¦視床",
+    "13qau\t1¦｜私《わたし》たちは｜長年《ながねん》｜親《した》しくしている。¦We've been close friends for many years.¦4¦3jmy¦¦CK¦親しく",
+    "13qdw\t1¦「ハナミズキ」は、1915｜年《とし》アメリカ｜合衆国《がっしゅうこく》ワシントンD.C.から｜苗木《なえぎ》が贈られ｜日本《にほん》で｜植栽《しょくさい》されるようになった。¦In 1915, the flowering dogwood had its seedlings imported from Washington D.C, USA, and is now grown in Japan.¦1¦54ddy¦small_snow¦tsp_2¦植栽される",
+    "13qeg\t1¦｜貧乏《びんぼう》は｜彼女《かのじょ》の｜性《しょう》に｜合《あ》わない。¦Poverty is alien to her nature.¦1¦1tp6¦¦¦性に合わない",
+    "13qf0\t1¦そして｜第三《だいさん》が｜地球環境《ちきゅうかんきょう》の｜保全《ほぜん》であり、｜省《しょう》エネルギー、｜省資源《しょうしげん》｜型《かた》の｜生活《せいかつ》を｜送《おく》る｜仕組《しく》みが｜必要《ひつよう》となる。¦The third is the preservation of environment. In this case, the conservation of energy and resources is needed.¦1¦4kqb¦¦papabear¦省資源",
+    "13qgo\t1¦ついに、インディアンの｜二人《ふたり》の｜酋長《しゅうちょう》は｜和睦《わぼく》することに｜決《き》めた。¦At long last, the two chiefs of the Indian tribes have decided to make peace.¦¦4ce4¦¦CK¦酋長",
+    "13qjq\t1¦「なあ、そこの姉さん」「え？」「ちょっと相談に乗ってくれないか？」¦\"Say, you, the lady over there.\" \"Eh?\" \"Could you give me a bit of advice?\"¦3¦1l6z¦fcbond¦fcbond¦相談に乗って",
+    "13qnw\t1¦あの民宿なら、素泊まり５千円だよ。¦That inn is 5,000 yen a night, meals excluded.¦1¦4xta¦¦¦素泊まり",
   ],
 };

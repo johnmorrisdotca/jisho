@@ -610,7 +610,7 @@ export const PIECE: WordsPiece = {
     "フル\t\tnC~g#nu1q\t¦full",
     "ふる\t降る\tgC~mi27#rht2\t¦to fall (of rain, snow, ash, etc.)¦to come down\t¦to form (of frost)\t¦to beam down (of sunlight or moonlight)¦to pour in\t¦to visit (of luck, misfortune, etc.)¦to come¦to arrive",
     "ふる\t振る\tgC~mi42#t6eq\t¦to wave¦to shake¦to swing\t¦to sprinkle¦to throw (dice)\t¦to cast (e.g. an actor)¦to allocate (work)¦to assign (e.g. a task)\t¦to turn down (someone)¦to reject¦to jilt",
-    "ふる\t古|故|旧\t#r44k^022\t¦used item¦secondhand item\t¦old¦used¦previous",
+    "ふる\t古|故|旧\t#r44k^322\t¦used item¦secondhand item\t¦old¦used¦previous",
     "ふる\t柯\t#1b7gk\trare¦handle of an axe¦handle of a hatchet",
     "ふる\t旧る|古る\t#1osu0^01\tarch¦to age¦to get old",
     "フルアニメ\t\t#1p72w\tabbr¦full animation",

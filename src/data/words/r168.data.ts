@@ -646,7 +646,7 @@ export const PIECE: WordsPiece = {
     "そよそよ\t\t#19guy\ton-mim¦gently (of the wind)¦softly",
     "ソヨソヨ\t\t#19guy\ton-mim¦gently (of the wind)¦softly",
     "そよみ\t素読み|素読\ts#11i00^22\t¦reading (a text) aloud without trying to understand it\t¦reading a second draft without checking it against the original",
-    "そら\t空\tC~i#qove\t¦sky¦the air¦the heavens\t¦weather\t¦far-off place¦distant place\t¦state of mind¦feeling",
+    "そら\t空\tC~i#qove^3\t¦sky¦the air¦the heavens\t¦weather\t¦far-off place¦distant place\t¦state of mind¦feeling",
     "そら\t\t#1609y\t¦look!¦there!¦here!\tcol¦that is",
     "そらあい\t空合い|空合\t#zwxk^01\t¦weather\t¦course of events",
     "そらいびき\t空鼾\t#1pg7a\t¦pretending to snore¦sham snore",

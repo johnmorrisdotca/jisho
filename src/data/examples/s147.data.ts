@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 148 of 193, from "0zwe". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 148 of 193, from "0zx7". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,14 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0zwey\t1¦｜日本《にほん》は｜工業国《こうぎょうこく》だ。¦Japan is an industrial nation.¦4¦2mi1¦small_snow¦CK¦工業国",
-    "0zwmq\t1¦｜彼女《かのじょ》の｜行動《こうどう》はしだいに｜攻撃的《こうげきてき》になってくるだろう。¦Her behavior will become more aggressive.¦¦20up¦¦¦攻撃的",
-    "0zws0\t1¦その｜条件《じょうけん》は｜空文《くうぶん》｜化《か》している。¦The treaty is now a dead letter.¦1¦4h78¦¦fekundulo¦空文",
-    "0zwus\t1¦｜空気汚染《くうきおせん》の｜問題《もんだい》があるので、｜自転車《じてんしゃ》が｜自動車《じどうしゃ》にとってかわる｜日《ひ》があるかもしれない。¦Because of the problem of air pollution, the bicycle may some day replace the automobile.¦1¦3uei¦¦Zifre¦空気汚染",
-    "0zwxu\t1¦エンジンを｜空回《からまわ》りさせちゃいかん。｜長持《ながも》ちさせたいからね。¦Don't race the car. We want to make it go as far as possible.¦3¦1nab¦mookeee¦¦空回り\t2¦｜議論《ぎろん》が｜空回《からまわ》りして｜一向《いっこう》に｜発展《はってん》しなかった。¦The discussion produced a great deal of noise, but no forward motion.¦1¦3x3u¦¦mccarras¦空回りして\t2¦｜彼女《かのじょ》って、｜一生懸命《いっしょうけんめい》なんだけど、どこか｜空回《からまわ》りしてるのよね。¦She tries so hard, but she's just spinning her wheels.¦1¦21eh¦¦¦空回りしてる",
-    "0zwy4\t1¦｜空耳《そらみみ》ですよ。¦You are hearing things.¦3¦3ud8¦mookeee¦Zifre¦空耳",
-    "0zx3e\t1¦その｜家《いえ》は｜今《いま》｜空《あ》き｜家《や》だ。¦The house is not occupied now.¦4¦4jna¦bunbuku¦CC¦空き家",
-    "0zx3o\t1¦｜本当《ほんとう》の｜自信《じしん》と｜空威張《からいば》りは｜別問題《べつもんだい》だ。¦True bravery is quite another thing from bravado.¦1¦1lid¦fcbond¦fcbond¦空威張り",
     "0zx70\t1¦｜皆《みな》、｜空理空論《くうりくうろん》ばかり｜言《い》って、｜時間《じかん》の｜無駄《むだ》だよ、この｜会議《かいぎ》は。¦This meeting is a waste of time. Everybody is just talking in vague theoretical terms.¦¦3yr7¦¦CK¦空理空論",
     "0zx8e\t1¦そのことはうろ｜覚《おぼ》えに｜覚《おぼ》えてはいる。¦I have a faint recollection of the event.¦3¦4kgo¦¦CM¦うろ覚え",
     "0zxbq\t1¦｜彼《かれ》は｜空想家《くうそうか》にすぎない。¦He is no more than a dreamer.¦3¦2bek¦¦¦空想家",
@@ -45,7 +37,7 @@ export const PIECE: WordsPiece = {
     "0zze6\t1¦いまさら｜嘆《なげ》いても、それこそ、｜後《あと》の｜祭《まつり》だよ。¦You can regret it all you want, but it won't do you any good now.¦1¦4wco¦mookeee¦CK¦後の祭",
     "0zzfa\t1¦その｜後援者《こうえんしゃ》は｜本物《ほんもの》の｜骨董品《こっとうひん》の｜良《よ》さが｜分《わ》かる。¦The patron appreciates genuine antiques.¦¦4iof¦¦¦後援者",
     "0zzgo\t1¦俺は締め出されてるんだぞ？後ろ暗いことがあるに決まってる。¦I was locked out! There's got to be something fishy going on.¦¦1lzs¦fcbond¦fcbond¦後ろ暗い",
-    "0zzqo\t1¦｜教育委員会《きょういくいいんかい》は｜何《なん》としてでもあの｜本《もと》を｜発売禁止《はつばいきんし》にするでしょう。¦The local school board would go to any length to ban that book.¦2¦3v4u¦¦fishda¦発売禁止",
+    "0zzqo\t1¦｜教育委員会《きょういくいいんかい》は｜何《なん》としてでもあの｜本《ほん》を｜発売禁止《はつばいきんし》にするでしょう。¦The local school board would go to any length to ban that book.¦2¦3v4u¦¦fishda¦発売禁止",
     "0zzr8\t1¦｜彼《かれ》は｜複雑《ふくざつ》なぜんまいじかけのおもちゃを｜考案《こうあん》した。¦He devised a complicated clockwork toy.¦1¦25c4¦¦¦ぜんまいじかけの",
     "0zzrs\t1¦｜彼《かれ》は｜何度《なんど》も｜質問《しつもん》して｜発言者《はつげんしゃ》の｜話《はなし》の｜邪魔《じゃま》をした。¦He interrupted the speaker with frequent questions.¦1¦2ccq¦¦CK¦発言者",
     "0zzsw\t1¦コンピューターは｜比較的《ひかくてき》｜最近《さいきん》の｜発明品《はつめいひん》だ。¦The computer is a relatively recent invention.¦¦4nmg¦¦CK¦発明品",
@@ -78,7 +70,7 @@ export const PIECE: WordsPiece = {
     "102ck\t1¦｜娘《むすめ》の｜父親《ちちおや》は｜金離《かねばな》れがいい。¦Her father is liberal with money.¦1¦1qdh¦¦CM¦金離れ",
     "102gg\t1¦｜先日《せんじつ》の｜夜《よる》のパーティーで、｜兄《あに》は｜少《すこ》しのみ｜過《す》ぎて｜酔《よ》いつぶれてしまった。¦At the party the other night, my brother drank a bit too much and passed out.¦1¦315s¦¦CK¦のみ過ぎて",
     "102io\t1¦｜二《に》｜台《だい》のバンが｜激突《げきとつ》してめり｜込《こ》んだ。¦The two vans telescoped together.¦1¦2my1¦¦¦めり込んだ",
-    "102ny\t1¦｜美《び》というのは｜事物《じぶつ》そのものに｜内在《ないざい》する｜質《しつ》ではない。それは｜単《たん》に｜対象《たいしょう》を｜観察《かんさつ》する｜側《そば》の｜精神《せいしん》に｜存在《そんざい》するものであって、｜個々人《ここじん》の｜精神《せいしん》は｜異《こと》なった｜美《び》を｜感受《かんじゅ》する。¦Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.¦1¦k7zt¦thyc244¦Scott¦感受する",
+    "102ny\t1¦｜美《び》というのは｜事物《じぶつ》そのものに｜内在《ないざい》する｜質《しつ》ではない。それは｜単《たん》に｜対象《たいしょう》を｜観察《かんさつ》する｜側《がわ》の｜精神《せいしん》に｜存在《そんざい》するものであって、｜個々人《ここじん》の｜精神《せいしん》は｜異《こと》なった｜美《び》を｜感受《かんじゅ》する。¦Beauty is no quality in things themselves: It exists merely in the mind which contemplates them; and each mind perceives a different beauty.¦1¦k7zt¦thyc244¦Scott¦感受する",
     "102pw\t1¦｜感覚的《かんかくてき》にそれに｜違和感《いわかん》を｜感《かん》じるが、｜一体《いったい》それが｜何《なん》なのかわからなかった。¦Even though I felt that there was something strange, I just didn't know what it was.¦¦3xx2¦¦Swift¦感覚的に",
     "102ru\t1¦｜子供《こども》が｜泣《な》いてるのを｜見《み》ると、いつも｜感傷的《かんしょうてき》になってしまうんだ。¦I get emotional every time I see a child cry.¦¦5ynat¦small_snow¦DJ_Saidez¦感傷的に",
     "102so\t1¦ホワイト｜先生《せんせい》は｜感謝状《かんしゃじょう》を｜何《なに》｜通《つう》か｜生徒《せいと》に｜読《よ》んで｜聞《き》かせた。¦Mr White read out some letters of thanks to his students.¦1¦475t¦¦AlanF_US¦感謝状",
@@ -134,7 +126,7 @@ export const PIECE: WordsPiece = {
     "106qm\t1¦｜君《きみ》は｜大変《たいへん》｜読書力《どくしょりょく》がある。¦Your reading is very advanced.¦3¦3sme¦¦Zifre¦読書力",
     "106s0\t1¦｜僕《ぼく》だってちょっとした｜読書家《どくしょか》なんだよ。¦I'm a bit of a reader myself.¦1¦1ril¦small_snow¦CM¦読書家",
     "106sk\t1¦｜昨夜《ゆうべ》は｜彼《かれ》が｜貸《か》してくれた｜本《ほん》に｜読《よ》みふけっていた。¦Last night, I indulged in reading the book he lent me.¦3¦3mw4¦¦¦読みふけっていた",
-    "106us\t1¦このフォント、｜読《よ》みにくいなぁ。¦This font is hard to read.¦5¦71y7u¦small_snow¦ddnktr¦読みにくい\t1¦｜私《わたし》の｜叔父《おじ》の｜字《あざ》は｜読《よ》みにくい。¦My uncle's handwriting is hard to read.¦1¦3i1h¦¦CK¦読みにくい",
+    "106us\t1¦このフォント、｜読《よ》みにくいなぁ。¦This font is hard to read.¦5¦71y7u¦small_snow¦ddnktr¦読みにくい\t1¦｜私《わたし》の｜叔父《おじ》の｜字《じ》は｜読《よ》みにくい。¦My uncle's handwriting is hard to read.¦1¦3i1h¦¦CK¦読みにくい",
     "106yo\t1¦これらの｜人々《ひとびと》がコミュニティから｜排除《はいじょ》されたのだと｜考《かんが》えることは｜非合理的《ひごうりてき》だとは｜言《い》えない。¦It is not unreasonable to think that these people were excluded from the community.¦¦4o3c¦¦MrShoval¦非合理的",
     "1071g\t1¦いかなる｜非常時《ひじょうじ》にもホームズさんはいつも｜頼《たよ》りになる。¦You can always count on Holmes in any emergency.¦3¦4wx0¦¦CN¦非常時",
     "1074i\t1¦｜彼《か》の｜非業《ひごう》の｜死《し》を｜聞《き》いた｜時《とき》、｜彼《か》の｜妻《つま》は｜悲《かな》しみで｜気《き》も｜狂《くる》わんばかりだった。¦When his wife heard of his violent death, she was beside herself with grief.¦1¦2hqr¦¦CM¦非業",
@@ -144,7 +136,7 @@ export const PIECE: WordsPiece = {
     "107ca\t1¦｜楽観主義《らっかんしゅぎ》｜者《もの》は｜鏡《かがみ》をのぞきこんでますます｜楽天的《らくてんてき》に、｜悲観論者《ひかんろんしゃ》はますます｜悲観的《ひかんてき》になる。¦The optimist looks into a mirror and becomes more optimistic, the pessimist more pessimistic.¦¦3y2u¦¦CK¦悲観論者",
     "107dy\t1¦｜分相応《ぶんそうおう》の｜暮《く》らしをするように｜努《つと》めなさい。¦Try to live within your income.¦¦1sl5¦¦¦分相応",
     "107rk\t1¦｜配達人《はいたつにん》が｜彼女《かのじょ》｜宛《あて》の｜手紙《てがみ》を｜置《お》いていった。¦The mailman left a letter for her.¦¦2lrn¦¦CK¦配達人",
-    "107wu\t1¦ボーイング｜社《やしろ》は｜海上自衛隊《かいじょうじえいたい》｜用《よう》の｜飛行艇《ひこうてい》を｜開発《かいはつ》しました。¦Boeing developed a flying boat for the Maritime Self-Defense Force.¦1¦1mze¦mookeee¦CM¦飛行艇",
+    "107wu\t1¦ボーイング｜社《しゃ》は｜海上自衛隊《かいじょうじえいたい》｜用《よう》の｜飛行艇《ひこうてい》を｜開発《かいはつ》しました。¦Boeing developed a flying boat for the Maritime Self-Defense Force.¦1¦1mze¦mookeee¦CM¦飛行艇",
     "107xe\t1¦｜彼《かれ》はとびぬけて｜分別《ぶんべつ》のある｜人《ひと》だ。¦He is by far the most sensible.¦¦2e0z¦¦CK¦とびぬけて\t1¦｜彼《かれ》はクラスで｜飛《と》びぬけて｜頭《あたま》のいい｜学生《がくせい》だ。¦He is by far the cleverest student in the class.¦3¦2fx2¦¦¦飛びぬけて",
     "1082o\t1¦｜私《わたし》は｜捕虫網《ほちゅうあみ》で｜蝶《ちょう》を｜捕《つか》まえた。¦I captured butterflies with a net.¦1¦39yq¦¦CK¦捕虫網",
     "10888\t1¦｜損失《そんしつ》を｜補填《ほてん》するため、｜私《わたし》は｜身《み》を｜粉《こ》にして｜働《はたら》いた。¦I worked hard to compensate for the loss.¦¦6dd7p¦bunbuku¦CK¦補填する\t1¦｜債券発行《さいけんはっこう》による｜調達《ちょうたつ》｜資金《しきん》は｜予算《よさん》の｜赤字《あかじ》を｜補填《ほてん》するのに｜使《つか》われる。¦The proceeds from the bond issue will be used to finance the budget deficit.¦¦3nt7¦¦CK¦補填",
@@ -206,5 +198,16 @@ export const PIECE: WordsPiece = {
     "10c70\t1¦その島の輸出品の８２％ーこれは５分の４以上になるがーは、農産物である。¦Of the island's exports, 82% - more than four-fifths - is agricultural produce.¦¦4g3n¦¦¦輸出品",
     "10cam\t1¦ふたをして始めは強火、沸騰したら中火にして約７分間煮ます。¦Put the lid on and start at high flame, when it boils set to medium flame and boil for about seven minutes.¦¦1l9r¦fcbond¦fcbond¦中火",
     "10cc0\t1¦｜中央銀行《ちゅうおうぎんこう》に｜物価《ぶっか》の｜番人《ばんにん》だけさせておくのはもったいない。¦It's a waste to just have the central banks watching over commodity prices.¦1¦1lee¦fcbond¦fcbond¦中央銀行",
+    "10ci4\t1¦４．中華鍋にごま油を熱してバターを溶かす。¦4. Heat the sesame oil in the wok and melt the butter.¦¦1li1¦fcbond¦fcbond¦中華鍋",
+    "10d2e\t1¦｜驚《おどろ》いたことに、その｜著名《ちょめい》な｜心理学者《しんりがくしゃ》は｜誘拐罪《ゆうかいざい》で｜告訴《こくそ》された。¦To my surprise, the noted psychologist was accused of a kidnapping.¦1¦3uxo¦¦Swift¦誘拐罪",
+    "10d38\t1¦｜検事《けんじ》は｜誘導尋問《ゆうどうじんもん》をした。¦The prosecutor asked me a leading question.¦1¦3rbm¦small_snow¦CK¦誘導尋問",
+    "10d4w\t1¦｜日本《にほん》は｜多《おお》くの｜国《くに》からしっぺ｜返《がえ》しをくらうだろう。¦Japan will get it from many countries.¦3¦2mgw¦¦¦しっぺ返し",
+    "10d6u\t1¦｜彼《かれ》は｜目下《めした》｜首位打者《しゅいだしゃ》だ。¦At this time, he's our best batter.¦3¦24ru¦¦CK¦首位打者",
+    "10d74\t1¦｜君《きみ》の｜行動《こうどう》が｜首尾一貫《しゅびいっかん》していない。¦You are not consistent in your actions.¦1¦3tl0¦¦Zifre¦首尾一貫",
+    "10d92\t1¦｜刑事《けいじ》の｜一人《ひとり》が｜彼《か》の｜首根《くびね》っこをつかんだ。¦One of the detectives seized him by the neck.¦1¦3sat¦¦CS¦首根っこ",
+    "10d9m\t1¦｜首脳会議《しゅのうかいぎ》は｜世界平和《せかいへいわ》に｜貢献《こうけん》した。¦The summit conference was held for world peace.¦1¦36hr¦¦¦首脳会議",
+    "10dcy\t1¦｜彼《かれ》は｜祖国愛《そこくあい》に｜燃《も》えている。¦He is burning with love of his country.¦2¦27ee¦¦¦祖国愛",
+    "10dfg\t2¦だが、組み手で手を出さないのは優しさではない！！¦However not attacking your partner in sparring is not a kindness!¦3¦1m7m¦fcbond¦fcbond¦組み手",
+    "10dp6\t1¦バブルが｜跡形《あとかた》もなく｜消《き》え｜去《さ》ったからである。¦That's because the bubble vanished into thin air.¦2¦48pm¦¦AlanF_US¦跡形",
   ],
 };

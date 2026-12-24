@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 172 of 193, from "18luk". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 172 of 193, from "18lvy". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,10 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "18luk\t1¦あなたのご｜親切《しんせつ》に｜対《たい》し｜深《ふか》く｜感謝《かんしゃ》の｜意《い》を｜表《ひょう》します。¦I wish to express my deep appreciation for your kindness.¦1¦5076¦¦CM¦意\t2¦｜私《わたし》は｜彼《かれ》らの｜沈黙《ちんもく》を｜承諾《しょうだく》の｜意《い》にとった。¦I interpreted their silence as consent.¦1¦3aky¦¦CM¦意",
-    "18lv4\t1¦｜人生《じんせい》はビールと｜九柱戯《きゅうちゅうぎ》ばかりではない。¦Life is not all beer and skittles.¦1¦333q¦¦carlosalberto¦九柱戯",
-    "18lve\t1¦｜講演者《こうえんしゃ》は｜自分《じぶん》の｜論題《ろんだい》がわかっていなかったし、｜話《はなし》もうまくなかった、｜手短《てみじか》に｜言《い》うと、｜彼《かれ》にはがっかりさせられた。¦The speaker didn't know his subject, nor did he speak well; in short, he was disappointing.¦¦3pq4¦¦¦手短に",
-    "18lvo\t1¦シンガポールでは｜罪人《ざいにん》を｜鞭打《むちう》ちで｜処罰《しょばつ》する。¦In Singapore, one way to punish criminals is to whip them.¦¦4m17¦¦¦鞭打ち",
     "18lvy\t1¦｜尾羽打《おはう》ち｜枯《か》らした｜彼《か》の｜姿《すがた》を｜見《み》るのは｜忍《しの》びないね。¦It's really unbearable to see him looking so down-and-out.¦1¦1u1g¦¦¦尾羽打ち枯らした",
     "18lw8\t1¦｜僕《ぼく》の｜願《ねが》いはとっても｜強《つよ》い｜麻雀打《まーじゃんう》ちになることです。¦My dream is to become a very strong mahjong player.¦¦1rga¦Denizar¦Denizar¦麻雀打ち",
     "18lwi\t1¦このままでは熾烈な情報戦に勝てない。ＣＩＯの首を挿げ替えよう。¦This is a bruising information war. At this rate we'll never come out on top. We've got to replace our CIO.¦¦4s65¦¦¦挿げ替えよう",
@@ -29,13 +25,13 @@ export const PIECE: WordsPiece = {
     "18m0o\t1¦｜残尿感《ざんにょうかん》があります。¦Following urination I feel as though I still have to go more.¦1¦3mm4¦KK_kaku_¦¦残尿",
     "18m0y\t1¦あやはホットピンクや｜電子《でんし》ブルーや｜深紫《ふかむらさき》といった｜激《はげ》しい｜色《いろ》が｜好《す》きだ。¦Aya likes intense colors, such as hot pink, electric blue and deep purple.¦1¦4xj8¦¦CN¦深紫",
     "18m18\t1¦｜彼《かれ》は｜希望《きぼう》に｜満《み》ち｜溢《あふ》れていた。¦He was brimming over with hope.¦¦2bti¦arnab¦¦満ち溢れていた",
-    "18m1i\t1¦その｜火《ひ》は｜東風《こち》にあおられて｜市《いち》の｜中心部《ちゅうしんぶ》を｜焼《や》き｜尽《つ》くした。¦The fire, driven by an east wind, destroyed the center of the city.¦1¦4fz5¦Blanka_Meduzo¦CM¦焼き尽くした",
+    "18m1i\t1¦その｜火《ひ》は｜東風《こち》にあおられて｜市《し》の｜中心部《ちゅうしんぶ》を｜焼《や》き｜尽《つ》くした。¦The fire, driven by an east wind, destroyed the center of the city.¦1¦4fz5¦Blanka_Meduzo¦CM¦焼き尽くした",
     "18m1s\t1¦｜君《きみ》はこの｜問題《もんだい》にどう｜片《かた》をつける｜気《き》かね。¦How will you dispose of this problem?¦2¦4pb8¦small_snow¦CM¦片をつける",
     "18m2c\t1¦ハイジャック｜犯《はん》｜達《たち》は｜飛行機《ひこうき》の｜後部《こうぶ》に｜移《うつ》った。¦The hijackers moved to the rear of the plane.¦2¦491j¦¦CK¦犯",
     "18m2m\t1¦｜彼《かれ》はまったくのゴルフ｜狂《きょう》だ。¦He's quite crazy about golfing.¦1¦2dhi¦¦CM¦狂",
     "18m2w\t1¦｜車《くるま》が｜猛《もう》スピードで｜通《とお》り｜過《す》ぎていった。¦A car went by at terrific speed.¦1¦371y¦bunbuku¦CM¦猛スピード",
     "18m36\t3¦｜猛《もう》｜台風《たいふう》が｜財産《ざいさん》に｜被害《ひがい》を｜与《あた》えた。¦A severe typhoon has done much damage to property.¦1¦1pus¦¦¦猛",
-    "18m3g\t1¦｜彼女《かのじょ》はきっと｜東京《とうきょう》のファッション｜界《さかい》に｜旋風《せんぷう》を｜巻《ま》き｜起《お》こすことでしょう。¦I'm sure she'll cause a stir in the Tokyo fashion world.¦1¦1zqs¦¦Auride¦界",
+    "18m3g\t1¦｜彼女《かのじょ》はきっと｜東京《とうきょう》のファッション｜界《かい》に｜旋風《せんぷう》を｜巻《ま》き｜起《お》こすことでしょう。¦I'm sure she'll cause a stir in the Tokyo fashion world.¦1¦1zqs¦¦Auride¦界",
     "18m3q\t1¦｜生理痛《せいりつう》がひどいんです。¦I have bad cramps when I have my period.¦3¦3238¦small_snow¦¦生理痛",
     "18m40\t1¦｜慢性《まんせい》の｜皮膚炎《ひふえん》があります。¦I have chronic dermatitis.¦1¦1qkf¦bunbuku¦kebukebu¦皮膚炎",
     "18m4a\t1¦｜渇《かっ》しても｜盗泉《とうせん》の｜水《みず》は｜飲《の》まず。¦The eagle does not catch flies.¦1¦3y20¦¦LimeGreenTeknii¦渇しても盗泉の水は飲まず",
@@ -57,7 +53,7 @@ export const PIECE: WordsPiece = {
     "18mdg\t1¦うまく、あの｜学校《がっこう》に｜入《い》れたものの｜全部《ぜんぶ》が｜全部《ぜんぶ》、｜詰《つ》め｜込《こ》み｜勉強《べんきょう》だけで｜入《い》れたわけではなかったろう。¦All those who made the grade in entering that school could not have done so only by cramming.¦2¦4w0c¦¦¦詰め込み勉強",
     "18mea\t1¦この｜時計《とけい》は｜絶対《ぜったい》に｜狂《くる》わないこと｜請《う》け｜合《あ》いだ。¦I guarantee this watch to keep perfect time.¦1¦4qzd¦¦CM¦請け合い",
     "18mgi\t1¦バス｜賃《ちん》はいくらですか。¦What's the bus fare?¦1¦48ti¦small_snow¦CK¦バス賃",
-    "18mgs\t1¦｜東《ひがし》の｜空《から》が｜赤《あか》みを｜帯《お》びている。¦There is a tinge of red in the eastern sky.¦2¦2nwl¦mookeee¦CM¦赤み",
+    "18mgs\t1¦｜東《ひがし》の｜空《そら》が｜赤《あか》みを｜帯《お》びている。¦There is a tinge of red in the eastern sky.¦2¦2nwl¦mookeee¦CM¦赤み",
     "18mh2\t1¦｜何人《なにびと》｜社員《しゃいん》が｜転部《てんぶ》を｜申《もう》し｜込《こ》んできましたか。¦How many staff members filed to change departments?¦3¦40kp¦¦auxitt¦転部",
     "18mhc\t1¦｜転石苔《てんせきこけ》むさず。¦A rolling stone gathers no moss.¦¦2oeu¦KK_kaku_¦CM¦転石",
     "18mhw\t1¦あなたは｜健康《けんこう》のために｜早《はや》ね｜早起《はやお》きをしたほうがよい。¦You had better keep early hours so you will be in good health.¦1¦4z32¦¦¦早ね早起き",
@@ -84,7 +80,7 @@ export const PIECE: WordsPiece = {
     "18mww\t1¦｜二人《ふたり》の｜卑劣《ひれつ》な｜男《おとこ》が｜私《ひそ》から｜宝飾品《ほうしょくひん》を｜奪《うば》って｜逃走《とうそう》した。¦Two nasty guys robbed me of my jewels and ran away.¦1¦2myv¦¦¦宝飾品",
     "18mxq\t1¦あなたの｜犬《いぬ》はいつも｜私《わたし》に｜向《む》かってほえつく。¦Your dog always barks at me.¦3¦5026¦¦CK¦ほえつく",
     "18myu\t1¦カラオケでの｜彼《か》の｜歌《うた》、｜玄人《くろうと》はだしだね。¦His karaoke voice would put a professional to shame.¦1¦4ujb¦mookeee¦¦玄人はだし",
-    "18mz4\t1¦この｜本《もと》がなくてはやっていけない。¦I cannot do without this book.¦5¦4pl7¦¦CM¦やっていけない",
+    "18mz4\t1¦この｜本《ほん》がなくてはやっていけない。¦I cannot do without this book.¦5¦4pl7¦¦CM¦やっていけない",
     "18n26\t1¦｜手八丁口八丁《てはっちょうくちはっちょう》の｜彼《かれ》だけど、｜誠《まこと》がないのが｜玉《たま》に｜瑕《きず》だね。¦He works fast and is very articulate but his insincerity is his biggest defect.¦¦36kn¦¦¦手八丁口八丁",
     "18n30\t1¦あのドラマ、｜最後《さいご》にいつも｜意味深《いみしん》な｜言葉《ことば》を｜言《い》って｜終《お》わるよね。¦Each episode of that TV drama ends with somebody delivering a profound line.¦3¦4ygo¦bunbuku¦CM¦意味深な",
     "18n44\t1¦わたし｜達《たち》は｜皆《みな》、この｜方《かた》の｜満《み》ち｜満《み》ちた｜豊《ゆた》かさの｜中《なか》から、｜恵《めぐ》みの｜上《うえ》に｜更《さら》に｜恵《めぐ》みを｜受《う》けたのである。¦From the fullness of his grace we have all received one blessing after another.¦1¦43yn¦¦amk¦満ち満ちた",
@@ -100,7 +96,7 @@ export const PIECE: WordsPiece = {
     "18nda\t1¦｜忍《にん》を｜行《ぎょう》じてのみ、よく｜怨《うら》みを｜解《と》くことを｜得《え》る。¦By love alone is enmity allayed.¦¦2m5r¦¦¦行じて",
     "18ng2\t1¦ウォシュレット｜自体《じたい》が｜日本《にほん》｜以外《いがい》の｜国《くに》ではほとんど｜普及《ふきゅう》していません。¦The bidet-toilet itself has not spread much outside of Japan.¦1¦1m2a¦fcbond¦fcbond¦ウォシュレット",
     "18ngm\t1¦その列車はみな、発車１０分前に満員で立錐の余地もなかった。¦All the coaches of the train were packed to capacity ten minutes before it started.¦¦4f3i¦¦CM¦立錐の余地もなかった",
-    "18nje\t1¦この｜本《もと》は｜我々《われわれ》｜英学《えいがく》｜生《なま》にとっては｜正《まさ》に｜座右《ざゆう》の｜書《しょ》である。¦This book is a must for every student studying English.¦1¦4phn¦¦¦英\t1¦ブルース｜夫人《ふじん》は｜英日《えいにち》｜間《あいだ》を｜飛《と》んだ｜最初《さいしょ》の｜女性《じょせい》パイロットであった。¦Mrs. Bruce was the first female pilot to fly between England and Japan.¦3¦1ljj¦fcbond¦fcbond¦英\t2¦｜妹《いもうと》は｜英仏《えいふつ》｜語《ご》を｜使《つか》いこなす。¦My sister has a good command of both English and French.¦2¦1qst¦¦CN¦英",
+    "18nje\t1¦この｜本《ほん》は｜我々《われわれ》｜英学《えいがく》｜生《なま》にとっては｜正《まさ》に｜座右《ざゆう》の｜書《しょ》である。¦This book is a must for every student studying English.¦1¦4phn¦¦¦英\t1¦ブルース｜夫人《ふじん》は｜英日《えいにち》｜間《あいだ》を｜飛《と》んだ｜最初《さいしょ》の｜女性《じょせい》パイロットであった。¦Mrs. Bruce was the first female pilot to fly between England and Japan.¦3¦1ljj¦fcbond¦fcbond¦英\t2¦｜妹《いもうと》は｜英仏《えいふつ》｜語《ご》を｜使《つか》いこなす。¦My sister has a good command of both English and French.¦2¦1qst¦¦CN¦英",
     "18njo\t1¦｜責任逃《せきにんのが》れをするな。¦Don't try to pass the buck.¦3¦31si¦small_snow¦CM¦責任逃れ",
     "18njy\t1¦そういえば。やばい、｜秀《しゅう》｜樹《き》に｜毒《どく》されてるわ。¦Now that you mention it. Yeek, Hideki's habits are rubbing off on me!¦1¦1n53¦¦shekitten¦毒されてる",
     "18nk8\t2¦｜彼《かれ》はとにかくコンピューター｜漬《づ》けだからね。¦He eats, breathes and sleeps computers.¦1¦2e1d¦¦CM¦漬け",
@@ -150,7 +146,7 @@ export const PIECE: WordsPiece = {
     "18ou2\t1¦１ペニーの節約は１ペニーの儲け。¦A penny saved is a penny earned.¦¦51yr¦mookeee¦CK¦ペニー",
     "18ouc\t1¦ハミングバードには３４０種類がある。¦There are 340 species of hummingbirds.¦3¦48pj¦¦CK¦ハミングバード",
     "18ouw\t1¦｜彼《かれ》はああやれば｜良《よ》かったのに。¦He should have done it that way.¦3¦2gqa¦mookeee¦CK¦ああ\t1¦ある｜人《ひと》はこうだと｜言《い》い、またある｜人《ひと》はああだと｜言《い》う。¦One man says this, another that.¦4¦4xcn¦¦¦ああ",
-    "18ov6\t1¦ああいう｜男《おとこ》とは｜縁《ふち》を｜切《き》れ。¦Break up with a guy like that.¦1¦5141¦Blanka_Meduzo¦¦ああいう\t1¦ああいうソファーは｜高《たか》いよ。¦Sofas like that don't come cheap.¦5¦5147¦KK_kaku_¦CM¦ああいう",
+    "18ov6\t1¦ああいう｜男《おとこ》とは｜縁《えん》を｜切《き》れ。¦Break up with a guy like that.¦1¦5141¦Blanka_Meduzo¦¦ああいう\t1¦ああいうソファーは｜高《たか》いよ。¦Sofas like that don't come cheap.¦5¦5147¦KK_kaku_¦CM¦ああいう",
     "18ovg\t1¦ああした｜美《うつく》しいものは｜決《けっ》してその｜価値《かち》を｜失《うしな》うことはない。¦A beautiful object like that never loses its value.¦1¦513y¦¦CM¦ああした",
     "18ovq\t1¦ベイスギを｜材料《ざいりょう》に｜巨大《きょだい》でグロテスクな、しかし｜美《うつく》しい｜円柱《えんちゅう》を｜作《つく》った。¦They made huge, grotesque, yet beautiful poles of red cedar.¦2¦47wi¦¦AlanF_US¦ベイスギ",
     "18ow0\t1¦インフォーマントはアメリカ人２０人、イギリス人２１人という構成である。¦The informants we used consisted of twenty Americans and twenty-one British.¦3¦4w7g¦¦¦インフォーマント",
@@ -172,7 +168,7 @@ export const PIECE: WordsPiece = {
     "18pds\t1¦ナポレオンはセントヘレナ｜島《しま》へ｜流《なが》された。¦Napoleon was exiled to St. Helena.¦2¦49lt¦tommy__san¦CM¦島",
     "18pe2\t2¦２人っきりでデート・・もとい、ＯＦＦ会だと思ったけど、そこまで甘くもないよな。¦So I thought my date, er rather, offline-meeting was going to be just me and her but things aren't that easy.¦2¦1ndp¦mookeee¦¦もとい",
     "18pem\t1¦｜真夜中《まよなか》の｜太陽《たいよう》は｜幻想的《げんそうてき》な｜自然現象《しぜんげんしょう》の｜一《ひと》つだ。¦The midnight sun is a fantastic natural phenomenon.¦¦33uo¦¦sundown¦幻想的な",
-    "18phe\t1¦本物のノイローゼの奴がノイローゼだなんて自称するのかね？¦Do you think real neurotics really go and call themselves such?¦1¦1lkv¦fcbond¦fcbond¦かね\t1¦｜世界的《せかいてき》に｜過大《かだい》に｜評価《ひょうか》された｜中国《ちゅうごく》｜書《ふみ》といえば、『｜孫子《まごこ》』ですかね。¦When it comes to Chinese books that are overvalued worldwide I suppose it's Sun Tzu, isn't it?¦¦1mm6¦mookeee¦¦かね",
+    "18phe\t1¦本物のノイローゼの奴がノイローゼだなんて自称するのかね？¦Do you think real neurotics really go and call themselves such?¦1¦1lkv¦fcbond¦fcbond¦かね\t1¦｜世界的《せかいてき》に｜過大《かだい》に｜評価《ひょうか》された｜中国《ちゅうごく》｜書《しょ》といえば、『｜孫子《まごこ》』ですかね。¦When it comes to Chinese books that are overvalued worldwide I suppose it's Sun Tzu, isn't it?¦¦1mm6¦mookeee¦¦かね",
     "18po2\t1¦｜彼《かれ》は｜寒《さむ》い｜朝《あさ》に｜故郷《ふるさと》を｜後《あと》にした。¦He left his hometown on a cold morning.¦1¦2by1¦¦CM¦後にした\t2¦｜今《いま》ちょっと｜立《た》て｜込《こ》んでいるので、｜後《あと》にしてもらえませんか。¦I'm tied up now. Could you make it later?¦3¦3pbv¦bunbuku¦Dejo¦後にして",
     "18pom\t1¦｜彼女《かのじょ》とは｜数年前《すうねんまえ》から｜口《くち》をきく｜間柄《あいだがら》ではない。¦I have not been on speaking terms with her for a few years.¦1¦21dw¦¦CK¦口をきく\t2¦｜彼《かれ》は｜私《わたし》のために｜口《くち》をきいてくれた。¦He put in a good word for me.¦3¦29qg¦¦CK¦口をきいて",
     "18ptw\t1¦｜旅行《りょこう》で｜使《つか》ったお｜金《かね》、｜全部《ぜんぶ》｜説明《せつめい》がつきますか。¦Can you account for all the money you spent on your trip?¦3¦1obs¦mookeee¦CM¦説明がつきます",

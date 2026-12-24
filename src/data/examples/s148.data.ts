@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 149 of 193, from "10ci". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 149 of 193, from "10ds". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,17 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "10ci4\t1¦４．中華鍋にごま油を熱してバターを溶かす。¦4. Heat the sesame oil in the wok and melt the butter.¦¦1li1¦fcbond¦fcbond¦中華鍋",
-    "10d2e\t1¦｜驚《おどろ》いたことに、その｜著名《ちょめい》な｜心理学者《しんりがくしゃ》は｜誘拐罪《ゆうかいざい》で｜告訴《こくそ》された。¦To my surprise, the noted psychologist was accused of a kidnapping.¦1¦3uxo¦¦Swift¦誘拐罪",
-    "10d38\t1¦｜検事《けんじ》は｜誘導尋問《ゆうどうじんもん》をした。¦The prosecutor asked me a leading question.¦1¦3rbm¦small_snow¦CK¦誘導尋問",
-    "10d4w\t1¦｜日本《にほん》は｜多《おお》くの｜国《くに》からしっぺ｜返《がえ》しをくらうだろう。¦Japan will get it from many countries.¦3¦2mgw¦¦¦しっぺ返し",
-    "10d6u\t1¦｜彼《かれ》は｜目下《めした》｜首位打者《しゅいだしゃ》だ。¦At this time, he's our best batter.¦3¦24ru¦¦CK¦首位打者",
-    "10d74\t1¦｜君《きみ》の｜行動《こうどう》が｜首尾一貫《しゅびいっかん》していない。¦You are not consistent in your actions.¦1¦3tl0¦¦Zifre¦首尾一貫",
-    "10d92\t1¦｜刑事《けいじ》の｜一人《ひとり》が｜彼《か》の｜首根《くびね》っこをつかんだ。¦One of the detectives seized him by the neck.¦1¦3sat¦¦CS¦首根っこ",
-    "10d9m\t1¦｜首脳会議《しゅのうかいぎ》は｜世界平和《せかいへいわ》に｜貢献《こうけん》した。¦The summit conference was held for world peace.¦1¦36hr¦¦¦首脳会議",
-    "10dcy\t1¦｜彼《かれ》は｜祖国愛《そこくあい》に｜燃《も》えている。¦He is burning with love of his country.¦2¦27ee¦¦¦祖国愛",
-    "10dfg\t2¦だが、組み手で手を出さないのは優しさではない！！¦However not attacking your partner in sparring is not a kindness!¦3¦1m7m¦fcbond¦fcbond¦組み手",
-    "10dp6\t1¦バブルが｜跡形《あとかた》もなく｜消《き》え｜去《さ》ったからである。¦That's because the bubble vanished into thin air.¦2¦48pm¦¦AlanF_US¦跡形",
     "10dsi\t1¦｜守備隊《しゅびたい》は｜降伏《こうふく》を｜強《し》いられた。¦The garrison was forced to surrender.¦1¦36pn¦¦CM¦守備隊",
     "10dwe\t1¦｜時々《ときどき》、｜政治家《せいじか》の｜一人《ひとり》がテレビの｜討論会《とうろんかい》に｜出《で》て｜傍聴者《ぼうちょうしゃ》の｜意見《いけん》を｜押《お》さえつけようとする｜場面《ばめん》をみる。¦Sometimes, one of the politicians can be seen trying to keep the audience's opinions under control during televised debates.¦1¦383g¦bunbuku¦papabear¦討論会",
     "10dx8\t1¦その年の日本のＯＤＡの最大の受け手は中国だった。¦The largest recipient of Japan's ODA that year was China.¦3¦4fy3¦¦¦受け手",
@@ -205,5 +194,13 @@ export const PIECE: WordsPiece = {
     "10rw0\t1¦あるものを｜見《み》て｜見《み》ぬふりをすればそれを｜無視《むし》しているのである。¦If you turn a blind eye to something, you ignore it.¦¦4xem¦¦¦見て見ぬふり",
     "10rwa\t1¦｜液晶画面《えきしょうがめん》は、｜見《み》にくいなぁ。¦You can't see too well with these LCD displays.¦1¦41t0¦small_snow¦bluepie88¦見にくい",
     "10rz2\t1¦｜見様《みよう》によっては｜彼女《かのじょ》は｜正《ただ》しい。¦In a sense, she is right, too.¦3¦3r3v¦¦Eldad¦見様",
+    "10s10\t1¦ルイ14｜世《よ》はフランス｜絶対王政《ぜったいおうせい》の｜最盛期《さいせいき》を｜現出《げんしゅつ》し、「｜太陽王《たいようおう》」と｜呼《よ》ばれた。¦Louis the 14th, known as the \"Sun King\", brought about the golden age of the French absolute monarchy.¦1¦1lory¦tommy_san¦WestofEden¦現出し",
+    "10s1u\t1¦｜京都《きょうと》では｜古《ふる》い｜建物《たてもの》と｜現代的《げんだいてき》な｜建物《たてもの》の｜両方《りょうほう》が｜見《み》られる。¦In Kyoto, you can see both old and modern buildings.¦¦3wfv¦¦CK¦現代的な\t1¦｜彼女《かのじょ》の｜家《いえ》はたいへん｜現代的《げんだいてき》です。¦Her house is very modern.¦¦2101¦¦CK¦現代的",
+    "10s2y\t1¦｜現在完了《げんざいかんりょう》は、｜過去《かこ》〜｜現在《げんざい》という｜長《なが》いスパンを｜表現《ひょうげん》するものです。¦The present perfect expresses the long span from past to present.¦2¦1m12¦fcbond¦fcbond¦現在完了",
+    "10s4w\t1¦その｜瞬間《しゅんかん》、｜私《わたし》は｜現実感《げんじつかん》を｜失《うしな》った。¦I lost my sense of reality at that moment.¦1¦4hkz¦¦¦現実感",
+    "10sew\t1¦｜今《いま》｜肩慣《かたな》らししているところです。¦I am just warming up now.¦2¦3p24¦¦CK¦肩慣らし",
+    "10sho\t1¦｜小包《こづつみ》を｜速達《そくたつ》で｜送《おく》ると｜割《わ》り｜増《ま》し｜料金《りょうきん》がいります。¦There is an extra charge for mailing packages by express.¦2¦35bz¦¦CM¦割り増し料金",
+    "10sjw\t1¦｜実業家《じつぎょうか》として｜成功《せいこう》なさったやり｜口《くち》を｜教《おし》えてください。¦Tell me about your successes in business.¦1¦3795¦¦CM¦やり口",
+    "10skq\t1¦その｜弁護士《べんごし》は｜大変《たいへん》なやり｜手《て》なので｜依頼人《いらいにん》が｜多《おお》い。¦Because of his great professional skill, the lawyer has a large number of clients.¦1¦4fkv¦¦CM¦やり手",
   ],
 };

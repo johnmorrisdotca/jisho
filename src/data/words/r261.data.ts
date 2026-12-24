@@ -398,7 +398,7 @@ export const PIECE: WordsPiece = {
     "ぶをねる\t武を練る\tg#14vfy\trare¦to train oneself in military arts",
     "ぶをわきまえる\t分をわきまえる|分を弁える\ti#1pd6u^01\t¦to know one's place",
     "ぶん\t分\tC~i#w7m4\t¦part¦portion¦share\t¦amount¦worth (as in \"two days' worth\")¦enough (for)\t¦one's means¦one's place¦one's lot\t¦one's duty¦one's part",
-    "ぶん\t文\tC~i#w9c2\t¦sentence\t¦composition¦text¦writings\t¦the literary arts (as opposed to the military arts)¦academia¦literature\tcomp¦statement",
+    "ぶん\t文\tC~i#w9c2^3\t¦sentence\t¦composition¦text¦writings\t¦the literary arts (as opposed to the military arts)¦academia¦literature\tcomp¦statement",
     "ぶんあつ\t分圧\t#1pd11\tphysics,chem¦partial pressure",
     "ぶんあつき\t分圧器\t#1pebu\telectr¦voltage divider¦potential divider",
     "ぶんあん\t文案\t~m27#w9cc\t¦draft (of a document)",

@@ -31,7 +31,8 @@ function patchedRows(rows: readonly string[], patch: PackedPatch): string[] {
 
 /**
  * The common words as a table the caller already has, read into words: a lookup by reading or written form with no waiting.
- * Only the common words are in it, so a reading shared with a rare word finds the common ones alone.
+ * Only the common words are found by their reading, so a reading shared with a rare word finds the common ones alone. A kanji
+ * written alone also gives the reading chosen for it by hand, common or not.
  *
  * The table holds only what safe mode keeps. To have everything, pass `mode: "unfiltered"` and `extra`, the table that says what
  * to add and change (`COMMON_EXTRA`, from `@johnmorrisdotca/jisho/words-common-extra`); without it that is a mistake and throws.
@@ -65,15 +66,16 @@ export function readCommonWords(
   };
   for (const line of lines) {
     const row = readRow(line);
-    add(readingKey(row.reading), row);
-    for (const form of row.forms) add(formKey(form), row);
+    // A word that is not common is here as the reading of a kanji written alone, and is found by that kanji only.
+    if (row.common) add(readingKey(row.reading), row);
+    for (const [at, form] of row.forms.entries()) if (row.common || row.aside?.[at] === "3") add(formKey(form), row);
   }
   for (const held of entries.values()) Object.freeze(held);
   return { release: table.release, scope: "common", mode, block: options.block, allow: options.allow, entries };
 }
 
 /**
- * The common words, fetched in one piece: about 26,000 rows and some 800 kB gzipped, for a page that looks up many words, all of
+ * The common words, fetched in one piece: about 26,000 rows and some 940 kB gzipped, for a page that looks up many words, all of
  * them common. In safe mode that is one file. Unfiltered it is that and one more, of what to add and change. Anything that is not
  * common is `loadWords`. A file that cannot be fetched rejects with a `WordsLoadError`.
  *

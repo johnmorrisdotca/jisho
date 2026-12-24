@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 137 of 193, from "0yaxi". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 137 of 193, from "0yay". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,7 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0yaxi\t1¦｜東京《とうきょう》｜駅《えき》で｜列車《れっしゃ》を｜乗《の》り｜換《か》えなさい。¦Change trains at Tokyo Station.¦2¦2ntf¦¦CK¦乗り換え\t1¦｜彼女《かのじょ》はバスから｜地下鉄《ちかてつ》に｜乗《の》り｜換《か》えた。¦She transferred from the bus to the subway.¦2¦1ysm¦KK_kaku_¦CK¦乗り換えた\t2¦｜今《いま》までは｜民主党《みんしゅとう》に｜投票《とうひょう》したものだが、これからは｜共和党《きょうわとう》に｜乗《の》り｜換《か》えるつもりだ。¦In the past I used to vote the Democratic ticket, but from now on I'll climb on the Republicans' bandwagon.¦1¦4o8v¦mookeee¦papabear¦乗り換える",
     "0yay2\t1¦｜乗客《じょうきゃく》の｜乗《の》り｜心地《ごこち》にはあまり｜注意《ちゅうい》が｜払《はら》われていなかった。¦Little attention was paid to the comfort for the passengers.¦3¦34ry¦tommy__san¦CM¦乗り心地",
     "0yayw\t1¦｜空港《くうこう》バスの｜乗《の》り｜場《ば》はどこですか。¦Where do I get an airport bus?¦3¦3udr¦¦AlanF_US¦乗り場",
     "0yaz6\t1¦｜乗《の》り｜物《もの》は｜子供向《こどもむ》けである。¦Rides in the cars are for kids.¦3¦34sb¦¦¦乗り物\t1¦｜車《くるま》やバスやトラックはすべて｜乗《の》り｜物《もの》である。¦Cars, buses, and trucks are all vehicles.¦3¦36yj¦¦CK¦乗り物\t2¦あまり｜多《おお》くの｜乗《の》り｜物《もの》に｜乗《の》ると｜酔《よ》います。¦I experience nausea when I go on too many rides.¦1¦4xpf¦¦CM¦乗り物",
@@ -99,7 +98,7 @@ export const PIECE: WordsPiece = {
     "0yc2c\t1¦｜火《ひ》ばさみで｜人差《ひとさ》し｜指《ゆび》をやけどした。¦I burned my forefinger on fire tongs.¦3¦4039¦¦Dejo¦人差し指",
     "0yc36\t1¦｜彼《かれ》は｜人並《ひとな》みの｜楽《らく》もできない。¦He cannot afford the common comforts of life.¦2¦27vj¦¦¦人並みの",
     "0yc3q\t1¦｜質問《しつもん》の｜回答《かいとう》として、｜充分《じゅうぶん》じゃないのは｜分《わ》かってるんだけど、ひとまずこの｜答《こたえ》で。¦I know this isn't an adequate answer to your question, but it's what I'll say for now.¦¦612n4¦small_snow¦DJ_Saidez¦ひとまず\t2¦トムは、フランス｜語《ご》が｜母語《ぼご》のように｜流暢《りゅうちょう》に｜話《はな》せるし、｜英語《えいご》も｜一先《ひとま》ず｜話《はな》せるよ。¦Tom speaks French as fluently as a native speaker, and he also speaks passable English.¦1¦6abmj¦small_snow¦DJ_Saidez¦一先ず",
-    "0yc40\t1¦｜本《もと》はひとまとめに｜束《たば》ねてあった。¦The books were tied up in a bundle.¦3¦1r00¦KK_kaku_¦CM¦ひとまとめ",
+    "0yc40\t1¦｜本《ほん》はひとまとめに｜束《たば》ねてあった。¦The books were tied up in a bundle.¦3¦1r00¦KK_kaku_¦CM¦ひとまとめ",
     "0yc4a\t1¦｜世界《せかい》を｜一周《いっしゅう》したいんだ。¦I want to travel around the world.¦2¦32nh¦bunbuku¦CK¦一周\t1¦｜僕《ぼく》たちは｜池《いけ》の｜周《まわ》りを｜一周《いっしゅう》した。¦We walked round the pond.¦1¦1riw¦bunbuku¦sundown¦一周した",
     "0yc4k\t1¦｜彼女《かのじょ》を｜一人占《ひとりじ》めしようとするな。¦Don't try to keep her to yourself.¦2¦1ugk¦¦CM¦一人占め\t1¦｜彼《かれ》はこの｜広《ひろ》い｜部屋《へや》を｜独《ひと》り｜占《じ》めしている。¦He has this large room to himself.¦1¦2fsj¦bunbuku¦CK¦独り占め",
     "0yc4u\t1¦｜彼《かれ》は｜一人旅《ひとりたび》に｜出《で》かけた。¦He set out on a lonely journey.¦3¦2cub¦bunbuku¦CK¦一人旅",
@@ -129,5 +128,6 @@ export const PIECE: WordsPiece = {
     "0yci6\t1¦｜向《む》かい｜風《かぜ》が｜帆《ほ》に｜吹《ふ》きつけた。¦The headwind blew against the sail.¦1¦3q5z¦¦JimBreen¦吹きつけた\t1¦｜雨《あめ》が｜我々《われわれ》の｜顔《かお》に｜吹《ふ》き｜付《つ》けてきた。¦The rain was driving in our faces.¦1¦42gi¦¦¦吹き付けて",
     "0ycig\t1¦｜暑《あつ》い｜季節《きせつ》には｜息子《むすこ》の｜皮膚《ひふ》に｜吹《ふ》き｜出物《でもの》がでやすい。¦During the hot season, my son's skin breaks out easily.¦1¦35sh¦¦CM¦吹き出物",
     "0ycj0\t1¦｜福引《ふくび》きでカメラが｜当《あ》たった。¦I got a camera in a lottery.¦3¦1spz¦¦¦福引き",
+    "0ycja\t1¦たくさん｜食《た》べたので｜腹《はら》が｜膨《ふく》れた。¦I've had enough, so my stomach is full.¦1¦4d7n¦small_snow¦timmartin¦膨れた\t1¦｜炭酸《たんさん》を｜飲《の》むとすぐにお｜腹《なか》が｜膨《ふく》れる。¦When I drink carbonated water my stomach quickly starts feeling inflated.¦1¦5tlri¦small_snow¦tsp_2¦膨れる\t2¦トムってすぐ｜膨《ふく》れるよね。¦Tom gets cross easily.¦1¦5tlr9¦small_snow¦tsp_2¦膨れる\t2¦｜彼女《かのじょ》はそれで｜遊《あそ》ぶことを｜拒《こば》んで、ただ｜座《すわ》ってふくれていたのです。¦She refused to play with it, and just sat there looking angry.¦1¦1z6n¦¦sundown¦ふくれていた",
   ],
 };

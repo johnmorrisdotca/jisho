@@ -19,7 +19,7 @@ export const PIECE: WordsPiece = {
     "0lwma\t1¦｜電気《でんき》のイルミネーションが｜夜景《やけい》の｜魅力《みりょく》を｜増《ま》す。¦Electric illuminations add to the attraction at night.¦1¦2oc5¦¦¦イルミネーション",
     "0lwoi\t1¦｜打球《だきゅう》がインかアウトかを｜判定《はんてい》するのは｜難《むずか》しいことが｜多《おお》い。¦It is often difficult to see if a ball is in or out.¦3¦2yi0¦bunbuku¦CK¦イン",
     "0lwqq\t1¦あなたの｜名前《なまえ》はインクで｜書《か》かなければならない。¦You must write your name in ink.¦5¦4zs0¦¦CK¦インク",
-    "0lwru\t1¦｜私《わたし》はイングランドからその｜本《もと》を｜注文《ちゅうもん》した。¦I ordered the book from England.¦4¦3ghc¦¦CN¦イングランド",
+    "0lwru\t1¦｜私《わたし》はイングランドからその｜本《ほん》を｜注文《ちゅうもん》した。¦I ordered the book from England.¦4¦3ghc¦¦CN¦イングランド",
     "0lwx4\t1¦インシュリンを｜打《う》つので｜彼女《かのじょ》は｜太《ふと》っていた。¦The insulin was making her fat.¦3¦4w88¦¦CM¦インシュリン",
     "0lx06\t1¦このインスタントスープは１つ１つ包みの中に入っている。¦This instant soup comes in individual packets.¦2¦4stt¦¦CM¦インスタント\t1¦「コーヒー飲む？」「インスタント？」「そうだよ」「なら、いらない」¦\"Coffee?\" \"Is it instant?\" \"Yes.\" \"Then no.\"¦4¦54mgd¦small_snow¦AlanF_US¦インスタント",
     "0lx2y\t1¦彼女は２０代にエアロビクスのインストラクターとして働いていた。¦She worked as an aerobics instructor in her twenties.¦3¦207i¦¦CK¦インストラクター",

@@ -230,7 +230,7 @@ export const PIECE: WordsPiece = {
     "いどむ\t挑む\tgC~mt46#um12\t¦to challenge to (a fight, game, etc.)¦to throw down the gauntlet¦to contend for\t¦to tackle (e.g. a problem)¦to attempt¦to go after (a prize, record, etc.)",
     "いどやかた\t井戸屋形\t#ovbo\t¦well roof",
     "イドラ\t\t#1lyz4\t¦idol (esp. in the philosophy of Francis Bacon: idols of the tribe, cave, market, and theater)",
-    "いな\t否\tC~i#1p8rp\tform¦no¦nay\tform¦disagreement¦objection¦disapproval",
+    "いな\t否\tC~i#1p8rp^3\tform¦no¦nay\tform¦disagreement¦objection¦disapproval",
     "いな\t異な\t#1bsim\tdated¦strange¦odd¦unusual",
     "いな\t維那\t#1jpbo\tBuddh¦one of the six administrators of a Zen temple (in charge of general affairs)",
     "いな\t鯔\t#1koeq\t¦young striped mullet",

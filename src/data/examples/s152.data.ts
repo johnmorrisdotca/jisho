@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 153 of 193, from "123cw". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 153 of 193, from "124d". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,16 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "123cw\t1¦｜定期船《ていきせん》は、｜火曜日《かようび》に｜神戸《こうべ》｜港《みなと》に｜寄港《きこう》するでしょう。¦The liner will call at Kobe on Tuesday.¦2¦2ov9¦¦¦定期船",
-    "123d6\t1¦私は金を銀行に３年定期預金に入れた。¦I put the money in a three-year time deposit at the bank.¦2¦3dks¦¦CM¦定期預金",
-    "123gs\t1¦｜彼《かれ》は｜昇進《しょうしん》を｜目指《めざ》して｜策動《さくどう》している。¦He is angling for promotion.¦1¦28ad¦¦CM¦策動",
-    "123j0\t1¦｜子供《こども》は｜積《つ》み｜木《き》で｜遊《あそ》ぶ。¦Children play with blocks.¦3¦3m18¦¦CK¦積み木",
-    "123l8\t1¦｜積荷《つみに》のバランスが｜取《と》れなくて｜船《ふね》は｜転覆《てんぷく》した。¦Due to a lack of balance the ship turned over.¦1¦31sw¦¦¦積荷",
-    "123t0\t1¦｜君《きみ》は｜彼《か》の｜奇行《きこう》を｜気《き》にしないほうがよい。¦It's better to ignore his eccentricities.¦1¦3sjx¦bunbuku¦AlanF_US¦奇行",
-    "123tu\t1¦「野田恵って子知っていますよね」「のだ？」「『はぎゃ』とか『ふぎ』とか奇声を発する」¦\"You know a kid called Megumi Noda, right?\" \"Noda?\" \"Makes weird sounds like 'Hagya', 'Fugi'.\"¦1¦1ne3¦mookeee¦¦奇声",
-    "123ze\t1¦｜高額《こうがく》｜品《しな》の｜値下《ねさ》げなどときれいごとをいっても、｜結局《けっきょく》のところ｜新《しん》｜消費税《しょうひぜい》への｜風当《かぜあ》たりを｜和《やわ》らげる｜口実《こうじつ》にすぎない。¦The reduced price of luxury goods is just window dressing to make the new consumption tax look better.¦1¦3pnu¦¦papabear¦きれいごと",
-    "124bm\t1¦｜彼《かれ》は｜苛立《いらだ》たしい｜表現《ひょうげん》で｜答《こた》えた。¦He answered with a look of annoyance.¦¦2c8v¦¦sundown¦苛立たしい",
-    "124cq\t1¦｜硬貨《こうか》に「あび」がついてるからよ。¦Because there's a red-throated loon on the coin.¦2¦3pvt¦¦¦あび",
     "124da\t1¦おたふくかぜは｜伝染病《でんせんびょう》である。¦Mumps is an infectious disease.¦1¦4vnl¦bunbuku¦CK¦おたふくかぜ",
     "124g2\t1¦アコギなんか弾いて遊んでる暇があったらベースの練習しろ！¦If you've got time to play around on an acoustic guitar, practice your bass!¦1¦1nce¦mookeee¦U2FS¦アコギ",
     "124lm\t1¦｜彼女《かのじょ》は｜大学《だいがく》を｜出《で》たてで、まったく｜経験《けいけん》がない。¦She is fresh from college, so she has no experience.¦3¦1vx6¦¦CK¦出たて",
@@ -38,7 +28,7 @@ export const PIECE: WordsPiece = {
     "125ei\t1¦この｜規制《きせい》はいくとおりにも｜解釈《かいしゃく》できる。¦This rule reads several ways.¦1¦3ma7¦small_snow¦¦いくとおり",
     "125fw\t1¦そう｜言《い》えば、｜機内食《きないしょく》もまったく｜食《た》べませんでしたね。¦Oh yes, you didn't eat any in-flight meals either did you?¦3¦1lrj¦fcbond¦fcbond¦機内食",
     "125j8\t1¦｜熟練《じゅくれん》した｜機械工《きかいこう》はかなりの｜賃金《ちんぎん》を｜稼《かせ》ぐ。¦A skilled mechanic earns decent wages.¦1¦3628¦¦CM¦機械工",
-    "125km\t1¦｜科学的《かがくてき》｜研究《けんきゅう》は｜機械的《きかいてき》な｜決《き》まりきった｜仕事《しごと》ではなく、｜科学者《かがくしゃ》の｜側《そば》の｜継続的《けいぞくてき》な｜努力《どりょく》である。¦Scientific research is not a mechanical routine, but a continuing struggle on the part of the scientist.¦¦405p¦¦papabear¦機械的な",
+    "125km\t1¦｜科学的《かがくてき》｜研究《けんきゅう》は｜機械的《きかいてき》な｜決《き》まりきった｜仕事《しごと》ではなく、｜科学者《かがくしゃ》の｜側《がわ》の｜継続的《けいぞくてき》な｜努力《どりょく》である。¦Scientific research is not a mechanical routine, but a continuing struggle on the part of the scientist.¦¦405p¦¦papabear¦機械的な",
     "125qg\t1¦｜彼《かれ》は｜近代文学《きんだいぶんがく》を｜専攻《せんこう》している。¦He majors in modern literature.¦1¦2biy¦¦CK¦近代文学",
     "126b0\t1¦ＣＯ２はいわゆる温室効果と大いに関係があります。¦CO2 has a lot to do with the so-called greenhouse effect.¦2¦517w¦¦¦温室効果",
     "126bu\t1¦｜温故知新《おんこちしん》というからねえ。｜歴史《れきし》の｜勉強《べんきょう》は｜大切《たいせつ》だよ。¦They say you should consult the past if you want to learn about the future. History has a lot to teach us.¦1¦41bf¦bunbuku¦AlanF_US¦温故知新",
@@ -93,7 +83,7 @@ export const PIECE: WordsPiece = {
     "12abg\t1¦｜彼《かれ》は｜大逆罪《たいぎゃくざい》で｜島流《しまなが》しにされた。¦He was banished to an island for high treason.¦2¦2714¦mookeee¦CM¦大逆罪",
     "12ad4\t1¦｜大酒《おおざけ》を｜飲《の》んだ｜報《むく》いで｜彼《かれ》は｜健康《けんこう》を｜害《がい》した。¦His health was the forfeit of heavy drinking.¦1¦2y3w¦¦¦大酒",
     "12ade\t1¦｜君《きみ》なら｜一番《いちばん》の｜大酒飲《おおざけの》みとしてギネスブックに｜載《の》せてもらえるよ。¦You could get into the Guinness Book of World Records as the heaviest drinker.¦1¦3twn¦¦bmorsello¦大酒飲み",
-    "12ahu\t1¦｜私《わたし》をランドルフ｜社《やしろ》の｜大野《おおの》｜氏《し》に｜紹介《しょうかい》していただけませんか。¦Could you introduce me to Mr Ono of Randolph, Ltd?¦1¦39ei¦¦¦大野",
+    "12ahu\t1¦｜私《わたし》をランドルフ｜社《しゃ》の｜大野《おおの》｜氏《し》に｜紹介《しょうかい》していただけませんか。¦Could you introduce me to Mr Ono of Randolph, Ltd?¦1¦39ei¦¦¦大野",
     "12ak2\t1¦｜大欲《たいよく》は｜無欲《むよく》に｜似《に》たり。¦Grasp all, lose all.¦¦2xwa¦¦¦大欲",
     "12al6\t1¦｜大船《おおぶね》に｜乗《の》った｜気持《きも》ちがする。¦I feel as if I were aboard a great ship.¦3¦2y3u¦¦¦大船",
     "12alg\t1¦わが｜国《くに》のサッカー｜代表《だいひょう》チームが｜歴史的《れきしてき》｜大敗《たいはい》を喫しガックリした。¦I was extremely disappointed to see our national soccer team suffer a historic loss.¦¦4461¦¦al_ex_an_der¦大敗",
@@ -115,8 +105,8 @@ export const PIECE: WordsPiece = {
     "12bmo\t1¦｜彼《かれ》は｜多趣味《たしゅみ》だ。¦He has a lot of hobbies.¦1¦2755¦bunbuku¦CK¦多趣味",
     "12bx8\t1¦｜過度《かど》の｜供給《きょうきゅう》は｜値崩《ねくず》れにつながる。¦Excessive supply leads to a drop in prices.¦1¦3zvu¦¦CK¦値崩れ",
     "12c14\t1¦｜植物学《しょくぶつがく》は｜植物《しょくぶつ》の｜研究《けんきゅう》を｜扱《あつか》っている。¦Botany deals with the study of plants.¦1¦34n2¦¦CM¦植物学",
-    "12c1e\t1¦｜天候《てんこう》は、｜世界《せかい》の｜至《いた》る｜所《ところ》で、｜植物界《しょくぶつかい》と｜下等動物《かとうどうぶつ》｜界《さかい》の｜間《あいだ》の｜複雑《ふくざつ》な｜調和《ちょうわ》｜状態《じょうたい》に｜影響《えいきょう》を｜与《あた》えている。¦To this extent, it has the characteristics of a great complicated balance between plant life and lower forms of animal life.¦1¦2ohn¦¦¦植物界",
-    "12c32\t1¦｜彼《かれ》は｜自分《じぶん》のお｜気《き》に｜入《い》りの｜本《もと》を｜私《わたし》への｜置《お》き｜土産《みやげ》にして｜大阪《おおさか》に｜引《ひ》っ｜越《こ》した。¦He left me with his favorite book and moved to Osaka.¦¦293f¦¦¦置き土産",
+    "12c1e\t1¦｜天候《てんこう》は、｜世界《せかい》の｜至《いた》る｜所《ところ》で、｜植物界《しょくぶつかい》と｜下等動物《かとうどうぶつ》｜界《かい》の｜間《あいだ》の｜複雑《ふくざつ》な｜調和《ちょうわ》｜状態《じょうたい》に｜影響《えいきょう》を｜与《あた》えている。¦To this extent, it has the characteristics of a great complicated balance between plant life and lower forms of animal life.¦1¦2ohn¦¦¦植物界",
+    "12c32\t1¦｜彼《かれ》は｜自分《じぶん》のお｜気《き》に｜入《い》りの｜本《ほん》を｜私《わたし》への｜置《お》き｜土産《みやげ》にして｜大阪《おおさか》に｜引《ひ》っ｜越《こ》した。¦He left me with his favorite book and moved to Osaka.¦¦293f¦¦¦置き土産",
     "12c3c\t1¦｜彼女《かのじょ》は｜私《わたし》に｜置手紙《おきてがみ》をした。¦She left me a note.¦3¦1x15¦¦CK¦置手紙",
     "12c3w\t1¦｜彼女《かのじょ》は｜自分《じぶん》の｜子供《こども》たちを｜置《お》きざりにした。¦She abandoned her children.¦¦1wp4¦bunbuku¦CK¦置きざり",
     "12c5u\t1¦｜明日《あした》の｜夜《よる》から｜雨《あめ》だから｜置《お》き｜傘《がさ》をしていこう。¦It's supposed to rain tomorrow night, so let's leave our umbrellas until then.¦1¦1q3x¦¦¦置き傘",
@@ -124,7 +114,7 @@ export const PIECE: WordsPiece = {
     "12cdc\t1¦｜特価品《とっかひん》の｜値段《ねだん》は、｜赤《あか》インクで｜書《か》かれている。¦The sale prices are written in red ink.¦1¦2n9n¦¦CK¦特価品",
     "12ceq\t1¦｜市販《しはん》の｜家具《かぐ》ではサイズが｜合《あ》わないから、｜家具《かぐ》を｜特注《とくちゅう》する。¦Ready-made furniture won't fit, so I'll order it custom-made.¦2¦5zups¦h_aibe¦pip¦特注する",
     "12cjg\t1¦｜特務機関《とくむきかん》が｜彼《かれ》を｜襲撃《しゅうげき》から｜守《まも》っている。¦The secret service guards him against attack.¦1¦2n8v¦¦Auride¦特務機関",
-    "12ckk\t1¦インテル｜社《やしろ》はその｜発明《はつめい》で｜膨大《ぼうだい》な｜特許料《とっきょりょう》を｜得《え》ている。¦Intel gets a huge royalty from the invention.¦1¦4w7u¦¦¦特許料",
+    "12ckk\t1¦インテル｜社《しゃ》はその｜発明《はつめい》で｜膨大《ぼうだい》な｜特許料《とっきょりょう》を｜得《え》ている。¦Intel gets a huge royalty from the invention.¦1¦4w7u¦¦¦特許料",
     "12cle\t1¦｜彼《か》の｜功績《こうせき》は｜特筆大書《とくひつたいしょ》すべきものがある。¦His accomplishments should be written in large letters.¦1¦2in6¦¦¦特筆大書",
     "12cpk\t1¦｜宝《たから》くじでも｜当《あ》たれば、｜左《ひだり》うちわで｜暮《く》らせるだろうに。¦If I win the lottery, I'll be able to live high on the hog.¦2¦1ru5¦bunbuku¦CK¦左うちわ",
     "12cq4\t1¦｜日本《にほん》では、｜自動車《じどうしゃ》は｜左側通行《ひだりがわつうこう》です。¦Cars keep to the left in Japan.¦3¦2mri¦arnab¦Eldad¦左側通行",
@@ -193,7 +183,7 @@ export const PIECE: WordsPiece = {
     "12i68\t1¦プレステ２発売後、ゲームソフト売り場は百花撩乱状態だ。¦Since the release of the PlayStation 2, game store shelves have blossomed with a variety of new titles.¦¦47y1¦¦Lumi¦撩乱",
     "12ihw\t1¦｜労働者階級《ろうどうしゃかいきゅう》には｜敬意《けいい》を｜払《はら》うべきである。¦Respect is due to the proletariat.¦1¦1noy¦mookeee¦¦労働者階級",
     "12iko\t1¦｜去年《きょねん》の｜選挙《せんきょ》で｜労働党《ろうどうとう》の｜票数《ひょうすう》が｜増《ふ》えた。¦The Labor Party's vote increased at last year's election.¦1¦1luf¦fcbond¦fcbond¦票数",
-    "12ipo\t1¦その｜国《くに》の｜人々《ひとびと》は｜暴政《ぼうせい》｜下《もと》で｜暮《く》らしていた。¦People in the country were living under a tyranny.¦2¦4iin¦¦¦暴政",
+    "12ipo\t1¦その｜国《くに》の｜人々《ひとびと》は｜暴政《ぼうせい》｜下《した》で｜暮《く》らしていた。¦People in the country were living under a tyranny.¦2¦4iin¦¦¦暴政",
     "12iqi\t1¦｜暴漢《ぼうかん》のピストルが｜発射《はっしゃ》された。¦A ruffian's pistol went off.¦1¦1ro7¦¦¦暴漢",
     "12itk\t1¦地球の表面積の３分の２は水でおおわれている。¦Two-thirds of the earth's surface is covered with water.¦¦2pz6¦¦CK¦表面積",
     "12ix6\t1¦トムは｜私《わたし》の｜長子《ちょうし》です。¦Tom is my firstborn.¦4¦5n6vg¦small_snow¦DJ_Saidez¦長子",
@@ -205,5 +195,12 @@ export const PIECE: WordsPiece = {
     "12j8a\t1¦あの｜長髪《ちょうはつ》の｜青年《せいねん》は｜粗野《そや》だ。¦That long-haired youth is rude.¦1¦4xwt¦¦shekitten¦長髪",
     "12jc6\t1¦｜要《よう》するにタイマン｜勝負《しょうぶ》なんだけど、その｜試合《しあい》｜内容《ないよう》は｜常人《じょうじん》では｜考《かんが》えられないほどの｜高《こう》レベル。¦Essentially it's a one-to-one match, but the content of that match is a level so high as to be unthinkable to an ordinary person.¦3¦1m86¦fcbond¦fcbond¦常人",
     "12jhg\t1¦｜急《きゅう》なケガや｜病気《びょうき》に｜備《そな》え、｜救急箱《きゅうきゅうばこ》を｜常備《じょうび》しておくことをお｜勧《すす》めします。¦We recommend you always have a first aid kit in hand in case of sudden injury or illness.¦1¦5ommf¦small_snow¦DJ_Saidez¦常備して",
+    "12jiu\t1¦｜直射日光《ちょくしゃにっこう》を｜避《よ》け、｜常温《じょうおん》で｜保存《ほぞん》してください。¦Avoid direct sunlight and store at room temperature.¦1¦1z1e7¦tommy_san¦User83551¦常温",
+    "12jjo\t1¦このようなケースは、その｜会社《かいしゃ》の｜本社《ほんしゃ》に｜連絡《れんらく》するのが｜常道《じょうどう》です。¦It is normal practice to contact the company's home office in these kinds of cases.¦2¦8fcl¦blay_paul¦blay_paul¦常道",
+    "12jl2\t1¦｜常識的《じょうしきてき》に｜考《かんが》えてみて。¦Use your common sense.¦¦6p99s¦sh5555¦Hybrid¦常識的に\t1¦ごく常識的には、客２人に対して牛肉１ポンドを用意すべきだろうね。¦As a rule of thumb, you should plan on one pound of beef for every two guests.¦¦4thb¦¦CK¦常識的に",
+    "12joy\t1¦｜関係代名詞《かんけいだいめいし》のthatは、｜主格《しゅかく》、｜目的格《もくてきかく》の2つであり、｜所有格《しょゆうかく》はありません。¦The relative pronoun 'that' has two states, a nominative case and objective case, but there is no possessive case.¦¦1lzp¦fcbond¦fcbond¦所有格",
+    "12jq2\t1¦｜所持金《しょじきん》を｜全部《ぜんぶ》あげよう。¦You shall have what money I have.¦3¦35t2¦¦¦所持金",
+    "12jsk\t1¦｜学校《がっこう》に｜対《たい》するあなたの｜寄付《きふ》は、｜所得控除《しょとくこうじょ》の｜対象《たいしょう》になる。¦Your contribution to the school is tax-deductible.¦1¦3yby¦¦CK¦所得控除",
+    "12jz8\t2¦｜簡単《かんたん》な｜曲《きょく》なら｜初見《しょけん》で｜歌《うた》えます。¦If it's a simple tune, I can sight-sing it.¦2¦1xrtx¦tommy_san¦CK¦初見",
   ],
 };

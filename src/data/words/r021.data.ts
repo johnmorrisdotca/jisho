@@ -502,7 +502,7 @@ export const PIECE: WordsPiece = {
     "イン\tＩＮ\tCU~g#lwoi\tuk,sports¦in (of a ball; in tennis, etc.)¦inside the line\tuk¦in¦inside¦internal\t¦enter here¦enter¦entrance\tuk,golf¦back nine",
     "いん\t印\tC~s#p19u\t¦stamp¦seal¦chop\t¦seal impression¦seal¦sealing\tBuddh¦mudra (symbolic hand gesture)\t¦ninja hand sign",
     "いん\t員\tC~i#p1pe\t¦member",
-    "いん\t因\tC~mt30#p1q8\t¦cause¦factor\tBuddh¦hetu (direct cause, esp. as opposed to indirect conditions)\t¦the basis of one's argument (in hetuvidya)",
+    "いん\t因\tC~mt30#p1q8^3\t¦cause¦factor\tBuddh¦hetu (direct cause, esp. as opposed to indirect conditions)\t¦the basis of one's argument (in hetuvidya)",
     "いん\t韻\tC~mt44#p3hu\t¦rhyme\tling¦rhyme (of a Chinese character)¦rime",
     "いん\t陰\t#p2ye\t¦(the) negative (e.g. pole)\t¦yin (in Chinese divination)\t¦hidden place¦unseen part¦private location",
     "いん\t尹\t#xkkw\thist¦director (of the ritsuryō-period Imperial Prosecuting and Investigating Office)",

@@ -536,7 +536,7 @@ export const PIECE: WordsPiece = {
     "サディスト\t\t#mnhi\t¦sadist",
     "サディズム\t\t#mnhs\tpsy¦sadism",
     "さでい\t砂泥\t#1pdjr\t¦sand and mud¦muddy sand",
-    "さと\t里|郷\t#x8ko^01\t¦village¦hamlet\t¦countryside¦country\t¦home (of one's parents, etc.)¦hometown\t¦one's origins¦one's upbringing¦one's past",
+    "さと\t里|郷\t#x8ko^31\t¦village¦hamlet\t¦countryside¦country\t¦home (of one's parents, etc.)¦hometown\t¦one's origins¦one's upbringing¦one's past",
     "さとい\t聡い|敏い\taU#18qjg^01\tuk¦clever¦smart\tuk¦sharp (ear, etc.)¦sensitive¦discerning",
     "さといぬ\t里犬\t#1jqxg\t¦pet dog¦domesticated dog",
     "さといも\t里芋\t#x8l8\t¦taro (Colocasia esculenta)¦dasheen¦eddo",

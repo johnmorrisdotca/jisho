@@ -367,7 +367,7 @@ export const PIECE: WordsPiece = {
     "イだん\tイ段\t#1c91c^1\tling¦row of syllables on the Japanese syllabary table that ends with the vowel sound \"i\"",
     "いち\t位置|位地\tsC~ni04#y0ry^02\t¦place¦position¦location\t¦position¦standing¦status",
     "いち\t市\tC~i#s1bk\t¦market¦fair",
-    "いち\t一|１|壱|弌\tC~mi33#ovo6^0111\t¦one¦1\t¦best\t¦first¦foremost\t¦beginning¦start",
+    "いち\t一|１|壱|弌\tC~mi33#ovo6^3111\t¦one¦1\t¦best\t¦first¦foremost\t¦beginning¦start",
     "いち\t逸\tU#1oh1m^0b\tuk¦very¦excellent",
     "いちあいいっさつ\t一挨一拶\t#1g4gs\tarch¦dialoging (with another Zen practitioner to ascertain their level of enlightenment)",
     "いちあく\t一握\t#ovt6\t¦a handful (of)",

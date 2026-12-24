@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 147 of 193, from "0zjzq". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 147 of 193, from "0zk5k". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,13 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0zjzq\t1¦その｜団体《だんたい》は｜社会問題《しゃかいもんだい》を｜解決《かいけつ》しようとした。¦The group tried to solve social problems.¦2¦4gn3¦¦CM¦社会問題",
-    "0zk0k\t1¦｜今朝《けさ》｜車中《しゃちゅう》で｜偶然《ぐうぜん》｜彼《かれ》に｜会《あ》った。¦I met him by chance in the train this morning.¦3¦3ovy¦mookeee¦blay_paul¦車中",
-    "0zk28\t1¦もし｜建物《たてもの》の｜取《と》り｜壊《こわ》しが｜無制限《むせいげん》に｜行《おこな》われるなら、｜美《うつく》しい｜町《まち》が｜単《たん》なるコンクリート・ジャングルになる｜危険《きけん》があるのである。¦If the demolition of buildings is uncontrolled, a fine city is in danger of becoming nothing more than a concrete jungle.¦¦45ga¦¦AlanF_US¦取り壊し",
-    "0zk2i\t1¦｜彼《かれ》らはその｜古《ふる》い｜家《いえ》を｜取《と》り｜壊《こわ》した。¦They broke down the old house.¦1¦23kr¦small_snow¦¦取り壊した\t1¦｜町《まち》で｜最《もっと》も｜古《ふる》い｜映画館《えいがかん》が｜現在《げんざい》｜取《と》り｜壊《こわ》されています。¦The oldest movie theater in town is being pulled down now.¦1¦2pbt¦¦CK¦取り壊されています",
-    "0zk3c\t1¦｜米国《べいこく》｜連邦準備銀行《れんぽうじゅんびぎんこう》は｜銀行《ぎんこう》の｜取《と》り｜付《つ》け｜騒《さわ》ぎを｜食《く》い｜止《と》めようとしています。¦The Fed is trying to stave off a run on the banks.¦1¦1sf1¦¦¦取り付け",
-    "0zk4q\t3¦あなたの｜運命《うんめい》は｜私《わたし》の｜手《て》の｜内《うち》にあるのよ。¦Your fate is in my hands.¦3¦6bkzw¦small_snow¦AlanF_US¦手の内\t4¦｜手《て》の｜内《うち》を｜見《み》せるべきです。¦You should lay your cards out on the table.¦3¦36p0¦¦CM¦手の内",
-    "0zk5a\t1¦｜彼《か》の｜生命《せいめい》は｜私《わたし》の｜手中《しゅちゅう》にある。¦His life is in my hands.¦3¦2i1l¦¦CM¦手中",
     "0zk5k\t1¦｜気《き》にいったものはなかなか｜手放《てばな》しがたいものだ。¦It's not easy to part with one's favorite possessions.¦3¦3xf2¦¦CK¦手放し\t2¦｜彼《かれ》は｜手放《てばな》しで｜彼女《かのじょ》を｜誉《ほ》めた。¦He freely praised her.¦1¦28l9¦¦marcelostockle¦手放し",
     "0zk5u\t1¦｜消費税《しょうひぜい》、 ｜酒税《しゅぜい》などは｜間接税《かんせつぜい》で、｜代金《だいきん》と｜一緒《いっしょ》に｜支払《しはら》われる。¦Consumption and alcohol taxes are indirect and are paid together with the cost.¦2¦59avf¦Kirisu¦tsp_2¦酒税",
     "0zk6o\t1¦｜彼《かれ》は｜同僚《どうりょう》に｜受《う》けがよい。¦He's popular among his colleagues.¦1¦26fa¦¦sundown¦受け",
@@ -62,7 +55,7 @@ export const PIECE: WordsPiece = {
     "0zlm2\t1¦｜大病《たいびょう》からようやく｜生還《せいかん》した｜私《わたし》の｜目《め》には、｜森羅万象《しんらばんしょう》が｜美《うつく》しく｜映《うつ》った。¦Since I recovered from my serious illness, all of creation is beautiful to me.¦1¦2xxr¦¦CK¦大病\t1¦｜私《わたし》はかつて｜大病《たいびょう》にかかったことがあった。¦Once I had a very bad disease.¦4¦3gdm¦bunbuku¦¦大病",
     "0zln6\t1¦｜彼《かれ》は｜定年《ていねん》まで｜大過《たいか》なく｜勤《つと》めあげた。¦He served without any serious errors until he reached retirement age.¦3¦26p8¦¦¦大過",
     "0zlou\t2¦彼女は６つの都市に滞留してアメリカを観光旅行した。¦She made a tour of America, stopping in six cities.¦1¦205h¦¦¦滞留して",
-    "0zlp4\t1¦この｜本《もと》は1,000ページ｜以上《いじょう》の｜大冊《たいさつ》ですが、｜来週《らいしゅう》の｜今日《きょう》までには｜読《よ》み｜終《お》わります。¦Though this is a bulky book of more than a thousand pages, I'll have read it all by this time next week.¦2¦4pjw¦¦sundown¦大冊",
+    "0zlp4\t1¦この｜本《ほん》は1,000ページ｜以上《いじょう》の｜大冊《たいさつ》ですが、｜来週《らいしゅう》の｜今日《きょう》までには｜読《よ》み｜終《お》わります。¦Though this is a bulky book of more than a thousand pages, I'll have read it all by this time next week.¦2¦4pjw¦¦sundown¦大冊",
     "0zlq8\t1¦｜彼《かれ》は｜大食漢《たいしょくかん》だ。¦He is a big eater.¦3¦270e¦¦CM¦大食漢",
     "0zlqi\t1¦彼は１００万ドルの退職金をもらった。¦He was paid one million dollars in retirement allowance.¦3¦2gzh¦¦¦退職金",
     "0zlrm\t1¦｜海王星《かいおうせい》は｜太陽系《たいようけい》の8｜番目《ばんめ》の｜惑星《わくせい》だ。¦Neptune is the eighth planet of the solar system.¦1¦3yt5¦tommy_san¦CK¦太陽系",
@@ -154,10 +147,10 @@ export const PIECE: WordsPiece = {
     "0zrrg\t1¦｜行方不明《ゆくえふめい》だった｜漁船《ぎょせん》が｜無事《ぶじ》｜帰港《きこう》した。¦The fishing boat that had been missing returned to its port safely.¦¦3pqq¦¦¦帰港",
     "0zrv2\t1¦お｜礼《れい》を｜申《もう》し｜上《あ》げるのが｜遅《おそ》くなりましたが、｜貴国《きこく》｜訪問《ほうもん》の｜際《さい》にはお｜世話《せわ》になりました。¦I regret the delay in writing to you to thank you for your hospitality on my visit to your country.¦1¦4us8¦bunbuku¦papabear¦貴国",
     "0zrvm\t1¦｜彼《か》の｜貴族的《きぞくてき》な｜作法《さほう》には｜感心《かんしん》する。¦I admire his aristocratic manners.¦¦2iw5¦¦¦貴族的な",
-    "0zryo\t1¦たくさんの｜人々《ひとびと》が｜倫理《りんり》の｜面《つら》から｜遺伝子治療《いでんしちりょう》に｜反対《はんたい》した。¦A great many people were opposed to gene therapy in terms of ethics.¦1¦4d8a¦¦¦遺伝子治療",
+    "0zryo\t1¦たくさんの｜人々《ひとびと》が｜倫理《りんり》の｜面《めん》から｜遺伝子治療《いでんしちりょう》に｜反対《はんたい》した。¦A great many people were opposed to gene therapy in terms of ethics.¦1¦4d8a¦¦¦遺伝子治療",
     "0zs5c\t1¦｜空気《くうき》はさまざまな｜気体《きたい》の｜混合物《こんごうぶつ》である。¦Air is a mixture of various gases.¦2¦3uet¦KK_kaku_¦CK¦混合物",
     "0zsb6\t1¦｜雨《あめ》くらいで｜電話《でんわ》が｜混線《こんせん》してたら｜日本《にほん》なんて｜大変《たいへん》ですよね。¦If rain was enough to get phone-lines crossed then Japan would be in a right mess, wouldn't it?¦2¦1lhp¦fcbond¦fcbond¦混線",
-    "0zsde\t1¦｜市《いち》は｜困窮者《こんきゅうしゃ》に｜毛布《もうふ》を｜供給《きょうきゅう》した。¦The city supplied the needy with blankets.¦1¦3lww¦¦Eldad¦困窮者",
+    "0zsde\t1¦｜市《し》は｜困窮者《こんきゅうしゃ》に｜毛布《もうふ》を｜供給《きょうきゅう》した。¦The city supplied the needy with blankets.¦1¦3lww¦¦Eldad¦困窮者",
     "0zsfw\t1¦血圧計の数値は？¦What's the reading on the blood pressure monitor?¦2¦3rkj¦kame¦timmartin¦血圧計",
     "0zsgq\t1¦｜彼女《かのじょ》の｜顔《かお》には｜血《ち》の｜気《け》がなかった。¦Her face was the color of chalk.¦2¦20z1¦¦¦血の気",
     "0zsi4\t1¦｜血尿《けつにょう》が｜出《で》ました。¦I had blood in my urine.¦1¦3rk9¦¦timmartin¦血尿",
@@ -208,5 +201,13 @@ export const PIECE: WordsPiece = {
     "0zw9o\t1¦｜犬《いぬ》が｜侵入者《しんにゅうしゃ》に｜猛然《もうぜん》と吠えかかった。¦The dogs barked furiously at the intruder.¦¦3rat¦¦CK¦猛然と",
     "0zwai\t1¦ヘミングウェーはアフリカで｜猛獣狩《もうじゅうが》りをたのしんだ。¦Hemingway enjoyed big game hunting in Africa.¦1¦47sk¦¦CK¦猛獣狩り",
     "0zwdk\t1¦その｜国《くに》は｜急速《きゅうそく》に｜工業化《こうぎょうか》された。¦The country was industrialized very quickly.¦3¦4ii6¦¦CM¦工業化",
+    "0zwey\t1¦｜日本《にほん》は｜工業国《こうぎょうこく》だ。¦Japan is an industrial nation.¦4¦2mi1¦small_snow¦CK¦工業国",
+    "0zwmq\t1¦｜彼女《かのじょ》の｜行動《こうどう》はしだいに｜攻撃的《こうげきてき》になってくるだろう。¦Her behavior will become more aggressive.¦¦20up¦¦¦攻撃的",
+    "0zws0\t1¦その｜条件《じょうけん》は｜空文《くうぶん》｜化《か》している。¦The treaty is now a dead letter.¦1¦4h78¦¦fekundulo¦空文",
+    "0zwus\t1¦｜空気汚染《くうきおせん》の｜問題《もんだい》があるので、｜自転車《じてんしゃ》が｜自動車《じどうしゃ》にとってかわる｜日《ひ》があるかもしれない。¦Because of the problem of air pollution, the bicycle may some day replace the automobile.¦1¦3uei¦¦Zifre¦空気汚染",
+    "0zwxu\t1¦エンジンを｜空回《からまわ》りさせちゃいかん。｜長持《ながも》ちさせたいからね。¦Don't race the car. We want to make it go as far as possible.¦3¦1nab¦mookeee¦¦空回り\t2¦｜議論《ぎろん》が｜空回《からまわ》りして｜一向《いっこう》に｜発展《はってん》しなかった。¦The discussion produced a great deal of noise, but no forward motion.¦1¦3x3u¦¦mccarras¦空回りして\t2¦｜彼女《かのじょ》って、｜一生懸命《いっしょうけんめい》なんだけど、どこか｜空回《からまわ》りしてるのよね。¦She tries so hard, but she's just spinning her wheels.¦1¦21eh¦¦¦空回りしてる",
+    "0zwy4\t1¦｜空耳《そらみみ》ですよ。¦You are hearing things.¦3¦3ud8¦mookeee¦Zifre¦空耳",
+    "0zx3e\t1¦その｜家《いえ》は｜今《いま》｜空《あ》き｜家《や》だ。¦The house is not occupied now.¦4¦4jna¦bunbuku¦CC¦空き家",
+    "0zx3o\t1¦｜本当《ほんとう》の｜自信《じしん》と｜空威張《からいば》りは｜別問題《べつもんだい》だ。¦True bravery is quite another thing from bravado.¦1¦1lid¦fcbond¦fcbond¦空威張り",
   ],
 };

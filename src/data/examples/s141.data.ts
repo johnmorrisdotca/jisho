@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 142 of 193, from "0yko". Written by `scripts/build-examples.ts`, never edited by hand.
+ * The example sentences of JMdict that safe mode keeps, by the number of the entry in base 36: each line is the entry's number, then each example, apart by tabs. An example is the number of the sense it shows, the sentence with the kana that read each kanji marked ｜kanji《かな》, the English, the JLPT level of its kanji (5 to 1), the Tatoeba number in base 36, the authors of the two sentences and the form of the word in the sentence, apart by ¦. Piece 142 of 193, from "0yktc". Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,14 +10,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "0ykoc\t1¦｜警官隊《けいかんたい》はデモ｜隊《たい》と｜乱闘《らんとう》になった。¦The police brawled with the demonstrators.¦1¦1lud¦fcbond¦fcbond¦デモ隊",
-    "0ykq0\t1¦｜子供《こども》たちがビー｜玉《だま》で｜遊《あそ》んでるよ。¦The children are playing marbles.¦2¦5ypty¦small_snow¦Hybrid¦ビー玉",
-    "0ykqa\t1¦フライ｜級《きゅう》チャンピオンは｜強《つよ》い｜挑戦者《ちょうせんしゃ》と｜戦《たたか》った。¦The flyweight champion contended with a strong challenger.¦1¦482z¦¦AlanF_US¦フライ級",
-    "0ykr4\t1¦「ワインは飲みません」「ユダヤ教なんですか？」「違いますよ。ムスリムです」¦\"I don't drink wine.\" \"Are you Jewish?\" \"No. I'm Muslim.\"¦3¦7ouyp¦small_snow¦Amastan¦ユダヤ教",
-    "0ykry\t1¦｜夜《よる》の｜静《しず》けさの｜中《なか》にいると、｜平和《へいわ》で｜安《やす》らいだ｜気持《きも》ちになる。¦In the still of the night I find peace and contentment.¦3¦1pie¦¦¦安らいだ",
-    "0yks8\t1¦｜彼《かれ》と｜一緒《いっしょ》だと｜安心感《あんしんかん》がある。¦I feel secure with him.¦3¦2jzn¦¦CK¦安心感",
-    "0ykss\t1¦おやおや。いかな｜体育《たいいく》の｜授業《じゅぎょう》といえど・・・｜真剣勝負《しんけんしょうぶ》の｜意気込《いきご》みで｜臨《のぞ》まなければ、いざ｜実戦《じっせん》と｜言《い》う｜時《とき》に｜役《やく》に｜立《た》ちませんよ。¦Well, even if it is just P.E. class, if you don't take it seriously, it won't do you any good in a real match.¦1¦1n9u¦mookeee¦pip¦意気込み",
-    "0ykt2\t1¦禎｜子《こ》の｜友人《ゆうじん》｜達《たち》は、｜彼女《かのじょ》と｜原爆《げんばく》でなくなったすべての｜子供達《こどもたち》の｜慰霊碑《いれいひ》を｜建《た》てたいと｜思《おも》った。¦Sadako's friends wanted to build a monument to her and all children who were killed by the atomic bomb.¦1¦2orf¦¦¦慰霊",
     "0yktc\t1¦｜男性用《だんせいよう》の｜衣類《いるい》はゆったりしている。¦Men's clothing is loose fitting.¦2¦2q3s¦¦¦衣類",
     "0ykug\t1¦｜一時期《いちじき》は、コーラにはまって、｜毎日《まいにち》のように｜飲《の》んでたよ。¦For a while, I was really addicted to cola and drank it every day.¦3¦431z¦KK_kaku_¦CK¦一時期",
     "0ykv0\t1¦マユコは｜一人暮《ひとりぐ》らしに｜耐《た》えられない。¦Mayuko can't bear living alone.¦1¦46mo¦small_snow¦AlanF_US¦一人暮らし\t1¦｜母《はは》は｜一人暮《ひとりぐ》らしをしている。¦My mother lives by herself.¦3¦1s27¦small_snow¦CK¦一人暮らし",
@@ -36,10 +28,10 @@ export const PIECE: WordsPiece = {
     "0yl5a\t1¦トムは｜仮眠《かみん》をとった。¦Tom took a nap.¦1¦568mg¦small_snow¦Hybrid¦仮眠\t1¦｜彼女《かのじょ》は｜終《お》わった｜途端《とたん》に｜仮眠《かみん》するために｜横《よこ》になった。¦The moment she'd finished, she lay down for a nap.¦1¦1wih¦¦¦仮眠する",
     "0yl5u\t1¦｜今日《きょう》は｜何《なん》にもやる｜気《き》が｜出《で》ない。¦I don't feel like doing anything today.¦5¦41nl1¦caste1998¦erikspen¦何にも",
     "0yl6o\t1¦｜誰《だれ》にでも｜時《とき》には｜家庭内《かていない》のもめごとはある。¦Everyone has domestic troubles from time to time.¦¦2xj2¦¦¦家庭内\t1¦テレビはしばしば｜家庭内《かていない》の｜意思《いし》の｜疎通《そつう》を｜妨《さまた》げるという｜事実《じじつ》はすでによく｜知《し》られている。¦The fact that television frequently limits communication within families is already well known.¦1¦4buw¦¦AlanF_US¦家庭内",
-    "0ylaa\t1¦ボーイング｜社《やしろ》は｜海上自衛隊《かいじょうじえいたい》｜用《よう》の｜飛行艇《ひこうてい》を｜開発《かいはつ》しました。¦Boeing developed a flying boat for the Maritime Self-Defense Force.¦1¦1mze¦mookeee¦CM¦海上自衛隊",
+    "0ylaa\t1¦ボーイング｜社《しゃ》は｜海上自衛隊《かいじょうじえいたい》｜用《よう》の｜飛行艇《ひこうてい》を｜開発《かいはつ》しました。¦Boeing developed a flying boat for the Maritime Self-Defense Force.¦1¦1mze¦mookeee¦CM¦海上自衛隊",
     "0ylak\t1¦｜海戦《かいせん》に｜先立《さきだ》って｜出港《しゅっこう》したからには、｜乗組員《のりくみいん》が｜船《ふね》に｜慣《な》れる｜時《とき》｜間《ま》がないことが、しばしばあるものだ。¦A sailor frequently has no time to get his sea legs after leaving port before a battle starts.¦3¦3yru¦¦papabear¦海戦",
     "0ylb4\t1¦｜彼《かれ》は｜絵筆《えふで》をカンバスにさっと｜走《はし》らせた。¦He swept his brush across the canvas.¦2¦1mh0¦mookeee¦CM¦絵筆",
-    "0ylbe\t2¦｜開国《かいこく》は｜日本文《にほんぶん》｜明《みょう》に｜大《おお》きな｜影響《えいきょう》をもたらした。¦The opening of the country had a great influence on Japanese civilization.¦1¦3yoo¦¦shekitten¦開国\t2¦｜米国《べいこく》｜政府《せいふ》は｜日本《にほん》を｜開国《かいこく》させようと｜試《こころ》みた。¦The U.S. Government made an attempt to open Japan's doors.¦2¦1sf6¦¦¦開国",
+    "0ylbe\t2¦｜開国《かいこく》は｜日本文《にほんぶん》｜明《めい》に｜大《おお》きな｜影響《えいきょう》をもたらした。¦The opening of the country had a great influence on Japanese civilization.¦1¦3yoo¦¦shekitten¦開国\t2¦｜米国《べいこく》｜政府《せいふ》は｜日本《にほん》を｜開国《かいこく》させようと｜試《こころ》みた。¦The U.S. Government made an attempt to open Japan's doors.¦2¦1sf6¦¦¦開国",
     "0ylc8\t1¦｜海《うみ》の｜氷《こおり》はきわめて｜変《か》わりやすい――｜寒《さむ》く｜風《かぜ》のない｜天候《てんこう》のときは｜固《かた》く｜凍《こお》っているが、｜嵐《あらし》のときは｜外洋《がいよう》の｜広《ひろ》い｜水域《すいいき》で｜割《わ》れてしまう。¦The sea ice is highly variable - frozen solid during cold, calm weather and broken up in large areas of open water during storms.¦1¦3ytq¦¦Grst4Ntmlgystz485791¦外洋",
     "0yleg\t1¦「｜失礼《しつれい》ですが」とアンが｜話《はなし》に｜割《わ》って｜入《はい》った。¦\"Excuse me,\" Ann broke in.¦3¦52bb¦mookeee¦MethodGT¦割って入った",
     "0ylfa\t1¦｜彼《か》の｜大胆《だいたん》な｜計画《けいかく》は｜大《おお》きな｜論争《ろんそう》を｜巻《ま》き｜起《お》こした。¦His bold plan gave rise to much controversy.¦1¦2hxj¦¦sundown¦巻き起こした\t1¦その｜映画《えいが》は｜一大《いちだい》センセーションを｜巻《ま》き｜起《お》こした。¦The movie created a great sensation.¦2¦4js9¦¦al_ex_an_der¦巻き起こした",
@@ -57,7 +49,7 @@ export const PIECE: WordsPiece = {
     "0ylnc\t1¦たまたま｜彼女《かのじょ》とは｜顔見知《かおみし》りだった。¦It happened that I knew her by sight.¦3¦4cv6¦bunbuku¦¦顔見知り",
     "0ylnm\t1¦｜君《きみ》の｜歌《うた》はプロ｜顔負《かおま》けだ。¦Your singing puts professional singers to shame.¦3¦3toi¦bunbuku¦papabear¦顔負け\t1¦あの｜子《こ》には｜大人《おとな》も｜顔負《かおま》けだ。¦The child puts adults to shame.¦3¦4y81¦¦CM¦顔負け",
     "0ylog\t1¦その｜知《し》らせをお｜聞《き》きして｜大変《たいへん》｜喜《よろこ》ばしく｜存《ぞん》じます。¦I am very pleased to hear the news.¦3¦4gga¦¦CK¦喜ばしく\t1¦この｜喜《よろこ》ばしい｜日《ひ》をお｜祝《いわ》いし、｜幸《しあわ》せと｜喜《よろこ》びがあなたにきますように。¦May happiness and joy come to you as you celebrate this joyous day.¦2¦4rpq¦¦CM¦喜ばしい",
-    "0ylpa\t2¦｜多《おお》くの｜人《ひと》がこの｜自由《じゆう》の｜旗印《はたじるし》の｜下《もと》に｜集《たか》った。¦Many people gathered under this banner of freedom.¦1¦dhc9¦blay_paul¦blay_paul¦旗印",
+    "0ylpa\t2¦｜多《おお》くの｜人《ひと》がこの｜自由《じゆう》の｜旗印《はたじるし》の｜下《した》に｜集《たか》った。¦Many people gathered under this banner of freedom.¦1¦dhc9¦blay_paul¦blay_paul¦旗印",
     "0ylri\t1¦その｜電報《でんぽう》は｜彼女《かのじょ》を｜帰郷《ききょう》させるための｜手《て》であった。¦The telegram was a trick to get her to come home.¦1¦4g5s¦¦CM¦帰郷\t1¦｜病気《びょうき》の｜母《はは》を｜見舞《みま》うために｜帰郷《ききょう》しなければならないといった｜話《はなし》をでっちあげた。¦I'd made up some story about having to go home to see my sick mother.¦1¦1ts8¦¦CM¦帰郷し",
     "0ylsc\t1¦｜健康《けんこう》を｜害《がい》さないように、｜常日頃《つねひごろ》から、｜体《からだ》に｜対《たい》して｜様々《さまざま》な｜気配《きくば》りをしています。¦In my daily life I take care in various ways of my body so as not to damage my health.¦¦1lxg¦fcbond¦fcbond¦気配り",
     "0ylv4\t1¦｜法律《ほうりつ》はすべての｜市民《しみん》に｜税《ぜい》を｜払《はら》うように｜義務《ぎむ》づけている。¦The laws oblige all citizens to pay taxes.¦1¦1rs5¦¦¦義務づけている\t1¦｜全《すべ》ての｜会員《かいいん》に｜出席《しゅっせき》が｜義務付《ぎむづ》けられている。¦Every member must attend.¦1¦30p3¦¦CK¦義務付けられている",
@@ -90,7 +82,7 @@ export const PIECE: WordsPiece = {
     "0yneo\t1¦｜警察《けいさつ》は｜山《やま》｜田《た》の｜挙動《きょどう》を｜注視《ちゅうし》している。¦The police are closely watching Yamada's behaviour.¦1¦1jtqv¦JimBreen¦JimBreen¦注視",
     "0yng2\t1¦｜彼《かれ》は｜費用《ひよう》を｜度外視《どがいし》した。¦He left cost out of account.¦1¦25q2¦¦¦度外視した\t1¦｜君《きみ》は｜自分《じぶん》の｜健康《けんこう》を｜度外視《どがいし》するわけにはいかない。¦You can't afford to neglect your health.¦¦3sq9¦¦Swift¦度外視",
     "0ynhg\t1¦まあその、｜自慢《じまん》できる｜事《こと》でもないんだけど。というか、｜臆面《おくめん》もなく｜吹聴《ふいちょう》できる｜話《はなし》でもない。¦Well, that is, it's not something I can boast about. In fact, it's not something I can talk about in public without shame¦¦1nf2¦¦¦吹聴",
-    "0yniu\t1¦1859｜年《とし》｜以降《いこう》、プロテスタント｜宣教師《せんきょうし》がアメリカから｜派遣《はけん》され、またカトリックとロシア｜正教《せいきょう》も｜布教《ふきょう》｜活動《かつどう》を｜行《おこな》った。¦From 1859, Protestant missionaries from America started to arrive, and the Catholic and Russian Orthodox churches also became actively involved in missionary work.¦1¦ltu1¦yurusu¦yurusu¦布教\t1¦いつ｜返《かえ》してもらってもいいですよ。その｜本《もと》は｜布教《ふきょう》｜用《よう》に｜買《か》った｜本《もと》ですから。¦You can give it back whenever you want to as I bought that book for missionary work.¦2¦1nb1¦mookeee¦¦布教",
+    "0yniu\t1¦1859｜年《とし》｜以降《いこう》、プロテスタント｜宣教師《せんきょうし》がアメリカから｜派遣《はけん》され、またカトリックとロシア｜正教《せいきょう》も｜布教《ふきょう》｜活動《かつどう》を｜行《おこな》った。¦From 1859, Protestant missionaries from America started to arrive, and the Catholic and Russian Orthodox churches also became actively involved in missionary work.¦1¦ltu1¦yurusu¦yurusu¦布教\t1¦いつ｜返《かえ》してもらってもいいですよ。その｜本《ほん》は｜布教《ふきょう》｜用《よう》に｜買《か》った｜本《ほん》ですから。¦You can give it back whenever you want to as I bought that book for missionary work.¦2¦1nb1¦mookeee¦¦布教",
     "0ynlm\t1¦｜彼《か》の｜現実離《げんじつばな》れした｜提案《ていあん》はみんなを｜驚《おどろ》かせた。¦His impractical proposal astonished us all.¦1¦2is3¦¦¦現実離れ",
     "0ynoe\t1¦お｜手《て》｜紙《かみ》｜確《たし》かに｜拝受《はいじゅ》いたしました。¦I acknowledged the receipt of your letter.¦2¦4v7m¦¦¦拝受",
     "0ynwq\t1¦また｜辞去《じきょ》する｜際《さい》に｜決《けっ》して｜忘《わす》れないようにすること。¦It is very important to be careful not to forget them when you leave.¦3¦1myb¦¦CM¦辞去",
@@ -139,8 +131,8 @@ export const PIECE: WordsPiece = {
     "0yqly\t1¦それは｜木製《もくせい》ですか、それとも｜金属製《きんぞくせい》ですか。¦Is it made of wood or metal?¦1¦4e1c¦arnab¦CK¦金属製",
     "0yqmi\t1¦｜悪路《あくろ》になると、この｜小型《こがた》の｜車《くるま》が｜本当《ほんとう》にその｜本領《ほんりょう》を｜発揮《はっき》する。¦On bad roads this little car really comes into its own.¦1¦43ne¦¦Dejo¦小型の\t1¦大型と小型の２台の飛行機が、ハンガー内で停止していました。¦Two airplanes, one large and one small, were at rest in the hangar.¦2¦1mka¦wakatyann630¦shekitten¦小型の",
     "0yqnm\t1¦｜私《わたし》はこの｜種《しゅ》の｜鳥《とり》は｜見《み》たことがない。¦I've never seen this sort of bird.¦3¦3g4e¦bunbuku¦CK¦この種の",
-    "0yqoq\t1¦｜本当《ほんとう》に｜暇《ひま》なら｜本《もと》を読め。｜区立《くりつ》｜図書館《としょかん》で｜借《か》りて。¦If you really have free time, read a book. Borrow one from the ward library.¦1¦pzeo¦mookeee¦Scott¦区立",
-    "0yqp0\t1¦｜虹《にじ》は｜空《から》に｜弓《ゆみ》じょうにかかる。¦The rainbow forms an arc in the sky.¦1¦2mvq¦¦shekitten¦弓じょう",
+    "0yqoq\t1¦｜本当《ほんとう》に｜暇《ひま》なら｜本《ほん》を読め。｜区立《くりつ》｜図書館《としょかん》で｜借《か》りて。¦If you really have free time, read a book. Borrow one from the ward library.¦1¦pzeo¦mookeee¦Scott¦区立",
+    "0yqp0\t1¦｜虹《にじ》は｜空《そら》に｜弓《ゆみ》じょうにかかる。¦The rainbow forms an arc in the sky.¦1¦2mvq¦¦shekitten¦弓じょう",
     "0yqq4\t1¦｜君《きみ》の｜推測《すいそく》はまったく｜的外《まとはず》れだ。¦Your guess is entirely off the mark.¦¦3thd¦KK_kaku_¦CK¦的外れ\t1¦｜彼《か》の｜言《い》ったことは｜的《まと》はずれだった。¦What he said was beside the point.¦¦2ipw¦small_snow¦CH¦的はずれ",
     "0yqqe\t1¦｜君《きみ》と｜一緒《いっしょ》に｜行《い》きたいけれど｜文無《もんな》しなんだ。¦I want to go with you, but I'm broke.¦¦3txg¦Blanka_Meduzo¦CK¦文無し",
     "0yqri\t1¦おまえは｜俺《おれ》の｜無二《むに》の｜親友《しんゆう》だ。¦You are my best friend.¦¦2482x¦arnab¦CK¦無二",
@@ -181,5 +173,13 @@ export const PIECE: WordsPiece = {
     "0ys0s\t1¦｜家《いえ》の｜地階《ちかい》に｜問題《もんだい》があるようだ。¦The basements of the houses are likely to have problems.¦2¦40b8¦¦CK¦地階",
     "0ys12\t1¦ワイン｜畑《はたけ》の｜中《なか》には、｜未《ま》だ｜地下水《ちかすい》を｜使用《しよう》した｜灌漑《かんがい》を｜選択《せんたく》するところもある。¦Some vineyards still choose to irrigate using underground water sources.¦¦6mfdd¦KF¦CM¦地下水",
     "0ys1c\t1¦｜誓《ちか》って｜私《わたし》はそれをします。¦Upon my word I will do it.¦1¦320z¦¦¦誓って\t2¦｜私《わたし》は｜誓《ちか》って｜嘘《うそ》はいいません。¦By God, I never tell a lie.¦¦3c0j¦¦magnificentgoddess¦誓って",
+    "0ys6c\t1¦あそこの｜食《た》べ｜物《もの》はうまいし｜値段《ねだん》も｜安《やす》いが、｜地《ち》の｜利《り》が｜悪《わる》いのが｜難点《なんてん》だね。¦That place's food is great, and their prices are good, but the fly in the ointment is their terrible location.¦3¦50ur¦mookeee¦shekitten¦地の利",
+    "0ys7g\t1¦｜彼《か》の｜治世《ちせい》の｜次《つぎ》の｜十年《じゅうねん》｜間《あいだ》の｜政治的《せいじてき》｜状況《じょうきょう》は、｜控《ひか》え｜目《め》に｜言《い》っても｜極度《きょくど》に｜不安定《ふあんてい》であった。¦The political situation was, to say the least, extremely unstable during the next ten years of his reign.¦¦2idj¦¦papabear¦治世",
+    "0ys80\t1¦｜彼《かれ》は｜知識欲《ちしきよく》が｜旺盛《おうせい》である。¦He is in a rage to know.¦1¦26vx¦¦¦知識欲",
+    "0ysbm\t1¦｜彼《かれ》らは｜税金《ぜいきん》を｜逃《のが》れるために｜帳《ちょう》じりをごまかした。¦They falsified the account balances to evade the tax.¦1¦22ms¦¦¦帳じり",
+    "0yseo\t1¦｜父《ちち》は｜長命《ちょうめい》だった。¦Father enjoyed a long life.¦3¦1t4u¦¦¦長命",
+    "0ysgm\t1¦｜丈《たけ》の｜長《なが》い｜黒《くろ》いコートを｜着《き》た、あの｜長身《ちょうしん》の｜男《おとこ》だった。¦It was the tall man in the long, black coat.¦¦34sv¦¦¦長身",
+    "0ysj4\t1¦｜忠犬《ちゅうけん》ハチ｜公《こう》の｜像《ぞう》は｜渋谷《しぶや》｜駅前《えきまえ》に｜立《た》っている。¦The statue of Hachiko, the faithful dog, stands in front of Shibuya Station.¦1¦2pjy¦KK_kaku_¦CK¦忠犬",
+    "0ysjo\t1¦｜所属《しょぞく》していた｜組織《そしき》に｜対《たい》する、｜長期間《ちょうきかん》に｜渡《わた》る｜忠勤《ちゅうきん》ぶりにもかかわらず、｜彼《かれ》が｜報《むく》われたのは｜僅《わず》かな｜金額《きんがく》に｜過《す》ぎなかった。¦For his length of loyal service to his organization, he was only repaid in chicken feed.¦¦35t1¦¦¦忠勤",
   ],
 };

@@ -42,7 +42,7 @@ export const PIECE: WordsPiece = {
     "おひれをつける\t尾ひれをつける|尾鰭を付ける|尾ひれを付ける\ti#192d0^011\tid¦to exaggerate¦to embellish (a story, rumor, etc.)",
     "おひろい\t御拾い\t#1omdj\thon¦walk¦walking",
     "おひろめ\tお披露目\ts#yhae\t¦unveiling¦(formal) announcement¦introduction",
-    "おび\t帯\tC~i#u8a2\t¦obi (kimono sash)\t¦obi (strip of paper looped around a book, CD, etc. containing information about the product)\t¦band¦belt¦strip\tanat,zool¦cingulum",
+    "おび\t帯\tC~i#u8a2^3\t¦obi (kimono sash)\t¦obi (strip of paper looped around a book, CD, etc. containing information about the product)\t¦band¦belt¦strip\tanat,zool¦cingulum",
     "オビ＝ワン・ケノービ\t\t#2ztyv\tchar¦Obi-Wan Kenobi",
     "おびあげ\t帯揚げ\t#11l5c\t¦obi sash",
     "オビイソハゼ\t\t#1imou\t¦broad-banded pygmy goby (Eviota latifasciata)",

@@ -375,7 +375,7 @@ export const PIECE: WordsPiece = {
     "めをよろこばす\t目を喜ばす|目を悦ばす\tg#13rx6^01\t¦to feast one's eyes (on)",
     "めん\t雌|牝\tCU~ni15#s50w^02\tuk¦female (animal, plant)",
     "めん\t綿|棉\tC~i#wv4i^01\t¦cotton",
-    "めん\t面\tC~i#xyrb\t¦face\t¦mask¦face guard\tMA¦striking the head (in kendo)\t¦surface (esp. a geometrical surface)",
+    "めん\t面\tC~i#xyrb^3\t¦face\t¦mask¦face guard\tMA¦striking the head (in kendo)\t¦surface (esp. a geometrical surface)",
     "めん\t麺|麪\tC~ms28#wvca^02\t¦noodles\tarch¦flour",
     "めん\t免\t~m31#wuwq\tarch¦dismissal¦discharge",
     "メン\t\t#1ocgm\t¦men¦man",
