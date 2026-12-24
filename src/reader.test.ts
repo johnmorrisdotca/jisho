@@ -130,3 +130,14 @@ describe("readText", () => {
     expect(unfiltered.tokens[0]?.word?.reading).toBe("ばいしゅん");
   });
 });
+
+describe("a long stretch no word fits", () => {
+  it("is one unknown piece, gathered in time in step with its length", async () => {
+    const text = "𠀋".repeat(MAX_READ_LENGTH);
+    await readText(text.slice(0, 40));
+    const from = performance.now();
+    const read = await readText(text);
+    expect(read.tokens.map((token) => [token.kind, token.text.length])).toEqual([["unknown", text.length]]);
+    expect(performance.now() - from).toBeLessThan(3000);
+  });
+});

@@ -249,6 +249,11 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
       });
     };
     let at = 0;
+    let loose = "";
+    const flush = () => {
+      if (loose !== "") tokens.push(unknown(loose));
+      loose = "";
+    };
     while (at < chars.length) {
       const here = await candidates(at);
       // Of the few longest stretches, the one that leaves the longest word after it: はいい天気 is は and いい天気, not はい and い天気.
@@ -262,13 +267,11 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
         }
       }
       if (pick === undefined) {
-        const last = tokens.at(-1);
-        const one = chars[at] ?? "";
-        if (last?.kind === "unknown") tokens[tokens.length - 1] = unknown(last.text + one);
-        else tokens.push(unknown(one));
+        loose += chars[at] ?? "";
         at += 1;
         continue;
       }
+      flush();
       const top = pick.found[0] as InflectedWord;
       const reading = top.word.reading === "いい" && top.path.length > 0 ? "よい" : top.word.reading;
       const furigana = merged(furiganaOfSurface(pick.span, top.form, reading));
@@ -288,6 +291,7 @@ export async function readText(text: string, options: WordsOptions = {}): Promis
       });
       at += [...pick.span].length;
     }
+    flush();
   }
   return {
     text: source,
