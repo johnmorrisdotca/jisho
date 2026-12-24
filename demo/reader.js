@@ -285,7 +285,7 @@ export function createReader({ t, state, pathText, writeAddress }) {
   $("reader-csv").addEventListener("click", () => {
     const csv = studyListText(studyList(result, { kanjiOnly }), "csv");
     const link = document.createElement("a");
-    link.href = URL.createObjectURL(new Blob([`﻿${csv}`], { type: "text/csv;charset=utf-8" }));
+    link.href = URL.createObjectURL(new Blob([`\uFEFF${csv}`], { type: "text/csv;charset=utf-8" }));
     link.download = "jisho-study-list.csv";
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
