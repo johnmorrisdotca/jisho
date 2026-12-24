@@ -9,6 +9,7 @@ body {
   gap: 8px;
   max-width: 40rem;
   margin: 0 auto;
+  padding: 0;
 }
 #embed ul {
   list-style: none;
