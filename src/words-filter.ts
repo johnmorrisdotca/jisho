@@ -137,8 +137,10 @@ export function withoutMarks(words: readonly Word[], marks: readonly string[]): 
   });
 }
 
+/** Anything but kana and kanji: only such a text can be written another way or in another case. */
+const NOT_JAPANESE = /[^\u3041-\u3096\u30A1-\u30FA\u30FC\u3400-\u9FFF々]/;
 /** A reading or a written form of a word as a list compares it: kana in either kind folded to hiragana, letters in either case. */
-const compared = (text: string) => foldKana(formKey(text)).toLowerCase();
+const compared = (text: string) => (NOT_JAPANESE.test(text) ? foldKana(formKey(text)).toLowerCase() : foldKana(text));
 
 /** Whether a word is named by a list: by its reading or by one of its written forms. */
 function named(word: Word, list: ReadonlySet<string>): boolean {
