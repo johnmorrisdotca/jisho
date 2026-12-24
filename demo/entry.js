@@ -278,8 +278,8 @@ export function createEntryCard({ t, language, state, onLookUp, onChange }) {
       if (ask === asking) {
         entry = found;
         examples = shownExamples;
+        failed = found === null;
       }
-      if (found === null) failed = true;
     } catch {
       if (ask === asking) failed = true;
     }
