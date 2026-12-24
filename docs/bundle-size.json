@@ -21,7 +21,7 @@
     },
     "./examples": {
       "minified": 8300,
-      "gzip": 3682,
+      "gzip": 3685,
       "chunks": {
         "count": 199,
         "minified": 15956253,
@@ -56,8 +56,8 @@
       }
     },
     "./words": {
-      "minified": 71361,
-      "gzip": 22756,
+      "minified": 71434,
+      "gzip": 22783,
       "chunks": {
         "count": 645,
         "minified": 68388225,
