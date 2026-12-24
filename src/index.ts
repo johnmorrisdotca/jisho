@@ -328,8 +328,10 @@ export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
   const typed = text.trim().replace(/[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/gu, "");
   const needle = typed.normalize("NFKC").toLowerCase();
   if (needle === "") return [];
-  const sound = (reading: string) => foldKana(reading.replace(/[.-]/g, ""));
-  const said = sound(needle);
+  // A reading is asked for in both kinds of kana: on readings are written in katakana and kun in hiragana, but not all of them.
+  const bare = (reading: string) => reading.replace(/[.-]/g, "");
+  const said = /[ぁ-ゖァ-ヺ]/.test(needle) ? foldKana(bare(needle)) : "";
+  const katakana = said.replace(/[ぁ-ゖ]/g, (one) => String.fromCharCode(one.charCodeAt(0) + 0x60));
   const words = (one: Kanji) => [...one.meanings, ...one.meaningsFr].map((word) => word.toLowerCase());
   const commonestFirst = (a: Kanji, b: Kanji) => (a.frequency ?? Infinity) - (b.frequency ?? Infinity);
   const character = kanji.some((one) => one.kanji === typed) ? typed : needle;
@@ -338,7 +340,12 @@ export function searchKanji(kanji: readonly Kanji[], text: string): Kanji[] {
   const held = kanji.filter(
     (one) =>
       !first.has(one) &&
-      ((said !== "" && (one.on.some((on) => sound(on) === said) || one.kun.some((kun) => sound(kun).includes(said)))) ||
+      ((said !== "" &&
+        (one.on.some((on) => bare(on) === katakana) ||
+          one.kun.some((kun) => {
+            const whole = bare(kun);
+            return whole.includes(said) || whole.includes(katakana);
+          }))) ||
         words(one).some((word) => word.includes(needle))),
   );
   return [...exact, ...held.sort(commonestFirst)];

@@ -25,7 +25,7 @@ export type FuriganaPart = {
 const SELECTOR = /[\uFE00-\uFE0F\u{E0100}-\u{E01EF}]/u;
 const KANJI = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF々〆ヶ]|[\u{20000}-\u{3FFFF}]/u;
 /** Kana as they are matched: a voicing mark stored apart is one character with its kana, and katakana are hiragana. */
-const composed = (kana: string) => foldKana(kana.normalize("NFC"));
+const composed = (kana: string) => foldKana(/[\u3099\u309A]/.test(kana) ? kana.normalize("NFC") : kana);
 
 type Run = { text: string; kanji: boolean };
 
