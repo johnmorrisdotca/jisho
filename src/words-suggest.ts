@@ -79,7 +79,7 @@ const held = new Map<WordsMode, ReturnType<typeof loadCommonWords>>();
 
 /**
  * The common words nearest to a text that may have a typo in it, the exact ones first and then those one slip away, the commonest first.
- * `kamii` suggests かみ, `tabemsu` suggests 食べます and `にほんこ` suggests 日本語; a text of kanji suggests nothing, because a kanji is not
+ * `kamii` suggests かみ, `gakko` suggests 学校 and `にほんこ` suggests 日本語; a text of kanji suggests nothing, because a kanji is not
  * a slip away from another. It covers the 26,000 common words, from one table of about 800 kB gzipped that it fetches once (a second
  * in unfiltered mode), and it is for a lookup that found nothing, not for every lookup.
  *
@@ -90,8 +90,8 @@ const held = new Map<WordsMode, ReturnType<typeof loadCommonWords>>();
  * ```ts
  * import { suggestWords } from "@johnmorrisdotca/jisho/words";
  *
- * const found = await suggestWords("tabemsu");
- * console.log(found.map((one) => one.word.written)); // ["食べます", ...]
+ * const found = await suggestWords("gakko");
+ * console.log(found.map((one) => one.word.written)); // ["学校", ...]
  * ```
  */
 export async function suggestWords(
