@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 
 import { STANDARD_VERSION, standardProblems } from "../scripts/check-standard.mjs";
 
-const RECORDED = { version: "2026-12-23", sha256: "36c90330c484c04fa4d332658c21e90c9310f9397bc4fa823e325de34eab97ec" };
+const RECORDED = { version: "2026-12-23b", sha256: "f27d1ab174c0f1a7dc392af75ff21e7f82b2b0256fe6b78b6af66ade83280931" };
 
 describe("the family's must-have list", () => {
   it("is checked by kazoku-ui's file, byte for byte", () => {
