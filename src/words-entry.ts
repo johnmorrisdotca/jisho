@@ -54,7 +54,8 @@ const frozen = <T>(list: T[]): readonly T[] => Object.freeze(list);
 function readSource(text: string): LoanSource {
   const at = text.indexOf("~");
   const flags = text.slice(0, at);
-  const lang = flags.replace(/[pw]+$/, "");
+  // A language is three letters (ISO 639-2), some of which end in the flags' own letters: haw is Hawaiian.
+  const lang = flags.slice(0, 3);
   return Object.freeze({
     lang,
     text: text.slice(at + 1),

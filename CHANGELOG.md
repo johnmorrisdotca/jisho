@@ -14,6 +14,7 @@ All notable changes to this project are written here. The format follows
 
 - `wordsWithKanji`, `wordsOf` and `meaningOf` give the commonest word first across readings. / `wordsWithKanji`、`wordsOf`、`meaningOf` は、読みが違っても、よく使う言葉を先に返します。
 - `block`, `allow`, `withoutWords` and `onlyWords` match a list typed in half-width, with separate voicing marks or with stray spaces. / `block`、`allow`、`withoutWords`、`onlyWords` は、半角、分かれた濁点、余分な空白で入力したリストにも一致します。
+- A loanword from Hawaiian keeps its language code, `haw`. / ハワイ語から来た言葉の言語コード `haw` が正しくなりました。
 
 ## [2.13.0] - 2026-12-22
 

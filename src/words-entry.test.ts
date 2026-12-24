@@ -174,3 +174,13 @@ describe("a cross-reference", () => {
     expect(referenceOf("")).toEqual({ written: "", reading: undefined, sense: undefined });
   });
 });
+
+describe("the language of a loanword", () => {
+  it("is all three letters, haw as much as ger", () => {
+    const [sense] = readEntry("0000z\t紙\tかみ\tn¦¦paper¦\uE006haw~aloha|hawp~hula").senses;
+    expect(sense?.sources).toEqual([
+      { lang: "haw", text: "aloha", partial: false, wasei: false },
+      { lang: "haw", text: "hula", partial: true, wasei: false },
+    ]);
+  });
+});
