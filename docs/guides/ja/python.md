@@ -25,7 +25,7 @@ print(jisho_data.words_with_kanji("紙")[0].written)
 print(jisho_data.kanji_entry("紙").kun)
 ```
 
-関数の名前はスネークケースです。単語と漢字は、変更できない（frozenの）dataclassです。非同期の処理はないので、`loadWords`のような読み込みの手順は不要です。
+関数の名前はスネークケースです。単語と漢字のデータは、変更できない（frozenの）dataclassです。非同期の処理はないので、`loadWords`のような読み込みの手順は不要です。
 
 ## JavaScript版との違い
 

@@ -64,7 +64,7 @@ The package is about 14 MB. Example sentences, stroke order, look-alike kanji, t
 
 [jamdict](https://github.com/neocl/jamdict) 0.1a11.post2 with jamdict-data 1.5 is another offline JMdict in Python. Both were asked the same questions on Python 3.13 on an Apple silicon Mac, 2026-12-25. The script is [compare/compare.py](https://github.com/johnmorrisdotca/jisho/blob/main/python/compare/compare.py).
 
-[jamdict](https://github.com/neocl/jamdict) 0.1a11.post2とjamdict-data 1.5も、オフラインでJMdictを使えるPythonのライブラリです。2026年12月25日に、Appleシリコン搭載のMac上のPython 3.13で、両方に同じ内容を問い合わせました。スクリプトは[compare/compare.py](https://github.com/johnmorrisdotca/jisho/blob/main/python/compare/compare.py)です。
+[jamdict](https://github.com/neocl/jamdict) 0.1a11.post2とjamdict-data 1.5も、オフラインでJMdictを使えるPythonのライブラリです。2026年12月25日に、Appleシリコン搭載のMac上のPython 3.13で、両方に同じ問い合わせをしました。スクリプトは[compare/compare.py](https://github.com/johnmorrisdotca/jisho/blob/main/python/compare/compare.py)です。
 
 | | Jisho 0.1.0 | jamdict |
 |---|---:|---:|
@@ -88,4 +88,4 @@ For proper names, wildcards or every last form, use jamdict.
 
 The code is MIT. The dictionary data is from JMdict and KANJIDIC2, the property of the [Electronic Dictionary Research and Development Group](https://www.edrdg.org/), used under CC BY-SA 4.0 and the Group's conditions; a page that shows the words must acknowledge them. The JLPT levels are [Jonathan Waller's lists](http://www.tanos.co.uk/jlpt/), under CC BY. `NOTICE.md` in the package says what each asks of you. The words are those of the JMdict release named by `jisho_data.release()`.
 
-コードはMITライセンスです。辞書データは[電子辞書研究開発グループ](https://www.edrdg.org/)（EDRDG）のJMdictとKANJIDIC2で、CC BY-SA 4.0と同グループの条件に従って利用しています。単語を表示するページには出典の明記が必要です。JLPTのレベルは[Jonathan Waller氏のリスト](http://www.tanos.co.uk/jlpt/)（CC BY）です。それぞれの条件は、パッケージに含まれる`NOTICE.md`をご覧ください。単語データの元になったJMdictの版は、`jisho_data.release()`で確認できます。
+コードはMITライセンスです。辞書データは[電子辞書研究開発グループ](https://www.edrdg.org/)（EDRDG）のJMdictとKANJIDIC2で、CC BY-SA 4.0と同グループの条件に従って利用しています。単語を表示するページには出典の明記が必要です。JLPTのレベルは[Jonathan Waller氏のリスト](http://www.tanos.co.uk/jlpt/)によるもので、ライセンスはCC BYです。それぞれの条件は、パッケージに含まれる`NOTICE.md`をご覧ください。単語データの元になったJMdictの版は、`jisho_data.release()`で確認できます。
