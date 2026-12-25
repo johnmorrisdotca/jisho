@@ -1,0 +1,12 @@
+# Written from the TypeScript source by scripts/generate-data.ts
+src/jisho_data/data/
+LICENSE
+# Written by scripts/generate-cases.ts
+tests/cases/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.mypy_cache/
+.ruff_cache/
