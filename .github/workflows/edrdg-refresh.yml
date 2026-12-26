@@ -48,7 +48,9 @@ jobs:
           title="The grades, readings and meanings from EDRDG's newest KANJIDIC2, $month"
           body="EDRDG's KANJIDIC2 changed the data. This branch is what scripts/build-data.ts writes from its newest release.
 
-          To land it: check the changes, add a patch version to CHANGELOG.md under Unreleased, merge it to main, and tag the version. Then delete the branch."
+          To land it: check the changes, add a patch version to CHANGELOG.md under Unreleased, merge it to main, and tag the version. Then delete the branch.
+
+          For PyPI, also set a new version in python/pyproject.toml and python/src/jisho_data/__init__.py, add it to python/CHANGELOG.md with the data line the failing Python test prints, and tag python-v<version>."
           git config user.name "$GITHUB_ACTOR"
           git config user.email "$GITHUB_ACTOR@users.noreply.github.com"
           git checkout -b "$branch"

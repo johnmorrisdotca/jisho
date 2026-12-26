@@ -432,6 +432,22 @@ console.log(first?.japanese, first?.english);
 console.log(first === undefined ? "" : exampleCredit(first));
 ```
 
+## Python / Python版
+
+The offline dictionary for Python 3.10 and later, with no dependencies, as `jisho-data`: words by reading, written form, meaning and kanji, and kanji with school grades and JLPT levels. See [python/README.md](python/README.md) and the [Python guide](docs/guides/python.md).
+
+このオフライン辞書は、Python 3.10以降でも`jisho-data`として使えます。依存パッケージはありません。読み、表記、意味、漢字から単語を調べられ、漢字の学年とJLPTのレベルも分かります。[python/README.md](python/README.md)と[Pythonのガイド](docs/guides/ja/python.md)をご覧ください。
+
+```sh
+pip install jisho-data
+```
+
+```text
+import jisho_data
+
+print(jisho_data.words_of("かみ")[0].meaning)
+```
+
 ## API / APIリファレンス
 
 The [API reference](https://johnmorrisdotca.github.io/jisho/api.html) lists every export of every entry point, made from the source, and the [documentation](https://johnmorrisdotca.github.io/jisho/docs/) gives each its own page.
