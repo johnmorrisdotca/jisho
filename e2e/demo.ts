@@ -43,10 +43,12 @@ test("opens on grade 1, with its eighty kanji and its sources named", async ({ p
   const errors = await open(page);
   await expect(page.getByTestId("grid").locator("button")).toHaveCount(80);
   await expect(page.getByTestId("count")).toHaveText("80 kanji.");
+  await page.locator("#tab-works").click();
   await expect(page.getByTestId("source-kanjidic")).toContainText("KANJIDIC2");
   await expect(page.getByTestId("source-waller")).toContainText("tanos.co.uk");
   await expect(page.getByTestId("source-yencken")).toContainText("Yencken");
   await expect(page.getByTestId("source-jmdict")).toContainText("JMdict");
+  await page.locator("#tab-lookup").click();
   await sound(page, errors);
 });
 

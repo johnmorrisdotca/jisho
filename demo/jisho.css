@@ -1,8 +1,4 @@
 /* Jisho's own: the lists, the grid of kanji and the card of the one chosen. Everything else is family.css. */
-:root {
-  --intro-room: 8rem;
-  --intro-room-wide: 5.25rem;
-}
 .setup {
   display: grid;
   gap: 10px;
@@ -10,15 +6,6 @@
 }
 .setup .fam-row {
   gap: 8px 14px;
-}
-/* On a narrow window the links take a row of their own in both languages, whichever sentence is longer. */
-@media (max-width: 999px) {
-  header .intro {
-    flex-basis: 100%;
-  }
-}
-kazoku-page-header {
-  margin-bottom: 12px;
 }
 .jisho-input {
   flex: 1 1 12rem;
@@ -50,19 +37,9 @@ kazoku-page-header {
 .jisho-grid button {
   min-height: 44px;
   padding: 0;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: transparent;
   font-size: 1.3rem;
   line-height: 1;
   cursor: pointer;
-  content-visibility: auto;
-  contain-intrinsic-size: 44px;
-}
-.jisho-grid button[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--page);
-  border-color: var(--ink);
 }
 [data-kanji-view][hidden],
 .jisho-words-view[hidden],
@@ -190,14 +167,16 @@ kazoku-page-header {
   line-height: 1.55;
   color: var(--muted);
 }
-.uses {
+ul.uses {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 6px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.uses code {
+ul.uses code {
+  font-weight: 400;
   overflow-wrap: anywhere;
 }
 .jisho-reader-form {
@@ -228,21 +207,12 @@ kazoku-page-header {
   min-width: 44px;
   min-height: 44px;
   padding: 0 4px;
-  border: 0;
-  border-bottom: 2px solid var(--rule);
-  border-radius: 6px 6px 0 0;
-  background: transparent;
-  color: inherit;
   font: inherit;
   cursor: pointer;
 }
-.jisho-token[aria-pressed="true"] {
-  background: var(--surface);
-  border-bottom-color: var(--ink);
-}
 .jisho-token rt {
   font-size: 0.5em;
-  color: var(--muted);
+  color: var(--ink);
 }
 .jisho-unknown {
   border-bottom: 2px dashed var(--muted);

@@ -96,6 +96,11 @@ const WORDS = {
     cardNone: "None given",
     cardAlike: "Looks like",
     cardNoAlike: "None scored",
+    browseTitle: "Choose a kanji list",
+    searchTitle: "How to search",
+    searchHelp: "Type a kanji, a reading or a meaning in English or French. You can also draw a kanji.",
+    wordHelp: "In Words, choose a reading, an English meaning or a kanji. Select a word to see its full entry.",
+    readerHelp: "In Reader, paste Japanese text and select a word to see its reading and meaning.",
     sourcesTitle: "Where this comes from",
     sourceKanjidic:
       "Grades, readings, meanings, strokes and ranks from KANJIDIC2, the property of the Electronic Dictionary Research and Development Group, used under the Group's licence (CC BY-SA 4.0).",
@@ -177,6 +182,11 @@ const WORDS = {
     cardNone: "記載なし",
     cardAlike: "似た漢字",
     cardNoAlike: "データなし",
+    browseTitle: "漢字のリストを選ぶ",
+    searchTitle: "検索のしかた",
+    searchHelp: "漢字、読み、英語かフランス語の意味を入力します。漢字を手で書いても探せます。",
+    wordHelp: "「単語」では、読み、英語の意味、漢字のどれで探すかを選びます。単語を選ぶと、詳しい説明が見られます。",
+    readerHelp: "「リーダー」では、日本語の文章を貼り付けて単語を選ぶと、読みと意味がわかります。",
     sourcesTitle: "データの出どころ",
     sourceKanjidic:
       "学年、読み、意味、画数、順位はKANJIDIC2から。KANJIDIC2はElectronic Dictionary Research and Development Groupの所有物で、同グループのライセンス（CC BY-SA 4.0）のもとで使っています。",
@@ -197,9 +207,9 @@ const WORDS = {
 };
 
 function docsLink(lang) {
-  document
-    .querySelector('[data-say="pageDocs"]')
-    ?.setAttribute("href", lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
+  for (const link of document.querySelectorAll('header [data-say="pageDocs"]')) {
+    link.setAttribute("href", lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
+  }
 }
 const language = globalThis.familyLanguage({
   id: "jisho",
@@ -325,11 +335,14 @@ function segment(holder, items) {
         const button = document.createElement("button");
         button.type = "button";
         button.dataset.list = id;
+        if (holder.id.startsWith("browse-")) button.className = "fam-chip";
         button.addEventListener("click", () => {
+          state.view = "kanji";
           state.list = id;
           state.search = "";
           $("search").value = "";
           state.kanji = null;
+          if (holder.id.startsWith("browse-")) $("tab-lookup").click();
           draw();
         });
         return button;
@@ -694,6 +707,14 @@ function draw() {
     $("levels"),
     JLPT_LEVELS.map((level) => ({ id: level, label: level })),
   );
+  segment(
+    $("browse-grades"),
+    SCHOOL_GRADES.map((grade) => ({ id: `g${grade}`, label: gradeName(grade) })),
+  );
+  segment(
+    $("browse-levels"),
+    JLPT_LEVELS.map((level) => ({ id: level, label: level })),
+  );
   const found = state.search === "" ? null : searchKanji(kanji, state.search);
   const shown = found === null ? listed() : found.map((one) => one.kanji);
   $("count").textContent =
@@ -709,6 +730,7 @@ function draw() {
       ...shown.map((character) => {
         const button = document.createElement("button");
         button.type = "button";
+        button.className = "fam-chip";
         button.textContent = character;
         button.dataset.kanji = character;
         button.addEventListener("click", () => {
@@ -739,6 +761,9 @@ $("search").addEventListener("input", (event) => {
   draw();
 });
 
+if (!location.hash && ["lookup", "for", "count", "audience", "embed", "size"].some((key) => query.has(key))) {
+  $("tab-use").click();
+}
 draw();
 if (state.view === "words" && state.word !== "") void lookUp(state.word);
 if (state.view === "reader" && state.text !== "") void reader.read(state.text);

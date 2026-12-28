@@ -13,6 +13,7 @@ import {
   familyUnreviewed,
 } from "@johnmorrisdotca/kazoku-ui/family-template";
 import ts from "typescript";
+import site from "../docs/site.json" with { type: "json" };
 import pkg from "../package.json" with { type: "json" };
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -221,7 +222,7 @@ export function apiPage({
       ${familyHeader({ id, links: [{ href: "./", say: "pageBack" }] })}
       ${api.html}
       ${familyUnreviewed({ id })}
-      ${familyFooter({ id })}
+      ${familyFooter({ id, credits: site.credits.en, creditsJa: site.credits.ja, creditsHref: site.credits.href })}
     </main>
     <script>${FAMILY_SCRIPT}</script>
     <script type="module" src="kazoku-parts.js"></script>
