@@ -10,7 +10,8 @@
   <body>
     <main>
       <!-- family:header -->
-      <!--frame:header-->
+      <!--family:tabs-->
+      <!--tab:lookup-->
       <section class="setup" aria-labelledby="choose-title">
         <h2 id="choose-title" data-say="chooseTitle"></h2>
         <div class="fam-row" data-help-en="Look words up, or read the kanji lists." data-help-ja="単語を引くか、漢字のリストを見るかを選びます。">
@@ -107,6 +108,25 @@
         <article class="fam-panel jisho-card" id="card" data-testid="card" aria-live="polite"></article>
       </section>
       <!-- family:unreviewed -->
+      <!--tab:browse-->
+      <section class="setup" aria-labelledby="browse-title">
+        <h2 id="browse-title" data-say="browseTitle"></h2>
+        <div class="fam-row" id="browse-grades" role="group" data-say-label="schoolGrades"></div>
+        <div class="fam-row" id="browse-levels" role="group" data-say-label="jlptLevels"></div>
+      </section>
+      <!--tab:works-->
+      <section class="more" aria-labelledby="sources-title">
+        <h2 data-say="searchTitle"></h2>
+        <p data-say="searchHelp"></p>
+        <p data-say="wordHelp"></p>
+        <p data-say="readerHelp"></p>
+        <h2 id="sources-title" data-say="sourcesTitle"></h2>
+        <p data-say="sourceKanjidic" data-testid="source-kanjidic"></p>
+        <p data-say="sourceWaller" data-testid="source-waller"></p>
+        <p data-say="sourceYencken" data-testid="source-yencken"></p>
+        <p data-say="sourceJmdict" data-testid="source-jmdict"></p>
+      </section>
+      <!--tab:use-->
       <section class="more" aria-labelledby="embed-title">
         <h2 id="embed-title" data-say="embedTitle"></h2>
         <p data-say="embedText"></p>
@@ -132,13 +152,6 @@
           </div>
         </kazoku-embed-panel>
       </section>
-      <section class="more" aria-labelledby="sources-title">
-        <h2 id="sources-title" data-say="sourcesTitle"></h2>
-        <p data-say="sourceKanjidic" data-testid="source-kanjidic"></p>
-        <p data-say="sourceWaller" data-testid="source-waller"></p>
-        <p data-say="sourceYencken" data-testid="source-yencken"></p>
-        <p data-say="sourceJmdict" data-testid="source-jmdict"></p>
-      </section>
       <section class="more" aria-labelledby="more-title">
         <h2 id="more-title" data-say="moreTitle"></h2>
         <p data-say="moreText"></p>
@@ -146,7 +159,7 @@
           <!-- family:uses -->
         </ul>
       </section>
-      <!--frame:credits-->
+      <!--/family:tabs-->
       <!-- family:footer -->
     </main>
     <!-- family:script -->

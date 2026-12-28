@@ -7,6 +7,7 @@ test("the code follows what is looked up, for each way a page is made, and the c
   page,
 }) => {
   const errors = await open(page);
+  await page.locator("#tab-use").click();
   const panel = page.locator("#embed-panel");
   const code = panel.locator('[part="code"]');
   await expect(code).toContainText("loadWords");
@@ -83,6 +84,7 @@ test("the Japanese page says it in Japanese, and the picture is the embed page i
   page,
 }) => {
   await open(page, "?lang=ja");
+  await page.locator("#tab-use").click();
   const panel = page.locator("#embed-panel");
   await panel.scrollIntoViewIfNeeded();
   await expect(page.locator('[data-testid="embed-what"] button').first()).toHaveText("読みか単語");
@@ -99,6 +101,7 @@ test("the picture, which asks for the dictionary's pieces, waits until the panel
   await open(page, "?lang=en");
   await expect(page.locator('#embed-panel [part="preview"] iframe')).toHaveAttribute("data-src", /embed\.html/);
   expect(asked, "no frame asked before the panel was seen").toEqual([]);
+  await page.locator("#tab-use").click();
   await page.locator("#embed-panel").scrollIntoViewIfNeeded();
   await expect(page.locator('#embed-panel [part="preview"] iframe')).toHaveAttribute("src", /embed\.html\?word=/);
 });

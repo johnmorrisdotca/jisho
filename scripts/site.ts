@@ -9,11 +9,12 @@ import {
   familyHead,
   familyHeader,
   familyUnreviewed,
+  withFamilyTabs,
 } from "@johnmorrisdotca/kazoku-ui/family-template";
-import { pageCreditsHtml, pageHeaderHtml, pageTitle } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import { pageCreditsHtml, pageTitle } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { build } from "esbuild";
+import site from "../docs/site.json" with { type: "json" };
 import pkg from "../package.json" with { type: "json" };
-import { API_CSS, apiPage } from "./api.ts";
 import { publishThumbnails, thumbnailHead } from "./family-thumbnail.mjs";
 
 const id = "jisho";
@@ -38,20 +39,12 @@ const escapeHtml = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "
 /** What the family's card shows, for a reader who cannot see it (the README's top picture says the same). */
 const ALT = "Jisho: the word cards for かみ, which is 紙 paper, 神 god and 髪 hair.";
 
-// What each page says it is (kazoku-ui's page-frame): the header line, the title and the description are these same words.
-const NOTICE = "https://github.com/johnmorrisdotca/jisho/blob/main/NOTICE.md";
 const FRAME_TEXTS = {
   en: {
     name: "Jisho 辞書",
     what: "Japanese words and kanji",
     description:
       "Look Japanese words up by reading, written form, English meaning or a kanji in them, and read the school grades, JLPT levels, readings, meanings and look-alike pairs of 2,999 kanji, in a typed package with no dependencies.",
-  },
-  ja: {
-    name: "辞書 Jisho",
-    what: "日本語の単語と漢字",
-    description:
-      "日本語の単語を、読み、表記、英語の意味、含まれる漢字から引けます。2,999字の漢字の学年、JLPTレベル、読み、意味、形の似た漢字も見られます。型定義が付いていて、依存パッケージはありません。",
   },
 };
 
@@ -76,22 +69,16 @@ const pageParts = {
   }),
   unreviewed: familyUnreviewed({ id }),
   uses: uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
-  footer: familyFooter({ id }),
+  footer: familyFooter({ id, credits: site.credits.en, creditsJa: site.credits.ja, creditsHref: site.credits.href }),
   script: `<script>${FAMILY_SCRIPT}</script>\n    <script type="module" src="kazoku-parts.js"></script>`,
 };
-const page = readFileSync("demo/index.html", "utf8")
-  .replace(/<!-- ?family:([A-Za-z]+) ?-->/g, (_match, key: keyof typeof pageParts) => pageParts[key])
-  .replace("<!--frame:header-->", pageHeaderHtml(FRAME_TEXTS, { meta: true }))
-  .replace(
-    "<!--frame:credits-->",
-    pageCreditsHtml(
-      {
-        en: "Words from JMdict and kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0); JLPT levels from Jonathan Waller (CC BY); look-alike kanji from Lars Yencken (CC BY 3.0) and KanjiVG; stroke order from KanjiVG (CC BY-SA 3.0); example sentences from Tatoeba (CC BY 2.0 FR).",
-        ja: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）、形の似た漢字はLars Yencken（CC BY 3.0）とKanjiVG、筆順はKanjiVG（CC BY-SA 3.0）、例文はTatoeba（CC BY 2.0 FR）のものです。",
-      },
-      { href: NOTICE },
-    ),
-  );
+const page = withFamilyTabs(
+  readFileSync("demo/index.html", "utf8").replace(
+    /<!-- ?family:([A-Za-z]+) ?-->/g,
+    (whole, key: keyof typeof pageParts) => pageParts[key] ?? whole,
+  ),
+  { id },
+);
 const embedPage = readFileSync("demo/embed.html", "utf8").replace(
   "<!--frame:credits-->",
   pageCreditsHtml(
@@ -99,7 +86,7 @@ const embedPage = readFileSync("demo/embed.html", "utf8").replace(
       en: "Words from JMdict, kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0); JLPT levels from Jonathan Waller (CC BY).",
       ja: "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）。",
     },
-    { embed: true, href: NOTICE },
+    { embed: true, href: site.credits.href },
   ),
 );
 rmSync("site", { recursive: true, force: true });
@@ -148,7 +135,4 @@ await build({
   format: "esm",
   logLevel: "silent",
 });
-// The API reference, made from the source: every export of every entry point.
-writeFileSync("site/api.css", API_CSS);
-writeFileSync("site/api.html", apiPage({ id, name: "Jisho", icon: ICON }));
 console.log("site/ is ready: serve it, or let the Pages workflow publish it.");

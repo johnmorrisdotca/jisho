@@ -219,7 +219,7 @@ export function createReader({ t, state, pathText, writeAddress }) {
           if (token.kind === "word") {
             const button = document.createElement("button");
             button.type = "button";
-            button.className = "jisho-token";
+            button.className = "fam-chip jisho-token";
             button.dataset.testid = "token";
             button.setAttribute("aria-pressed", String(at === chosen));
             const label = document.createElement("span");

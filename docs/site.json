@@ -1,4 +1,9 @@
 {
+  "credits": {
+    "en": "Words from JMdict and kanji from KANJIDIC2 (EDRDG, CC BY-SA 4.0); JLPT levels from Jonathan Waller (CC BY); look-alike kanji from Lars Yencken (CC BY 3.0) and KanjiVG; stroke order from KanjiVG (CC BY-SA 3.0); example sentences from Tatoeba (CC BY 2.0 FR).",
+    "ja": "単語はJMdict、漢字はKANJIDIC2（EDRDG、CC BY-SA 4.0）。JLPTレベルはJonathan Waller（CC BY）、形の似た漢字はLars Yencken（CC BY 3.0）とKanjiVG、筆順はKanjiVG（CC BY-SA 3.0）、例文はTatoeba（CC BY 2.0 FR）のものです。",
+    "href": "https://github.com/johnmorrisdotca/jisho/blob/main/NOTICE.md"
+  },
   "job": "Japanese word and kanji data for JavaScript",
   "pitch": {
     "en": "The words of JMdict looked up by reading, written form, English meaning, a kanji in them or romaji, in small pieces fetched as needed, safe by default or unfiltered with every sense's marks, and the school grades, JLPT levels, readings, meanings and look-alike pairs of 2,999 kanji, each table an entry point of its own.",
