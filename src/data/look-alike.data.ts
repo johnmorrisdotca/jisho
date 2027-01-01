@@ -5,7 +5,7 @@ import type { PackedLookAlikes } from "../index.ts";
  * the parts they share (0 where the measure did not rank the pair among either kanji's ten nearest). Kept at 60 or more by
  * strokes, or 70 or more by parts. The 2882 pairs those two left out (981 of their kanji are ones he never scored) have a
  * fourth number, the score by shape, made from KanjiVG's strokes, at 75 or more (70 for a kanji he never scored); the
- * others have three. Written by `scripts/build-data.mjs` from `data-sources/look-alike/`. Never edited by hand.
+ * others have three. Written by `scripts/build-data.ts` from `data-sources/look-alike/`. Never edited by hand.
  *
  * The scores by strokes and by parts are Lars Yencken's, from https://lars.yencken.org/datasets/kanji-confusion/, under the Creative
  * Commons Attribution 3.0 Unported licence: Yencken, Lars (2010) Orthographic support for passing the reading hurdle in Japanese.

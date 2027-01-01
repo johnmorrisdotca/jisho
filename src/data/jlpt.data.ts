@@ -1,6 +1,6 @@
 /**
  * 2211 kanji by JLPT level, each level a string of kanji in the order of Waller's list. Written by
- * `scripts/build-data.mjs` from `data-sources/jlpt/`. Never edited by hand.
+ * `scripts/build-data.ts` from `data-sources/jlpt/`. Never edited by hand.
  *
  * The JLPT levels are Jonathan Waller's lists, from his JLPT Resources at http://www.tanos.co.uk/jlpt/, under Creative Commons
  * "BY" (http://www.tanos.co.uk/jlpt/sharing/). The JLPT itself has published no list of kanji since 2010: these are one person's.
