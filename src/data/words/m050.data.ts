@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 51 of 173, from "emergency t". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 51 of 173, from "emergency f". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "emergency fix\tおうきゅう",
+    "emergency fund\tユニセフ",
+    "emergency funds\tよびひ",
+    "emergency landing\tふじちゃく",
+    "emergency measures\tひじょうしゅだん",
+    "emergency medical\tドクターヘリ|ドクター・ヘリ",
+    "emergency medicine\tきゅうきゅういりょう",
     "emergency telephone\tひゃくじゅうきゅうばん|ひゃくとおばん",
     "emergent\tしんこう|ちゅうすいしょくぶつ|りすいかいがん",
     "emerges\tきょうこつ",
@@ -154,8 +161,9 @@ export const PIECE: WordsPiece = {
     "employee welfare\tふくりこうせい",
     "employee who\tキャリア",
     "employee's\tしゅっきんび|しゅっきんぼ",
-    "employees\tいか|しゅくしゃ|つかいかた|ほようじょ|ほようしょ|とうた|まかない|ほうきゅう|オーナーシステム|オーナー・システム|かんそうげいかい|しんにゅうしゃいんきょういく|まどぎわぞく|しょくそ|かんみんかくさ|しょくせきてあて|しょくむてあて|ブラックきぎょう|ブラックがいしゃ|フリーアドレス",
+    "employees\tいか|しゅくしゃ|つかいかた|オリエンテーション|ほようじょ|ほようしょ|とうた|まかない|ほうきゅう|オーナーシステム|オーナー・システム|かんそうげいかい|しんにゅうしゃいんきょういく|まどぎわぞく|しょくそ|かんみんかくさ|しょくせきてあて|しょくむてあて|ブラックきぎょう|ブラックがいしゃ",
     "employees e\tまかない",
+    "employees etc\tオリエンテーション",
     "employees officials\tいか",
     "employees subordinates\tつかいかた",
     "employer\tやといぬし|しゅじん|しようしゃ|しゅ|つかいて|きゅうじんしゃ|こようぬし|エンプロイヤー|エンプロイア|エンプロイヤ|おしきせ|すみこむ|しゅうじゅう|しゅじゅう|リクルートファッション|リクルート・ファッション|ちぐう|しきせ|かんしょうたいしょく|ないていさき",
@@ -666,6 +674,5 @@ export const PIECE: WordsPiece = {
     "enlarge\tひきのばす|とりひろげる|きりひろげる",
     "enlarge photos\tひきのばす",
     "enlarged\tひだいした|ぞうていばん|かくだいさいせいさん|ぞうだいごう|かいていぞうほ|とくだいごう|ぞうほかいていばん|ひきのばししゃしん",
-    "enlargement\tぞうだい|かくだい|かくちょう|ひだい|ひきのばし|エンラージメント|かくちょうか|ほうきょう|ぜんりつせんひだいしょう|ジョブエンラージメント|ジョブ・エンラージメント|しんぞうひだい|リンパせつしゅちょう|バストアップ|バスト・アップ|ぜんりつせんひだい",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 82 of 173, from "jacket ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 82 of 173, from "jacc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "jacchus\tマーモセット|きぬざる|キヌザル",
+    "jack\tジャッキ|ジャック|じゅういち|アジ|あじ|やおや|ひのたま|ユニオンジャック|ユニオン・ジャック|なんでもや|きようびんぼう|ひゃくげい|ハンドリフト|まむしぐさ|マムシグサ|てんなんしょう|テンナンショウ|たげいはむげい|まあじ|マアジ",
+    "jack all\tやおや",
+    "jack mackerel\tアジ|あじ",
+    "jack o\tひのたま",
+    "jackal\tジャッカル|よこすじジャッカル|せぐろジャッカル|きんいろジャッカル|アビシニアジャッカル|シミエンジャッカル|シメニアジャッカル",
+    "jackass\tジャッカス",
+    "jackdaw\tにしこくまるがらす|ニシコクマルガラス|こくまるがらす|コクマルガラス",
+    "jacked\tジャッキアップ|ジャッキ・アップ",
+    "jacket\tジャケット|ジャケツ|うわぎ|じょうい|ジャンパー|ジャンパ|ジャンバー|ダストカバー|ダスト・カバー|カバー|カヴァー|コピー|スペンサージャケット|スペンサー・ジャケット|パーカー|パーカ|そで|ウインドブレーカー|ウィンドブレーカー|ちゃんちゃんこ",
     "jacket blurb\tコピー",
     "jacketed\tにじゅうがま",
     "jackfruit\tぱらみつ|パラミツ|ジャックフルーツ|ジャック・フルーツ",
@@ -754,27 +764,5 @@ export const PIECE: WordsPiece = {
     "jonah\tヨナしょ",
     "jonathan\tジョナサン|かもめのジョナサン|ガリバーりょこうき|ガリヴァーりょこうき",
     "jones\tダウへいきんかぶか|ダウ|ダウしきへいきんかぶか|ダウへいきん|エヌワイダウ|ニューヨークダウ|ニューヨーク・ダウ|トムジョウンズ|トムジョンズ|インディ・ジョーンズ|インディアナ・ジョーンズ|インディジョーンズ|インディアナジョーンズ",
-    "jongg\tマージャン",
-    "jongum\tくんみんせいおん",
-    "jonidan\tじょにだん",
-    "jonokuchi\tじょのくち",
-    "jonquil\tきずいせん|きすいせん|キズイセン",
-    "jonquilla\tきずいせん|きすいせん|キズイセン",
-    "jordan\tヨルダン|アンマン|ヨルダンハシミテおうこく|ディナール|エアジョーダン|エア・ジョーダン",
-    "jordani\tジョルダンギンザメ",
-    "jordanian\tロイヤル・ヨルダンこうくう",
-    "jorudan\tのりかえあんない",
-    "jorō\tじょろうぐも|ジョロウグモ",
-    "josai\tじょうさいこくさいだいがく|じょうさいだいがく",
-    "jose\tサンノゼ",
-    "joseki\tじょうせき",
-    "joseki jōseki\tじょうせき",
-    "joseon\tりしちょうせん|りちょう|ヤンバン|リャンバン|たいいんぐん|だいいんくん",
-    "joseph's\tはげいとう|がんらいこう|ハゲイトウ|ひゆ|ひょう|ヒユ",
-    "josephson\tジョセフソンこうか|ジョセフソンそし|ジョセフソンせつごう",
-    "josetsu\tひょうねんず",
-    "joshibi\tじょしびじゅつだいがく|じょしびじゅつだいがくたんきだいがくぶ",
-    "joshua\tヨシュアき",
-    "jostle\tへしあう|おしあう|もみあう|もみあい|おしくらまんじゅう",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 60 of 70, from "見在". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 60 of 70, from "見回る". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "見回る\tみまわる",
     "見在\tげんざい",
     "見地\tけんち",
     "見場\tみば",
@@ -3130,6 +3131,5 @@ export const PIECE: WordsPiece = {
     "話は早い\tはなしははやい",
     "話ぶり\tはなしぶり",
     "話をする\tはなしをする",
-    "話をそらす\tはなしをそらす",
   ],
 };

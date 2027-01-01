@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 56 of 173, from "fab". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 56 of 173, from "ezo". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ezo\tえみし|えぞ|エミシ|とうひ|トウヒ|きたきつね|キタキツネ|えぞぼら|エゾボラ|エゾアカガエル|えぞあかがえる",
+    "ezra\tエズラき",
+    "ezōshi\tえぞうし|えぞうしや|えぞうしうり",
+    "f\tエフ|ふっそ|ヘおんきごう|ヘたんちょう|ヘちょうちょう|えいヘちょうちょう|こまゆみ|コマユミ|しもむ|こせん|しょうせつ|しょうぜつ|きょうしょう|ちかいえか|チカイエカ|べにたで|おとめつばき|オトメツバキ|がくあじさい|ガクアジサイ",
+    "f1\tいちだいざっしゅ",
+    "fa\tファ|はっけい|りつせん|りっせん|ドレミファ|りゅうきゅうおんかい|りょせん|りょせんぽう|りつせんぽう|りっせんぽう|みやこぶしおんかい|ドレミファソラシド|ファぎょう",
     "fab\tファウンドリ|ファウンドリー|ファンドリー|ファンドリ|ファウンダリ|ファンダリ|ファウンダリー|ファンダリー",
     "faba\tそらまめ|ソラマメ",
     "fabaceae\tマメか|まめか",
@@ -113,7 +119,7 @@ export const PIECE: WordsPiece = {
     "facilities etc\tてっきょ|ぞうせつ|コンプレックス",
     "facilities institution\tいせつ",
     "facilities service\tこうきょう",
-    "facility\tしせつ|ファシリティ|ファシリティー|きかん|きのう|うでまえ|ファシリテイ|しゅうようじょ|にゅうしょ|しえい|かいじょう|おく|ほようじょ|ほようしょ|かいしょ|ホーム|ヤード|オイルファシリティー|オイル・ファシリティー|バッティングセンター",
+    "facility\tしせつ|ファシリティ|ファシリティー|きかん|きのう|うでまえ|ファシリテイ|しゅうようじょ|にゅうしょ|しえい|かいじょう|サテライト|おく|ほようじょ|ほようしょ|かいしょ|ホーム|ヤード|オイルファシリティー|オイル・ファシリティー",
     "facility etc\tにゅうしょ|かいじょう|かいしょ",
     "facility management\tしえい",
     "facility position\tおく",
@@ -740,15 +746,5 @@ export const PIECE: WordsPiece = {
     "fast running\tかいそう",
     "fast sailing\tかいそう",
     "fast slow\tかんきゅう",
-    "fast speed\tマッハ",
-    "fast talking\tはやくち|はやぐち",
-    "fast walking\tあしばや",
-    "fastback\tファストバック|ファーストバック",
-    "fastball\tそっきゅう|ちょっきゅう|スピードボール|スピード・ボール|ごうそっきゅう|フォーシーム",
-    "fasten\tしばる|とざす|しめる|つなぐ|ゆう|いう|はめる|むすびつける|とどめる|くくりつける|しめつける|がんをつける|ガンをつける|じょうをかける|ボタンをかける|がんつける|ガンつける",
-    "fasten button\tはめる",
-    "fasten tight\tしめつける",
-    "fastened\tはずお|かざし|うず",
-    "fastener\tスナップ|チャック|ファスナー|ホック|マジックテープ|マジック・テープ|おびどめ|おじめ|めんファスナー|かぎホック|せんファスナー",
   ],
 };

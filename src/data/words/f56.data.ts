@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 57 of 70, from "自然科学者". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 57 of 70, from "自然神教". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "自然神教\tしぜんしんきょう",
+    "自然科学\tしぜんかがく",
     "自然科学者\tしぜんかがくしゃ",
     "自然突然変異\tしぜんとつぜんへんい",
     "自然素材\tしぜんそざい",
@@ -3265,8 +3267,5 @@ export const PIECE: WordsPiece = {
     "荒夷\tあらえびす",
     "荒寥\tこうりょう",
     "荒屋\tあばらや|あれや",
-    "荒川線\tあらかわせん",
-    "荒巻\tあらまき",
-    "荒布\tあらめ",
   ],
 };

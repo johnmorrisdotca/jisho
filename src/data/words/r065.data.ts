@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 66 of 320, from "きあいをか". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 66 of 320, from "きあいを". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "きあいをいれる\t気合を入れる|気合いを入れる|気合をいれる|気合いをいれる\ti#192qm^0111\t¦to fire oneself up¦to give it one's all¦to get psyched\t¦to fire someone up (with scolding, corporal punishment, etc.)¦to rouse",
     "きあいをかける\t気合いを掛ける|気合いをかける\ti#141sq^01\t¦to cheer on¦to raise a shout",
     "きあけ\t忌明け|忌明\t#12h5u^01\t¦end of mourning period (usu. 49 days)",
     "きあししぎ\t黄脚鷸\tU#1axzg^2\tuk¦grey-tailed tattler (Heteroscelus brevipes)",
@@ -594,7 +595,7 @@ export const PIECE: WordsPiece = {
     "ききぐるしい\t聞き苦しい|聞苦しい\ta#132xg^01\t¦unpleasant to hear\t¦difficult to hear",
     "ききげんご\t危機言語\t#1g6g6\t¦endangered language",
     "ききこう\t聞き香|聞香\t#1moty^01\t¦smelling incense¦savoring incense¦distinguishing incense by smell",
-    "ききこみ\t聞き込み|聞込み\t~m39#132uo^01\t¦getting information (esp. by interviewing witnesses, etc. in a police investigation)",
+    "ききこみ\t聞き込み\t~m39#132uo\t¦getting information (esp. by interviewing witnesses, etc. in a police investigation)",
     "ききこみそうさ\t聞き込み捜査|聞込み捜査\t~m44#132uy^01\t¦house-to-house inquiry¦(police) legwork¦canvassing",
     "ききこむ\t聴き込む|聴きこむ\tg#umia^01\t¦to listen intently¦to focus on (music, speech, etc.)",
     "ききこむ\t聞き込む|聞きこむ|聞込む\tg#ygl4^011\t¦to get information¦to find out¦to get wind of",
@@ -638,7 +639,7 @@ export const PIECE: WordsPiece = {
     "ききてき\t危機的\tn#1ec0i\t¦critical",
     "ききとがめる\t聞きとがめる|聞き咎める\ti#w9zo^01\t¦to find fault with",
     "ききとっぱ\t危機突破\t#q478\t¦crisis relief",
-    "ききとどける\t聞き届ける|聞きとどける|聞届ける\ti#w9xg^011\t¦to grant (a request)¦to accept¦to hear (a prayer)",
+    "ききとどける\t聞き届ける\ti#w9xg\t¦to grant (a request)¦to accept¦to hear (a prayer)",
     "ききとり\t聞き取り|聴き取り|聞取り|聴取り\tC~ni22#w9vi^0111\t¦listening comprehension¦aural comprehension\t¦hearing what others say¦gathering information, opinions, etc.¦public hearing",
     "ききとりちょうさ\t聞き取り調査\t#1oxun\t¦fact-finding survey based on interviews¦oral survey¦interview survey",
     "ききとる\t聞き取る|聴き取る\tgC~mt36#w9vs^01\t¦to catch (someone's words)¦to make out¦to follow\t¦to ask about (a situation, circumstances, etc.)¦to inquire",
@@ -766,16 +767,13 @@ export const PIECE: WordsPiece = {
     "きぎょうせきにん\t企業責任\t#16nnc\t¦corporate responsibility",
     "きぎょうせんし\t企業戦士\t#1a95a\t¦corporate warrior (exceptionally dedicated and hard-working employee)",
     "きぎょうせんりゃく\t企業戦略\t#q40u\tbus¦corporate strategy",
-    "きぎょうぞう\t企業像\t#1pcxk\t¦corporate image",
-    "きぎょうたい\t企業体\t#1phrd\t¦business entity¦corporate body",
-    "きぎょうたいしつ\t企業体質\t#q414\t¦corporate character¦corporate culture¦corporate philosophy",
   ],
   senseTags: [
-    "cnk 74 74 74 74 74 74 74 74,3cw 74 74 7k 74 74 74 cqo j5s 78 3cw 74 ea ea 75 j9c 80 74 3cw ea ea 74 3cw 74 74 7l 74 74 ea 75 cxs cnk,cnk g g g 74 cnk 75 1,1 7k 7k 74 1 74 74 74,74 74 74 74 74 74 74 1 74 74 74 74 74 1 74,3cw 74 cqo,74 74 ea,ea 75 74 74 74 74 74,74 74 74,74 74 74 74 75 74 75 75 74 cxs 74 74 74 74 74 74,74 74 cnk cxs 75 74 cxs 78 cqo,cqo cqo,cqs g 77 cqo 74 j9c 74 g cnk 74 cqo cqo 74 74,74 cqo cqo,cqo,cqo,cqo 74 cu8 74 74 cxs,cxs 74 74 cnk 74",
-    "cqo cqo 74 cqo 75 cqs 3cw 74 74 g 3cw 3cw j5s,mbk 3cw 3cw cnk 3cw 74 3cw 3cw 74 3cw 3cx 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 74 h cnk h 74 3cw 3cw 74 74 3cw 74 3cw 3cw 74 h h cxs 3cw 3cw cnk 74 74 3cw 3cw cxs 74 74 74 74 74 75 74 74 3cw 3cx 74 74 cxs cxs 74 cu8 75 74,74 80 80 74,74 74 78,74 74 74 74,74 75 74 cu8,cu8 74,74 74 74 74 74 j9c 74 74 35t 3cw 74 3cw 3cw 75 74 74 74 3cw 74 3cw 74 74 74 74 74,74,74 74 3cw 3cw 3cw 3cw 75 74 75 74 3cw 74 75 3cw 74 75 74 3cw 74",
-    "1 3cw 3cw 3cw 74 74 74 7k 3cw 74 74 74 3cw 74 3cw 75 3cw 74 74 3cw 3cw 74 cnk cnk cnk cnk j28 g g cn4 74 3cw 1 74 74 74,74 3cw 1 j5s 74 74 cu8 74 1,9 74 74 74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 74 3cw 74 74 74 74 74 3cw,3cw 74 iyo 74 3cw 74 3cw 74 74,3cw iyo,iyo,iyo iyo,iyo 74 iyo,iyo iyo,iyo,iyo 74 74 74 cu8 3cw 74 1 75 74 74 3cw 74 7k 74 74 74,74 74 74,74,74 cxs,j5s 74 75 75 3cw 3cw 74 74 74 cu8 74 74 74 74 80 cxs,cxs 78 cu8 3cw 75 74 74 74 74 75,75 74 3cw 74 74 74 74 3cw 74 74",
-    "3cw 3cw 3cw 3cw 3cw 74 74 3cw 3cw 74 74 74 74 74 74 3cw 74 74 76 74 74 74 3cw 74 3cw 74 74 74 74 74 74 74 cxs 78 cxs cnk cnk h cnk 74 74 74 74 74 75 h 74 74 cnk cxs 74 j28 h h cnk,cnk h h h cnk 75 h cnk 74 cnk,cnk h h h 74 74 80 74 cnk 3cw cnk 74 79 cnk 74 h cnk cnk 3cw,o h cnk g cnk cnk,cnk 74 cnk 2 cnk g cnk 74 cnk 74 h cns cnk cnk,cnk,cnk g cnk h cnk cnk cnk,cnk cnk cnk h,1 h cnk,cnk,cnk cxs 74,74,74 cnk cnk h cnk cnk cnk cnk cnk 1 cnk 74,74 cqo cnk cnk,cnk,cnk 74",
-    "h h cnk cnk cnk cnk cnk,cnk h h g 75 74 3cw 1,74 1 2 74,74 h cu8 j5s 74 74 3cw 74 74 74 3cw 3cw 74 74 74,74,74 74 3 j9c cu8 74 3 3,3,3 74,74,74 iyo 74 74 iyo 74 74 7k cqo iyo 74 iyo 74 74 iyo 74,74 cnk iyo,iyo iyo 75 74 74 iyo,iyo,iyo 74,74 iyo 74,74,74 74 74 75 74 74 j5s 1,1 74 74 74 74 iyo iyo 74 74 74 3cw 74 h iyo 74 75 iyo 74 g iyo iyo 74 g cnk cnk cn4,cn4 iyo 74 cn4 iyo 74 iyo,iyo 74 cn4 iyo 74,74 cn4 iyo,iyo,iyo 75 iyo 75 1,1,1 74,74 74,74 1 iyo 74 iyo 74,74 74 iyo,iyo 74,74 74 iyo,iyo iyo iyo 1 iyo",
-    "1,1,1 cnk iyo,iyo iys,iyo 1 1 cqo 74 iyo 74 cnk 79 74,74 g 74 iyo j5s 74 74 74 cu8,cu8 74 74,78 j5s cxs 74 74 74 cxs,74,74 cxw cuc cxs cxs 75 3cw,3cw 74 74 74 j9c 74 74 74 74 74 74,74 74 78 74 1 74 75 h h h h h iyo,iyo iyo cnk 75 74 74,74 74 74 74 74 cu8 74 cxs 74 74 78 78 74 3cw,74 74 cxs 74 74 74 cu8 74 74 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74",
+    "cnk,cnk cnk 74 74 74 74 74 74 74 74,3cw 74 74 7k 74 74 74 cqo j5s 78 3cw 74 ea ea 75 j9c 80 74 3cw ea ea 74 3cw 74 74 7l 74 74 ea 75 cxs cnk,cnk g g g 74 cnk 75 1,1 7k 7k 74 1 74 74 74,74 74 74 74 74 74 74 1 74 74 74 74 74 1 74,3cw 74 cqo,74 74 ea,ea 75 74 74 74 74 74,74 74 74,74 74 74 74 75 74 75 75 74 cxs 74 74 74 74 74 74,74 74 cnk cxs 75 74 cxs 78 cqo,cqo cqo,cqs g 77 cqo 74 j9c 74 g cnk 74 cqo cqo 74 74,74 cqo cqo,cqo,cqo,cqo 74 cu8 74 74 cxs,cxs 74 74 cnk",
+    "74 cqo cqo 74 cqo 75 cqs 3cw 74 74 g 3cw 3cw j5s,mbk 3cw 3cw cnk 3cw 74 3cw 3cw 74 3cw 3cx 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 74 h cnk h 74 3cw 3cw 74 74 3cw 74 3cw 3cw 74 h h cxs 3cw 3cw cnk 74 74 3cw 3cw cxs 74 74 74 74 74 75 74 74 3cw 3cx 74 74 cxs cxs 74 cu8 75 74,74 80 80 74,74 74 78,74 74 74 74,74 75 74 cu8,cu8 74,74 74 74 74 74 j9c 74 74 35t 3cw 74 3cw 3cw 75 74 74 74 3cw 74 3cw 74 74 74 74 74,74,74 74 3cw 3cw 3cw 3cw 75 74 75 74 3cw 74 75 3cw 74 75 74 3cw",
+    "74 1 3cw 3cw 3cw 74 74 74 7k 3cw 74 74 74 3cw 74 3cw 75 3cw 74 74 3cw 3cw 74 cnk cnk cnk cnk j28 g g cn4 74 3cw 1 74 74 74,74 3cw 1 j5s 74 74 cu8 74 1,9 74 74 74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 74 3cw 74 74 74 74 74 3cw,3cw 74 iyo 74 3cw 74 3cw 74 74,3cw iyo,iyo,iyo iyo,iyo 74 iyo,iyo iyo,iyo,iyo 74 74 74 cu8 3cw 74 1 75 74 74 3cw 74 7k 74 74 74,74 74 74,74,74 cxs,j5s 74 75 75 3cw 3cw 74 74 74 cu8 74 74 74 74 80 cxs,cxs 78 cu8 3cw 75 74 74 74 74 75,75 74 3cw 74 74 74 74 3cw 74",
+    "74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 3cw 74 74 74 74 74 74 3cw 74 74 76 74 74 74 3cw 74 3cw 74 74 74 74 74 74 74 cxs 78 cxs cnk cnk h cnk 74 74 74 74 74 75 h 74 74 cnk cxs 74 j28 h h cnk,cnk h h h cnk 75 h cnk 74 cnk,cnk h h h 74 74 80 74 cnk 3cw cnk 74 79 cnk 74 h cnk cnk 3cw,o h cnk g cnk cnk,cnk 74 cnk 2 cnk g cnk 74 cnk 74 h cns cnk cnk,cnk,cnk g cnk h cnk cnk cnk,cnk cnk cnk h,1 h cnk,cnk,cnk cxs 74,74,74 cnk cnk h cnk cnk cnk cnk cnk 1 cnk 74,74 cqo cnk cnk,cnk,cnk",
+    "74 h h cnk cnk cnk cnk cnk,cnk h h g 75 74 3cw 1,74 1 2 74,74 h cu8 j5s 74 74 3cw 74 74 74 3cw 3cw 74 74 74,74,74 74 3 j9c cu8 74 3 3,3,3 74,74,74 iyo 74 74 iyo 74 74 7k cqo iyo 74 iyo 74 74 iyo 74,74 cnk iyo,iyo iyo 75 74 74 iyo,iyo,iyo 74,74 iyo 74,74,74 74 74 75 74 74 j5s 1,1 74 74 74 74 iyo iyo 74 74 74 3cw 74 h iyo 74 75 iyo 74 g iyo iyo 74 g cnk cnk cn4,cn4 iyo 74 cn4 iyo 74 iyo,iyo 74 cn4 iyo 74,74 cn4 iyo,iyo,iyo 75 iyo 75 1,1,1 74,74 74,74 1 iyo 74 iyo 74,74 74 iyo,iyo 74,74 74 iyo,iyo iyo iyo 1",
+    "iyo 1,1,1 cnk iyo,iyo iys,iyo 1 1 cqo 74 iyo 74 cnk 79 74,74 g 74 iyo j5s 74 74 74 cu8,cu8 74 74,78 j5s cxs 74 74 74 cxs,74,74 cxw cuc cxs cxs 75 3cw,3cw 74 74 74 j9c 74 74 74 74 74 74,74 74 78 74 1 74 75 h h h h h iyo,iyo iyo cnk 75 74 74,74 74 74 74 74 cu8 74 cxs 74 74 78 78 74 3cw,74 74 cxs 74 74 74 cu8 74 74 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 32 of 173, from "cold wi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 32 of 173, from "cold r". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,19 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "cold reception\tれいぐう",
+    "cold rice\tひやめし|れいはん|ひえめし|つめためし",
+    "cold room\tひむろ|ひょうしつ",
+    "cold sake\tひや",
+    "cold season\tかん|かんちゅう",
+    "cold storage\tれいぞう|れいとう",
+    "cold summer\tれいか",
+    "cold sweat\tひやあせ|れいかん",
+    "cold touch\tつめたい|つべたい",
+    "cold war\tれいせん",
+    "cold water\tれいすい|ひや|みずあらい|ゆみず",
+    "cold wave\tかんぱ|コールド",
+    "cold weather\tかんてん|れいき|れいがい",
     "cold wind\tかんぷう|かざあな",
     "cold wintry\tこがらし",
     "colder\tひえこむ|ひえつのる",
@@ -68,7 +81,8 @@ export const PIECE: WordsPiece = {
     "collared\tえりつき|しらこばと|シラコバト|くびわペッカリー|クビワペッカリー|クラカケザメか|クラカケザメぞく|バリオレートテンジクザメぞく|クビワマングース|しろえりマンガベイ|シロエリマンガベイ|にしつばめちどり|ニシツバメチドリ|ナンヨウショウビン|なんようしょうびん",
     "collaris\tいわひばり|イワヒバリ|おやますずめ|オヤマスズメ",
     "collarless\tカラーレス",
-    "collateral\tたんぽ|みかえり|みかえりぶっし|みかえりしきん|たんぽぶっけん|マージン|ふずい|しんようがし|ふくていとう|ぼうけい|うらづけぶっし|みかえりひん|ふたいじょうけん|ぼうけいけつぞく|てんしち|てんじち|だいようゆうかしょうけん|だいようしょうけん|そうてんこう|まきぞえひがい",
+    "collateral\tたんぽ|みかえり|みかえりぶっし|みかえりしきん|たんぽぶっけん|しりゅう|マージン|ふずい|しんようがし|ふくていとう|ぼうけい|うらづけぶっし|みかえりひん|ふたいじょうけん|ぼうけいけつぞく|てんしち|てんじち|だいようゆうかしょうけん|だいようしょうけん|そうてんこう",
+    "collateral branch\tしりゅう",
     "collateral trading\tマージン",
     "collateralized\tさいむたんぽしょうけん",
     "collating\tぶたんい|らんちょう|こゆうのだいしょうじゅんじょ|しょうごうじゅんじょ|しょうごうじゅんばん|だいしょうじゅんじょ|もじのだいしょうじゅんじょ|せひょう",
@@ -243,7 +257,7 @@ export const PIECE: WordsPiece = {
     "colorfully\tふとくみじかく",
     "colorimeter\tそくしょくけい|ひしょくけい",
     "colorimetry\tしきどそくてい|ひしょくていりょう|ひしょくぶんせき|そくしょく",
-    "coloring\tいろどり|はっしょく|いろあい|いろけ|しきそ|さいしき|さいしょく|カラー|ちゃくしょく|いろづけ|えのぐ|せんりょう|いろつけ|ぬりえ|けぞめ|しょくべに|ツートーンカラー|ツートンカラー|ツートーン・カラー|ツートン・カラー",
+    "coloring\tいろけ|いろどり|はっしょく|いろあい|しきそ|さいしき|さいしょく|カラー|ちゃくしょく|いろづけ|えのぐ|せんりょう|いろつけ|ぬりえ|けぞめ|しょくべに|ツートーンカラー|ツートンカラー|ツートーン・カラー|ツートン・カラー",
     "coloring agent\tせんりょう",
     "coloring hair\tカラー",
     "coloring materials\tえのぐ",
@@ -251,9 +265,10 @@ export const PIECE: WordsPiece = {
     "colorization\tカラライゼーション|カラーか",
     "colorless\tむしょく|カラーレス|むしょくとうめい|むみむしゅうむしょく",
     "colors\tえのぐ|けいとう|こうはく|しょうたい|もみじ|モミジ|さんしょく|じがね|じきん|かさね|しま|ごしき|ごしょく|なないろ|しちしょく|あさやけ|あぶらえのぐ|たしょく|いろとりどり|かんい",
-    "colors colours\tけいとう|あぶらえのぐ",
+    "colors colours\tあぶらえのぐ",
     "colors created\tかさね",
     "colors esp\tごしき|ごしょく",
+    "colors festive\tこうはく",
     "colors garments\tもみじ|モミジ",
     "colossal\tダイオウホウズキイカ|だいおうほおずきいか",
     "colosseum\tコロシアム|コロセウム|コロッセオ",
@@ -263,7 +278,7 @@ export const PIECE: WordsPiece = {
     "colossus\tモンスター|コロッサス|さまつ|サマツ",
     "colostrum\tしょにゅう",
     "colour\tいろ|しきさい|いろどる|いろどり|カラー|さす|がんりょう|そめる|ちのけ|けっしょく|とくしょく|あかるい|いしょく|ねいろ|おんしょく|かおいろ|がんしょく|いろあい|あい|アイ",
-    "colour color\tきんいろ|こんじき|きんしょく|かないろ|いろけ|せんしょく|くろいろ|こくしょく|オレンジいろ|こがね|ももいろ|たんしょく",
+    "colour color\tきんいろ|こんじき|きんしょく|かないろ|せんしょく|くろいろ|こくしょく|オレンジいろ|こがね|ももいろ|たんしょく",
     "colour coordinator\tカラーコーディネーター|カラー・コーディネーター",
     "colour design\tくどい|クドい",
     "colour development\tはっしょく",
@@ -286,10 +301,9 @@ export const PIECE: WordsPiece = {
     "coloureds\tカラード",
     "coloureds south\tカラード",
     "colourful\tたさい|カラフル|しきさいゆたか|ちよがみ|いろゆかた",
-    "colouring\tいろあい|いろけ|さいしき|さいしょく|ちゃくしょく|しきそ|いろどり|はっしょく|ちゃくさい|いろあわい|たんさい|ぬりえ|アナトーしきそ",
+    "colouring\tいろあい|さいしき|さいしょく|ちゃくしょく|しきそ|いろどり|はっしょく|ちゃくさい|いろあわい|たんさい|ぬりえ|アナトーしきそ",
     "colourless\tむしょく|きけっすい",
-    "colours\tけいとう|こうはく|きじ|こうよう|コーディネート|コーディネイト|さんしょく|かさね|ごしき|ごしょく|なないろ|しちしょく|あさやけ|あぶらえのぐ|たしょく|かんい|ごさい|さんげんしょく|そめわける|じがでる",
-    "colours festive\tこうはく",
+    "colours\tきじ|こうよう|コーディネート|コーディネイト|さんしょく|かさね|ごしき|ごしょく|なないろ|しちしょく|あさやけ|あぶらえのぐ|たしょく|かんい|ごさい|さんげんしょく|そめわける|じがでる|ないまぜる|ぬりわける",
     "colours rainbow\tなないろ|しちしょく",
     "colpomenia\tフクロノリ|ふくろのり",
     "colt\tコルト",
@@ -586,9 +600,10 @@ export const PIECE: WordsPiece = {
     "commended\tだいこうひょう",
     "commensalism\tへんりきょうせい",
     "commensurable\tじんりょう",
-    "comment\tろんぴょう|コメント|いけん|だんわ|ちゅう|こめ|コメ|うんぬん|カキコ|かきこ|ひとこと|いちげん|いちごん|そうひょう|さしひかえる|ノーコメント|ノー・コメント|はく|うらがき|ちゅうしゃく",
+    "comment\tろんぴょう|コメント|いけん|だんわ|ちゅう|こめ|コメ|うんぬん|カキコ|かきこ|ひとこと|いちげん|いちごん|そうひょう|さしひかえる|ノーコメント|ノー・コメント|はく|うらがき|じがじさん",
     "comment blog\tカキコ|かきこ",
     "comment etc\tさしひかえる",
+    "comment own\tじがじさん",
     "commentaries\tせんき|こちゅう|じゅうよく|ガリアせんき",
     "commentaries war\tせんき",
     "commentary\tかいせつ|ひょう|ひょうちゅう|ひょうしゃく|こうじ|かじ|コメンタリー|よせつ|じっきょう|こうひょう|じひょう|せんぴょう|せいぶん|ひょうばんき|しょうちゅう|しきしょう|ていせん|じじかいせつ|じっきょうプレイ|じっきょうプレー",
@@ -659,6 +674,5 @@ export const PIECE: WordsPiece = {
     "commit memory\tおぼえる",
     "commit suicide\tみなげ",
     "commitment\tげんち|げんしつ|げんしち|とうにゅう|コミット|コミットメント|こうやく|いっぺんとう|しゅうかんじょう|うりだて|コミットメントたんい|コミットメントちょうせいしゃ|トランザクションコミットメント|トランザクション・コミットメント|アンガージュマン|オーバーコミットメント|オーバー・コミットメント|ほんきど|かためのさかずき|げんちをとる",
-    "commitment funds\tとうにゅう",
   ],
 };

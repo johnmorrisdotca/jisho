@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 59 of 173, from "fireworks ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 59 of 173, from "firewe". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "fireweed\tだんどぼろぎく|ダンドボロギク",
+    "firewire\tファイアワイヤ",
+    "firewood\tしば|たきぎ|たきもの|まき|わりき|おきび|しばかり|たきぎひろい|しんすいきゅうよれい|さいしん|きちん|まきざっぽう|まきざっぽ|まきざっぱ",
+    "firewood esp\tまき|たきぎ",
+    "firework\tうちあげはなび|ねずみはなび|ネズミはなび|すみだがわはなびたいかい",
+    "fireworks\tはなび|うちあげ|はなびたいかい|しかけはなび|せんこうはなび|はなびせんこう|たーまや|たーまやー|たまやー|たまや|かーぎや|かーぎやー|かぎやー|かぎや|バチバチ|ばちばち|はなびびより|てづつはなび|わりやく|てもちはなび",
     "fireworks display\tはなびたいかい",
     "firing\tはっしゃ|はっぽう|しゃげき|くび|クビ|かいこ|ひま|ヒマ|はっか|れんぱつ|らんぱつ|くうほう|たんぱつ|やおもて|らんしゃ|てんか|ししゃ|すやき|いたくしゃげき|いっせいしゃげき",
     "firing blank\tくうほう|はっか",
@@ -330,6 +336,7 @@ export const PIECE: WordsPiece = {
     "five storied\tいつえ|ごじゅう",
     "five styles\tごたい",
     "five syllable\tほっく",
+    "five three\tしちごさん",
     "five units\tかたて",
     "five years\tいつつ",
     "fivefold\tいつえ|ごじゅう",
@@ -524,7 +531,7 @@ export const PIECE: WordsPiece = {
     "flat sum\tていがく",
     "flat tasting\tおおあじ",
     "flat things\tまいすう|によう",
-    "flat tyre\tパンク",
+    "flat tire\tパンク",
     "flatbed\tフラットベッド|フラットベッドスキャナ|フラットベッドスキャナー|フラットベッド・スキャナ|フラットベッド・スキャナー|フラットベッドしきプロッタ|へいめんプロッタ|へいめんさくずそうち|えんあつき|フラットベットスキャナ|フラットベットスキャナー",
     "flatboat\tたかせ|たかせぶね",
     "flatbread\tフラットブレッド|ハルシャ",
@@ -706,7 +713,7 @@ export const PIECE: WordsPiece = {
     "fling off\tぬぎすてる",
     "fling opening\tからり",
     "flings\tリゾラバ",
-    "flint\tいし|ひうちいし|すいせき|フリント|きりだす|フリントガラス|フリント・ガラス|せっか|きりび|せきぞく|ひうちがね",
+    "flint\tいし|ひうちいし|すいせき|フリント|きりだす|フリントガラス|フリント・ガラス|せっか|きりび|せきぞく|ひうちがね|ひうち",
     "flint lighter\tいし",
     "flint rubbing\tきりだす",
     "flintlock\tフリントロック",
@@ -759,15 +766,5 @@ export const PIECE: WordsPiece = {
     "floe\tひょうばん|りゅうひょう|ひょうげん|ふひょう",
     "flogging\tちけい",
     "flood\tこうずい|しゅっすい|でみず|おおみず|みず|せめ|しんすい|あふれる|すいなん|さっとう|すいがい|かせんじき|かせんしき|ちすい|かんすい|すいもん|ごうきゅう|はんらん|てっぽうみず|あげしお",
-    "flood control\tちすい",
-    "flood disaster\tすいがい",
-    "flood emotions\tばんかん",
-    "flood etc\tみずかさ",
-    "flood gate\tすいもん",
-    "flood plain\tかせんじき|かせんしき",
-    "flood tears\tごうきゅう",
-    "flood tide\tあげしお",
-    "flooded\tひたる|みずびたし|いりはま|あげはま|アゲハマ",
-    "flooding\tこうずい|どっと|ドッと|ドっと|フラッディング|たんすい|たたえみず|すいま|だいこうずい|しろかき|でんとつ|でんわとつげき|どうろかんすい|ないすいはんらん|かせんはんらん|がいすいはんらん",
   ],
 };

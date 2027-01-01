@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 73 of 173, from "hilu". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 73 of 173, from "hill g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "hill garden\tつきやま",
+    "hill pond\tさんすい",
+    "hill road\tさかみち",
+    "hill stairs\tかけあがる",
+    "hill top\tかいさん",
+    "hill tree\tおいあげる",
+    "hillbilly\tヒルビリー|ヒルビリーミュージック|ヒルビリー・ミュージック",
+    "hillock\tつか|きゅうりょう|しょうきゅう|じくさくしょうきゅう",
+    "hills\tきゅうりょう|さんや|のやま|さんすい|やまみず|ていきゅうりょう|さんりょう|とおきははなのかちかきはくそのか|ビバリーヒルズコップツー|ビバリーヒルズコップスリー",
+    "hills fields\tさんや|のやま",
+    "hills rivers\tさんすい|やまみず",
+    "hillside\tさんぷく|きりはた|きよみずのぶたい",
+    "hilltop\tきゅうじょう",
+    "hilly\tやまて|さんち|やまのて|きりどおし|きりとおし",
+    "hilly district\tさんち",
+    "hilly residential\tやまのて",
+    "hilly section\tやまて|やまのて",
+    "hilt\tつか|はへい|めくぎ|ひじりづか|めぬき|たかび|さげもの",
+    "hilton\tハノイヒルトン",
     "hilum\tはいもん",
     "him\tおとうさん|し|やつ|ヤツ|かれ|かれし|おしたおし|つりだす|つつもたせ|あめおとこ|いいきみ|いいきび|あびせたおし|ねこだまし|かれなり|おんばひがさ|おんばひからかさ|めんじゅうこうげん|おっつけ|きゅうちょうふところにいればりょうしもこれをころさず",
     "him hand\tおしたおし",
@@ -599,7 +618,7 @@ export const PIECE: WordsPiece = {
     "homemaker\tしゅふ|ホームメーカー|ホームメーカ",
     "homemaking\tかせい|はなよめがっこう|はなよめしゅうぎょう",
     "homeobox\tホメオボックス",
-    "homeomorphism\tいそうどうけい|どうしょうしゃぞう",
+    "homeomorphism\tいそうどうけい|どうそうしゃぞう",
     "homeopathy\tホメオパシー|ホメオパチー|ホメオパティー|どうどくりょうほう|どうしゅりょうほう",
     "homeosis\tホメオーシス",
     "homeostasis\tこうじょうせい|ホメオスタシス",
@@ -707,14 +726,5 @@ export const PIECE: WordsPiece = {
     "honeyed phrase\tころしもんく",
     "honeyguide\tみつおしえ|ミツオシエ",
     "honeymoon\tハネムーン|みつげつ|しんこんりょこう|ハニームーン|ハニムーン|ハネームーン|きゅうこんりょこう|ハネムーンベビー|ハネムーン・ベビー|みつげつりょこう|みつげつじだい",
-    "honeymoon period\tみつげつ",
-    "honeymooner\tハネムーナー|ハニムーナー",
-    "honeymouthed\tくちがうまい|くちのうまい",
-    "honeypot\tハニーポット",
-    "honeysuckle\tスイカズラ|すいかずら|ハスカップ|たにうつぎ|タニウツギ|つきぬきにんどう|ツキヌキニンドウ|くろみのうぐいすかぐら|クロミノウグイスカズラ|うぐいすかぐら|ウグイスカグラ",
-    "honeysuckles\tスイカズラか",
-    "honeytrap\tハニートラップ|ハニー・トラップ|ハニトラ",
-    "honeywell\tハネウエル",
-    "hong\tホンコン|とくべつく|ほんこんへんかん|とくべつぎょうせいく|ホンコンかぜ|いっこくにせいど|しゅせきほうかん|ホンコンドル|ホンコンじん|ちゅうかけん|あまがさかくめい|バウヒニア|しんかい|たなや|ほんこんかぎだいがく|ほんこんこうくう|ほんこんじょうしだいがく|ほんこんだいがく|ほんこんてんもんだい|ほんこんりこうだいがく",
   ],
 };

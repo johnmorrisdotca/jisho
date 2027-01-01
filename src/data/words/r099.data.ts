@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 100 of 320, from "こくさいしょくゆ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 100 of 320, from "こくさいしゅわ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "こくさいしゅわ\t国際手話\t#1ovwm\t¦International Sign (pidgin sign language)¦IS",
+    "こくさいしょうきょうれんごう\t国際勝共連合\t#3f5jm\torganization¦International Federation for Victory over Communism (group affiliated with the former Unification Church)",
+    "こくさいしょうぎょうかいぎしょ\t国際商業会議所\t#1pklq\t¦International Chamber of Commerce¦ICC",
+    "こくさいしょうけんとりひきじょれんごう\t国際証券取引所連合\t#35h9z\torganization¦World Federation of Exchanges",
+    "こくさいしょうひょうきょうかい\t国際商標協会\t#35h9y\torganization¦International Trade Marks Association¦INTA",
+    "こくさいしょうめいいいんかい\t国際照明委員会\t#3f22t\torganization¦Commission Internationale de I'Eclairage¦CIE",
+    "こくさいしょく\t国際色\t~m41#11fus\t¦international character",
+    "こくさいしょくぶついでんしげんけんきゅうじょ\t国際植物遺伝資源研究所\t#35ha2\torganization¦International Plant Genetic Resources Institute¦IPGRI",
+    "こくさいしょくぶつせいちょうぶっしつかいぎ\t国際植物生長物質会議\t#35ha4\torganization¦International Plant Growth Substance Association¦IPGSA",
     "こくさいしょくゆたか\t国際色豊か\tn#1pbpr\t¦very cosmopolitan¦very international",
     "こくさいしょくりょうせいさくけんきゅうじょ\t国際食糧政策研究所\t#35ha7\torganization¦International Food Policy Research Institute¦IFPRI",
     "こくさいしょし\t国際書誌\t#1eil6\t¦international bibliography",
@@ -672,24 +681,13 @@ export const PIECE: WordsPiece = {
     "こくりつすいみんざいだん\t国立睡眠財団\t#35hxo\torganization¦National Sleep Foundation",
     "こくりつスポーツかがくセンター\t国立スポーツ科学センター\t#35hvv\torganization¦Japan Institute of Sports Sciences (JISS)",
     "こくりつせいがだいがく\t国立清華大学\t#35hxs\torganization¦National Tsing Hua University¦NTHU",
-    "こくりつせいこうだいがく\t国立成功大学\t#35hxp\torganization¦National Cheng Kung University¦NCKU",
-    "こくりつせいしょうねんきょういくしんこうきこう\t国立青少年教育振興機構\t#3f2l9\torganization¦National Institution for Youth Education",
-    "こくりつせいじだいがく\t国立政治大学\t#35hxr\torganization¦National Chengchi University",
-    "こくりつたいわんしはんだいがく\t国立台湾師範大学\t#35hy5\torganization¦National Taiwan Normal University",
-    "こくりつたいわんだいがく\t国立台湾大学\t#35hy6\torganization¦National Taiwan University",
-    "こくりつたかおしはんだいがく\t国立高雄師範大学\t#35hwy\torganization¦National Kaohsiung Normal University¦NKNU",
-    "こくりつたまけんきゅうじょ\t国立多摩研究所\t#35hy1\torganization¦National Institute for Leprosy Research",
-    "こくりつだい\t国立大\t#1ktms\tabbr¦national university",
-    "こくりつだいがく\t国立大学\t#rl7k\t¦national university",
-    "こくりつだいがくきょうかい\t国立大学協会\t#35hy7\torganization¦Association of National Universities¦National University Association",
-    "こくりつだいがくとしょかんきょうかい\t国立大学図書館協会\t#35hy8\torganization¦Japan Association of National University Libraries¦JANUL",
   ],
   senseTags: [
-    "1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 3cw 1 74 7k 74 74 74 cu8 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 3cw 74 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74",
-    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 75 j9c 74 74 74 74 74 74 j5s 74 3cw 74 3cw 74 74 74 74 74 74 74 3cw 74 74,74 74 3cw 3cw 74 74,3cw 74 74,3cw 3cw,3cw 7k 3cw 74 74,74 74 75 cu9 74 3cw 74 74 74 3cw 75 3cw 74,7c j5s cxs 75 j9c 74 74,74,74 74 74 3cw 74 3cw 3cw 74 74 3cw",
-    "74 77 74 74 74 74 74 74 74 74 74 74,3cw 74 74 3cw 74 74 74 74 74 75 74 1 74 iys,iyo 75 74 78 74 74 74 74 74,74 74 74 74 74 74 74 1 3cw 3cw 74 74 74,3cw 75 74 74 74 74 74 74,74 3cw 3cw 3cw 74 74 74 mbk 74 74 74 74 74 74 74 75 74 74 74 74 74 74 74 74,74 3cw 74 3dc 3cw cu8 74 74 74 74 74,74 j5s 74 74 3cw 74 74 74 74 74 77 74 74 74 74 74 75 74 74 74 74 74,3cw 74 74 74 74,3cw 74,74,74 74 74 74 74 74 74 74 74 74 74 74 74 78 74 74 7c cuc",
-    "74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 3cw 75 75 cu8 74 74 74 3cw 74 74 3cw 74 74 74 74 1 74 74 1 74 74 74 74 1 74 74 74 74,3cw 74 74 74 h h 74 j5s,cxs,mbk,mbk 74 75 1 74,74 j5s 75 74 74 75 74 74 3cw 74 74 74 74 74 j5s 74 74 74 3cw 74 74 cnk cnk 74 74,74 74 74 74,74,74 74 74 j5s j5s 74 74 74 74 74 74 74 74 74 74 74 78 cu9 cxs 3cw 74,74 74 74 74 74 74 74 74 1,1 3cw 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
-    "74 74,74 74 74 74 74,74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 3cw 1 74 7k 74 3cw,74 74 3cw 3cw 74 75 3cw 7k 7k 74 3cw 74 g 3cw 74 3cw 74 74 74 74 74 74 74 74 74 1,5 cu8 3cw 75 74 3cw 74 74 cu8 j9c 75 j5s 74 74 3cw 74 74 74 74 3cw 3cw 78 74 74 74 3cw 74 74 d1e,d1e,d1e,e9 d1e,d1e,d1e,e9 74 74 74 75 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74",
-    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 3cw 1 74 7k 74 74 74 cu8 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 3cw 74 74 3cw 74 74 74",
+    "74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 75 j9c 74 74 74 74 74 74 j5s 74 3cw 74 3cw 74 74 74 74 74 74 74 3cw 74 74,74 74 3cw 3cw 74 74,3cw 74 74,3cw 3cw,3cw 7k 3cw 74 74,74 74 75 cu9 74 3cw 74 74 74 3cw 75 3cw 74,7c j5s cxs 75 j9c 74 74,74,74",
+    "74 74 3cw 74 3cw 3cw 74 74 3cw 74 77 74 74 74 74 74 74 74 74 74 74,3cw 74 74 3cw 74 74 74 74 74 75 74 1 74 iys,iyo 75 74 78 74 74 74 74 74,74 74 74 74 74 74 74 1 3cw 3cw 74 74 74,3cw 75 74 74 74 74 74 74,74 3cw 3cw 3cw 74 74 74 mbk 74 74 74 74 74 74 74 75 74 74 74 74 74 74 74 74,74 3cw 74 3dc 3cw cu8 74 74 74 74 74,74 j5s 74 74 3cw 74 74 74 74 74 77 74 74 74 74 74 75 74 74 74 74 74,3cw 74 74 74 74,3cw 74,74,74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 78 74 74 7c cuc 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 3cw 75 75 cu8 74 74 74 3cw 74 74 3cw 74 74 74 74 1 74 74 1 74 74 74 74 1 74 74 74 74,3cw 74 74 74 h h 74 j5s,cxs,mbk,mbk 74 75 1 74,74 j5s 75 74 74 75 74 74 3cw 74 74 74 74 74 j5s 74 74 74 3cw 74 74 cnk cnk 74 74,74 74 74 74,74,74 74 74 j5s j5s 74 74 74 74 74 74 74 74 74 74 74 78 cu9 cxs 3cw 74,74 74 74 74 74 74 74 74 1,1 3cw 74 74 74 74 74,74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74,74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 3cw 1 74 7k 74 3cw,74 74 3cw 3cw 74 75 3cw 7k 7k 74 3cw 74 g 3cw 74 3cw 74 74 74 74 74 74 74 74 74 1,5 cu8 3cw 75 74 3cw 74 74 cu8 j9c 75 j5s 74 74 3cw 74 74 74 74 3cw 3cw 78 74 74 74 3cw 74 74 d1e,d1e,d1e,e9 d1e,d1e,d1e,e9 74 74 74 75 74 74 74 74 74",
+    "74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
   ],
 };

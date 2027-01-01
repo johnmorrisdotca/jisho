@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 85 of 173, from "klax". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 85 of 173, from "kitts". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "kitts\tセントキッツとう|セントキッツネイビス|セントキッツ・ネイビス|バセテール",
+    "kitty\tにゃんにゃ|ポケハロ|にゃんこ|ニャンコ|キティ・ホワイト|キティちゃん|キティホワイト|ハローキティ|ハローキティー|ハロー・キティ|ハロー・キティー",
+    "kiushianum\tはなしのぶ|ハナシノブ",
+    "kiusianum\tミヤマキリシマ|みやまきりしま",
+    "kiwanis\tキワニスクラブ",
+    "kiwano\tキワノ",
+    "kiwi\tキウイ|キウィ|キーウィ|キーウィー|さるなし|サルナシ|こくわ|コクワ",
+    "kiwi bird\tキウイ|キウィ|キーウィ|キーウィー",
+    "kiwi fruit\tキウイ|キウィ|キーウィ|キーウィー",
+    "kiwifruit\tキウイ|キウィ|キーウィ|キーウィー|キウイフルーツ|キウイ・フルーツ|キウィフルーツ|キーウィフルーツ|キーウィーフルーツ",
+    "kiyomi\tきよみオレンジ|キヨミオレンジ|きよみ",
+    "kiyomihara\tあすかきよみはらりつりょう|きよみはらりょう|あすかきよみはらりょう",
+    "kiyomizu\tきよみずのぶたい",
+    "kiyosato\tきよさときたざわびじゅつかん",
+    "kiyoshi\tマツモトキヨシ|マツキヨ",
+    "kizuki\tこげら|コゲラ",
+    "kiō\tきおう",
+    "klamath\tクラマスヤツメ",
+    "klan\tケーケーケー|クークラックスクラン|クー・クラックス・クラン",
     "klaxon\tクラクション|ホーン",
     "klaxon etc\tホーン",
     "klebsiella\tはいえんかんきん",
@@ -679,6 +698,8 @@ export const PIECE: WordsPiece = {
     "kōchi\tこうち|こうちけん|こうちけんけい",
     "kōchikai\tこうちかい",
     "kōchō\tこうちょう",
+    "kōdan\tよみもの",
+    "kōdan storyteller\tよみもの",
     "kōdō\tまなばん|らこく|さそら|すもたら|すもんたら|こうもと",
     "kōei\tこうえい",
     "kōfu\tこうふ",
@@ -754,26 +775,5 @@ export const PIECE: WordsPiece = {
     "labiodental\tしんしおん",
     "lablab\tふじまめ|フジマメ",
     "labor\tろうどう|きんろう|ろうむ|ろう|ろうどうりょく|ろうく|えきむ|しごと|はたらき|てま|くみあい|ろうそ|ろうくみ|ちょうえき|とうそう|しゅんとう|ろうどうとう|ちょうてい|ろうし|ろうどうくみあい",
-    "labor agreement\tろうどうきょうやく",
-    "labor cost\tこうちん|じんけんひ",
-    "labor costs\tじんけんひ",
-    "labor cut\tひとべらし",
-    "labor dispute\tろうどうそうぎ|とうそう|ちょうてい",
-    "labor force\tマンパワー",
-    "labor hard\tちょうえき",
-    "labor management\tろうし",
-    "labor minister\tろうしょう",
-    "labor movement\tろうどううんどう",
-    "labor offensive\tしゅんとう",
-    "labor pains\tじんつう",
-    "labor party\tろうどうとう",
-    "labor prison\tじゅうろうどう",
-    "labor relations\tちょうてい|ろうどういいんかい",
-    "labor saving\tしょうりょく",
-    "labor standards\tろうどうきじゅんほう|ろうどうきじゅんきょく",
-    "labor union\tろうそ|ろうくみ|ろうどうくみあい|くみあい|ろうれん|けっしょう",
-    "labor's\tろうどうぶんぱいりつ",
-    "laboratories\tラボラトリーズ|コミュニケーションかがくきそけんきゅうしょ|ベルけんきゅうしょ",
-    "laboratory\tけんきゅうしつ|じっけんしつ|けんきゅうじょ|けんきゅうしょ|しけんじょう|ラボラトリー|ラボラトリ|じっけんしょ|しけんしつ|しょちょう|しつちょう|フラスコ|マウス|こうくううちゅうぎじゅつけんきゅうじょ|シャーレ|ホットラボ|ラボラトリーオートメーション|ラボラトリー・オートメーション|ランゲージラボラトリー|ランゲージ・ラボラトリー",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 53 of 220, from "0xlk". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 53 of 220, from "0xlew". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0xlew\t捏ね\tつくね\tn¦uk,food¦chicken or fish meatloaf made with egg",
+    "0xlf6\t捏ねる\tこねる\tv1,vt¦uk¦to knead¦to mix with fingers\tv1,vt¦uk¦to quibble¦to argue for argument's sake",
+    "0xlfg\t捏造|ねつ造\tねつぞう|でつぞう~~捏造\tn,vs,vt¦¦fabrication¦forgery¦falsehood¦hoax",
+    "0xlfq\t掣肘|制肘\tせいちゅう\tn,vs,vt¦¦restraint¦restriction¦control¦check",
+    "0xlg0\t掏る\tする|スる~~~!\tv5r,vt¦uk¦to pickpocket¦to steal",
+    "0xlga\t掏摸~rK|掏児~rK\tすり~gikun|スリ~~~!\tn¦uk¦pickpocket",
+    "0xlgk\t掟\tおきて\tn¦¦law¦regulation¦rule¦code¦agreement¦arrangement¦compact¦legislation",
+    "0xlgu\t捩じ開ける|捩開ける|ねじ開ける\tねじあける\tv1,vt¦¦to wrench open",
+    "0xlh4\tねじ曲げる|捻じ曲げる|捩じ曲げる~rK|捩曲げる~sK|捻曲げる~sK\tねじまげる\tv1,vt¦¦to bend by twisting¦to twist¦to contort\tv1,vt¦¦to distort (e.g. the truth)¦to twist (e.g. someone's words)",
+    "0xlhe\tねじ込む|捻じ込む|捩じ込む~rK\tねじこむ\tv5m,vt¦¦to screw in\tv5m,vt¦¦to thrust into¦to push into¦to shove into¦to squeeze in (e.g. a meeting)\tv5m,vi¦¦to protest (and seek rectification)¦to complain",
+    "0xlho\t捩じ取る\tねじとる\tv5r,vt¦¦to wring off¦to wrest from",
+    "0xlhy\tねじ上げる|捩じ上げる|捻じ上げる\tねじあげる\tv1,vt¦¦to twist (e.g. someone's arm)¦to wrench¦ねじり上げる",
+    "0xli8\tねじ切る|捻じ切る|捩じ切る~rK|捻切る~sK|捩切る~sK\tねじきる\tv5r,vt¦¦to twist off",
+    "0xljc\tもみ合う|揉み合う|揉みあう~sK|揉合う~sK\tもみあう\tv5u,vi¦¦to jostle¦to shove and push¦to struggle with one another",
+    "0xljm\t揉み手|もみ手\tもみで\tn,vs¦¦rubbing one's hands together",
+    "0xljw\tもみ消す|揉み消す|揉消す\tもみけす\tv5s,vt¦¦to stub out (e.g. a cigarette)¦to crush out¦to smother (fire)\tv5s,vt¦¦to hush up¦to cover up¦to stifle¦to suppress",
     "0xlk6\tもみ上げ|揉み上げ\tもみあげ|モミアゲ~~~!\tn¦uk¦tuft of hair under the temple¦sideburns¦sidelocks",
     "0xlkg\t揉み療治|もみ療治|揉療治~io\tもみりょうじ\tn,vs¦¦(therapeutic) massage¦按摩・1",
     "0xlkq\t揉む\tもむ\tv5m,vt¦uk¦to rub¦to crumple\tv5m,vt¦uk¦to massage\tv5m,vt¦uk¦to argue¦to have a heated discussion\tv5m,vt¦uk¦to train¦to coach\tv5m,vt¦uk¦to jostle¦to crowd¦to shake¦to rock\tv5m,vt¦uk¦to have various experiences (out in the world)¦as もまれる",
@@ -512,7 +528,7 @@ export const PIECE: WordsPiece = {
     "0xpvq\t齎す~rK|齎らす~sK|持たらす~sK\tもたらす|もらたす~sk\tv5s,vt¦uk¦to bring (news, knowledge, etc.)¦to introduce\tv5s,vt¦uk¦to bring about¦to cause¦to produce (e.g. results)",
     "0xpw0\t贔屓|贔負~rK\tひいき\tn,vs,vt¦¦favour¦favor¦patronage¦favouritism¦favoritism¦partiality\tadj-no¦¦favourite¦favorite\tn¦¦patron¦supporter¦backer",
     "0xpwa\t贔屓にする\tひいきにする\texp,vs-i¦¦to favor¦to favour¦to show favor to¦to show favour to¦to be partial to¦to be a regular customer of",
-    "0xpwk\t贔屓目|ひいき目\tひいきめ\tn¦¦seeing things in a favourable light (favorable)",
+    "0xpwk\t贔屓目|ひいき目\tひいきめ\tn¦¦seeing things in a favorable light",
     "0xpwu\t贖う\tあがなう\tv5u,vt¦¦to atone for¦to expiate¦to redeem¦to make up for¦to compensate for",
     "0xpx4\t贖罪|しょく罪~sK\tしょくざい|ぞくざい|とくざい~ik\tn,vs,vi¦¦atonement\tn¦Christn¦the Atonement (of Jesus Christ)",
     "0xpxe\t跛\tびっこ~~跛|ちんば~~跛|あしなえ\tn¦¦mismatched pair (of shoes, etc.)¦跛¦2",
@@ -540,7 +556,7 @@ export const PIECE: WordsPiece = {
     "0xq3s\t輻射点\tふくしゃてん\tn¦¦radiant point",
     "0xq42\t輻輳|輻湊\tふくそう\tn,vs,vi¦¦congestion¦overcrowding¦pile-up\tn,vs,vi¦physiol¦convergence (of the eyes)¦開散",
     "0xq4c\t橇|轌~sK|艝~sK\tソリ~~~!|そり\tn¦uk¦sleigh¦sled¦sledge",
-    "0xq4m\t轆轤\tろくろ\tn¦uk¦potter's wheel\tn¦uk¦lathe\tn¦uk¦pulley¦windlass",
+    "0xq4m\t轆轤\tろくろ\tn¦uk¦potter's wheel\tn¦uk¦lathe\tn¦uk¦pulley¦windlass\tn¦uk¦umbrella rib attachment hub",
     "0xq4w\t轗軻|坎軻|坎坷~oK\tかんか\tn¦¦separation from the world",
     "0xq56\tひき殺す|轢き殺す|轢殺す~sK\tひきころす\tv5s,vt¦¦to kill by running over",
     "0xq5g\tひき逃げ|轢き逃げ|轢逃げ\tひきにげ\tn,vs,vt,vi¦¦hit-and-run (causing personal injury)",
@@ -874,24 +890,5 @@ export const PIECE: WordsPiece = {
     "0xt0s\t家訓\tかくん|かきん\tn¦¦family precepts¦family motto¦rule of the home",
     "0xt12\t台詞|科白~rK\tせりふ~gikun|だいし~~台詞|セリフ~~~!\tn¦uk¦(spoken) line (in a play, film, comic, etc.)¦one's lines\tn¦uk¦comment¦remark¦phrase¦words\tn¦uk¦stock phrase¦set phrase¦cliché¦platitude",
     "0xt1c\t暇|閑~rK\tひま|ヒマ~~~!\tn¦¦spare time¦free time¦leisure\tn¦¦time (it takes to do something)¦time required\tn¦¦time off¦leave¦vacation¦holiday\tn¦¦dismissal¦firing¦severance¦divorce\tadj-na¦¦free¦not busy¦unoccupied¦idle\tadj-na¦¦slow (business)¦slack¦dull\tvs,vi¦col¦to be free¦to be not busy¦to be available¦to be doing nothing",
-    "0xt1w\t河口|川口\tかこう~~河口|かわぐち\tn,adj-no¦¦mouth of river¦estuary",
-    "0xt26\t火傷|熱傷~sK\tやけど~gikun|ヤケド~sk\tn,vs,vi¦uk¦burn¦scald\tn,vs,vi¦uk¦getting one's fingers burned (e.g. poor investment, mixing with the wrong people)",
-    "0xt2g\t火矢|火箭\tひや|かせん~~火箭\tn¦¦fire arrow¦incendiary arrow\tn¦¦rocket",
-    "0xt2q\t花園\tはなぞの|かえん\tn¦¦flower garden",
-    "0xt3a\t荷役\tにやく\tn,vs,vi¦¦handling cargo¦loading and unloading¦cargo work",
-    "0xt3k\t過ぎ行く|過ぎゆく|過行く\tすぎゆく|すぎいく~~過ぎ行く,過行く\tv5k-s,vi¦¦to pass¦to go past",
-    "0xt3u\t画工\tがこう\tn¦¦painter¦artist",
-    "0xt44\t絵師|画師\tえし|がし~~画師\tn¦¦painter¦artist\tn¦net-sl¦illustrator¦えし",
-    "0xt4e\t臥龍|臥竜\tがりゅう|がりょう\tn¦¦unrecognized genius¦exceptional person hidden among the masses\tn¦¦reclining dragon",
-    "0xt4o\t海神|綿津見\tかいじん|かいしん~~海神|わたつみ|わだつみ\tn¦¦sea god¦Poseidon¦Neptune\tn¦¦sea¦ocean¦わたつみ|わだつみ",
-    "0xt4y\t海鳥\tうみどり|かいちょう\tn¦¦sea bird",
-    "0xt58\t絵馬\tえま|えうま\tn¦Buddh,Shinto¦votive tablet¦wooden tablet usu. filled out with a prayer and one's name and hung up at a shrine or temple; orig. picturing a horse, as a stand-in for a donation of a live horse",
-    "0xt5i\t外界\tがいかい\tn,adj-no¦¦outside world¦physical world¦内界",
-    "0xt5s\t外側|外がわ~sK\tそとがわ|がいそく\tn,adj-no¦¦exterior¦outside¦outer¦external¦lateral¦内側",
-    "0xt62\t外庭\tがいてい|そとにわ\tn¦¦outer court",
-    "0xt6c\t蛙|蛤~rK|蝦~rK\tかえる|カエル~~~!\tn¦uk¦frog",
-    "0xt6m\t各回\tかくかい|かっかい\tn¦¦each time",
-    "0xt6w\t各項\tかくこう|かっこう\tn¦¦each item¦each clause",
-    "0xt76\t格好いい|格好良い|カッコ良い~sK|かっこ良い~sK|格好よい~sK\tかっこいい|かっこよい~~格好良い|かっこういい|カッコイイ~~~!|カッコいい~~~!|かっこええ~sk|カッコよい~sk\tadj-ix¦uk¦attractive¦good-looking¦stylish¦cool¦smooth¦neat¦with-it¦groovy",
   ],
 };

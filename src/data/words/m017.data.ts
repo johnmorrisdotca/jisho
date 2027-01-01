@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 18 of 173, from "berg". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 18 of 173, from "berett". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "beretta\tベレッタ",
     "bergamia\tベルガモット",
     "bergamot\tベルガモット|ベルガモットゆ",
     "bergenia\tヒマラヤゆきのした|ヒマラヤユキノシタ",
@@ -588,6 +589,7 @@ export const PIECE: WordsPiece = {
     "biophilia\tせいめいあい",
     "biophysical\tにっぽんせいぶつぶつりがっかい",
     "biophysics\tせいぶつぶつりがく",
+    "biopiracy\tバイオパイラシー",
     "bioplastic\tバイオプラスチック|バイオ・プラスチック",
     "biopoiesis\tせいめいはっせい",
     "biopolitics\tせいせいじ",
@@ -740,6 +742,5 @@ export const PIECE: WordsPiece = {
     "bistable\tそうあんてい|フリップフロップ|フリップ・フロップ|そうあんていトリガーかいろ|そうあんていトリガかいろ|そうあんていかいろ",
     "bistable trigger\tフリップフロップ|フリップ・フロップ",
     "biston\tおおしもふりえだしゃく",
-    "bistort\tいぶきとらのお|イブキトラノオ|むかごとらのお|ムカゴトラノオ",
   ],
 };

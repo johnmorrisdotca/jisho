@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 23 of 220, from "0qya". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 23 of 220, from "0qy5u". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qy5u\t建てる\tたてる\tv1,vt¦¦to build¦to construct",
+    "0qy64\t建て回す\tたてまわす\tv5s¦¦to build around",
+    "0qy6e\t建て増す\tたてます\tv5s,vt¦¦to extend (building)¦to build on",
+    "0qy6o\t建議\tけんぎ\tn,vs¦¦proposition¦motion¦proposal¦suggestion",
+    "0qy6y\t建具\tたてぐ\tn¦¦fittings that open and close (doors, windows, shoji, fusuma, etc.)¦fixtures",
+    "0qy78\t建国\tけんこく\tn,vs,vt,vi¦¦founding of a nation",
+    "0qy7i\t建国記念の日\tけんこくきねんのひ\texp,n¦¦National Foundation Day (national holiday; February 11)¦建国記念日",
+    "0qy7s\t建材\tけんざい\tn¦¦building material",
+    "0qy82\t建策\tけんさく\tn,vs¦¦making a plan¦recommendation¦suggestion",
+    "0qy8c\t建設\tけんせつ\tn,vs,vt¦¦construction¦establishment",
+    "0qy8m\t建設会社\tけんせつがいしゃ\tn¦¦construction company",
+    "0qy8w\t建設者\tけんせつしゃ\tn¦¦architect",
+    "0qy96\t建設大臣\tけんせつだいじん\tn¦¦Minister of Construction",
+    "0qy9g\t建設的\tけんせつてき\tadj-na¦¦constructive",
+    "0qy9q\t建設的関係\tけんせつてきかんけい\tn¦¦constructive relationship",
     "0qya0\t建造\tけんぞう\tn,vs,vt¦¦building¦construction",
     "0qyaa\t建造物\tけんぞうぶつ\tn¦¦structure¦building",
     "0qyak\t建築\tけんちく\tn,vs,vt¦¦construction¦architecture (of buildings)",
@@ -981,15 +996,5 @@ export const PIECE: WordsPiece = {
     "0r61q\t胡桃\tくるみ|クルミ~~~!\tn¦uk¦walnut (Juglans spp., esp. Juglans regia)",
     "0r620\t胡麻\tごま|ゴマ~~~!\tn¦uk¦sesame seeds\tn¦uk¦sesame (Sesamum indicum)",
     "0r62a\tごま塩|ゴマ塩|胡麻塩\tごましお~~ごま塩,胡麻塩|ゴマしお~~ゴマ塩\tn¦¦gomasio¦gomashio¦roasted sesame seed and salt mixture\tn¦¦salt-and-pepper hair¦dark hair streaked with gray",
-    "0r62k\tごま油|ゴマ油|胡麻油\tごまあぶら~~ごま油,胡麻油|ゴマあぶら~~ゴマ油\tn¦¦sesame oil",
-    "0r62u\t胡乱\tうろん\tadj-na,n¦uk¦suspicious-looking¦fishy",
-    "0r634\t胡椒\tこしょう|コショウ~~~!|コショー~~~!\tn¦uk¦pepper",
-    "0r63e\t虎\tとら|トラ~~~!\tn¦¦tiger (Panthera tigris)\tn¦col¦drunkard¦drunk¦sot",
-    "0r63o\t虎の巻|トラの巻|とらの巻~sK\tとらのまき\texp,n¦id¦book of (trade) secrets¦secrets\texp,n¦id¦study guide (to supplement a textbook)¦crib¦key",
-    "0r63y\t虎燕拳\tこえんけん\tn¦MA¦Tiger Swallow Fist",
-    "0r648\t虎刈り|トラ刈り|虎刈~sK|とら刈り~sK|虎苅り~sK|虎苅~sK\tとらがり\tadj-no,n¦¦unevenly cropped (hair)¦badly cropped¦likening to a tiger's fur pattern",
-    "0r64i\t虎巻\tとらかん\tn¦¦crib notes¦key (to a diagram)",
-    "0r64s\t虎魚|鰧~oK\tオコゼ~~~!|おこぜ\tn¦uk¦stingfish (Inimicus japonicus)¦scorpion fish¦stonefish",
-    "0r652\t虎穴\tこけつ\tn¦¦lion's den¦very dangerous place or situation¦tiger's den",
   ],
 };

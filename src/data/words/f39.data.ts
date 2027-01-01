@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 40 of 70, from "木村". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 40 of 70, from "木枕". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,9 +9,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "木村蜘蛛\tきむらぐも",
-    "木杯\tもくはい",
-    "木板\tもくはん|きいた",
     "木枕\tきまくら|こまくら",
     "木枠\tきわく",
     "木枯し\tこがらし",
@@ -981,7 +978,6 @@ export const PIECE: WordsPiece = {
     "朱唇\tしゅしん",
     "朱唇皓歯\tしゅしんこうし",
     "朱嘴鸛\tしゅばしこう",
-    "朱塗\tしゅぬり",
     "朱塗り\tしゅぬり",
     "朱墨\tしゅずみ|しゅぼく",
     "朱子\tしゅす",
@@ -3046,5 +3042,9 @@ export const PIECE: WordsPiece = {
     "株価指数先物取引\tかぶかしすうさきものとりひき",
     "株価指数連動型上場投資信託\tかぶかしすうれんどうがたじょうじょうとうししんたく",
     "株価指数連動型投資信託\tかぶかしすうれんどうがたとうししんたく",
+    "株価操作\tかぶかそうさ",
+    "株価維持操作\tかぶかいじそうさ",
+    "株元\tかぶもと",
+    "株分け\tかぶわけ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 49 of 173, from "dā". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 49 of 173, from "décou". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "découpage\tデコパージュ|デクパージュ",
+    "dégustation\tデギュスタシオン",
+    "déjà\tきしかん|デジャヴ|デジャブ|デジャヴュ|デジャビュ|きちかん|デジャ・ヴ|デジャブー|デジャ・ブ|デジャヴー|デジャ・ヴュ|デジャビュー|デジャ・ビュ|デジャウ|デジャ・ヴー|ディジャヴ|デジャヴュー|ディジャブ",
+    "díli\tディリ|ジリ",
     "dāl\tダール",
     "dīgha\tちょうぶ",
     "dīpankara\tねんとうぶつ",
@@ -755,10 +759,5 @@ export const PIECE: WordsPiece = {
     "efficaciousness\tきき",
     "efficacy\tこう|こうか|じっこう|こうりょく|ききめ|こうのう|ちから|まわり|きき|こうけん|やっこう|れいげん|れいけん|こうのうがき|とっこう|そうこう|じここうりょくかん|ちこう|きゅうしつこうか|こうげん",
     "efficiency\tこうりつ|のうりつ|じっこう|せいのう|こう|こうりつせい|エフィシェンシー|エフィシエンシー|こうせいのう|いきぎれ|こうりつこうじょう|たっこう|ていせいのう|のうりつきゅう|のうりつちんぎん|ねつこうりつ|あっしゅくこうりつ|エネルギーこうりつ|じんじこうか|とうしのげんかいこうりつ",
-    "efficient\tこうりつてき|のうりつてき|こうりつか|かいがいしい|どうりょくいん|さよういん|エコポイント|エコ・ポイント",
-    "efficiently\tてぎわよく",
-    "effigies\tせきせいもぞうひん",
-    "effigy\tにすがた",
-    "efflorescence\tふうか|ふうかい",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 20 of 70, from "北毛". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 20 of 70, from "北欧諸". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "北欧諸国\tほくおうしょこく",
     "北毛鼻ウォンバット\tきたけばなウォンバット",
     "北氷洋\tほくひょうよう|ほっぴょうよう",
     "北洋\tほくよう",
@@ -197,7 +198,7 @@ export const PIECE: WordsPiece = {
     "区画図\tくかくず",
     "区画整理\tくかくせいり",
     "区画漁業\tくかくぎょぎょう",
-    "区画線\tくがせん",
+    "区画線\tくかくせん",
     "区立\tくりつ",
     "区系\tくけい",
     "区裁判所\tくさいばんしょ",
@@ -2964,7 +2965,5 @@ export const PIECE: WordsPiece = {
     "原盤権\tげんばんけん",
     "原石\tげんせき",
     "原神\tげんしん",
-    "原票\tげんぴょう",
-    "原種\tげんしゅ",
   ],
 };

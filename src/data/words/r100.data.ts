@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 101 of 320, from "こくりつだいがくほ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 101 of 320, from "こくりつせいこ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "こくりつせいこうだいがく\t国立成功大学\t#35hxp\torganization¦National Cheng Kung University¦NCKU",
+    "こくりつせいしょうねんきょういくしんこうきこう\t国立青少年教育振興機構\t#3f2l9\torganization¦National Institution for Youth Education",
+    "こくりつせいじだいがく\t国立政治大学\t#35hxr\torganization¦National Chengchi University",
+    "こくりつたいわんしはんだいがく\t国立台湾師範大学\t#35hy5\torganization¦National Taiwan Normal University",
+    "こくりつたいわんだいがく\t国立台湾大学\t#35hy6\torganization¦National Taiwan University",
+    "こくりつたかおしはんだいがく\t国立高雄師範大学\t#35hwy\torganization¦National Kaohsiung Normal University¦NKNU",
+    "こくりつたまけんきゅうじょ\t国立多摩研究所\t#35hy1\torganization¦National Institute for Leprosy Research",
+    "こくりつだい\t国立大\t#1ktms\tabbr¦national university",
+    "こくりつだいがく\t国立大学\t#rl7k\t¦national university",
+    "こくりつだいがくきょうかい\t国立大学協会\t#35hy7\torganization¦Association of National Universities¦National University Association",
+    "こくりつだいがくとしょかんきょうかい\t国立大学図書館協会\t#35hy8\torganization¦Japan Association of National University Libraries¦JANUL",
     "こくりつだいがくほうじんとよはしぎじゅつかがくだいがく\t国立大学法人豊橋技術科学大学\t#35hy9\torganization¦Toyohashi University of Technology",
     "こくりつだいがくほうじんほう\t国立大学法人法\t#1p4re\tlaw¦National University Corporation Act",
     "こくりつちゅうこうだいがく\t国立中興大学\t#35hyi\torganization¦National Chung Hsing University",
@@ -701,25 +712,13 @@ export const PIECE: WordsPiece = {
     "こしぬの\t濾し布|こし布\t#1ioa2^01\t¦cloth strainer¦filter cloth",
     "コシのある\t\tU#1phev\tuk,food¦pleasantly chewy (esp. noodles)¦having a good bite¦firm and elastic\tuk¦having body (esp. hair)¦springy and resilient¦full-bodied (e.g. sound)",
     "こしのある\t腰のある\tU#1phev\tuk,food¦pleasantly chewy (esp. noodles)¦having a good bite¦firm and elastic\tuk¦having body (esp. hair)¦springy and resilient¦full-bodied (e.g. sound)",
-    "こしのおもい\t腰の重い\ta#1bzhg\t¦slow to act¦slow in starting work",
-    "こしのかるい\t腰の軽い\ta#1bzh6\t¦cheerfully working",
-    "こしのくに\t越国\t#1ozfr\thist¦Koshi (former province located in present-day Fukui, Ishikawa, Toyama and Niigata prefectures; later split into Echizen, Etchū, and Echigo)",
-    "こしのくびれ\t腰のくびれ|腰の括れ\t#1mdky^02\t¦waist",
-    "こしのつよい\t腰の強い\ta#1bzgc\t¦firm¦persevering¦flexible and hard to break",
-    "こしのひくい\t腰の低い\ta#1bzje\t¦humble¦modest",
-    "こしのもの\t腰の物\t#13czo\t¦sword worn on the hip\t¦something worn on the hip (e.g. sword, pill box, money pouch)",
-    "こしばい\t小芝居\t#1oyfw\t¦small theatre¦kabuki performed in a small theatre\t¦little performance¦short acted scene¦act",
-    "こしばき\t腰穿き|腰ばき\ts#19bay^01\tsl¦wearing one's pants low (so that they hang from the hip rather than the waist)",
-    "こしばめ\t腰羽目\t#13cy0\t¦waist-high wainscoting¦waist-high wainscotting",
-    "こしばり\t腰張り|腰張\t#13d1w^01\t¦wainscoting¦wainscotting\t¦sliding door's decorative paper skirt",
-    "こしパン\t腰パン\t#19bb8\tabbr,sl¦wearing one's pants low (so that they hang from the hip rather than the waist)¦pants worn in such a manner",
   ],
   senseTags: [
-    "74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cqw cqw 75 75 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 78 74 74 74,74 ea,2 ea,2 ea,2 ea,2 74 74 iyo,iyo,iyo,iyo cn4 74 74 74,75,74,74 74 74,74 74 74 74 74 74 74 3cw 74 1",
-    "78,74 74 74 cu8 74,74 74,74 74,74 74 74 75 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 75 ea,74 ea,74 ea,74 ea,74 74 74 74 74 74 74 ea,74 1 75 74 74 cu8 g g g i 1 cnk cnk 74 g 74 74 74 cqo,cqo 3cw 74 74 74,74 74,74 74 74 74 cqo,cqo cqo cn4 74 74 74,78,78 74 cnk 74,74,74 74 3cw 74 1 1 75 75 74 74 cqo,cqo,cqo 74 74 74 cqo 74,74 1 74 75 74,74,74,74 74 74 74 74 74 74 74 74 74 74 7k 74,74 75 74 74 74 74 74 74 cxs,cxs 3cw 74 74 cnk cnk g g g 74 78 74 74 74 g 7k 74 h h 1",
-    "74,74 74,74 g 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 2 2 sg,sg g,g g 74,74 74 74,74 74 74 74,74 cnk 3cw 74 74,74,74 78 i,7k 74 74 74 g 74 74 74 78,78 2 74 74 74 74,74 i i 3cw 3cw 74,74 74 cqo 74 cnk g h 74 1,1,1 74 74 cn4 cnk 74 74,74,74,74 75 1 74 iyo,iyo,iyo 74,74 2,2 cu8 1 78 cxs cqw 74 2 2 cnk cnk cnk cnk cnk cnk 74 iyo g cnk h cnk cnk cnk cnk cnk h cu8 cnk 74 cxs,78 74 cxs 78 74 1 g g 1 74,74,74 cnk 74 g cnk cnk j28,iys,iys 1 g 75 cqo cqo 74 1 74 74",
-    "74 cu8 cqo,cqo 74 74 cxs 1 1,1 cnk 74 76 g 2 cnk cnk cnk cnk cnk cnk cnk 1 cnk,cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk,cnk h 74,74 7k 74,74 7k 74 g 74 7k 74 74 7k 74 7k 78 75,74 74 7k h 7k 1 7k 74 7k g 7k g 7k g g h g h 7k 7k,7o 7k 3dc 75,74 8z cn4 2 1 74 cxs j5s cnk 74,74 2 iyo iys 74,74,2 1,1,5,5 1 1 74 cqo 74 1 78 74 cqo 2 2 1 1 2,2 2 1 cnk cnk cnk cnk cnk cnk cnk cnk cr4 cnk cnk cnk cnk cnk cnk,cnk cnk g cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk",
-    "cnk cnk i 75 74 74 g 75 g g 74 74,74,74 78 74 j9c,j9c 75 cqo cqo cqo cqo 74 74 cnk 74 74,74 74 3cw cqo 74 74 cqo,cqo 74 74 74 74 74 iyo iyo,iyo iyo 74,74 cqo 74 75 74 74 3cw iyw,iyw,iyw,iyw 74 74 74 74 74 74 74 74 78 74 74 74 74 74 74 74 1 74 mbk,j5s 1 74 74 74 75 74 74 74,78 74,78 cxs 74 74 74,74 1,1 74 74 74 78 75 74,74,74 cn6 74 74 74 74 74,74 74,74 74 74,74,74,74 74,74,74,74 74 cxs 74 74 74 74,74 78,74 78,78 74,74 74,74 74 74,3cw,74 74 74 74 74 3cw 74 cxs 75 75 74 74,74,74 74 74 74,7c 74 74 cqo 74 74 369,h",
-    "369,h g g,g 74 cnk 74 g cnk h cnk 74 74 74 74 74,74 g 1 74,74 3cw,74 74 74 74 78 74 g 74 3 74 74 75 74 74,74 74 74,74,74 j9c 3cw 74 74 74 75,75,75 74 74 74 3cw 74 74 cn4,cn4 74 74 74 369,h 369,h h 1 3cw 7k 1 h 7k,7k 74,74 cug 74 74,74 7c",
+    "74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cqw cqw 75 75 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 78 74 74 74,74 ea,2 ea,2 ea,2 ea,2 74 74 iyo,iyo,iyo,iyo cn4 74 74 74,75,74,74",
+    "74 74,74 74 74 74 74 74 74 3cw 74 1 78,74 74 74 cu8 74,74 74,74 74,74 74 74 75 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 75 ea,74 ea,74 ea,74 ea,74 74 74 74 74 74 74 ea,74 1 75 74 74 cu8 g g g i 1 cnk cnk 74 g 74 74 74 cqo,cqo 3cw 74 74 74,74 74,74 74 74 74 cqo,cqo cqo cn4 74 74 74,78,78 74 cnk 74,74,74 74 3cw 74 1 1 75 75 74 74 cqo,cqo,cqo 74 74 74 cqo 74,74 1 74 75 74,74,74,74 74 74 74 74 74 74 74 74 74 74 7k 74,74 75 74 74 74 74 74 74 cxs,cxs 3cw 74 74 cnk cnk g g g",
+    "74 78 74 74 74 g 7k 74 h h 1 74,74 74,74 g 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 2 2 sg,sg g,g g 74,74 74 74,74 74 74 74,74 cnk 3cw 74 74,74,74 78 i,7k 74 74 74 g 74 74 74 78,78 2 74 74 74 74,74 i i 3cw 3cw 74,74 74 cqo 74 cnk g h 74 1,1,1 74 74 cn4 cnk 74 74,74,74,74 75 1 74 iyo,iyo,iyo 74,74 2,2 cu8 1 78 cxs cqw 74 2 2 cnk cnk cnk cnk cnk cnk 74 iyo g cnk h cnk cnk cnk cnk cnk h cu8 cnk 74 cxs,78 74 cxs 78 74 1 g g 1 74,74,74 cnk 74 g cnk",
+    "cnk j28,iys,iys 1 g 75 cqo cqo 74 1 74 74 74 cu8 cqo,cqo 74 74 cxs 1 1,1 cnk 74 76 g 2 cnk cnk cnk cnk cnk cnk cnk 1 cnk,cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk,cnk h 74,74 7k 74,74 7k 74 g 74 7k 74 74 7k 74 7k 78 75,74 74 7k h 7k 1 7k 74 7k g 7k g 7k g g h g h 7k 7k,7o 7k 3dc 75,74 8z cn4 2 1 74 cxs j5s cnk 74,74 2 iyo iys 74,74,2 1,1,5,5 1 1 74 cqo 74 1 78 74 cqo 2 2 1 1 2,2 2 1 cnk cnk cnk cnk cnk cnk cnk cnk cr4 cnk cnk cnk cnk cnk cnk,cnk cnk g cnk",
+    "cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk i 75 74 74 g 75 g g 74 74,74,74 78 74 j9c,j9c 75 cqo cqo cqo cqo 74 74 cnk 74 74,74 74 3cw cqo 74 74 cqo,cqo 74 74 74 74 74 iyo iyo,iyo iyo 74,74 cqo 74 75 74 74 3cw iyw,iyw,iyw,iyw 74 74 74 74 74 74 74 74 78 74 74 74 74 74 74 74 1 74 mbk,j5s 1 74 74 74 75 74 74 74,78 74,78 cxs 74 74 74,74 1,1 74 74 74 78 75 74,74,74 cn6 74 74 74 74 74,74 74,74 74 74,74,74,74 74,74,74,74 74 cxs 74 74 74 74,74 78,74 78,78 74,74 74,74 74 74,3cw,74 74 74 74 74 3cw 74 cxs 75 75",
+    "74 74,74,74 74 74 74,7c 74 74 cqo 74 74 369,h 369,h g g,g 74 cnk 74 g cnk h cnk 74 74 74 74 74,74 g 1 74,74 3cw,74 74 74 74 78 74 g 74 3 74 74 75 74 74,74 74 74,74,74 j9c 3cw 74 74 74 75,75,75 74 74 74 3cw 74 74 cn4,cn4 74 74 74 369,h 369,h",
   ],
 };

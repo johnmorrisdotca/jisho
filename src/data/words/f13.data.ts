@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 14 of 70, from "仕兼ねる". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 14 of 70, from "仕入費". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "仕入費用\tしいれひよう",
+    "仕入高\tしいれだか",
+    "仕兼ねない\tしかねない",
     "仕兼ねる\tしかねる",
     "仕出かす\tしでかす",
     "仕出し\tしだし",
@@ -3086,7 +3089,5 @@ export const PIECE: WordsPiece = {
     "何にもまして\tなににもまして",
     "何にも勝る\tなににもまさる",
     "何にも増して\tなににもまして",
-    "何によらず\tなにによらず",
-    "何に依らず\tなにによらず",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 69 of 173, from "guidelines ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 69 of 173, from "guide d". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "guide dog\tもうどうけん",
+    "guide fishing\tガイド",
+    "guide ring\tガイド",
+    "guide translator\tそえる",
+    "guide yoshiwara\tさいけん",
+    "guidebook\tガイドブック|あんないしょ|てびき|ガイド|とくほん|どくほん|あんないき|あんないしょてい",
+    "guided\tミサイルくちくかん|せいみつゆうどうミサイル|ゆうどうだん|せいとうカリフじだい|おいてはこにしたがえ|ゆうどうミサイル|ガイドツアー|ガイド・ツアー|ガイドつきツアー|フリープラン|フリー・プラン|ギャラリートーク|ギャラリー・トーク|ゆうどうばくだん|むじんはんそうしゃ",
+    "guideline\tししん|ガイドライン|じしゅししん|ぼうしししん|したがき",
+    "guidelines\tこころえ|しどうようりょう|しどうほうしん|がくしゅうしどうようりょう|じゅんきょ|しんせいだいがく|しんせいこうこう|しんせいちゅうがく|がいさんようきゅうきじゅん|ちゅうかんとりまとめ|ブッシュドクトリン|ブッシュ・ドクトリン|こうどうししん|おねがいベース",
     "guidelines etc\tじゅんきょ",
     "guidepost\tどうひょう|みちじるし|みちあんない|ガイドポスト|みちしるべ|めつけばしら|もくひょう",
     "guides\tドブ|ぜんちしき|ぜんぢしき|のべざお|こくみんそうこうふくりょう",
@@ -747,18 +756,5 @@ export const PIECE: WordsPiece = {
     "hampshire\tニューハンプシャー|ニュー・ハンプシャー",
     "hamsa\tハムサ",
     "hamster\tハムスター|きぬげねずみ|キヌゲネズミ|まわしぐるま|ゴールデンハムスター|ゴールデン・ハムスター|シリアンハムスター|ハムスターボール|ハムスター・ボール|ジャンガリアンハムスター|ジャンガリアン・ハムスター|ジャンガリアンハムスタ|ジャンガリアン・ハムスタ",
-    "hamstring\tハムストリング",
-    "hamtaro\tとっとこハムたろう",
-    "han\tはん|ハン|ファン|ひき|き|わおん|かんご|かんじん|さんかん|はいはんちけん|はんがく|はんこう|かんぞく|かんちょう|はいはん|しょっかん|しょくかん|ごかん|こうかん|とうかん",
-    "han chinese\tかんじん",
-    "han estate\tはん",
-    "han people\tかんご",
-    "han reading\tわおん",
-    "han size\tひき|き",
-    "han unit\tはん",
-    "hana\tはなあわせ|しらなみごにんおとこ|べんてんこぞう|はなよりだんご|はなび|はなセレブ|あおとぞうしはなのにしきえ|せかいにひとつだけのはな",
-    "hanae\tハナエモリ",
-    "hanaechizen\tハナエチゼン",
-    "hanafuda\tはなふだ|はなカルタ|はなガルタ|かはい|はなめくり|あめ|はなあわせ|はなをひく|ろうか|こいこい|ちほうふだ|こばな|はちはちばな|ガジ|がじ|ソッタ|はなふだや|かいちゅうばな|ばかっぱな",
   ],
 };

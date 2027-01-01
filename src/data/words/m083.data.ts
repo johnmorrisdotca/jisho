@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 84 of 173, from "karuta ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 84 of 173, from "karats". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "karatsu\tからつやき",
+    "karei\tしろみ",
+    "kareius\tいしがれい|イシガレイ",
+    "karelia\tカレリア",
+    "karen\tカレンぞく",
+    "kariginu\tかりぎぬ|かりごろも|ほい|ほうい|ほういはじめ",
+    "karintō\tかりんとう",
+    "kariwa\tかしわざきかりわ",
+    "kariyushi\tかりゆしウェア|かりゆしウエア",
+    "kariyushi shirt\tかりゆしウェア|かりゆしウエア",
+    "karl\tしほんろん",
+    "karlsbad\tカルルスせんえん",
+    "karma\tいんが|さだめ|カルマ|ごう|ごういん|しゅくごう|かつま|こんま|うい|ごうか|ごうほう|たしょうのえん|あくごう|ひごう|かつままんだら|じゅんげんごう|じゅんじごう|じゅんしょうごう|じゅんごごう",
+    "karmic\tあくほう|ごうく|さんじごう",
+    "karnaugh\tカルノーず",
+    "karoku\tかろく",
+    "kaross\tカロス",
+    "karp\tカープ",
+    "karschi\tじぐも|ジグモ|つちぐも",
+    "karst\tカルストちけい|カルスト|ドリーネ|ドリネ|ウバーレ",
+    "kart\tカート|ゴーカート",
+    "karuketto\tカルケット",
+    "karuna\tひ",
+    "karuta\tかるた|カルタ|うま|ウマ|めいじん|もん|クイーン|よみて|ひゃくにんいっしゅ|おてつき|とりふだ|うんすんかるた|ウンスンカルタ|よみふだ|かるたかい|てんしょうカルタ|いろはカルタ|いろはガルタ|いろはかるた|いろはがるた",
     "karuta games\tよみて",
     "karuta unsun\tうま|ウマ",
     "karyaku\tかりゃく",
@@ -786,24 +810,5 @@ export const PIECE: WordsPiece = {
     "kitten\tこねこ|コネコ",
     "kitti's\tキティぶたばなこうもり|キティブタバナコウモリ|ぶたばなこうもり|ブタバナコウモリ",
     "kittiwake\tミツユビカモメ|みつゆびかもめ",
-    "kitts\tセントキッツとう|セントキッツネイビス|セントキッツ・ネイビス|バセテール",
-    "kitty\tにゃんにゃ|ポケハロ|にゃんこ|ニャンコ|キティ・ホワイト|キティちゃん|キティホワイト|ハローキティ|ハローキティー|ハロー・キティ|ハロー・キティー",
-    "kiushianum\tはなしのぶ|ハナシノブ",
-    "kiusianum\tミヤマキリシマ|みやまきりしま",
-    "kiwanis\tキワニスクラブ",
-    "kiwano\tキワノ",
-    "kiwi\tキウイ|キウィ|キーウィ|キーウィー|さるなし|サルナシ|こくわ|コクワ",
-    "kiwi bird\tキウイ|キウィ|キーウィ|キーウィー",
-    "kiwi fruit\tキウイ|キウィ|キーウィ|キーウィー",
-    "kiwifruit\tキウイ|キウィ|キーウィ|キーウィー|キウイフルーツ|キウイ・フルーツ|キウィフルーツ|キーウィフルーツ|キーウィーフルーツ",
-    "kiyomi\tきよみオレンジ|キヨミオレンジ|きよみ",
-    "kiyomihara\tあすかきよみはらりつりょう|きよみはらりょう|あすかきよみはらりょう",
-    "kiyomizu\tきよみずのぶたい",
-    "kiyosato\tきよさときたざわびじゅつかん",
-    "kiyoshi\tマツモトキヨシ|マツキヨ",
-    "kizuki\tこげら|コゲラ",
-    "kiō\tきおう",
-    "klamath\tクラマスヤツメ",
-    "klan\tケーケーケー|クークラックスクラン|クー・クラックス・クラン",
   ],
 };

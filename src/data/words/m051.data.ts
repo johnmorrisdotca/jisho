@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 52 of 173, from "enlargement ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 52 of 173, from "enlargem". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "enlargement\tぞうだい|かくだい|かくちょう|ひだい|ひきのばし|エンラージメント|かくちょうか|ほうきょう|ぜんりつせんひだいしょう|ジョブエンラージメント|ジョブ・エンラージメント|しんぞうひだい|リンパせつしゅちょう|バストアップ|バスト・アップ|ぜんりつせんひだい",
     "enlargement e\tひきのばし",
     "enlargement prostate\tぜんりつせんひだいしょう",
     "enlarger\tひきのばしき",
@@ -70,7 +71,7 @@ export const PIECE: WordsPiece = {
     "ensata\tしょうぶ|ショウブ|えどはなしょうぶ|ひごはなしょうぶ|いせはなしょうぶ",
     "ensata var\tしょうぶ|ショウブ",
     "ensconce\tみこしをすえる",
-    "ensemble\tがっそう|アンサンブル|コーディネート|コーディネイト|がっそうだん|がっしょう|ガメラン|ガムラン|じゅうそう|くみだいこ|げんがくがっそう",
+    "ensemble\tがっそう|アンサンブル|コーディネート|コーディネイト|がっそうだん|がっしょう|ガメラン|ガムラン|じゅうそう|しろむく|くみだいこ|げんがくがっそう",
     "ensemble clothes\tアンサンブル",
     "ensemble e\tがっそう",
     "ensemble singing\tがっしょう",
@@ -669,13 +670,5 @@ export const PIECE: WordsPiece = {
     "eremophila\tはまひばり|ハマヒバリ",
     "eremophobia\tこどくきょうふしょう",
     "erepsin\tエレプシン",
-    "eretmochelys\tたいまい|タイマイ",
-    "erg\tエルグ",
-    "ergative\tのうかくどうし|のうかく",
-    "ergo\tコギトエルゴスム|コギト・エルゴ・スム",
-    "ergo sum\tコギトエルゴスム|コギト・エルゴ・スム",
-    "ergocalciferol\tエルゴカルシフェロール",
-    "ergodic\tエルゴードてき|エルゴードかせつ|エルゴードりろん",
-    "ergoline\tエルゴリン",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 15 of 220, from "0p4ce". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 15 of 220, from "0p4a". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0p4a6\t雨空\tあまぞら\tn¦¦rainy sky¦sky as it looks when it is about to rain¦threatening sky",
+    "0p4ag\t雨靴|雨ぐつ~sK\tあまぐつ\tn¦¦waterproof shoes¦rubber boots¦Wellington boots¦gumboots¦overshoes¦galoshes¦rubbers",
+    "0p4aq\t雨戸\tあまど\tn¦¦sliding storm shutter",
+    "0p4ba\t雨乞い|雨請い~rK|雨ごい~sK\tあまごい\tn,vs,vi¦¦praying for rain",
+    "0p4bk\t雨降って地固まる\tあめふってじかたまる\texp,v5r¦proverb¦adversity strengthens the foundations¦after a storm comes a calm¦what doesn't kill you makes you stronger¦the ground hardens after it rains",
+    "0p4bu\t雨合羽~ateji|雨ガッパ|雨がっぱ\tあまガッパ\tn¦¦raincoat¦oilcoat",
+    "0p4c4\t雨混じりの雪\tあめまじりのゆき\tn¦¦snow mingled with rain",
     "0p4ce\t雨支度|雨仕度\tあまじたく\tn,vs¦¦preparation for rain",
     "0p4co\t雨宿り|雨やどり\tあまやどり\tn,vs,vi¦¦taking shelter from rain",
     "0p4cy\t雨声\tうせい\tn¦¦sound of rain",
@@ -1031,11 +1038,5 @@ export const PIECE: WordsPiece = {
     "0pcoy\t牡牛|雄牛\tおうし\tn¦¦bull¦ox¦steer¦雌牛",
     "0pcp8\t牡牛座|おうし座\tおうしざ\tn¦astron¦Taurus (constellation)¦the Bull",
     "0pcps\t牡丹\tぼたん|ぼうたん|ボタン~~~!\tn¦uk¦tree peony (Paeonia suffruticosa)¦moutan\tn¦¦wild boar (meat)¦ぼたん",
-    "0pcq2\tぼた餅|牡丹餅\tぼたもち\tn¦uk,food¦adzuki bean-covered mochi¦botamochi",
-    "0pcqc\t牡羊|雄羊\tおひつじ\tn¦¦ram (sheep)",
-    "0pcqm\t牡羊座|おひつじ座\tおひつじざ\tn¦astron¦Aries (constellation)¦the Ram",
-    "0pcqw\t牡蠣|牡蛎|蠣|硴\tかき|ぼれい~~牡蠣,牡蛎|カキ~~~!\tn¦uk¦oyster¦oyster shell",
-    "0pcrg\t乙\tおつ|オツ~~~!\tn¦¦(the) second (party, rank, etc.)¦B (grade)¦the latter¦甲・2\tadj-na¦¦stylish¦chic¦smart¦witty¦tasty\tadj-na¦¦strange¦quaint¦queer\texp¦abbr,sl¦thank you¦good job¦お疲れ様・1\texp¦abbr,sl¦see you¦goodbye¦goodnight¦お疲れ様・2",
-    "0pcrl\t乙\tきのと\tadj-na,n¦¦second in rank¦second sign of the Chinese calendar",
   ],
 };

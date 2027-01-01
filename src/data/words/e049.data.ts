@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 50 of 220, from "0wx6o". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 50 of 220, from "0wx2". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0wx28\t尤物\tゆうぶつ\tn¦¦something superior\tn¦¦beautiful woman",
+    "0wx2i\t戻す\tもどす\tv5s,vt¦¦to put back¦to return¦to give back¦to restore (to a previous state, e.g. defrosting, reconstituting, reconciling)¦to turn back (e.g. clock hand)\tv5s,vt¦¦to vomit¦to throw up\tv5s,vi¦finc¦to recover (of a market price)",
+    "0wx2s\t戻り\tもどり\tn¦¦return¦reaction¦recovery\tn¦comp¦return (from a procedure)",
+    "0wx32\t戻り道\tもどりみち\tn¦¦the way back",
+    "0wx3c\t戻る\tもどる\tv5r,vi¦¦to turn back (e.g. half-way)\tv5r,vi¦¦to return¦to go back\tv5r,vi¦¦to recover (e.g. something lost)¦to be returned\tv5r,vi¦¦to rebound¦to spring back\tv5r,vi¦¦to go back to a previous state¦to return to normal¦to revert",
+    "0wx3m\t籾\tもみ\tn¦¦unhulled rice¦rice in the husk¦paddy\tn¦abbr¦rice husks¦chaff¦籾殻",
+    "0wx3w\tもらい物|貰い物|貰いもの~sK\tもらいもの|もらいもん~sk\tn¦¦(received) present¦gift",
+    "0wx46\t貰う\tもらう\tv5u,vt¦uk¦to receive¦to take¦to accept\taux-v,v5u¦uk¦to get someone to do something¦follows a verb in \"-te\" form\tv5u,vt¦uk¦to have in one's pocket (a fight, match)\tv5u,vt¦uk¦to contract (a disease)¦to catch¦to be affected",
+    "0wx4g\tもらい泣き|貰い泣き|貰泣き\tもらいなき\tn,vs,vi¦¦crying in sympathy¦infectious crying",
+    "0wx4q\t問い|問\tとい\tn¦¦question¦query",
+    "0wx50\t問いかける|問い掛ける|問掛ける~sK\tといかける\tv1,vt¦¦to ask a question\tv1,vt¦¦to begin to ask a question",
+    "0wx5a\t問い詰める|問いつめる\tといつめる\tv1,vt¦¦to press a question¦to cross-examine",
+    "0wx5k\t問い合わせる|問合わせる|問合せる|問い合せる\tといあわせる\tv1,vt¦¦to enquire¦to inquire¦to seek information",
+    "0wx5u\t問いただす|問い質す|問い正す~iK|問い糾す~rK|問い糺す~rK\tといただす\tv5s,vt¦¦to inquire (about)¦to enquire¦to ask\tv5s,vt¦¦to interrogate¦to question intensely¦to grill (someone about something)¦to ask (someone) to explain",
+    "0wx6e\t問い返す|問返す\tといかえす\tv5s,vt¦¦to ask again¦to repeat one's question\tv5s,vt¦¦to ask back¦to ask in return¦to counter",
     "0wx6o\t問う|訪う\tとう\tv5u-s,vt¦¦to ask¦to inquire\tv5u-s,vt¦¦to blame (someone) for¦to accuse of¦to pursue (question of responsibility)¦to charge with\tv5u-s,vt¦¦to care about¦to regard as important¦問わず¦used in neg. form\tv5u-s,vt¦¦to call into question¦to doubt¦to question¦usu. in passive form",
     "0wx6y\t問題\tもんだい\tn¦¦question (e.g. on a test)¦problem\tn¦¦problem (e.g. societal, political)¦question¦issue¦subject (e.g. of research)¦case¦matter\tn¦¦question (i.e. doubt)\tn¦¦public discussion¦controversy\tn¦¦trouble¦problem¦inconvenience¦difficulty",
     "0wx78\t問題を取り上げる\tもんだいをとりあげる\texp,v1¦¦to take up a problem",
@@ -616,7 +631,7 @@ export const PIECE: WordsPiece = {
     "0x1ym\t遊戯\tゆうぎ\tn,vs,vi¦¦play¦playing¦game\tn,vs,vi¦¦play and dance (at a kindergarten or elementary school)¦usu. お〜",
     "0x1yw\t遊休\tゆうきゅう\tn¦¦idle¦unused¦fallow",
     "0x1z6\t遊興\tゆうきょう\tn,vs,vi¦¦merrymaking (esp. wine and women)¦pleasures",
-    "0x1zg\t遊撃|游撃\tゆうげき\tn,vs¦¦raid¦military attack by a mobile unit¦hit-and-run attack¦search-and-kill mission¦search-and-destroy mission¦military action without a predetermined target¦attacking the enemy or assisting allies as the opportunity arises\tn¦abbr,baseb¦shortstop¦short¦遊撃手",
+    "0x1zg\t遊撃|游撃~rK\tゆうげき\tn,vs¦¦raid¦military attack by a mobile unit¦hit-and-run attack¦search-and-kill mission¦search-and-destroy mission¦military action without a predetermined target¦attacking the enemy or assisting allies as the opportunity arises\tn¦abbr,baseb¦shortstop¦short¦遊撃手",
     "0x1zq\t遊撃手\tゆうげきしゅ\tn¦baseb¦shortstop¦short",
     "0x200\t遊撃戦\tゆうげきせん\tn¦¦guerrilla warfare¦unconventional warfare",
     "0x20a\t遊撃隊員\tゆうげきたいいん\tn¦¦irregular forces",
@@ -1041,26 +1056,5 @@ export const PIECE: WordsPiece = {
     "0x5dy\t要らぬ\tいらぬ\tadj-pn¦uk¦needless",
     "0x5e8\t要る\tいる\tv5r,vi¦uk¦to be needed¦to be necessary¦to be required¦to be wanted¦to need¦to want",
     "0x5es\t要員\tよういん\tn¦¦(necessary) personnel¦required person",
-    "0x5f2\t要因\tよういん\tn,adj-no¦¦main cause¦primary factor",
-    "0x5fc\t要求\tようきゅう\tn,vs,vt¦¦demand¦firm request¦requisition¦requirement¦desire",
-    "0x5fm\t要求者\tようきゅうしゃ\tn¦¦claimant¦requester",
-    "0x5fw\t要求送信\tようきゅうそうしん\tn¦¦send a request",
-    "0x5g6\t要撃機|邀撃機\tようげきき\tn¦¦interceptor (aircraft)",
-    "0x5gg\t要撃戦闘機\tようげきせんとうき\tn¦¦fighter interceptor",
-    "0x5gq\t要件\tようけん\tn¦¦important matter\tn¦¦requirement¦requisite¦necessary condition¦sine qua non",
-    "0x5h0\t要綱\tようこう\tn¦¦main principle¦gist¦general plan¦guidelines¦outline",
-    "0x5ha\t要項|要頂~sK\tようこう\tn¦¦important points¦main points¦gist¦list of requirements",
-    "0x5hk\t要塞\tようさい\tn¦¦fort¦stronghold¦fortification",
-    "0x5hu\t要旨\tようし\tn¦¦(main) point¦gist¦key points¦essentials¦substance¦summary¦outline¦abstract",
-    "0x5i4\t要請\tようせい\tn,vs,vt,vi¦¦appeal¦call for something¦request¦claim¦demand\tn¦¦axiom",
-    "0x5ie\t要石\tかなめいし\tn¦¦keystone",
-    "0x5io\t要素\tようそ\tn¦¦element¦component¦factor¦item (e.g. in list)\tn¦comp¦element (e.g. in array)¦member (e.g. data structure)",
-    "0x5j8\t要点\tようてん\tn¦¦gist¦main point",
-    "0x5ji\t要望\tようぼう\tn,vs,vt¦¦demand for¦request",
-    "0x5js\t要目\tようもく\tn¦¦syllabus¦main items",
-    "0x5k2\t要領\tようりょう\tn¦¦point¦gist¦essentials¦tenets¦outline¦要領を得る\tn¦¦knack¦trick¦the ropes",
-    "0x5kc\t謡|謡い~io\tうたい\tn¦¦noh chanting¦noh chant",
-    "0x5km\t謡曲\tようきょく\tn¦¦noh song",
-    "0x5kw\t踊り|躍り~sK\tおどり\tn¦¦dancing¦dance¦踊る・1\tn¦abbr¦iteration mark (used to represent repetition of the previous character)¦踊り字\tn¦abbr¦Bon Festival dance¦Lantern Festival dance¦盆踊り\tn¦abbr,food¦eating live seafood (e.g. squid, ice gobies) while it is still moving¦踊り食い¦occ. written 躍り\tn¦¦soft spot (in the skull of an infant)¦fontanelle¦fontanel¦ひよめき\tn¦food¦live shrimp (as a sushi dish)\tn¦hist¦doubling of loan interest upon bill renewal if failed to repay (Edo period)¦double interest¦歩・ぶ・2¦from 踊り歩",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 25 of 220, from "0renq". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 25 of 220, from "0rek". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0rek4\t広州|廣州~sK\tこうしゅう\tn¦¦Guangzhou (China)¦Canton",
+    "0reke\t広場\tひろば\tn¦¦public square¦square¦plaza¦piazza¦forum\tn¦¦open space¦clearing",
+    "0reko\t広大|宏大~rK|弘大~rK\tこうだい\tadj-na,n¦¦vast¦extensive¦immense¦huge¦large¦grand¦magnificent",
+    "0reky\t広島県|廣島縣~sK\tひろしまけん\tn¦¦Hiroshima prefecture (Chūgoku area)",
+    "0rel8\t広東|廣東~sK\tカントン\tn¦¦Guangdong (China)¦Kwangtung\tn¦¦Guangzhou (China)¦Canton¦広州",
+    "0reli\t広東語\tカントンご\tn¦¦Cantonese (language)",
+    "0rels\t広漠|宏漠~rK\tこうばく\tadj-t,adv-to¦¦vast¦wide¦boundless",
+    "0remc\t広範|広汎|廣汎\tこうはん\tadj-na,adj-no¦¦wide¦extensive¦comprehensive¦far-reaching¦widespread",
+    "0remm\t広範囲\tこうはんい\tadj-na,n¦¦extensive¦vast range¦wide scope",
+    "0remw\t広報官\tこうほうかん\tn¦¦public relations officer",
+    "0ren6\t広報情報\tこうほうじょうほう\tn¦¦public relations information",
+    "0reng\t広野|曠野\tこうや|ひろの~~広野\tn¦¦wide plain",
     "0renq\t康煕字典|康熙字典\tこうきじてん\tn¦¦Kangxi dictionary¦Chinese dictionary of 1716, which popularized the system of 214 radicals",
     "0reo0\t弘済会\tこうさいかい\tn¦¦benefit association",
     "0reoa\t恒温器\tこうおんき\tn¦¦incubator",
@@ -214,7 +226,7 @@ export const PIECE: WordsPiece = {
     "0rg8o\t紅藻\tこうそう\tn¦¦red algae¦Rhodophyta",
     "0rg8y\t紅茶\tこうちゃ\tn¦¦black tea",
     "0rg98\t紅梅\tこうばい|べにうめ~ik\tn¦¦red-blossomed plum tree¦red Japanese apricot",
-    "0rg9i\t紅白\tこうはく\tn,adj-no¦¦red and white¦colours for festive or auspicious occasions (colors)\tn¦¦two teams¦two groups\tn¦abbr¦Kōhaku Uta Gassen¦annual contest between male and female popular singers on New Year's Eve (sponsored and broadcast by NHK)¦紅白歌合戦",
+    "0rg9i\t紅白\tこうはく\tn,adj-no¦¦red and white¦colors for festive or auspicious occasions\tn¦¦two teams¦two groups\tn¦abbr¦Kōhaku Uta Gassen¦annual contest between male and female popular singers on New Year's Eve (sponsored and broadcast by NHK)¦紅白歌合戦",
     "0rg9s\t紅涙\tこうるい\tn¦¦feminine tears¦bitter tears¦tears of blood",
     "0rga2\t絞まる\tしまる\tv5r,vi¦¦to be strangled¦to be constricted",
     "0rgac\t絞める\tしめる\tv1,vt¦¦to strangle¦to constrict",
@@ -1020,16 +1032,5 @@ export const PIECE: WordsPiece = {
     "0rmry\t今週中に\tこんしゅうちゅうに\tadv¦¦before the week is out¦before the week is over¦within the week¦sometime this week",
     "0rms8\t今出来|今でき\tいまでき\tn¦¦something new (of poor quality)",
     "0rmsi\t今春\tこんしゅん\tn,adv¦¦this spring¦spring this year",
-    "0rmss\t今宵\tこよい\tn,adv¦poet¦this evening¦tonight",
-    "0rmt2\t今少し\tいますこし\tadv¦¦a little more",
-    "0rmtc\t今なお|今尚|今猶~rK\tいまなお\tadv¦¦still¦even now¦今もなお",
-    "0rmtm\t今上\tきんじょう\tn¦abbr¦His Majesty the Emperor¦the present emperor¦the reigning emperor¦今上天皇・きんじょうてんのう|今上陛下・きんじょうへいか",
-    "0rmtw\t今上陛下\tきんじょうへいか\tn¦¦His Majesty the Emperor¦the present emperor¦the reigning emperor¦今上天皇・きんじょうてんのう",
-    "0rmu6\t今人\tこんじん\tn¦¦present-day people¦people of this world",
-    "0rmug\t今世界\tこんせかい\tn¦¦this world",
-    "0rmuq\t今世紀\tこんせいき\tn¦¦this century",
-    "0rmv0\t今生\tこんじょう\tn¦¦this life¦this world¦後生・ごしょう・1|前生・ぜんしょう",
-    "0rmva\t今朝方|今朝がた|けさ方~sK\tけさがた\tn,adv¦¦this morning",
-    "0rmvk\t今ほど|今程\tいまほど\texp¦¦as (much as) it is now¦as much as the present¦usu. with negative sentence\texp¦¦just now¦a moment ago",
   ],
 };

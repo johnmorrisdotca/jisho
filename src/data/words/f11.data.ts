@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 12 of 70, from "中央操". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 12 of 70, from "中央揃". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "中央揃え\tちゅうおうぞろえ|ちゅうおうそろえ",
     "中央操作室\tちゅうおうそうさしつ",
     "中央放送局\tちゅうおうほうそうきょく",
     "中央政府\tちゅうおうせいふ",
@@ -3016,7 +3017,5 @@ export const PIECE: WordsPiece = {
     "二次粒子\tにじりゅうし",
     "二次記憶\tにじきおく",
     "二次記憶装置\tにじきおくそうち",
-    "二次資料\tにじしりょう",
-    "二次避難所\tにじひなんじょ",
   ],
 };

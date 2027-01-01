@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 22 of 220, from "0qq7g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 22 of 220, from "0qq5i". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qq5i\t繰り広げる|繰広げる|繰り拡げる~sK|繰拡げる~sK\tくりひろげる\tv1,vt¦¦to unfold¦to unroll¦to open",
+    "0qq5s\t繰り合わす|繰合わす\tくりあわす\tv5s¦¦to make time¦to arrange matters",
+    "0qq62\t繰り込み|繰込み\tくりこみ\tn¦uk,physics¦renormalisation¦renormalization",
+    "0qq6c\t繰り込み群|繰込み群\tくりこみぐん\tn¦physics¦renormalisation group¦renormalization group",
+    "0qq6m\t繰り出す|繰出す|くり出す~sK\tくりだす\tv5s,vt¦¦to draw (a thread)¦to let out (e.g. a rope)\tv5s,vi¦¦to head out as a group¦to set out in large numbers¦to flock¦to sally forth\tv5s,vt¦¦to send out one after another¦to dispatch\tv5s,vt¦¦to lunge (a spear)¦to unleash (a punch)",
+    "0qq6w\t繰り上げる|繰上げる\tくりあげる\tv1,vt¦¦to move up¦to advance\tv1,vt¦math¦to carry (a digit to the next place in addition)¦to round up",
+    "0qq76\t繰り返し|くり返し~sK|繰返し~sK|繰りかえし~sK\tくりかえし\tn¦¦repetition¦repeat¦reiteration¦iteration¦refrain¦cycle\tadv¦¦repeatedly¦again and again¦continually¦persistently",
     "0qq7g\t繰り返し符号|繰返し符号\tくりかえしふごう\tn¦¦repetition symbol¦repetition of the previous character¦々",
     "0qq7q\t繰り返す|くり返す~sK|繰りかえす~sK|繰返す~sK\tくりかえす\tv5s,vt,vi¦¦to repeat¦to do over again",
     "0qq80\t繰る\tくる\tv5r,vt¦¦to reel¦to wind¦to spin (thread)\tv5r,vt¦¦to turn (pages)¦to flip through (a book)¦to leaf through (a book)¦to consult (a dictionary)¦to refer to (an encyclopedia)\tv5r,vt¦¦to count (e.g. the days)\tv5r,vt¦¦to open one-by-one¦to close one-by-one (e.g. shutters)",
@@ -332,7 +339,7 @@ export const PIECE: WordsPiece = {
     "0qsqa\t形而上\tけいじじょう\tadj-no,n¦phil¦metaphysical",
     "0qsqk\t形而上学\tけいじじょうがく\tn¦phil¦metaphysics",
     "0qsqu\t形式\tけいしき\tn¦¦form (as opposed to substance)\tn¦¦format¦form¦style¦manner\tn¦¦formality¦form\tn¦phil¦mode¦form\tn¦math¦form (bilinear, quadratic, etc.)",
-    "0qsr4\t形式的\tけいしきてき\tadj-na¦¦formal",
+    "0qsr4\t形式的\tけいしきてき\tadj-na¦¦formal\tadj-na¦¦perfunctory¦superficial¦done as a formality",
     "0qsre\t形象\tけいしょう\tn¦¦shape¦figure¦image",
     "0qsro\t形状\tけいじょう\tn¦¦shape¦form",
     "0qsry\t形勢\tけいせい\tn¦¦condition¦situation¦prospects",
@@ -400,7 +407,7 @@ export const PIECE: WordsPiece = {
     "0qta0\t系\tけい\tn,n-suf¦¦system¦lineage¦group\tn¦math¦corollary\tn,n-suf¦geol¦system (range of strata that correspond to a particular time period)\tn,n-suf¦¦(taxonomical) series\tn-suf¦col¦-type¦-ish",
     "0qtaa\t系図\tけいず\tn¦¦family tree¦pedigree¦genealogy",
     "0qtak\t系図学\tけいずがく\tn¦¦(study of) genealogy¦系譜学",
-    "0qtau\t系統\tけいとう\tn¦¦system\tn¦¦lineage¦ancestry¦family line\tn¦¦group (e.g. of colors) (colours)¦family (e.g. of languages)¦party¦school (of thought)\tn¦¦close (evolutionary) relationship\tn¦¦a population sharing a common ancestor (in genetics)¦strain (e.g. bacterial)",
+    "0qtau\t系統\tけいとう\tn¦¦system\tn¦¦lineage¦ancestry¦family line\tn¦¦group (e.g. of colors)¦family (e.g. of languages)¦party¦school (of thought)\tn¦¦close (evolutionary) relationship\tn¦¦a population sharing a common ancestor (in genetics)¦strain (e.g. bacterial)",
     "0qtb4\t系統樹\tけいとうじゅ\tn¦¦phylogenetic tree¦genealogical tree¦family tree¦evolutionary tree¦dendrogram",
     "0qtbe\t系統神学\tけいとうしんがく\tn¦¦systematic theology",
     "0qtbo\t系統的\tけいとうてき\tadj-na¦¦systematic",
@@ -1008,20 +1015,5 @@ export const PIECE: WordsPiece = {
     "0qy4q\t嫌煙\tけんえん\tn¦¦dislike of smoking",
     "0qy5a\t嫌気がさす|嫌気が差す|いや気がさす~sK|嫌けがさす~sK|嫌けが差す~sK|いや気が差す~sK\tいやけがさす\texp,v5s¦¦to be tired of¦to be sick of¦to get fed up with",
     "0qy5k\t嫌疑\tけんぎ\tn¦¦suspicion (of having committed a crime, wrongdoing)",
-    "0qy5u\t建てる\tたてる\tv1,vt¦¦to build¦to construct",
-    "0qy64\t建て回す\tたてまわす\tv5s¦¦to build around",
-    "0qy6e\t建て増す\tたてます\tv5s,vt¦¦to extend (building)¦to build on",
-    "0qy6o\t建議\tけんぎ\tn,vs¦¦proposition¦motion¦proposal¦suggestion",
-    "0qy6y\t建具\tたてぐ\tn¦¦fittings that open and close (doors, windows, shoji, fusuma, etc.)¦fixtures",
-    "0qy78\t建国\tけんこく\tn,vs,vt,vi¦¦founding of a nation",
-    "0qy7i\t建国記念の日\tけんこくきねんのひ\texp,n¦¦National Foundation Day (national holiday; February 11)¦建国記念日",
-    "0qy7s\t建材\tけんざい\tn¦¦building material",
-    "0qy82\t建策\tけんさく\tn,vs¦¦making a plan¦recommendation¦suggestion",
-    "0qy8c\t建設\tけんせつ\tn,vs,vt¦¦construction¦establishment",
-    "0qy8m\t建設会社\tけんせつがいしゃ\tn¦¦construction company",
-    "0qy8w\t建設者\tけんせつしゃ\tn¦¦architect",
-    "0qy96\t建設大臣\tけんせつだいじん\tn¦¦Minister of Construction",
-    "0qy9g\t建設的\tけんせつてき\tadj-na¦¦constructive",
-    "0qy9q\t建設的関係\tけんせつてきかんけい\tn¦¦constructive relationship",
   ],
 };

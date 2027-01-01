@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 83 of 173, from "jostli". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 83 of 173, from "jong". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,28 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "jongg\tマージャン",
+    "jongum\tくんみんせいおん",
+    "jonidan\tじょにだん",
+    "jonokuchi\tじょのくち",
+    "jonquil\tきずいせん|きすいせん|キズイセン",
+    "jonquilla\tきずいせん|きすいせん|キズイセン",
+    "jordan\tヨルダン|アンマン|ヨルダンハシミテおうこく|ディナール|エアジョーダン|エア・ジョーダン",
+    "jordani\tジョルダンギンザメ",
+    "jordanian\tロイヤル・ヨルダンこうくう",
+    "jorudan\tのりかえあんない",
+    "jorō\tじょろうぐも|ジョロウグモ",
+    "josai\tじょうさいこくさいだいがく|じょうさいだいがく",
+    "jose\tサンノゼ",
+    "joseki\tじょうせき",
+    "joseki jōseki\tじょうせき",
+    "joseon\tりしちょうせん|りちょう|ヤンバン|リャンバン|たいいんぐん|だいいんくん",
+    "joseph's\tはげいとう|がんらいこう|ハゲイトウ|ひゆ|ひょう|ヒユ",
+    "josephson\tジョセフソンこうか|ジョセフソンそし|ジョセフソンせつごう",
+    "josetsu\tひょうねんず",
+    "joshibi\tじょしびじゅつだいがく|じょしびじゅつだいがくたんきだいがくぶ",
+    "joshua\tヨシュアき",
+    "jostle\tへしあう|おしあう|もみあう|もみあい|おしくらまんじゅう",
     "jostling\tめじろおし|おしあい|もみくちゃ|もみくしゃ|もみくた|いもをあらうよう|いものこをあらうよう",
     "josé\tサンホセ|サン・ホセ",
     "jot\tひかえる|しるす|きす|てびかえる",
@@ -88,10 +110,9 @@ export const PIECE: WordsPiece = {
     "judge investigator\tけんしょう",
     "judge's\tりょうけい|ジャッジフラッグ|ジャッジ・フラッグ|オーバールール",
     "judge's sentence\tりょうけい",
-    "judgement\tしんぱん|しんばん|はんてい|かんてい|かんしき|かんがえ|さいばん|はんけつ|はんだん|ひはん|ざいりょう|かんさ|さいりょう|すばやい|メガネ|めがね|さいけつ|せいかい|どくだん|だんてい",
+    "judgement\tしんぱん|しんばん|はんてい|かんてい|かんしき|かんがえ|さいばん|はんけつ|はんだん|ひはん|ざいりょう|かんさ|さいりょう|すばやい|メガネ|めがね|さいけつ|せいかい|だんてい|いいわたし",
     "judgement etc\tざいりょう|すばやい|こやす",
     "judgement god\tしんぱん|しんばん",
-    "judgement judgment\tどくだん",
     "judges\tししき|はんけんじ|えんま|しんぱんいいん|しょうぶしんぱんこうたい|にまいかんさつ|さにわ|ゆうせいがち|えんまおう|えんらおう|えんまらじゃ|さいばんいんさいばん",
     "judging\tしんさ|しんぱん|しんばん|ジャッジ|からすると|からすれば|からしたら|みたところ",
     "judging appearances\tみたところ",
@@ -732,29 +753,5 @@ export const PIECE: WordsPiece = {
     "karat\tカラット",
     "karat measure\tカラット",
     "karate\tからて|からてか|からてのかた|しょうとうかんりゅう|からてぎ|しょうりんりゅう|えんぴうち|ひじうち|まきわら|からてどう|そくとう|からてチョップ|せいけん|かわらわり|ベストキッド|ごうじゅうりゅう|つるのわざ|カラテチョップ",
-    "karatsu\tからつやき",
-    "karei\tしろみ",
-    "kareius\tいしがれい|イシガレイ",
-    "karelia\tカレリア",
-    "karen\tカレンぞく",
-    "kariginu\tかりぎぬ|かりごろも|ほい|ほうい|ほういはじめ",
-    "karintō\tかりんとう",
-    "kariwa\tかしわざきかりわ",
-    "kariyushi\tかりゆしウェア|かりゆしウエア",
-    "kariyushi shirt\tかりゆしウェア|かりゆしウエア",
-    "karl\tしほんろん",
-    "karlsbad\tカルルスせんえん",
-    "karma\tいんが|さだめ|カルマ|ごう|ごういん|しゅくごう|かつま|こんま|うい|ごうか|ごうほう|たしょうのえん|あくごう|ひごう|かつままんだら|じゅんげんごう|じゅんじごう|じゅんしょうごう|じゅんごごう",
-    "karmic\tあくほう|ごうく|さんじごう",
-    "karnaugh\tカルノーず",
-    "karoku\tかろく",
-    "kaross\tカロス",
-    "karp\tカープ",
-    "karschi\tじぐも|ジグモ|つちぐも",
-    "karst\tカルストちけい|カルスト|ドリーネ|ドリネ|ウバーレ",
-    "kart\tカート|ゴーカート",
-    "karuketto\tカルケット",
-    "karuna\tひ",
-    "karuta\tかるた|カルタ|うま|ウマ|めいじん|もん|クイーン|よみて|ひゃくにんいっしゅ|おてつき|とりふだ|うんすんかるた|ウンスンカルタ|よみふだ|かるたかい|てんしょうカルタ|いろはカルタ|いろはガルタ|いろはかるた|いろはがるた",
   ],
 };

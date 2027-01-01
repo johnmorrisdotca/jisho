@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 26 of 173, from "cartesiani". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 26 of 173, from "cart ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "cart before\tほんまつてんとう",
+    "cart esp\tやたい",
+    "cart etc\tあとおし",
+    "cart side\tよこぐるま",
+    "carta\tだいけんしょう|マグナカルタ|マグナ・カルタ",
+    "cartage\tうんそうりょう",
+    "carte\tアラカルト|ア・ラ・カルト|いっぴんりょうり|はくしいにん",
+    "cartel\tカルテル|きぎょうれんごう|やみカルテル|かかくカルテル|こくさいカルテル|まやくそしき|ふきょうカルテル|まやくカルテル",
+    "cartesian\tちょっこうざひょう|デカルトざひょう|カルテジアンげきじょう",
     "cartesianism\tめいせきはんめい",
     "carthage\tポエニせんそう",
     "carthamus\tべにばな|ベニバナ|ベニハナ",
@@ -423,7 +432,7 @@ export const PIECE: WordsPiece = {
     "causation\tえんぎ|じゅうにえんぎせつ",
     "causative\tを|しえきどうし|みぜんけい|しむ|コクシエラバーネッティ|コクシエラ・バーネッティ|しめる|せる|させる|げんいんきん|をして|さいれことば|しえきけい",
     "causative expression\tを",
-    "cause\tげんいん|ひきおこす|いん|きっかけ|もと|よし|けいき|おこす|はたじるし|ひだね|こうけん|よういん|ひろげる|しいん|いちいん|うめる|ひきがね|いんが|はいいん|しゅいん",
+    "cause\tげんいん|ひきおこす|いん|きっかけ|もと|よし|けいき|しんげん|おこす|はたじるし|こうけん|よういん|ひろげる|しいん|いちいん|うめる|ひきがね|いんが|はいいん|しゅいん",
     "cause become\tする",
     "cause commotion\tまきおこす",
     "cause death\tしいん",
@@ -603,7 +612,7 @@ export const PIECE: WordsPiece = {
     "celestial pole\tなんきょく|ほっきょく",
     "celestial star\tスター",
     "celestite\tてんせいせき",
-    "celiac\tセリアックびょう|セリアック|ふっこうどうみゃく|しょうにしぼうびんしょう",
+    "celiac\tセリアックびょう|セリアック|ふっこうどうみゃく|しょうにしぼうべんしょう",
     "celibacy\tきんよく|ふいん|いっしょうふぼん|ぼんぎょう|じょうぎょう",
     "celibate\tふぼん",
     "celiopathy\tふくしょう",
@@ -626,11 +635,5 @@ export const PIECE: WordsPiece = {
     "cellophane tape\tセロハンテープ|セロハン・テープ|セロテープ",
     "cellphone\tゼロキューゼロきんゆう|プリペイドしきけいたいでんわ|バリさん|バリサン|じょうほうたんまつ|けいたいメール|シムフリー|ショルダーフォン|ショルダーホン|ショルダー・フォン|ショルダー・ホン|モバブ|きんきゅうそくほう|キッズケータイ|キッズけいたい|シムロックフリー",
     "cellphones\tじゅしんおん",
-    "cells\tちんこう|しゅうかい|けっちん|そうはいきセルすう|きいろいち|はいいろののうさいぼう|いしょくぜんしょち",
-    "cellular\tセルラー|さいぼうじょう|セルラーフォン|セルラーホン|セルラー・フォン|セルラー・ホン|セルラーほうしき|セルラーでんわ|さいぼうせいねんきん|さいぼうこうがく|ハンドオーバー|さいぼうそしき",
-    "cellulase\tセルラーゼ",
-    "cellule\tしょうぼう",
-    "cellulite\tセルライト",
-    "cellulitis\tほうかしきえん|ほうそうえん|ほうそうしきえん",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 52 of 220, from "0xd5e". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 52 of 220, from "0xcxw". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,33 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0xcxw\t例外処理\tれいがいしょり\tn¦comp¦exception handling",
+    "0xcy6\t例外的\tれいがいてき\tadj-na¦¦exceptional¦unusual",
+    "0xcyg\t例外なく|例外無く\tれいがいなく\tadv¦¦without exception",
+    "0xcyq\t例規\tれいき\tn¦¦established rule¦statute",
+    "0xcz0\t例月\tれいげつ\tn,adv¦¦every month",
+    "0xcza\t例言\tれいげん\tn,vs¦¦preface¦foreword",
+    "0xczk\t例刻\tれいこく\tn,adv¦¦the regular time",
+    "0xczu\t例祭\tれいさい\tn¦¦regular festival¦annual festival",
+    "0xd04\t例時\tれいじ\tn¦¦the usual time",
+    "0xd0e\t例示\tれいじ\tn,vs,vt¦¦exemplification¦illustrating by example",
+    "0xd0o\t例式\tれいしき\tn¦¦regular ceremony¦established form",
+    "0xd0y\t例証|例證~oK\tれいしょう\tn,vs,vt¦¦exemplification¦illustration¦example",
+    "0xd18\t例数\tれいすう\tn¦¦number of cases",
+    "0xd1i\t例題\tれいだい\tn¦¦example¦exercise (for the reader)",
+    "0xd1s\t例日\tれいじつ\tn,adv¦¦week day¦ordinary day¦appointed day",
+    "0xd22\t例年\tれいねん\tn,adv¦¦average (normal, ordinary) year\tn,adv¦¦every year¦annually¦毎年",
+    "0xd2c\t例年祭\tれいねんさい\tn¦¦annual festival",
+    "0xd2m\t例文\tれいぶん\tn¦¦example sentence¦illustrative sentence¦model sentence",
+    "0xd2w\t例話\tれいわ\tn¦¦illustration",
+    "0xd36\t冷\tれい\tn¦abbr¦refrigerator¦冷蔵庫¦on floor plans\tadj-na,n¦rare¦cold¦cool\tn¦abbr,rare¦cold sake¦冷酒・れいしゅ",
+    "0xd3g\t冷え\tひえ\tn¦¦chilliness¦coldness",
+    "0xd3q\t冷える\tひえる\tv1,vi¦¦to grow cold¦to get chilly¦to cool down\tv1,vi¦¦to cool (of affection, enthusiasm, relations, etc.)¦to wane\tv1,vi¦econ¦to cool (of the economy, consumer spending, etc.)¦to slump",
+    "0xd40\t冷え込む|冷えこむ~sK\tひえこむ\tv5m,vi¦¦to get (very) cold¦to get (much) colder\tv5m,vi¦¦to feel very cold (of the body)¦to be chilled to the bone\tv5m,vi¦¦to worsen (of relations, economic conditions, etc.)¦to decline",
+    "0xd4a\t冷え上がる\tひえあがる\tv5r,vi¦¦to get completely chilled",
+    "0xd4k\t冷え性|冷え症|冷性~sK\tひえしょう\tn¦¦sensitivity to cold¦poor circulation",
+    "0xd4u\t冷え切る|冷えきる\tひえきる\tv5r,vi¦¦to become completely chilled",
+    "0xd54\t冷え入る\tひえいる\tv5r,vi¦¦to become completely chilled",
     "0xd5e\t冷え腹\tひえばら\tn¦¦abdominal chills¦diarrhea¦diarrhoea",
     "0xd5o\t冷え募る\tひえつのる\tv5r¦¦to get colder¦to get chilled",
     "0xd5y\t冷え冷え\tひえびえ\tadv-to,adv,n,vs¦¦with an extreme cold (i.e. temperature)\tadv-to,adv,n,vs¦¦lonelily¦lonesomely\tadv-to,adv,n,vs¦¦(acting) coldly (toward someone)",
@@ -979,21 +1006,5 @@ export const PIECE: WordsPiece = {
     "0xle2\t拮抗|頡頏~rK|きっ抗~sK\tきっこう\tn,vs,vi¦¦rivalry (between two equally strong sides)¦struggle for supremacy¦competing (with)¦vying (with)¦contending (with)¦being an equal match (for)",
     "0xlec\t拱手\tきょうしゅ|こうしゅ\tn,vs,vi¦¦doing nothing (to help)¦watching with one's arms folded\tn,vs,vi¦¦bowing with one's hands locked together in front of one's chest (form of Chinese salute)",
     "0xlem\t拵える\tこしらえる\tv1,vt¦uk¦to make¦to manufacture¦to fabricate\tv1,vt¦uk¦to build¦to construct\tv1,vt¦uk¦to prepare¦to get ready¦to make (in advance)\tv1,vt¦uk¦to dress (oneself in)¦to dress up (in)¦to put on (one's makeup, a dress, etc.)¦to adorn (oneself in)\tv1,vt¦uk¦to raise money (for)¦to gather (a sum)¦to save up¦to incur (a debt)\tv1,vt¦uk¦to have (a child, partner, lover, etc.)¦to make (a friend)¦to start (an affair)\tv1,vt¦uk¦to make up (e.g. an excuse)¦to fabricate (a story)¦to invent¦to concoct",
-    "0xlew\t捏ね\tつくね\tn¦uk,food¦chicken or fish meatloaf made with egg",
-    "0xlf6\t捏ねる\tこねる\tv1,vt¦uk¦to knead¦to mix with fingers\tv1,vt¦uk¦to quibble¦to argue for argument's sake",
-    "0xlfg\t捏造|ねつ造\tねつぞう|でつぞう~~捏造\tn,vs,vt¦¦fabrication¦forgery¦falsehood¦hoax",
-    "0xlfq\t掣肘|制肘\tせいちゅう\tn,vs,vt¦¦restraint¦restriction¦control¦check",
-    "0xlg0\t掏る\tする|スる~~~!\tv5r,vt¦uk¦to pickpocket¦to steal",
-    "0xlga\t掏摸~rK|掏児~rK\tすり~gikun|スリ~~~!\tn¦uk¦pickpocket",
-    "0xlgk\t掟\tおきて\tn¦¦law¦regulation¦rule¦code¦agreement¦arrangement¦compact¦legislation",
-    "0xlgu\t捩じ開ける|捩開ける|ねじ開ける\tねじあける\tv1,vt¦¦to wrench open",
-    "0xlh4\tねじ曲げる|捻じ曲げる|捩じ曲げる~rK|捩曲げる~sK|捻曲げる~sK\tねじまげる\tv1,vt¦¦to bend by twisting¦to twist¦to contort\tv1,vt¦¦to distort (e.g. the truth)¦to twist (e.g. someone's words)",
-    "0xlhe\tねじ込む|捻じ込む|捩じ込む~rK\tねじこむ\tv5m,vt¦¦to screw in\tv5m,vt¦¦to thrust into¦to push into¦to shove into¦to squeeze in (e.g. a meeting)\tv5m,vi¦¦to protest (and seek rectification)¦to complain",
-    "0xlho\t捩じ取る\tねじとる\tv5r,vt¦¦to wring off¦to wrest from",
-    "0xlhy\tねじ上げる|捩じ上げる|捻じ上げる\tねじあげる\tv1,vt¦¦to twist (e.g. someone's arm)¦to wrench¦ねじり上げる",
-    "0xli8\tねじ切る|捻じ切る|捩じ切る~rK|捻切る~sK|捩切る~sK\tねじきる\tv5r,vt¦¦to twist off",
-    "0xljc\tもみ合う|揉み合う|揉みあう~sK|揉合う~sK\tもみあう\tv5u,vi¦¦to jostle¦to shove and push¦to struggle with one another",
-    "0xljm\t揉み手|もみ手\tもみで\tn,vs¦¦rubbing one's hands together",
-    "0xljw\tもみ消す|揉み消す|揉消す\tもみけす\tv5s,vt¦¦to stub out (e.g. a cigarette)¦to crush out¦to smother (fire)\tv5s,vt¦¦to hush up¦to cover up¦to stifle¦to suppress",
   ],
 };

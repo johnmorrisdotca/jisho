@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 6 of 70, from "クリト". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 6 of 70, from "クリテ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "クリティカルパス法\tクリティカルパスほう",
     "クリトリス包茎\tクリトリスほうけい",
     "クリフォード代数\tクリフォードだいすう",
     "クリプトコッカス症\tクリプトコッカスしょう",
@@ -2171,6 +2172,5 @@ export const PIECE: WordsPiece = {
     "ゼロ歳児\tゼロさいじ",
     "ゼロ災\tゼロさい",
     "ゼロ番目\tゼロばんめ",
-    "ゼロ知識証明\tゼロちしきしょうめい",
   ],
 };

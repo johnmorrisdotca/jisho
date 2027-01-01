@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 7 of 173, from "airport e". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 7 of 173, from "airport ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "airport apron\tスポット",
     "airport etc\tかいこう",
     "airports\tしんたいそうけんき|そらべん",
     "airs\tきどる|すます|いばる|えばる|ていさいぶる|もったい|もったいぶる|ようだいぶる|やくにんかぜ|じょうひんぶる|すましこむ|えらぶる|しなをつくる|わけしりがお|きどこ|うわべをかざる|もったいをつける",

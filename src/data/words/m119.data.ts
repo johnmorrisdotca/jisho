@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 120 of 173, from "prepar". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 120 of 173, from "premi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,28 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "premier\tしゅしょう|そうり|そうりだいじん|さいしょう|プルミエクリュ|プルミエ・クリュ|プレミアリーグ|プレミア・リーグ",
+    "premiere\tふうきり|しょえん|プレミアショー|プレミア・ショー|プレミアショウ|ワールドプレミア|ワールド・プレミア|ジャパンプレミア|ジャパン・プレミア",
+    "premise\tぜんてい|プレミス|だいぜんてい|しょうぜんてい",
+    "premise syllogism\tだいぜんてい",
+    "premises\tこうない|かたく|てんない|じょうない|かんない|ていない|オンプレミス|オン・プレミス|オンプレ|じょうがい|もんがいふしゅつ|イートイン|イート・イン|かにゅうしゃたくないそうち|えきこうない|へやもち|しきちない|やしきない|やしきうち",
+    "premium\tプレミアム|けいひん|かけきん|わりまし|けんりきん|プレミア|わりましきん|うちぶ|がくめんちょうかがく|プレミアムセール|プレミアム・セール|じどうしゃほけんりょう|ほけんりょう|ほけんりょうりつ|みけいかほけんりょう|ほけんかけきん|ねんきんほけんりょう|プレミアムかん|プレミアムフライデー|プレミアム・フライデー",
+    "premium payment\tけんりきん",
+    "premiums\tけいひんひょうじほう|けいひょうほう",
+    "premodern\tぜんじだいてき|ぜんきんだいてき|ぜん|ぜんきんだい",
+    "premolar\tしょうきゅうし|ぜんきゅうし",
+    "premonition\tよかん|しらせ",
+    "premotor\tうんどうぜんや",
+    "prenatal\tたいきょう|しんがたしゅっせいぜんしんだん|マイナスいっさい|しゅっしょうぜんしんだん|にんぷけんしん",
+    "prenatal influence\tたいきょう",
+    "prenuptial\tプリナップ|プレナップ|こんぜんけいやくしょ|こんぜんけいやく",
+    "preoccupancy\tせんしゅけん",
+    "preoccupation\tせんしゅ|ほうしん",
+    "preoccupied\tきがそぞろ|ちょうさんぼし|てにつかない|キョロじゅう|あたまがいっぱい|たいおうにおわれる",
+    "preoperative\tじゅつぜん",
+    "preordain\tうんめいづける",
+    "preordained\tしきねんせんぐう|そですりあうもたしょうのえん|いちじゅのかげいちがのながれもたしょうのえん",
+    "prepaid\tプリペイド|プリペード|うんちんこみで|プリペイドカード|プリペイド・カード|ハイカ|しゃさいき|プリペイドテレフォンカード|プリペイド・テレフォン・カード|プリペイドしきけいたいでんわ|みけいかほけんりょう|ハイウェーカード|ハイウェー・カード|かくへん|かくりつへんどう|プリカ|ビットキャッシュ",
     "preparation\tじゅんび|ようい|したく|そなえ|もうけ|よび|ひかえる|ぞうせい|したて|しこみ|ちゃ|てあて|ちょうり|ふくせん|かまえる|せつえい|にだんがまえ|よしゅう|ちょうせい|せいち",
     "preparation class\tしたしらべ",
     "preparation e\tぞうせい|しこみ|かまえる|せつえい",
@@ -648,37 +670,5 @@ export const PIECE: WordsPiece = {
     "private room\tこしつ",
     "private school\tしじゅく|じゅくちょう",
     "private seal\tみとめいん|みとめ",
-    "private secretary\tひしょ",
-    "private sector\tあまくだり|かんみん|こじ",
-    "private semi\tあまくだり",
-    "private settlement\tじだん",
-    "private showing\tししゃ",
-    "private talk\tみつだん|しご",
-    "private teacher\tかていきょうし",
-    "private thoughts\tたてまえ",
-    "private tutor\tかていきょうし",
-    "private tutoring\tじゅく|じゅくせい",
-    "private university\tしだい",
-    "private use\tせんよう|しよう",
-    "privateer\tしりゃくせん",
-    "privately\tみずいらずで|マイカー|マイ・カー|しえい|こじんタクシー|しせい|いんにように|みんゆうりん|しかばん|しゅうごうざい|しぬひ|しでん|みんかんちんたいじゅうたく|こじんてん|こじんしょうてん|ユニコーンきぎょう|せんゆうぶぶん|ひこうかいがいしゃ|こじんゆにゅう|ペラまわす",
-    "privately operated\tしえい",
-    "privately owned\tマイカー|マイ・カー",
-    "privates\tまえをひらく",
-    "privation\tしんさん|きゅうぼう|こんく|とうたい|とうだい|たいぼう",
-    "privations\tこんくけつぼう|こんくきゅうぼう",
-    "privatisation\tみんえいか|ゆうせいみんえいか|ゆうびんみんえいか",
-    "privatization\tみんえいか|みんゆうか|ゆうせいみんえいかたんとうだいじん|ゆうせいじぎょうみんえいか",
-    "privatized\tゆうちょぎんこう|みんえいかきぎょう",
-    "privet\tねずみもち|ねずもち|ネズミモチ|いぼた|イボタ|トウネズミモチ|とうねずみもち",
-    "privilege\tとっけん|とくてん|けんり|ひとくとっけん|きょうじゅ|ぎいんとっけん|たいとうごめん|させていただく|とっけんぞくせいしょうめい|おやけん|とっけんしょうかく|けんげんしょうかく|しゅじんこうほせい",
-    "privilege rank\tきょうじゅ",
-    "privileged\tひんきゃく|ひんかく|とっけんかいきゅう|とっけんグループ|とっけんユーザ|とっけんめいれい|なかいま|エリートコース|エリート・コース",
-    "privileged guest\tひんきゃく|ひんかく",
-    "privileges\tぜんかんれいぐう|めいよはくじん",
-    "privy\tかわや|ないだいじん|ないどきん|ぎょめいぎょじ|すうみついん|おてもときん",
-    "privy seal\tないだいじん",
-    "prix\tグランプリ|グラン・プリ|グランプリレース|グランプリ・レース|プリフィックス|プリフィクス|プリ・フィックス|プリ・フィクス|たんそう|ジー・ピー|ジーピー",
-    "prize\tしょう|しょうひん|ほうしょう|けいひん|しょうよ|けんしょう|おしむ|とうとぶ|たっとぶ|ごほうび|ぎん|とうせん|じゅしょう|しょうきん|たいしょう|にゅうしょう|にゅうせん|じゅしょうしき|ふくしょう|ぞうてい",
   ],
 };

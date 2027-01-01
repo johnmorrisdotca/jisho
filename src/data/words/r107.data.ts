@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 108 of 320, from "こーんみ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 108 of 320, from "こーん". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,32 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "コーン\t\tC~g#mhwe\t¦(ice cream) cone\t¦(speaker) cone\t¦(traffic) cone",
+    "コーン\t\t#1pbj3\t¦corn¦maize",
+    "コーンインコーンこうぞう\tコーンインコーン構造\t#1pkb2\tgeol¦cone-in-cone structure",
+    "コーンウイスキー\t\t#196p4\t¦corn whiskey (whisky)",
+    "コーンウォールご\tコーンウォール語\t#1p7yf\t¦Cornish (language)",
+    "コーンオイル\t\t#1gvrk\t¦corn oil",
+    "コーングリッツ\t\t#1pbkq\t¦corn grits",
+    "コーンシロップ\t\t#mhwo\t¦corn syrup",
+    "コーンスターチ\t\tC~g#mhx8\t¦cornstarch¦corn starch¦cornflour",
+    "コーンスネーク\t\t#1gg8e\t¦corn snake (Pantherophis guttatus)¦red rat snake",
+    "コーンスノー\t\t#mhxi\t¦corn snow",
+    "コーンスピーカー\t\t#mhxs\t¦cone speaker",
+    "コーンスープ\t\t#mhwy\t¦corn soup",
+    "コーンズ\t\t#mhy2\t¦cones",
+    "コーンズ\t\t#1phoi\t¦corns",
+    "コーンちゃ\tコーン茶\t#1ooxz\t¦corn tea",
+    "コーンチャウダー\t\t#mhyc\t¦corn chowder",
+    "コーンビーフ\t\t#mkoo\tfood¦corned beef",
+    "コーンフラワー\t\t#1hms2\t¦corn flour¦maize flour",
+    "コーンフレーク\t\t#mhym\t¦corn flakes¦cornflakes",
+    "コーンフレークス\t\t#1pbj5\t¦corn flakes¦cornflakes",
+    "コーンブレット\t\t#1omwa\t¦corn bread",
+    "コーンブレッド\t\t#1omwa\t¦corn bread",
+    "コーンベルト\t\t#mhz6\t¦corn belt",
+    "コーンポタージュ\t\t#1oncc\tfood¦cream of corn soup",
+    "コーンポタージュスープ\t\t#1oncf\tfood¦cream of corn soup",
     "コーンミール\t\t#mhzg\t¦cornmeal¦corn meal",
     "コーンロウ\t\t#mlaw\t¦cornrows (hairstyle)",
     "コーンロー\t\t#mlaw\t¦cornrows (hairstyle)",
@@ -801,28 +827,14 @@ export const PIECE: WordsPiece = {
     "ござめ\t茣蓙目|ござ目\t#1pc90^01\t¦rush matting pattern (often on metal or coins)",
     "ござります\t御座ります|厶ります\tU#1cag6^02\tarch,pol,uk¦to be¦to exist\tarch,hon,uk¦to come¦to go¦to be (somewhere)",
     "ござる\t御座る\tgU#r87i^2\tpol,arch,uk¦to be\thon,arch,uk¦to come¦to go¦to be (somewhere)\thon,arch,uk¦to be (doing)",
-    "ござん\t五山\t#18vve\trare¦five most important temples of a region",
-    "ござんす\t御座んす\tU#1cagg^2\tabbr,uk,pol¦to be¦to exist\tabbr,uk,hon,arch¦to come¦to go¦to be (somewhere)",
-    "ごし\t越し\tC~n13#yzxs^0b\t¦across¦over¦beyond\t¦throughout (a period of time)¦for",
-    "ごし\t五指\t#r6m0\t¦the five fingers\t¦leading five¦top five",
-    "ごし\t互市\t#r724\t¦trade¦commerce",
-    "ごし\t語史|語誌|語志\t#10ah2^011\t¦etymological dictionary¦glossary¦thesaurus\t¦history of words",
-    "ごし\t腰\t#1ofdc^0b\t¦posture¦position¦pose",
-    "ごし\t語詞\t#1p0dp\tobs¦words¦speech¦expression",
-    "ごしうんどう\t五四運動|五・四運動\t#1oo50^01\t¦May Fourth Movement (anti-imperialist student demonstration in Beijing on May 4, 1919)",
-    "ごしき\t五色\t~m33#xu1q\t¦five colors (esp. red, blue, yellow, white and black)¦five colours\t¦many kinds¦varied\t¦melon¦gourd",
-    "ごしきあげ\t五色揚げ|五色揚\t#10aea^01\t¦mixed fried vegetables",
-    "ごしきせいがいいんこ\t五色青海鸚哥\tU#1aevy^2\tuk¦rainbow lorikeet (Trichoglossus haematodus)¦rainbow lory",
-    "ゴシキセイガイインコ\t\tU#1aevy\tuk¦rainbow lorikeet (Trichoglossus haematodus)¦rainbow lory",
-    "ごしきぜいがいいんこ\t五色青海鸚哥\tU#1aevy^2\tuk¦rainbow lorikeet (Trichoglossus haematodus)¦rainbow lory",
   ],
   senseTags: [
-    "74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 3cw 74 74 74 74 74,74,74 2o,w 76 74 74 74,3cw,3cw,3cw 74,3cw 74,74,78 74 74 74 74,74 76 74 74 cu8,cu8,cu8,cu8 74 74 74 74 3cw 74,74,3cw 3cw 3cw 74,74 74 3cw 74 74 74 74 9 74 3cw 74 3cw cv4 78 35t 3cw 74 74 74 74 74 j5s 74,74,74,3cw 74,74,74,sg 74,74 74 3cw,74,74 3cw,3cw 75 74,74 74 cxs 74 7k 74 74 j9c 74 74 7m 3cw 75 74 cu8 74 74 cu8 74 74 74 74 75 74 74,74,3cw 74 3cw 74 75 75 74 cxs,cxs 74 74 74 74 74 74 74 74 1 74 74 sg cxs,74 74 74 74 74 74,74",
-    "h cnk 75 75 74 75 cu8 75 1 78 74 75 cxs,cy0 3cw 74 79 75 3cw cu8 74 74 j9c 1,5 3cw 3cw 74 74 74 74 j9c 3cw 74 3cw 74 j5s 3cw 74 3cw 74 3cw 74 3cw 74 74 3cw 74 74 75 75 79 74 74 1 74 74,74,78 74 3cw 74,74 cu8 cxs cu8 j9c,74 3 3 j5s j5s 74 74 3cw mbk cu8 74 74 78 3cw 74 74 sg sg 75 78 g00 74 74 74 g3k cu8 74 3cw 3cw 75 74 75 79 75 75 75,74 cnk 74 78 74 cn4,cn4 j5t,74,3cw 75,75,6 75 j5s cu8 74 74 74 74 74 74 3cw 74 3cw 74 3cw 74 74 74 74 74 74 74 74 74 74",
-    "3cw 74 74 74 74 3cw 74 3cw 74 74 74 74 74 3cw 74 3cw 74 74 74 74 74 74 74 3 3 3 cxs 75 75 cu8 3cw 74 74 j9c,g3k 75 3cw 75 3cw 74 j5s 74 74 j5s 74 g g 74 3cw 75 j9c 74 74 75,75 74 74 5 3cw 74 74,74 cu8 sg 75 74 74 74 74 3cw cnk 74 74 74 g 7c j9c,1,3cx 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 7c 74 78 g g g 74 h 74 cxs,j5s 75 74,74 74 cu8 74 74 74,74 74 74 74 j5s 74 75 75 75,35t 3cw 3cw 74 74 75 75 74 74 74 74 j5s 74",
-    "74 74 75 3cx 1 74 75 74 74 3cw 75 74 75 1 74 74 74 2 74 1 1 74,3cw 1 j5s 74 74 74 74 cxs 75 75 3cw 75 75 74 74 74 74 j5s,j5s,mbk cu8,cu8 75,74 74 74 74,74 74 74 3cw 3cw 1 7k 74 74 cu8 74 cxs,cxs 74 74 74 g 74 cu8,cu8,cu8 74 74 cu8,cv4 j9c,j9c 74 cnk cqo 74,75 cnk 3cw sg sg j5s 80 3cw 74 74 74 74 cnk 74 3cw 74 74 mbk 74,74 3cw 74 g 74 74 74 74 74 74 74 74 74 80 3d0 3cw 3cw 74 74,3cw,3cw j9c 74 74 74 3cw 7c 75 74 75 74 3cw 74 74 74 74 sg 7k 3cw 1 7k g 74 cu8,3cw,1",
-    "74 74,74 74 3cw 74 3cw,3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 74,74 74 74 1 74 74 74 74,74 3cw 74 74 7k 74 74 74 74 74 j5s 74 7c 7c 3cw 3cw 78 78 78 80,80,1 g g 74 1 g,g 74,74 g g,g 3cw 74 74 3cw 74 74 74 g ea ea 74 80 cxs 3cw cnk cnk 74 74 3cw,3cw 3cw 74 cnk 74,3cw,74 74 74 74 74 74 2,74 74 74 74 75 74 75 7l 79 74 74 7k 74,74 74 75 74 75 74 2 ea ea 77 74 74 cxs 78 74 74 74 74 75 cug 74 75 3dc 1 9 74 74 74 74,3cw 2 h 75 74 74 74 3cw 3cw 74 le",
-    "le 74 75,74,74 74 74 75 cug 74 74 74 75 74 74 74 74 75 74 75 74 74 h 3cw 1,75 3cw 1,74 1 74 75 74,3cw 3cw 74 74 3cw,74 g3k,cxs g 3cw 3cw 74 74 74 74 74 74 74 74 ea ea 74 74,g h g h h 74 ea ea 74 3cw,3cw 74 3cw 74 3cw 78 3cw,3cw 74 74 3cw 74 74 3cw 1 74 g01 74 74 3cw 74 74 3cw,3cw cnk 74 74 74 3cw 74 74 74 3cw 74 74 74 74 3cw cu8 78 74,74 3cw 74 3cw 3cw 74 74 74 74 76 74 74 3cw 3cw 76 74 7e 7e 74 74 74 74 74 74 3cw,74 74 74 74,74 75 74 3cw 3cw 3cw",
-    "74 cxs 3cw 3cw 3cw 74 j5s 74 74 74 74 74,74 g 74 74,74 cro,cro,co4 3cw,3cw g,1g g,cn4,cn4 74 78,78 74 k,1g cqs,cro,co4 74 g,1g 74,74 74,74 74 74,74 74 78 74 74,1,74 74 74 74 74",
+    "74,74,74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 3cw 74 74 74 74 74,74,74 2o,w 76 74 74 74,3cw,3cw,3cw 74,3cw 74,74,78 74 74 74 74,74 76 74 74 cu8,cu8,cu8,cu8 74 74 74 74 3cw 74,74,3cw 3cw 3cw 74,74 74 3cw 74 74 74 74 9 74 3cw 74 3cw cv4 78 35t 3cw 74 74 74 74 74 j5s 74,74,74,3cw 74,74,74,sg 74,74 74 3cw,74,74 3cw,3cw 75 74,74 74 cxs 74 7k 74 74 j9c 74 74 7m 3cw 75 74 cu8 74 74 cu8 74 74 74 74 75 74",
+    "74,74,3cw 74 3cw 74 75 75 74 cxs,cxs 74 74 74 74 74 74 74 74 1 74 74 sg cxs,74 74 74 74 74 74,74 h cnk 75 75 74 75 cu8 75 1 78 74 75 cxs,cy0 3cw 74 79 75 3cw cu8 74 74 j9c 1,5 3cw 3cw 74 74 74 74 j9c 3cw 74 3cw 74 j5s 3cw 74 3cw 74 3cw 74 3cw 74 74 3cw 74 74 75 75 79 74 74 1 74 74,74,78 74 3cw 74,74 cu8 cxs cu8 j9c,74 3 3 j5s j5s 74 74 3cw mbk cu8 74 74 78 3cw 74 74 sg sg 75 78 g00 74 74 74 g3k cu8 74 3cw 3cw 75 74 75 79 75 75 75,74 cnk 74 78 74 cn4,cn4",
+    "j5t,74,3cw 75,75,6 75 j5s cu8 74 74 74 74 74 74 3cw 74 3cw 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 3cw 74 3cw 74 74 74 74 74 3cw 74 3cw 74 74 74 74 74 74 74 3 3 3 cxs 75 75 cu8 3cw 74 74 j9c,g3k 75 3cw 75 3cw 74 j5s 74 74 j5s 74 g g 74 3cw 75 j9c 74 74 75,75 74 74 5 3cw 74 74,74 cu8 sg 75 74 74 74 74 3cw cnk 74 74 74 g 7c j9c,1,3cx 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 7c 74 78 g g g 74 h 74 cxs,j5s 75",
+    "74,74 74 cu8 74 74 74,74 74 74 74 j5s 74 75 75 75,35t 3cw 3cw 74 74 75 75 74 74 74 74 j5s 74 74 74 75 3cx 1 74 75 74 74 3cw 75 74 75 1 74 74 74 2 74 1 1 74,3cw 1 j5s 74 74 74 74 cxs 75 75 3cw 75 75 74 74 74 74 j5s,j5s,mbk cu8,cu8 75,74 74 74 74,74 74 74 3cw 3cw 1 7k 74 74 cu8 74 cxs,cxs 74 74 74 g 74 cu8,cu8,cu8 74 74 cu8,cv4 j9c,j9c 74 cnk cqo 74,75 cnk 3cw sg sg j5s 80 3cw 74 74 74 74 cnk 74 3cw 74 74 mbk 74,74 3cw 74 g 74 74 74 74 74 74 74 74 74 80 3d0 3cw",
+    "3cw 74 74,3cw,3cw j9c 74 74 74 3cw 7c 75 74 75 74 3cw 74 74 74 74 sg 7k 3cw 1 7k g 74 cu8,3cw,1 74 74,74 74 3cw 74 3cw,3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 74,74 74 74 1 74 74 74 74,74 3cw 74 74 7k 74 74 74 74 74 j5s 74 7c 7c 3cw 3cw 78 78 78 80,80,1 g g 74 1 g,g 74,74 g g,g 3cw 74 74 3cw 74 74 74 g ea ea 74 80 cxs 3cw cnk cnk 74 74 3cw,3cw 3cw 74 cnk 74,3cw,74 74 74 74 74 74 2,74 74 74 74 75 74 75 7l 79 74 74 7k 74,74 74 75 74 75 74 2 ea ea 77 74 74 cxs",
+    "78 74 74 74 74 75 cug 74 75 3dc 1 9 74 74 74 74,3cw 2 h 75 74 74 74 3cw 3cw 74 le le 74 75,74,74 74 74 75 cug 74 74 74 75 74 74 74 74 75 74 75 74 74 h 3cw 1,75 3cw 1,74 1 74 75 74,3cw 3cw 74 74 3cw,74 g3k,cxs g 3cw 3cw 74 74 74 74 74 74 74 74 ea ea 74 74,g h g h h 74 ea ea 74 3cw,3cw 74 3cw 74 3cw 78 3cw,3cw 74 74 3cw 74 74 3cw 1 74 g01 74 74 3cw 74 74 3cw,3cw cnk 74 74 74 3cw 74 74 74 3cw 74 74 74 74 3cw cu8 78 74,74 3cw 74 3cw 3cw 74 74",
+    "74 74 76 74 74 3cw 3cw 76 74 7e 7e 74 74 74 74 74 74 3cw,74 74 74 74,74 75 74 3cw 3cw 3cw 74 cxs 3cw 3cw 3cw 74 j5s 74 74 74 74 74,74 g 74 74,74 cro,cro,co4 3cw,3cw g,1g g,cn4,cn4 74 78,78 74 k,1g cqs,cro,co4",
   ],
 };

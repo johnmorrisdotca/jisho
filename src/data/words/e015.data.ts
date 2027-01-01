@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 16 of 220, from "0pcs". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 16 of 220, from "0pcq". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0pcq2\tぼた餅|牡丹餅\tぼたもち\tn¦uk,food¦adzuki bean-covered mochi¦botamochi",
+    "0pcqc\t牡羊|雄羊\tおひつじ\tn¦¦ram (sheep)",
+    "0pcqm\t牡羊座|おひつじ座\tおひつじざ\tn¦astron¦Aries (constellation)¦the Ram",
+    "0pcqw\t牡蠣|牡蛎|蠣|硴\tかき|ぼれい~~牡蠣,牡蛎|カキ~~~!\tn¦uk¦oyster¦oyster shell",
+    "0pcrg\t乙\tおつ|オツ~~~!\tn¦¦(the) second (party, rank, etc.)¦B (grade)¦the latter¦甲・2\tadj-na¦¦stylish¦chic¦smart¦witty¦tasty\tadj-na¦¦strange¦quaint¦queer\texp¦abbr,sl¦thank you¦good job¦お疲れ様・1\texp¦abbr,sl¦see you¦goodbye¦goodnight¦お疲れ様・2",
+    "0pcrl\t乙\tきのと\tadj-na,n¦¦second in rank¦second sign of the Chinese calendar",
     "0pcsa\t乙子\tおとご\tn¦¦last child",
     "0pcsk\t乙巡\tおつじゅん\tn¦¦second-class cruiser",
     "0pct4\t乙女座|おとめ座\tおとめざ\tn¦astron¦Virgo (constellation)¦the Virgin",
@@ -240,7 +246,7 @@ export const PIECE: WordsPiece = {
     "0pem4\t下準備\tしたじゅんび\tn,vs,vt¦¦preparations¦preliminary arrangements¦spade work¦mise en place¦groundwork",
     "0peme\t下緒|下げ緒\tさげお\tn¦¦cord for attaching a sword scabbard tightly to the obi¦sword strap¦sword knot¦鞘・1",
     "0pemo\t下書\tげしょ\tn¦¦draft¦rough copy",
-    "0pemy\t下書き\tしたがき\tn,vs¦¦draft¦rough copy",
+    "0pemy\t下書き\tしたがき\tn,vs¦¦draft¦rough copy\tn,vs,vt¦¦preliminary sketch¦rough drawing",
     "0pen8\t下女\tげじょ\tn¦dated¦maidservant",
     "0peni\t下女下男\tげじょげなん\tn¦¦servants",
     "0pens\t下女中\tしもじょちゅう\tn¦¦kitchen maid",
@@ -1088,15 +1094,5 @@ export const PIECE: WordsPiece = {
     "0plfo\t火入れ\tひいれ\tn¦¦fire pan\tn¦¦heating\tn¦¦first lighting (e.g. furnace)¦firing (e.g. forest)¦kindling¦igniting\tn¦¦pasteurization",
     "0plfy\t火熱\tかねつ\tn¦¦heat (from a flame)",
     "0plg8\t火箸|火ばし~sK\tひばし\tn¦¦long metal chopsticks (for handling charcoal, esp. in a brazier)¦fire tongs",
-    "0plgi\t火鉢|火ばち~sK\tひばち\tn¦¦brazier¦hibachi",
-    "0plgs\t火付き|火つき~sK\tひつき\tn¦¦kindling a fire¦lighting a fire",
-    "0plh2\t火夫\tかふ\tn¦¦fireman¦stoker",
-    "0plhc\t火砲\tかほう\tn¦¦(large) gun¦artillery¦cannon",
-    "0plhm\t火木土\tかもくど\tn¦¦Tue-Thurs-Sat",
-    "0plhw\t火薬\tかやく\tn¦¦gunpowder¦powder",
-    "0pli6\t火遊び|火あそび~sK\tひあそび\tn,vs,vi¦¦playing with fire\tn,vs,vi¦id¦doing something dangerous¦playing with fire\tn,vs,vi¦¦playing around (with someone)¦flirting¦having an affair",
-    "0plig\t火曜\tかよう\tn¦¦Tuesday¦火曜日",
-    "0pliq\t火曜日\tかようび\tn,adv¦¦Tuesday",
-    "0plj0\t火力\tかりょく\tn¦¦heating power¦thermal power\tn¦mil¦firepower",
   ],
 };

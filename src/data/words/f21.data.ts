@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 22 of 70, from "台風銀". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 22 of 70, from "台風並". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "台風並み\tたいふうなみ",
+    "台風眼\tたいふうがん",
     "台風銀座\tたいふうぎんざ",
     "叱\tしっ",
     "叱り\tしかり",
@@ -1179,7 +1181,7 @@ export const PIECE: WordsPiece = {
     "同盟軍\tどうめいぐん",
     "同盟関係\tどうめいかんけい",
     "同相\tどうそう",
-    "同相写像\tどうしょうしゃぞう",
+    "同相写像\tどうそうしゃぞう",
     "同相分除去\tどうそうぶんじょきょ",
     "同相電圧\tどうそうでんあつ",
     "同省\tどうしょう",
@@ -2058,7 +2060,6 @@ export const PIECE: WordsPiece = {
     "吸啜反射\tきゅうてつはんしゃ",
     "吸器\tきゅうき",
     "吸塵\tきゅうじん",
-    "吸寄せる\tすいよせる",
     "吸引\tきゅういん",
     "吸引分娩\tきゅういんぶんべん",
     "吸引力\tきゅういんりょく",
@@ -2219,7 +2220,6 @@ export const PIECE: WordsPiece = {
     "吹寄せ\tふきよせ",
     "吹抜き\tふきぬき",
     "吹抜け\tふきぬけ",
-    "吹抜ける\tふきぬける",
     "吹抜屋台\tふきぬきやたい",
     "吹散らす\tふきちらす",
     "吹替\tふきかえ",

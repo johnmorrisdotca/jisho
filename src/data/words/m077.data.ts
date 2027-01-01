@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 78 of 173, from "indica". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 78 of 173, from "indiac". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "indiaca\tインディアカ",
+    "indian\tインディアン|インデアン|インドじん|はす|ハス|マヤ|りょう|インディアンサマー|インディアン・サマー|インディアンジュエリー|インディアン・ジュエリー|ギムネマ|ごたいよう|こはるびより|たんじゅうれつ|ほくべいどじん|うどんげ|いんめん|びゃくだん|ビャクダン",
+    "indian lotus\tはす|ハス",
+    "indian philosophy\tりょう",
+    "indian tribe\tマヤ",
+    "indiana\tインディアナ|インディ・ジョーンズ|インディアナ・ジョーンズ|インディジョーンズ|インディアナジョーンズ",
+    "indianapolis\tインディアナポリス|インジレース",
+    "indians\tインディアンス",
+    "indic\tインドごは|インドアーリアごは",
     "indica\tマンゴー|マンゴ|さるすべり|ひゃくじつこう|しび|サルスベリ|あきののげし|アキノノゲシ|きんばと|キンバト|おにねずみ|オニネズミ|しくんし|シクンシ|たつなみそう|タツナミソウ|おひしば|オヒシバ|しろかじき|シロカジキ",
     "indicate\tさししめす|しめす|かたる|ものがたる|つげる|さす|かえりてん|ぼうてん|ぎょばん|すていん|べ|ぺ|べえ|っぺ|べい|もがな|たいりょうばた|がな|がなあ|バミる",
     "indicate their\tかえりてん",
@@ -556,16 +565,5 @@ export const PIECE: WordsPiece = {
     "inheritance parent\tおやゆずり",
     "inheritance tax\tそうぞくぜい",
     "inherited\tせんぞでんらい|いひん|ほんりょう|ほんりょうあんど|かくとくけいしつ",
-    "inherited estate\tほんりょう",
-    "inherited item\tいひん",
-    "inheriting\tけんじとうしょうけいのぎ",
-    "inheritor\tあとつぎ|あととり",
-    "inhibiting\tよくししんごう",
-    "inhibition\tきんし|じゅんこうよくせい|ぎゃっこうよくせい",
-    "inhibitor\tぼうしざい|そがいざい|よくせいざい|プロテアーゼそがいざい|せんたくてきセロトニンさいとりこみそがいやく|セレギリン|たんさんだっすいこうそそがいやく|モノアミンさんかこうそそがいやく|かんげんこうそそがいざい",
-    "inhibitory\tよくせいせい|マクロファージゆうそうそしいんし",
-    "inhospitable\tはくぐう",
-    "inhospitality\tれいぐう",
-    "inhuman\tむきしつ|ひどう|ひにんげんてき|むどう|ぶどう|ぶとう|ごくあくひどう|ふどう|こくあく|ざんにんひどう",
   ],
 };

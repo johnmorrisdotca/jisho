@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 71 of 173, from "have th". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 71 of 173, from "have m". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,42 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "have made\tきめる|キメる|あつらえる",
+    "have mental\tやむ",
+    "have misgivings\tあやぶむ",
+    "have more\tかちこす",
+    "have much\tてこずる",
+    "have necessary\tそなわる",
+    "have never\tことがない",
+    "have no\tざるをえない|よくよく",
+    "have nothing\tきわめる",
+    "have occurred\tことがある",
+    "have own\tおしとおす",
+    "have person\tたずさえる",
+    "have pocket\tもらう",
+    "have poor\tもつれる",
+    "have premonition\tよかん",
+    "have problems\tかかえる",
+    "have protected\tかみかぜ|しんぷう|かむかぜ",
+    "have quality\tおびる",
+    "have quite\tよく",
+    "have ready\tまにあわせる|かまえる",
+    "have real\tじっかん",
+    "have reciprocal\tはねかえる",
+    "have refinement\tざれる",
+    "have repercussion\tはねかえる",
+    "have roots\tねざす",
+    "have rounded\tきちょうめん",
+    "have seat\tすわる",
+    "have send\tことづける",
+    "have sent\tとりよせる",
+    "have serious\tかかわる",
+    "have since\tそなえる",
+    "have staff\tかかえる",
+    "have stay\tとどめる",
+    "have stroke\tもうける",
+    "have tears\tなみだぐむ",
+    "have tendency\tやすい",
     "have thought\tいだく",
     "have top\tいただく",
     "have trace\tおびる",
@@ -709,21 +745,5 @@ export const PIECE: WordsPiece = {
     "helminthostachys\tみやこじまはなわらび|ミヤコジマハナワラビ",
     "helmsman\tだしゅ",
     "helobdella\tぬまびる|ヌマビル",
-    "heloderm\tどくとかげ|ドクトカゲ",
-    "heloderma\tどくとかげ|ドクトカゲ|アメリカどくとかげ|アメリカドクトカゲ",
-    "helogale\tコビトマングースぞく|ヒガシコビトマングース|コビトマングース",
-    "heloniopsis\tしょうじょうばかま|ショウジョウバカマ",
-    "helophyte\tしょうたくしょくぶつ",
-    "helostoma\tキッシンググラミー|キッシング・グラミー",
-    "help\tすくい|てだすけ|かいじょ|ちからぞえ|て|きょうりょく|おうえん|ほじょ|きゅうさい|しんぱい|せわ|ほさ|えんご|ぶにん|むにん|つのる|てつだい|たすけ|じじょ|かりる",
-    "help doing\tたまらない|ざるをえない",
-    "help each\tたすけあう",
-    "help etc\tもうしわけありません|もうしわけない|さしのべる",
-    "help feeling\tならない",
-    "help me\tよろしくおねがいします|よろしくおねがいいたします",
-    "help one\tこやし",
-    "help out\tすくう",
-    "help participation\tつのる",
-    "help up\tひきおこす",
   ],
 };

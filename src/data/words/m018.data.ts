@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 19 of 173, from "bistorta". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 19 of 173, from "bistor". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "bistort\tいぶきとらのお|イブキトラノオ|むかごとらのお|ムカゴトラノオ",
     "bistorta\tいぶきとらのお|イブキトラノオ|むかごとらのお|ムカゴトラノオ",
     "bistrigiceps\tこよしきり|コヨシキリ",
     "bistro\tビストロ",
@@ -367,7 +368,7 @@ export const PIECE: WordsPiece = {
     "bloated\tタポタポ|たぽたぽ",
     "bloatware\tブロートウエア|ブロートウェア",
     "blob\tブロッブ",
-    "bloc\tブロック|えんいき|きょうさんけん|きょうさんこっかぐん|じゆうせかい|メルコスール|メルコスル|ソれんけん|きゅうソれんけん|きゅうソれんけんしょこく|ひがしがわしょこく|けいざいけん|えいせいせいとう|ブロックけいざい|けいざいブロック|はんらんれんめい|はんりょくれんめい",
+    "bloc\tブロック|スターリングブロック|スターリング・ブロック|えんいき|きょうさんけん|きょうさんこっかぐん|じゆうせかい|メルコスール|メルコスル|ソれんけん|きゅうソれんけん|きゅうソれんけんしょこく|ひがしがわしょこく|けいざいけん|えいせいせいとう|ブロックけいざい|けいざいブロック|はんらんれんめい|はんりょくれんめい",
     "blochii\tオスジクロハギ|ダークサージャン|ダークサージョン|リングテールサージャンフィッシュ|リングテールサージョンフィッシュ|インドしゅもくざめ|インドシュモクザメ|ウィングヘッドシャーク|ウィングヘッド・シャーク",
     "block\tブロック|がいく|もくへん|まち|ころす|はん|ばん|とざす|つまらせる|ふうじる|と|いっちょう|アパート|コーポ|テナント|つぶす|ふさぐ|コピペ|こぴぺ|たちきる",
     "block e\tふうじる",
@@ -698,9 +699,5 @@ export const PIECE: WordsPiece = {
     "bocconcini\tボッコンチーニ",
     "bocho\tぼうちょうバス|ぼうちょうこうつう",
     "bock\tボックビール|ボック・ビール",
-    "bocourti\tバサ",
-    "boddhisatva\tしゃり|さり",
-    "bode's\tボーデのほうそく",
-    "bodhi\tぼだい|どうじょう|ぼだいじゅ|ボダイジュ|ぼだいどうじょう|じょうどうえ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 3 of 173, from "500 ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 3 of 173, from "500". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "500\tごひゃく|いお|しゃっきん|せいれいしていとし|ワンコイン|ごこ|ごひゃくえんだま|りょ|ワンコインタクシー|ワンコイン・タクシー|ワンコインべんとう|ロングかん|インジレース",
     "500 mark\tしゃっきん",
     "500m\tしんかいへいげん",
     "502\tりょう|なんせい",
@@ -795,10 +796,5 @@ export const PIECE: WordsPiece = {
     "academy etc\tいんちょう",
     "académie\tどくりつとけいしアカデミー",
     "acala\tふどう|ふどうみょうおう|ふどうそん|おふどうさん|ごだいみょうおう|はちだいみょうおう|ふどうのかなしばり|しつしつざ",
-    "acala wisdom\tふどう",
-    "acala's\tてんちげん",
-    "acanthamoeba\tアカントアメーバ",
-    "acanthaster\tおにひとで|オニヒトデ",
-    "acanthias\tあぶらつのざめ|アブラツノザメ|あぶらざめ|アブラザメ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 8 of 220, from "0n7d". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 8 of 220, from "0n79q". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0n79q\t\tディンギー\tn¦¦dinghy",
+    "0n7a0\t\tディンプル\tn¦¦dimple",
+    "0n7ak\t\tデイパック|デーパック|デイ・パック|デー・パック\tn¦¦day pack",
+    "0n7au\t\tデイベッド|デーベッド|デイ・ベッド|デー・ベッド|デイベット~sk\tn¦¦day bed",
+    "0n7be\t\tデインデート\tn¦¦day 'n' date (on a wristwatch)¦day and date",
+    "0n7bo\t\tデウス\tn¦¦God¦early Japanese Christian term¦lat~Deus",
+    "0n7by\t\tデオキシリボ|デオキシルボ~sk\tn¦¦deoxyribo (nucleic acid)",
+    "0n7c8\t\tデオドラント\tn¦¦deodorant",
+    "0n7cs\t\tデカダン\tadj-na¦¦decadent¦fre~décadent",
     "0n7d2\t\tデカダンス\tn¦¦decadence¦fre~décadence",
     "0n7dc\t\tデカルコマニー\tn¦¦transfer¦decalcomanie¦decalcomania¦fre~décalcomanie",
     "0n7dm\t\tデキャンタ|デカンタ|デキャンター|デカンター\tn¦¦decanter",
@@ -1228,13 +1237,5 @@ export const PIECE: WordsPiece = {
     "0nhvo\t\tハラハラ|はらはら\tvs,adv¦on-mim¦to feel anxious¦to feel nervous¦to be kept in suspense¦to feel excited¦to feel thrilled\tadv,adv-to¦on-mim¦fluttering down¦trickling down (e.g. tears)\tadv,adv-to¦on-mim¦hanging untidily (of hair)¦straggling",
     "0nhwi\t\tハリケーン|ハリケイン\tn¦¦hurricane",
     "0nhws\t\tハルマゲドン\tn¦¦Armageddon¦gre~Harmagedōn",
-    "0nhxc\t\tハレーション\tn¦¦halation (i.e. in photography, a halo-effect when additional light leaks out around the subject)",
-    "0nhxw\t\tハレルヤ|アレルヤ\tint¦Christn¦hallelujah",
-    "0nhy6\t\tハロー\tint¦¦hello",
-    "0nhyg\t\tハロウィン|ハロウィーン|ハローウィン~sk|ハローウィーン~sk\tn¦¦Halloween",
-    "0nhyq\t\tハロゲン\tn,adj-no¦¦halogen",
-    "0nhza\t\tハロン\tn¦¦halon",
-    "0nhzk\t布哇~ateji,rK\tハワイ\tn¦uk¦Hawaii¦Hawai'i",
-    "0nhzu\t\tハワイアンギター|ハワイアン・ギター\tn¦¦Hawaiian guitar¦steel guitar¦スチールギター",
   ],
 };

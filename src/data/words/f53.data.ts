@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 54 of 70, from "組紐". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 54 of 70, from "組立単". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "組立単位\tくみたてたんい",
+    "組立除法\tくみたてじょほう",
+    "組糸\tくみいと",
     "組紐\tくみひも",
     "組終端\tくみしゅうたん",
     "組織\tそしき|そしょく",
@@ -2872,6 +2875,7 @@ export const PIECE: WordsPiece = {
     "縫い包み\tぬいぐるみ",
     "縫い取り\tぬいとり",
     "縫い取る\tぬいとる",
+    "縫い合わす\tぬいあわす",
     "縫い合わせる\tぬいあわせる",
     "縫い揚げ\tぬいあげ",
     "縫い撮り\tぬいとり",
@@ -3134,9 +3138,5 @@ export const PIECE: WordsPiece = {
     "織工\tしょっこう|おりこう",
     "織布\tしょくふ",
     "織成す\tおりなす",
-    "織機\tしょっき|おりき",
-    "織物\tおりもの",
-    "織物の耳\tおりもののみみ",
-    "織物商\tおりものしょう",
   ],
 };

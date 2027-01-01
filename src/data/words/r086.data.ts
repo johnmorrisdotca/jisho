@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 87 of 320, from "けいあ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 87 of 320, from "けあ・わーく". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ケア・ワーク\t\t#1p44o\t¦care work",
+    "けい\t京\tC~n03#qfmw\t¦10^16¦10,000,000,000,000,000¦ten quadrillion",
+    "けい\t刑\tC~ni06#qs7e\t¦penalty¦sentence¦punishment",
+    "けい\t計\tC~ni07#qu36\t¦plan\t¦meter¦measuring device\t¦total (of)¦(in) total",
+    "けい\t軽\tC~n11#15xec^0b\t¦light (e.g. aircraft, truck)\tabbr¦light motor vehicle (up to 660cc and 64bhp)¦kei car",
+    "けい\t系\tC~n16#qta0\t¦system¦lineage¦group\tmath¦corollary\tgeol¦system (range of strata that correspond to a particular time period)\t¦(taxonomical) series",
+    "けい\t桂\t#15702\tabbr,shogi¦knight",
+    "けい\t径\t#179te^3\t¦diameter",
+    "けい\t敬\t#1aw52\t¦reverence¦respect",
+    "けい\t兄\t#1b6am\tfam,hon,male¦you\tfam,hon,male¦Mr¦Mister\t¦older brother¦elder brother",
+    "けい\t頃\t#1bduk\trare¦qing (Chinese unit of land area equal to 100 mu)",
+    "けい\t奎\t#1c6jc\tastron¦Chinese \"Legs\" constellation (one of the 28 mansions)",
+    "けい\t形\t#1cb7e^0b\t¦form\tabbr,gramm¦adjective¦i-adjective (in Japanese)",
+    "けい\t磬\t#1cdea\t¦sounding stone¦qing",
+    "けい\t罫\t#1chk0\t¦rule¦(ruled) line\t¦line (on a go board, shogi board, etc.)",
+    "ケイ\tＫ|ｋ\t#1jlm2^01\t¦K¦k\t¦kilo-\t¦kelvin\t¦karat (measure of purity of gold)¦carat",
+    "けい\t景\t#1l3qe^3\t¦vista¦view¦scene\t¦counter for scenes (in a play)",
+    "けい\t経\t#1okwc\t¦warp (weaving)\t¦longitude\t¦scripture¦sutra\t¦trans-",
+    "けい\t卿\t#1pa38\thon,male,arch¦you\thon,arch¦you",
     "けいあい\t敬愛\ts~m37#qt1y\t¦respect and affection¦love and respect",
     "けいあいだいがく\t敬愛大学\t#34cin\torganization¦Keiai University",
     "けいあん\t桂庵|慶庵|慶安\t#qt78^011\t¦agency for employing servants and arranging marriages (Edo period)¦mediator¦go-between\t¦flattery¦flatterer\t¦Keian era (1648.2.15-1652.9.18)",
@@ -650,7 +669,7 @@ export const PIECE: WordsPiece = {
     "けいしきじょう\t形式上\t#196s6\t¦in form¦ceremonial¦for form's sake",
     "けいしきだんらく\t形式段落\t#1ffke\t¦formal paragraph (in opposition to a logical paragraph)¦paragraph as defined by its formal elements (e.g. line break and initial indentation)",
     "けいしきち\t形式知\t#1a3me\t¦explicit knowledge",
-    "けいしきてき\t形式的\tnC~ni18#qsr4\t¦formal",
+    "けいしきてき\t形式的\tnC~ni18#qsr4\t¦formal\t¦perfunctory¦superficial¦done as a formality",
     "けいしきてきほうげん\t形式的法源\t#1fle4\t¦formal source of law",
     "けいしきテンパイ\t形式聴牌|形式テンパイ\t#1pf9r^01\tmahj¦yaku-less tenpai",
     "けいしきばった\t形式ばった|形式張った\t#1mg5g^01\t¦formal¦official¦ceremonious",
@@ -791,32 +810,14 @@ export const PIECE: WordsPiece = {
     "けいじてき\t経時的\tn#1cpc0\t¦chronological¦over time",
     "けいじどうしゃ\t軽自動車\tC~n13#yy5w\t¦light motor vehicle (up to 660cc and 64bhp)¦k-car¦kei car",
     "けいじどうしゃけんさきょうかい\t軽自動車検査協会\t#34eev\torganization¦Light Motor Vehicle Inspection Organization",
-    "けいじどうしゃぜい\t軽自動車税\t#16oww\t¦light vehicle tax",
-    "けいじドラマ\t刑事ドラマ\t#1ko1y\t¦police drama (television)¦detective drama",
-    "けいじはん\t刑事犯\t#qsag\t¦criminal offense¦criminal offence",
-    "けいじばつ\t刑事罰\t#1mg4c\tlaw¦criminal punishment¦criminal penalty",
-    "けいじばん\t掲示板\tC~i#qszq\t¦bulletin board¦display board¦notice board\tinternet¦electronic bulletin board¦BBS",
-    "けいじばんシステム\t掲示板システム\t#16ol8\t¦bulletin board system¦BBS",
-    "けいじひこく\t刑事被告\t#qsaq\t¦the accused",
-    "けいじひこくにん\t刑事被告人\t#qsb0\t¦accused¦defendant¦prisoner at the bar",
-    "けいじぶ\t刑事部\t#1pjyl\t¦criminal investigation department¦criminal investigation bureau",
-    "けいじほういん\t刑事法院\t#16gk2\t¦criminal court¦Crown Court (UK)",
-    "けいじほしょう\t刑事補償\t~m30#130we\t¦criminal indemnity",
-    "ケイジャン\t\t#1giy6\t¦Cajun",
-    "ケイジャンりょうり\tケイジャン料理\t#1ckru\t¦Cajun food",
-    "けいじゅ\t継受\t#1fkfe\t¦inheritance¦taking over (a business, property)",
-    "けいじゅう\t軽重\t~m38#znz2\t¦lightness and heaviness¦(relative) weight\t¦gravity¦(relative) importance",
-    "けいじゅん\t軽巡\t#1o31g\tabbr¦light cruiser",
-    "けいじゅんようかん\t軽巡洋艦\t#1o316\t¦light cruiser",
-    "けいじゆうせん\t経時優先\t#1ef1e\tcomp¦elapsed aging",
   ],
   senseTags: [
-    "j5s 74 74,74,74 74,74,74 74 75 cu8 74 3cw 74 74 74 cnk 74 74 74 74 74 74 74,74 j5s 74 j5s 74 cnk 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 1 74 74 3cw 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 o j5s,j5s,mbk 74 3cw 74 74 74 74 74 74 74 74 74 74 74 j9c,j9c,mf4 74 74,74 cu8 cu8 74 3cw j5s 75,75,cxs 74 74 74 74 74 74 74 cnk 74 74 74 74 74 74 74 74 74 74 j5s 74 74,74 74 74 1 3cw 74 74 74 74 74 74 75 74 74 3cw 74 1",
-    "74 3cw 74 74 3 74 3cw 3cw 74 cnk cnk cnk 3cw 74 3cw 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 74 cxs 74 3cw 3cw 78 3cw 3cw 74 74 74 74 3cw 74 74 3cw 74 74 j5s cu8 74,74,74 cu8,cu8 74 j9c cnk 3cw 74 74 74,74 cu8 74 74 74 3cw 3cw 74 74 75 75,75 74 3cw 74,74,74 74,74 74 74 74 cxs 74,74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 cxs 3cw 74 74 74 74 74,74 74 74 74,74,74 cu8 i",
-    "cu8 74 74 78 74 74 j5s 74 74 3cw 74 cnk 74 74 74 74 7k 3 2 k 74 74 j5s 75 7k 74 74 h 74 g 3cw,74 74 3 74 74 74 74 74,3cw 1 74 74 1 74 75 75 3cw 3cw cnk cnk cnk g 74 78 j9c 74 74 j5s 74 j5s 75 1 j5s 74,74 74 74,74 74,74 74 3cw 74 74 74 g 74 74 74 75 74 74 74 74 74,74 74 g 74 74 74 74 74 74 74 3cw 74 74 74 j5s,3cw 74 74 74 74 78,78 74 74 74 74 74 3cw 74 78 3cw 74 74 74 74,74 3cw 3cw 1,1,1 3cw 3cw 74 3cw 74 74 cnk j5s 3cw j5s,74 cxs cu8",
-    "74 74 78,78 74 j5s 8w 74 74,74 74,74,74,7c 74,74,74,7c 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 7k 3cw,3cw 74 74 3cw 74 74 74 j5s,j5s 74 74,1 3cw,7c 3cw 3cw 74 74 3cw 74 1 74,74 3cw 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 74 74 3cw 3 75 3cw 74 1 74 75 74 74 cnk 3cw 74 74 74 1 74 3cw 74,74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74,74",
-    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74,74 74 74 74 74 74 74 3cw,74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 1,1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 j5s 74 74 cxs 78 74 74 74 cu8 cu8 74,74 74 74 74,74,74,3cw 74 j9c 74 3cw 74 3cw 75 3cw 3cw 1 74",
-    "74 1 74 3cw 1 cqo 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74 3cw,3cw 3cw 74 1 75 3cw 74 74 74 74 74 74 3cw 74 74 cxs cu8 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 3cw 74 cu8 74 74 74 74 74 j5s 74 74 j5s g 74 74 j5s,3cw,mbk 74 74,74 75 75,74 74 75 74 74 75 cu8 3cw 74 74 74 74 74 74 7k 74 74 g cnk,cnk 74 74 74 74 74 75 j5s 74 74,78 74 74 74 74,75 j5s 74 j5s cxs j9c 3cw 74,1 74 74 74 3cx 74 3cw 74 74 3cw 74 cu8 74 74 74 74 74 3cw 74 3cw 1",
-    "3cx 74 3cw 3cw 74 74 74 3cw 3cw 74 76 1 74 74 74 74 74 3cw 74,74 74 74 74 74 74 74 74 74 74 74,74 74 74 3cw",
+    "74 74 74 74,74,sg sg,74 74,3cw,3cw,74 3cw 74 74 80,w,74 74 3cw sg,3cw 74 74,74 74,74,74,74 74,74 74,74,74,74 84,84 j5s 74 74,74,74 74,74,74 74 75 cu8 74 3cw 74 74 74 cnk 74 74 74 74 74 74 74,74 j5s 74 j5s 74 cnk 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 1 74 74 3cw 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 o j5s,j5s,mbk 74 3cw 74 74 74 74 74 74 74 74 74 74 74 j9c,j9c,mf4 74 74,74 cu8 cu8 74 3cw j5s 75,75,cxs 74 74 74 74 74 74 74 cnk 74 74 74 74 74 74 74 74 74 74",
+    "j5s 74 74,74 74 74 1 3cw 74 74 74 74 74 74 75 74 74 3cw 74 1 74 3cw 74 74 3 74 3cw 3cw 74 cnk cnk cnk 3cw 74 3cw 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 74 cxs 74 3cw 3cw 78 3cw 3cw 74 74 74 74 3cw 74 74 3cw 74 74 j5s cu8 74,74,74 cu8,cu8 74 j9c cnk 3cw 74 74 74,74 cu8 74 74 74 3cw 3cw 74 74 75 75,75 74 3cw 74,74,74 74,74 74 74 74 cxs 74,74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74 cxs 3cw 74 74 74 74 74,74 74 74 74,74,74 cu8 i cu8 74 74 78 74 74 j5s 74 74 3cw 74 cnk 74 74 74 74 7k 3 2 k 74 74 j5s 75 7k 74 74 h 74 g 3cw,74 74 3 74 74 74 74 74,3cw 1 74 74 1 74 75 75 3cw 3cw cnk cnk cnk g 74 78 j9c 74 74 j5s 74 j5s 75 1 j5s 74,74 74 74,74 74,74 74 3cw 74 74 74 g 74 74 74 75 74 74 74 74 74,74 74 g 74 74 74 74 74 74 74 3cw 74 74 74 j5s,3cw 74 74 74 74 78,78 74 74 74 74 74 3cw 74 78 3cw",
+    "74 74 74 74,74 3cw 3cw 1,1,1 3cw 3cw 74 3cw 74 74 cnk j5s 3cw j5s,74 cxs cu8 74 74 78,78 74 j5s 8w 74 74,74 74,74,74,7c 74,74,74,7c 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 7k 3cw,3cw 74 74 3cw 74 74 74 j5s,j5s 74 74,1 3cw,7c 3cw 3cw 74 74 3cw 74 1 74,74 3cw 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 74 74 3cw 3 75 3cw 74 1 74 75 74 74 cnk 3cw 74 74 74 1 74 3cw 74,74,74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74,74 74 74 74 74 74 74 3cw,74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 1,1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 j5s 74 74 cxs 78 74",
+    "74 74 cu8 cu8 74,74 74 74 74,74,74,3cw 74 j9c 74 3cw 74 3cw 75 3cw 3cw 1 74 74 1,1 74 3cw 1 cqo 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74 3cw,3cw 3cw 74 1 75 3cw 74 74 74 74 74 74 3cw 74 74 cxs cu8 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 3cw 74 cu8 74 74 74 74 74 j5s 74 74 j5s g 74 74 j5s,3cw,mbk 74 74,74 75 75,74 74 75 74 74 75 cu8 3cw 74 74 74 74 74 74 7k 74 74 g cnk,cnk 74 74 74 74 74 75 j5s 74 74,78 74 74 74 74,75 j5s 74 j5s cxs j9c 3cw 74,1 74",
+    "74 74 3cx 74 3cw 74 74 3cw 74 cu8 74 74 74 74 74 3cw 74 3cw 1 3cx 74 3cw 3cw 74 74 74 3cw 3cw 74 76 1 74 74",
   ],
 };

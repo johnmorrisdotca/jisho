@@ -9,7 +9,7 @@ import type { IndexManifest } from "../../words.types.ts";
  */
 export const EXTRA_INDEX_MANIFEST: IndexManifest = {
   source: "JMdict",
-  release: "2026-12-24",
+  release: "2027-01-01",
   meanings: {
     starts: ["", "clin", "follow ", "lic", "performed ", "stands "],
     load: [

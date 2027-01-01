@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 7 of 70, from "ゼロ空". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 7 of 70, from "ゼロ知". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ゼロ知識証明\tゼロちしきしょうめい",
     "ゼロ空間\tゼロくうかん",
     "ゼロ行列\tゼロぎょうれつ",
     "ゼロ評価\tゼロひょうか",
@@ -2276,6 +2277,5 @@ export const PIECE: WordsPiece = {
     "バライタ紙\tバライタし",
     "バラエティー番組\tバラエティーばんぐみ",
     "バラエティ番組\tバラエティばんぐみ",
-    "バラシンガ鹿\tバラシンガじか",
   ],
 };

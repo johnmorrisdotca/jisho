@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 74 of 173, from "hong ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 74 of 173, from "honeymoon ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "honeymoon period\tみつげつ",
+    "honeymooner\tハネムーナー|ハニムーナー",
+    "honeymouthed\tくちがうまい|くちのうまい",
+    "honeypot\tハニーポット",
+    "honeysuckle\tスイカズラ|すいかずら|ハスカップ|たにうつぎ|タニウツギ|つきぬきにんどう|ツキヌキニンドウ|くろみのうぐいすかぐら|クロミノウグイスカズラ|うぐいすかぐら|ウグイスカグラ",
+    "honeysuckles\tスイカズラか",
+    "honeytrap\tハニートラップ|ハニー・トラップ|ハニトラ",
+    "honeywell\tハネウエル",
+    "hong\tホンコン|とくべつく|ほんこんへんかん|とくべつぎょうせいく|ホンコンかぜ|いっこくにせいど|しゅせきほうかん|ホンコンドル|ホンコンじん|ちゅうかけん|あまがさかくめい|バウヒニア|しんかい|たなや|ほんこんかぎだいがく|ほんこんこうくう|ほんこんじょうしだいがく|ほんこんだいがく|ほんこんてんもんだい|ほんこんりこうだいがく",
     "hong kong\tホンコン|とくべつく",
     "honganji\tほんがんじは|いしやまがっせん|いしやませんそう",
     "hongkong\tツキチョウチョウウオ|ほんこんしゃんはいぎんこう",
@@ -79,7 +88,7 @@ export const PIECE: WordsPiece = {
     "hoof\tひづめ|ひずめ|ヒヅメ|ていきゅう|さくてい",
     "hoofed\tそうていじゅう",
     "hoofs\tつまおと",
-    "hook\tフック|ホック|はり|つめ|ひっかける|かぎ|かぎばり|ひっかけ|サビ|さび|ちゅうけい|さる|サル|かかり|カカリ|つりばり|オフフック|オフ・フック|フックボール|フック・ボール",
+    "hook\tフック|ホック|はり|つめ|ひっかける|かぎ|かぎばり|ひっかけ|サビ|さび|ちゅうけい|さる|サル|かかり|カカリ|くまで|つりばり|オフフック|オフ・フック|フックボール",
     "hook esp\tホック",
     "hook eye\tホック",
     "hook up\tちゅうけい",
@@ -735,14 +744,5 @@ export const PIECE: WordsPiece = {
     "humanities sciences\tぶんり",
     "humanities social\tぶんか|ぶんけい",
     "humanity\tじんどう|にんどう|にんじょう|にんげんせい|じんぶん|じんもん|じんるい|ヒューマニティー|ヒューマニティ|にんげんあい|ひがん|じんぎ|ひとなみ|じげん|じがん|じんどうにたいするつみ|じょうぎ|じんどうはんざい|ぎりにんじょう|じんぎちゅうこう",
-    "humanity justice\tじんぎ",
-    "humanity's\tしたん",
-    "humanization\tヒューマニゼーション|にんげんか",
-    "humanlike\tヒューマンライク",
-    "humanly\tじんじ|じんじをつくす",
-    "humanly possible\tじんじ",
-    "humanoid\tヒューマノイド|にんげんがた|ひとがたロボット|ぶきみのたに|オーク",
-    "humanoids\tちていじん",
-    "humans\tしんじん|どうぶつ|ばいばい|すむ|ひとじらみ|ヒトジラミ|せっし|じんちくむがい|じっていほう|じんちくきょうつうかんせんしょう|ズーノーシス|じんじゅうきょうつうかんせんしょう|どうぶつゆらいかんせんしょう|しんじんるい|きゅうきょう|こうかん|ゲルトナーきん|アフリカたんいつきげんせつ|ヒトあか|ヒトじょうか",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 81 of 173, from "investiture ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 81 of 173, from "investigation t". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "investigation tax\tささつ",
+    "investigational\tちけんやく",
+    "investigations\tそうさ",
+    "investigative\tけんとういいんかい|ちょうさほう|ちょうさほうどう",
+    "investigator\tそうさかん|たんてい|たんきゅうしゃ|ちょうさいん|そうさいん|とりしらべかん|しんもんかん|けんし|たんさくしゃ|けんしょう|しゅさ|けんきゅうせきにんしゃ|そうさしゅにん|おとりそうさかん|きょうじゅつちょうしょ|きょうじゅつろくしゅしょ",
+    "investigator etc\tけんしょう",
+    "investing\tじことうし|カントリーリスク|カントリー・リスク|しんにんしき|かいげんくよう|チャイナリスク|チャイナ・リスク|りしょくしょうほう|インパクトとうし|かぶクラ",
+    "investiture\tにんかん|じょい|じょにん|にんめいしき|りったいし|さくりつ|さくりゅう|りったいししき|にんしょうしき",
     "investiture crown\tりったいし",
     "investment\tとうし|しゅっし|うんてん|とうにゅう|とうか|インベストメント|もうけづくで|とうけつ|りまわり|がいし|げんぶつ|とうしん|まんき|とうししんたく|ざいせいとうゆうし|そそぎこむ|とうゆうし|パフォーマンス|やけど|インベストメントアナリスト",
     "investment etc\tげんぶつ|パフォーマンス",
@@ -329,7 +337,7 @@ export const PIECE: WordsPiece = {
     "islamism\tイスラムしゅぎ|イスラームしゅぎ|イスラムかげきは|イスラームかげきは|はんイスラムしゅぎ",
     "islamist\tヒズボラ|ヒズボッラー|フーシ|ジェマーイスラミア|ジェマー・イスラミア|ヘズボラ",
     "islamiyah\tジェマーイスラミア|ジェマー・イスラミア",
-    "islamophobia\tイスラムきょうふしょう",
+    "islamophobia\tイスラムきょうふしょう|イスラムヘイト|イスラム・ヘイト",
     "island\tしま|とうない|ほんとう|アイランド|とう|シマ|ほっかいどう|なかじま|こじま|しょうとう|おじま|しまね|しまぐに|とうごく|りとう|ぐんとう|カナリア|カナリヤ|ビキニ|ことう",
     "island canary\tカナリア|カナリヤ",
     "island country\tしまぐに|とうごく|しまね",
@@ -377,7 +385,7 @@ export const PIECE: WordsPiece = {
     "isogomphodon\tツバクロザメぞく|ツバクロザメ",
     "isogonic\tとうへんかくせん",
     "isokinetics\tアイソキネティックス",
-    "isolate\tへだてる|アイソレート|こりつがいねん|アイソレイト|どくりつしたげんご",
+    "isolate\tへだてる|アイソレート|こりつがいねん|アイソレイト|こりつしたげんご",
     "isolated\tえんかく|ポツリ|ポツン|ぽつり|ぽつん|ぽっつり|ポッツリ|かいぜん|けつぜん|りとう|ことう|いっけんや|こぐん|ぜっとう|りざん|こりつむえん|めんしんこうぞう|ぜつえんぞうふくき|ひぜつえんぞうふくき|こるい",
     "isolated house\tいっけんや",
     "isolated island\tりとう|ことう",
@@ -486,13 +494,14 @@ export const PIECE: WordsPiece = {
     "it'd\tといい",
     "it'd good\tといい",
     "it'll\tとんでもはっぷん|とんでもハップン",
-    "it's\tひさしぶり|おりから|にも|すみません|しばらく|しかたない|しょうがない|しようがない|ただいま|もうしわけありません|となると|どうしようもない|ちゃう|おひさしぶり|はじまらない|もうしわけない|あとのまつり|しかたがない|まだまだこれから|いちひめにたろう",
+    "it's\tひさしぶり|おりから|にも|すみません|しばらく|しかたない|しょうがない|しようがない|ただいま|もうしわけありません|となると|なんの|どうしようもない|ちゃう|おひさしぶり|はじまらない|もうしわけない|あとのまつり|しかたがない|まだまだこれから",
     "it's been\tひさしぶり|しばらく|おひさしぶり",
     "it's case\tとなると",
     "it's inexcusable\tもうしわけありません|もうしわけない",
     "it's me\tただいま",
     "it's no\tしかたない|しょうがない|しようがない|どうしようもない|はじまらない|しかたがない",
     "it's not\tにも|ちゃう|まだまだこれから",
+    "it's nothing\tなんの",
     "it's time\tおりから",
     "it's too\tすみません|あとのまつり",
     "it's true\tとなると",
@@ -671,15 +680,5 @@ export const PIECE: WordsPiece = {
     "jabulani\tジャブラニ",
     "jacana\tれんかく|レンカク",
     "jacaranda\tジャカランダ",
-    "jacchus\tマーモセット|きぬざる|キヌザル",
-    "jack\tジャッキ|ジャック|じゅういち|アジ|あじ|やおや|ひのたま|ユニオンジャック|ユニオン・ジャック|なんでもや|きようびんぼう|ひゃくげい|ハンドリフト|まむしぐさ|マムシグサ|てんなんしょう|テンナンショウ|たげいはむげい|まあじ|マアジ",
-    "jack all\tやおや",
-    "jack mackerel\tアジ|あじ",
-    "jack o\tひのたま",
-    "jackal\tジャッカル|よこすじジャッカル|せぐろジャッカル|きんいろジャッカル|アビシニアジャッカル|シミエンジャッカル|シメニアジャッカル",
-    "jackass\tジャッカス",
-    "jackdaw\tにしこくまるがらす|ニシコクマルガラス|こくまるがらす|コクマルガラス",
-    "jacked\tジャッキアップ|ジャッキ・アップ",
-    "jacket\tジャケット|ジャケツ|うわぎ|じょうい|ジャンパー|ジャンパ|ジャンバー|ダストカバー|ダスト・カバー|カバー|カヴァー|コピー|スペンサージャケット|スペンサー・ジャケット|パーカー|パーカ|そで|ウインドブレーカー|ウィンドブレーカー|ちゃんちゃんこ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 24 of 173, from "cabinet secretary". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 24 of 173, from "cabine". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "cabinet\tないかく|かくない|キャビネット|きょうたい|たんす|タンス|かくのうばこ|かくりょう|かくぎ|かんぼうちょうかん|そうり|だいじん|せいれい|そかく|そうりだいじん|にゅうかく|こうてつ|かげのないかく|ないかくほうせいきょく|ないかくかんぼう",
+    "cabinet arcade\tきょうたい",
+    "cabinet government\tないかく|そうり|そうりだいじん",
+    "cabinet legislation\tないかくほうせいきょく|ほうせいきょく",
+    "cabinet meeting\tかくぎ",
+    "cabinet minister\tだいじん|こくむだいじん",
+    "cabinet ministers\tかくりょう",
+    "cabinet office\tないかくふ",
+    "cabinet order\tせいれい",
+    "cabinet secretariat\tないかくかんぼう",
     "cabinet secretary\tかんぼうちょうかん|ないかくかんぼうちょうかん",
     "cabinetmaker\tさしものし|ししょう",
     "cabinetwork\tさしもの",
@@ -29,7 +39,7 @@ export const PIECE: WordsPiece = {
     "cabtyre\tキャブタイヤケーブル|キャブタイヤ・ケーブル",
     "cacajao\tウアカリ",
     "cacao\tカカオ|カカオマス|カカオ・マス|カカオまめ|クレームドカカオ|クレーム・ド・カカオ|カカオニブ|カカオ・ニブ|カカオし",
-    "cacatua\tきばたん|おおばたん|オオバタン|こばたん|コバタン|くるまさかおうむ|くるまさオウム|かクルマサカオウム",
+    "cacatua\tきばたん|おおばたん|オオバタン|こばたん|コバタン|くるまさかおうむ|くるまさかオウム|クルマサカオウム",
     "cachaça\tカシャッサ|カシャーサ|ピンガ",
     "cache\tキャッシュ|かくしばしょ|アクティブキャッシュ|アクティブ・キャッシュ|アセンブリキャッシュ|アセンブリ・キャッシュ|オンチップキャッシュ|オンチップ・キャッシュ|キャッシュコントローラ|キャッシュ・コントローラ|キャッシュディスク|キャッシュ・ディスク|キャッシュファイル|キャッシュ・ファイル|キャッシュプラグイン|キャッシュ・プラグイン|キャッシュメモリ|キャッシュメモリー|キャッシュ・メモリ|キャッシュ・メモリー",
     "cachexia\tあくえきしつ",
@@ -623,17 +633,5 @@ export const PIECE: WordsPiece = {
     "cannot go\tいけません",
     "cannot help\tならない|たまらない|ざるをえない",
     "cannot helped\tやむをえない|どうしようもない|しかたない|しょうがない|しようがない|しかたがない|よくよく",
-    "cannot possibly\tどうして|しょせん|とうてい",
-    "cannot put\tかなわない",
-    "cannot recover\tうちのめす",
-    "cannot retracted\tいいがかり",
-    "cannot seen\tめかくし",
-    "cannot stand\tかなわない",
-    "cannot swim\tとっくり|とくり",
-    "cannot take\tいいがかり",
-    "cannula\tカニューレ",
-    "canoe\tカヌー|カナディアンカヌー|カナディアン・カヌー|ペーロン|りゅうしゅう|くりふね|くりぶね|まるきぶね|ピローグ|そらとぶカヌー",
-    "canoeing\tカヌーきょうぎ|カヌーイング|カヌイング|ジェーストローク|シーストローク|ひきストローク|ワイルドウォーター|ワイルドウオーター|シー・ストローク|ワイルド・ウォーター",
-    "canoeist\tカヌーイスト|カヌイスト",
   ],
 };

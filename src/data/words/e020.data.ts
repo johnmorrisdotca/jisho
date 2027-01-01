@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 21 of 220, from "0qi7y". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 21 of 220, from "0qi5g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0qi5g\t強要\tきょうよう\tn,vs,vt¦¦coercion¦extortion¦compulsion¦force",
+    "0qi5q\t強欲|強慾~rK\tごうよく\tadj-na,n¦¦greedy¦avaricious¦rapacious¦insatiable",
+    "0qi60\t強力\tきょうりょく\tadj-na,n¦¦powerful¦strong",
+    "0qi6a\t強力粉\tきょうりきこ\tn¦¦bread flour (high gluten)¦strong flour¦hard flour",
+    "0qi6k\t強烈\tきょうれつ\tadj-na,n¦¦strong¦intense¦severe",
+    "0qi6u\t怯える|脅える|悸える~sK\tおびえる\tv1,vi¦¦to become frightened¦to be frightened (of)¦to be scared (of)",
+    "0qi74\t怯む\tひるむ\tv5m,vi¦uk¦to falter¦to flinch (from)¦to recoil (from)¦to quail (at)¦to be intimidated¦to feel daunted¦to be discouraged¦to hesitate",
+    "0qi7e\t恐らく\tおそらく\tadv¦uk¦probably¦(most) likely¦in all likelihood¦I suspect¦I dare say¦I'm afraid¦oft. used when predicting a negative outcome",
+    "0qi7o\t恐れ|怖れ~rK|虞~rK|畏れ~rK|虞れ~sK\tおそれ\tn¦¦fear¦horror¦anxiety¦concern¦uneasiness¦reverence\tn¦uk¦risk¦danger¦likelihood¦fear\tn¦¦awe¦reverence",
     "0qi7y\t恐れおののく|恐れ戦く|恐れ慄く~rK|畏れおののく~sK|畏れ慄く~sK|畏れ戦く~sK\tおそれおののく\tv5k,vi¦¦to tremble with fear",
     "0qi88\t恐れ入る|畏れ入る~rK|恐れいる~sK\tおそれいる\tv5r,vi¦¦to be sorry¦to beg someone's pardon¦to feel small\tv5r,vi¦¦to be much obliged¦to be grateful¦to be thankful\tv5r,vi¦¦to be amazed¦to be greatly impressed¦to admire\tv5r,vi¦¦to be dumbfounded¦to be confounded¦to be stunned¦to be fed up (with)¦to be defeated¦to be beaten",
     "0qi8i\t恐ろしい|怖ろしい~rK|畏ろしい~sK\tおそろしい\tadj-i¦¦terrible¦dreadful¦terrifying¦frightening\tadj-i¦¦surprising¦startling¦tremendous¦amazing¦恐ろしい¦often as 恐ろしく",
@@ -598,7 +607,7 @@ export const PIECE: WordsPiece = {
     "0qmyi\t金欠\tきんけつ\tn¦col¦having no money¦lack of money",
     "0qmys\t金券\tきんけん\tn¦¦gold certificate\tn¦¦tradeable coupon redeemable for goods or services",
     "0qmz2\t金権政治\tきんけんせいじ\tn¦¦money politics¦plutocracy",
-    "0qmzc\t金言\tきんげん\tn,adj-no¦¦wise saying¦maxim",
+    "0qmzc\t金言\tきんげん\tn,adj-no¦¦wise saying¦maxim\tn¦Buddh¦words of the Buddha",
     "0qmzm\t金庫\tきんこ\tn¦¦safe¦strongbox¦cashbox¦vault¦strongroom\tn¦¦depository¦cash office¦treasury¦provider of funds",
     "0qmzw\t金鉱地\tきんこうち\tn¦¦gold field¦goldfield",
     "0qn06\t金高\tきんだか\tn¦¦sum",
@@ -977,7 +986,7 @@ export const PIECE: WordsPiece = {
     "0qq26\t凹み|窪み\tくぼみ|へこみ~~凹み\tn¦¦hollow¦cavity¦dent¦depression",
     "0qq2g\t窪む|凹む\tくぼむ\tv5m,vi¦¦to cave in¦to become depressed¦to sink",
     "0qq2q\t熊\tくま|クマ~~~!\tn¦¦bear (any mammal of family Ursidae)",
-    "0qq30\t熊手\tくまで\tn¦¦rake¦fork¦bamboo rake",
+    "0qq30\t熊手\tくまで\tn¦¦rake¦fork¦bamboo rake\tn¦¦decorated lucky rake (esp. sold at shrine festivals)\tn¦¦long-handled grappling hook",
     "0qq3a\t熊本県|熊本縣~sK\tくまもとけん\tn¦¦Kumamoto Prefecture (Kyūshū)",
     "0qq3k\t栗\tくり|クリ~~~!\tn¦uk¦Japanese chestnut (Castanea crenata)",
     "0qq3u\t栗鼠\tりす|リス~~~!\tn¦uk¦squirrel (any mammal of family Sciuridae)\tn¦uk¦Japanese squirrel (Sciurus lis)¦日本栗鼠",
@@ -986,12 +995,5 @@ export const PIECE: WordsPiece = {
     "0qq4o\t繰り延べ|繰延べ\tくりのべ\tn¦¦postponement",
     "0qq4y\t繰り延べる|繰延べる\tくりのべる\tv1,vt¦¦to postpone¦to defer¦to reschedule",
     "0qq58\t繰り下げる|繰下げる~sK\tくりさげる\tv1,vt¦¦to defer¦to postpone¦to move down\tv1,vt¦math¦to borrow (from the next place in subtraction)",
-    "0qq5i\t繰り広げる|繰広げる|繰り拡げる~sK|繰拡げる~sK\tくりひろげる\tv1,vt¦¦to unfold¦to unroll¦to open",
-    "0qq5s\t繰り合わす|繰合わす\tくりあわす\tv5s¦¦to make time¦to arrange matters",
-    "0qq62\t繰り込み|繰込み\tくりこみ\tn¦uk,physics¦renormalisation¦renormalization",
-    "0qq6c\t繰り込み群|繰込み群\tくりこみぐん\tn¦physics¦renormalisation group¦renormalization group",
-    "0qq6m\t繰り出す|繰出す|くり出す~sK\tくりだす\tv5s,vt¦¦to draw (a thread)¦to let out (e.g. a rope)\tv5s,vi¦¦to head out as a group¦to set out in large numbers¦to flock¦to sally forth\tv5s,vt¦¦to send out one after another¦to dispatch\tv5s,vt¦¦to lunge (a spear)¦to unleash (a punch)",
-    "0qq6w\t繰り上げる|繰上げる\tくりあげる\tv1,vt¦¦to move up¦to advance\tv1,vt¦math¦to carry (a digit to the next place in addition)¦to round up",
-    "0qq76\t繰り返し|くり返し~sK|繰返し~sK|繰りかえし~sK\tくりかえし\tn¦¦repetition¦repeat¦reiteration¦iteration¦refrain¦cycle\tadv¦¦repeatedly¦again and again¦continually¦persistently",
   ],
 };

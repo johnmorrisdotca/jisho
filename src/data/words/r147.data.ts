@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 148 of 320, from "じょせいと". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 148 of 320, from "じょせいけいさ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "じょせいけいさつかん\t女性警察官\t#1cm6o\t¦policewoman",
+    "じょせいけんお\t女性嫌悪\t#1binm\t¦misogyny",
+    "じょせいこうほ\t女性候補\t#16rho\t¦female candidate",
+    "じょせいご\t女性語\t#1a0tk\t¦female language¦feminine expression",
+    "じょせいさいし\t女性祭司\t#1jzbe\trare¦priestess",
+    "じょせいさべつ\t女性差別\t#su0w\t¦discrimination against women¦sexism",
+    "じょせいさんせいけん\t女性参政権\t#1a0ya\t¦women's suffrage",
+    "じょせいざいだん\t女性財団\t#371lj\torganization¦Women's Foundation",
+    "じょせいし\t女性史\t#1l4b8\t¦women's history¦history of women",
+    "じょせいし\t女性誌\t#1o5v4\t¦women's magazine",
+    "じょせいしゅうかんし\t女性週刊誌\t#1p60o\t¦women's weekly magazine",
+    "じょせいじつぎょうか\t女性実業家\t#1l1uc\t¦businesswoman",
+    "じょせいじょうい\t女性上位\t#1a0tu\t¦female dominance¦female supremacy",
+    "じょせいせい\t女性性\t#1nw0e\t¦femininity",
+    "じょせいせんようしゃ\t女性専用車\t#1ouhr\t¦women-only carriage (e.g. on a train)",
+    "じょせいせんようしゃりょう\t女性専用車両\t#1bsfk\t¦women-only carriage (e.g. on a train)",
+    "じょせいぞう\t女性像\t#su16\t¦female image",
+    "じょせいだんたい\t女性団体\t#1c2p0\t¦women's organization¦women's group¦women's movement",
+    "じょせいてき\t女性的\tnC~mi42#yi94\t¦feminine¦effeminate",
+    "じょせいてんのう\t女性天皇\t#19ore\t¦female emperor (of Japan)",
     "じょせいと\t女生徒\t#14fgo\t¦girl student¦schoolgirl",
     "じょせいどうせいあいしゃ\t女性同性愛者\t#1hym6\t¦lesbian",
     "じょせいのかいほう\t女性の解放\t#3f2v8\twork¦The Subjection of Women (book by JS Mill)",
@@ -592,7 +612,7 @@ export const PIECE: WordsPiece = {
     "じんこうちのうげんご\t人工知能言語\t#1mq4w\t¦artificial intelligence language¦AI language",
     "じんこうちゅうぜつ\t人工中絶\t#1a0ng\tabbr,med¦induced abortion",
     "じんこうちょうさ\t人口調査\t#tb1e\t¦census",
-    "じんこうちょうちのう\t人工超知能\t#1pge8\tcomp¦artificial super intelligence¦ASI",
+    "じんこうちょうちのう\t人工超知能\t#1pge8\tcomp¦artificial superintelligence¦ASI",
     "じんこうてき\t人工的\tnC~n18#tb8m\t¦artificial¦unnatural",
     "じんこうてんかん\t人口転換\t#1ot7k\t¦demographic transition",
     "じんこうとう\t人工島\t#1n3du\t¦artificial island¦man-made island",
@@ -809,31 +829,14 @@ export const PIECE: WordsPiece = {
     "じんせい\t仁政\t#tcxg\t¦benevolent rule",
     "じんせい\t蔘精\t#1arlq\t¦ginseng extract",
     "じんせい\t靱性|靭性|じん性\t#1g3e6^011\t¦toughness (of a material)¦tenacity¦fracture toughness",
-    "じんせいあんないらん\t人生案内欄\t#tbuu\t¦personal-question column",
-    "じんせいいきにかんず\t人生意気に感ず\t#1fu18\tproverb¦heart is won by heart",
-    "じんせいいちどきり\t人生一度きり|人生一度切り\t#1oxnf^01\tproverb¦you only live once¦you only have one life",
-    "じんせいオワタ\t人生オワタ\t#1ot52\tnet-sl¦(my) life is over",
-    "じんせいかん\t人生観\tC~n20#tbv4\t¦one's view of life¦attitude toward life¦outlook",
-    "じんせいきろく\t人生記録\t#tbve\t¦human document",
-    "じんせいくん\t人生訓\t#1pl0x\t¦words to live by¦precepts for living¦principles of life",
-    "じんせいけいけん\t人生経験\t#1pd1n\t¦life experience",
-    "じんせいゲーム\t人生ゲーム\t#3f1n6\tproduct¦Life (board game)",
-    "じんせいこうろ\t人生航路\t#113fk\t¦the path of one's life",
-    "じんせいこうろ\t人生行路\t#17jhg\tyoji¦journey of life",
-    "じんせいこうろかたし\t人生行路難し\t#1fu1s\tproverb¦life is not easy¦life is hard",
-    "じんせいさいあく\t人生最悪\t#tbvo\t¦worst ... of one's life",
-    "じんせいさいりょう\t人生最良\t#1kbw6\t¦best ... of one's life",
-    "じんせいせっけい\t人生設計\ts#1kobo\t¦life plan¦plan for one's life¦planning one's life",
-    "じんせいそうだん\t人生相談\t#1bym2\t¦counselling service (counseling)¦life matters advice service",
-    "じんせいそうだんらん\t人生相談欄\t#1bymc\t¦advice column¦agony aunt column",
   ],
   senseTags: [
-    "74 74 74 74 74 74 74 74 74 3cw 75 74 1 74 74 cu8,cu8 g00 74 74 j9c 74 j5s 74 74 74 74 3cw 3cw 74 cu8 j9c cxs cxs j9c 3cw g3k cu8 7c 74 74 74 3cw 7c 74 74 3cw 74 cxs 74 78,84 j9c 74 74 3cw 78 j5s,j5s 74 74 74 cxs 75,74 74 74,74 74,74 cqo 74,74 74 cu8 74 74 74 3cw,3cw j5s 74 74,74 74 7k 3cw 3cw j5s 3cw cu8 3cw 74 74,3cw 3cw 74 74 74 74 74 74,74 74 3cx 3cw 74 74 cu8 74 cu8 cxs 74 74,3cw 3cw 74 74 3cw 74 3cw cxs 3cw 74 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 74 74 3cw",
-    "74 3cw 74 3cw 3cw 74 3cw 74 74 3cw cu8 3cw 74,3cw 74 75 cxs 74 3cw j5s 74,74 j9c 74 74 74 7k 74 74 ea ea 74 74 74 74 74 74 cxs g 74 74 cn4,cn4 74 74 74 74 74 74 74,74 74,74 74 3cw 74 74 74 3cw,74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 74 3cw 3cw 74,7c,7c 2 74 3cw 7c 74 74 3cw cnk,cnk iyo 74 74 74 74 74,74,74 j5s,j5t 75,3cw 74 3cw 3cw 3cw cu8 75 ea,d1e,ea,ea ea,d1e,ea,ea 74 74 74 74 ea,ea,ea ea,ea,ea ea,ea,ea cxt 74,3cw cxs 74 3cw 3cw 74 3cw",
-    "3cw 74 74 3cw 3cw 3cw 74 74 1 3cw 3cw 74 74 74 74 74 74 74 74 74,74,75 3cw j5s 74 74 75,3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 74 74 3cw 74 74 75 74,74 74 74 74 74 74 74 1 74 3cw,74 cqo 7c 74 74 74 74 3cw 74 3cw 74 74 74 ea ea cnk cnk ea 74 ea ea cnk 74 74 74 3cw ea,ea ea,ea cns ea ea ea j5s ea ea ea ea cqw cqw cxs ea ea ea cnk 74,74,74,3cw 74 sg,sg,sg 74,74,74,74 74 74 74 3cw,74,74 74 74,74 74 74 74 74 74,74 74 74 75 74 74 74 1 3cw 3cw 74 74",
-    "74 74 74 74 cu8 74 74 3cw 3cw 3cw 3cw 74,74 74,74 3cw 74 74 74,74 74 74 74 74 74 3cw,74 3cw 74,3cw,3cw,3cw j5s 74 74 74 74 74 3cw 74 74 1 74 74 g 74 g 74 75,75,7d 74 74 74,74,74 74 74,74 74 3cw cu8 74 74 74 74,74 74 74,74,74,74 74,74 74 cxs,cuc 3cw 78,3cw 78 3cw,74 74 74 3cw,3cw 3cw 74 74 74 74 74 74 74 74 cnk 74 74 74 74 74 74 74 3cw 74,74 74 74 3cw 74 74 74 74 74 3cw 80 74 3cw 74 74 74 74 74 3d4 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74,7g 74 74,74 74 74 74 74,74 75 74 74,74 75",
-    "74 3cw 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 3cw 74 74 74 74 74,3cw 74 3cw 3cw 74 74 74 74 74 74 74 3cw 74,74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 3cw 74 3cw 1 74 74 74 74 74 3cw 3cw 74 74 74 74 74 cnk 74,74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74,3cw 74 74 74 3cw 74 74 3cw 74 74 74 74,74 3cw 74 74 g 74 74 74 74 74 74 74 74 74",
-    "74 74 76 74,74 74 74 3cw 74 g 3cw 74 75 3cw 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 75,7c 74 74 74 74 74 74 74 74 1 1 74 74 74 74 74 3cw 74 74 74 74,74 74 74 74 74 74 74 74 cu8 3 75 74 74 74 3cw 74 7k 3dc 74 3cw 3cw 74 3cw 74,74,74,3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 76,76 74 74 75 74 74 74 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 1 3cw 74 74 74",
-    "74 75,75,75,75 3cw 75 75 3cw 3cw 3cw 3cw 3cw 1 3cw 74 cnk cnk 74 74 74,3,3 d1e,ea d1e,ea 74,74 cxs 74,74,74 3cw 74,74,74 74 74 74 74 74 74 74 74 g g o 74 74 74 74 74 74 74 g 1 1 cu8 74 74",
+    "74 74 74 74 74 74 74 74 74 74 74 74 75 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 3cw 75 74 1 74 74 cu8,cu8 g00 74 74 j9c 74 j5s 74 74 74 74 3cw 3cw 74 cu8 j9c cxs cxs j9c 3cw g3k cu8 7c 74 74 74 3cw 7c 74 74 3cw 74 cxs 74 78,84 j9c 74 74 3cw 78 j5s,j5s 74 74 74 cxs 75,74 74 74,74 74,74 cqo 74,74 74 cu8 74 74 74 3cw,3cw j5s 74 74,74 74 7k 3cw 3cw j5s 3cw cu8 3cw 74 74,3cw 3cw 74 74 74 74 74 74,74 74 3cx 3cw 74 74 cu8 74 cu8 cxs 74 74,3cw 3cw 74 74 3cw 74",
+    "3cw cxs 3cw 74 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 74 74 3cw 74 3cw 74 3cw 3cw 74 3cw 74 74 3cw cu8 3cw 74,3cw 74 75 cxs 74 3cw j5s 74,74 j9c 74 74 74 7k 74 74 ea ea 74 74 74 74 74 74 cxs g 74 74 cn4,cn4 74 74 74 74 74 74 74,74 74,74 74 3cw 74 74 74 3cw,74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 74 3cw 3cw 74,7c,7c 2 74 3cw 7c 74 74 3cw cnk,cnk iyo 74 74 74 74 74,74,74 j5s,j5t 75,3cw 74 3cw 3cw",
+    "3cw cu8 75 ea,d1e,ea,ea ea,d1e,ea,ea 74 74 74 74 ea,ea,ea ea,ea,ea ea,ea,ea cxt 74,3cw cxs 74 3cw 3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 74 74 1 3cw 3cw 74 74 74 74 74 74 74 74 74,74,75 3cw j5s 74 74 75,3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 74 74 3cw 74 74 75 74,74 74 74 74 74 74 74 1 74 3cw,74 cqo 7c 74 74 74 74 3cw 74 3cw 74 74 74 ea ea cnk cnk ea 74 ea ea cnk 74 74 74 3cw ea,ea ea,ea cns ea ea ea j5s ea ea ea ea cqw cqw cxs ea ea ea cnk 74,74,74,3cw 74 sg,sg,sg 74,74,74,74 74 74",
+    "74 3cw,74,74 74 74,74 74 74 74 74 74,74 74 74 75 74 74 74 1 3cw 3cw 74 74 74 74 74 74 cu8 74 74 3cw 3cw 3cw 3cw 74,74 74,74 3cw 74 74 74,74 74 74 74 74 74 3cw,74 3cw 74,3cw,3cw,3cw j5s 74 74 74 74 74 3cw 74 74 1 74 74 g 74 g 74 75,75,7d 74 74 74,74,74 74 74,74 74 3cw cu8 74 74 74 74,74 74 74,74,74,74 74,74 74 cxs,cuc 3cw 78,3cw 78 3cw,74 74 74 3cw,3cw 3cw 74 74 74 74 74 74 74 74 cnk 74 74 74 74 74 74 74 3cw 74,74 74 74 3cw 74 74 74 74 74 3cw 80 74 3cw 74 74 74 74 74 3d4 74 74 74 74 74",
+    "74 74 74,74 74 74 74 74 74 74 74,7g 74 74,74 74 74 74 74,74 75 74 74,74 75 74 3cw 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 3cw 74 74 74 74 74,3cw 74 3cw 3cw 74 74 74 74 74 74 74 3cw 74,74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 3cw 74 3cw 1 74 74 74 74 74 3cw 3cw 74 74 74 74 74 cnk 74,74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74,3cw 74 74 74 3cw",
+    "74 74 3cw 74 74 74 74,74 3cw 74 74 g 74 74 74 74 74 74 74 74 74 74 74 76 74,74 74 74 3cw 74 g 3cw 74 75 3cw 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 74 75,7c 74 74 74 74 74 74 74 74 1 1 74 74 74 74 74 3cw 74 74 74 74,74 74 74 74 74 74 74 74 cu8 3 75 74 74 74 3cw 74 7k 3dc 74 3cw 3cw 74 3cw 74,74,74,3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 76,76 74 74 75 74 74 74 78 74 74 74 74 74",
+    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 1 3cw 74 74 74 74 75,75,75,75 3cw 75 75 3cw 3cw 3cw 3cw 3cw 1 3cw 74 cnk cnk 74 74 74,3,3 d1e,ea d1e,ea 74,74 cxs 74,74,74 3cw 74,74,74 74 74 74 74 74 74 74",
   ],
 };

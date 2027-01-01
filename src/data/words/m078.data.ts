@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 79 of 173, from "inhumane". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 79 of 173, from "inherited ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "inherited estate\tほんりょう",
+    "inherited item\tいひん",
+    "inheriting\tけんじとうしょうけいのぎ",
+    "inheritor\tあとつぎ|あととり",
+    "inhibiting\tよくししんごう",
+    "inhibition\tきんし|じゅんこうよくせい|ぎゃっこうよくせい",
+    "inhibitor\tぼうしざい|そがいざい|よくせいざい|プロテアーゼそがいざい|せんたくてきセロトニンさいとりこみそがいやく|セレギリン|たんさんだっすいこうそそがいやく|モノアミンさんかこうそそがいやく|かんげんこうそそがいざい",
+    "inhibitory\tよくせいせい|マクロファージゆうそうそしいんし",
+    "inhospitable\tはくぐう",
+    "inhospitality\tれいぐう",
+    "inhuman\tむきしつ|ひどう|ひにんげんてき|むどう|ぶどう|ぶとう|ごくあくひどう|ふどう|こくあく|ざんにんひどう",
     "inhumane\tひじんどうてき|ひじんどうへいき|ひじんどうてきへいき",
     "inhumanity\tざんぎゃくひどう|ざんぎゃくむどう|ざんこくひどう|ひじんどう|ひじんどうせい|たんれい|どんれい",
     "inhumanly\tにんがい|ごうよくひどう",
@@ -223,8 +234,9 @@ export const PIECE: WordsPiece = {
     "inscribe\tしるす|きす",
     "inscribed\tこくいん|めいとう|ないせつえん|きほうきょう|ぶっそくせきのうた|ぶっそくせきか",
     "inscribed seal\tこくいん",
-    "inscribing\tこくいん|だこく|ひょうき",
+    "inscribing\tこくいん|だこく|ひょうき|じがじさん",
     "inscribing face\tひょうき",
+    "inscribing verse\tじがじさん",
     "inscription\tひぶん|めいぶん|さん|ないせつ|ひめい|めい|いしぶみ|ひ|きねんひ|じさん|めいうつ|いしずり|めいをきざむ|せっこくぶん|きほうもん|ぞうぞうき|とうのばんめい|せっけい|せっきょう|せきけい",
     "inscription esp\tいしぶみ|ひ",
     "inscription painting\tさん|じさん",
@@ -585,18 +597,5 @@ export const PIECE: WordsPiece = {
     "intended beginners\tしょしんしゃむけ",
     "intending\tミイラとりがミイラになる",
     "intense\tげきじん|きょうれつ|もうれつ|きょうど|きびしい|はげしい|ふかい|きつい|キツイ|ひどい|ひ|ほのお|ほむら|こうねつ|こくしょ|げきつう|げんかん|ごっかん|ごくかん|こっかん",
-    "intense cold\tげんかん|ごっかん|ごくかん|こっかん|こくかん",
-    "intense concentration\tさんまい",
-    "intense e\tきょうど|きびしい|ふかい",
-    "intense emotion\tひ|ほのお|ほむら",
-    "intense heat\tこくしょ|こうねつ|えんしょ",
-    "intense pain\tげきつう",
-    "intensely\tむしょうに|みっちり|のろう|にらむ|つうかい",
-    "intensely pleasurable\tつうかい",
-    "intensification\tげきか|げっか|しんこくか",
-    "intensify\tたかまる|ふかめる|ふかまる|すすむ|げきする|げきす|ガン|がん",
-    "intensifying\tきょうか",
-    "intension\tないほう",
-    "intensity\tきびしさ|きょうど|インテンシティ|インテンシティー|つのる|しんど|じゃく|しょうど|あまあし|あめあし|うきゃく|こうど|こうりょく|いじょうしんいき|こうじる|ようそしゅうやくど|こうずる|カンデラ|しんどかいきゅう|にっしゃりょう",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 24 of 220, from "0r65c". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 24 of 220, from "0r62k". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0r62k\tごま油|ゴマ油|胡麻油\tごまあぶら~~ごま油,胡麻油|ゴマあぶら~~ゴマ油\tn¦¦sesame oil",
+    "0r62u\t胡乱\tうろん\tadj-na,n¦uk¦suspicious-looking¦fishy",
+    "0r634\t胡椒\tこしょう|コショウ~~~!|コショー~~~!\tn¦uk¦pepper",
+    "0r63e\t虎\tとら|トラ~~~!\tn¦¦tiger (Panthera tigris)\tn¦col¦drunkard¦drunk¦sot",
+    "0r63o\t虎の巻|トラの巻|とらの巻~sK\tとらのまき\texp,n¦id¦book of (trade) secrets¦secrets\texp,n¦id¦study guide (to supplement a textbook)¦crib¦key",
+    "0r63y\t虎燕拳\tこえんけん\tn¦MA¦Tiger Swallow Fist",
+    "0r648\t虎刈り|トラ刈り|虎刈~sK|とら刈り~sK|虎苅り~sK|虎苅~sK\tとらがり\tadj-no,n¦¦unevenly cropped (hair)¦badly cropped¦likening to a tiger's fur pattern",
+    "0r64i\t虎巻\tとらかん\tn¦¦crib notes¦key (to a diagram)",
+    "0r64s\t虎魚|鰧~oK\tオコゼ~~~!|おこぜ\tn¦uk¦stingfish (Inimicus japonicus)¦scorpion fish¦stonefish",
+    "0r652\t虎穴\tこけつ\tn¦¦lion's den¦very dangerous place or situation¦tiger's den",
     "0r65c\t虎口\tここう\tn¦id¦tiger's den¦jaws of death¦dangerous place",
     "0r65m\t虎狩り|虎狩\tとらがり\tn¦¦tiger hunt",
     "0r65w\tトラ猫|虎猫|とら猫\tトラねこ~~トラ猫|とらねこ~~虎猫,とら猫|トラネコ~~~!\tn¦¦tabby cat¦tiger cat¦striped cat",
@@ -393,7 +403,7 @@ export const PIECE: WordsPiece = {
     "0r99k\t交易会\tこうえきかい\tn¦¦trade fair¦trade exposition",
     "0r99u\t交感\tこうかん\tn,vs,vi,adj-no¦¦rapport¦mutual sympathy",
     "0r9a4\t交感神経\tこうかんしんけい\tn¦anat¦sympathetic nerve",
-    "0r9ae\t交換\tこうかん\tn,vs,vt¦¦exchange¦interchange¦switching¦reciprocity¦barter¦substitution¦replacement¦clearing (of checks, cheques)",
+    "0r9ae\t交換\tこうかん\tn,vs,vt¦¦exchange¦interchange¦switching¦reciprocity¦barter¦substitution¦replacement¦clearing (of checks)",
     "0r9ao\t交換円\tこうかんえん\tn¦¦convertible yen",
     "0r9ay\t交換学生\tこうかんがくせい\tn¦¦exchange student",
     "0r9b8\t交換器\tこうかんき\tn¦¦(telephone) switchboard",
@@ -720,7 +730,7 @@ export const PIECE: WordsPiece = {
     "0rbxe\t効験\tこうけん|こうげん~ok\tn¦¦efficacy¦effect",
     "0rbxo\t効能|功能\tこうのう|くのう~ok~功能\tn¦¦effect¦effectiveness¦efficacy¦virtue¦benefit",
     "0rbxy\t効能書き\tこうのうがき\tn¦¦statement of the efficacy of a medicine",
-    "0rby8\t効用\tこうよう\tn¦¦use¦utility¦effect¦benefit",
+    "0rby8\t効用\tこうよう\tn¦¦use¦utility¦effect¦benefit\tn¦econ¦utility (satisfaction derived from a good or service)",
     "0rbyi\t効率\tこうりつ\tn¦¦efficiency",
     "0rbys\t効率化\tこうりつか\tn,vs¦¦making efficient¦optimization",
     "0rbz2\t効率向上\tこうりつこうじょう\tn¦¦improvement in efficiency",
@@ -1031,17 +1041,5 @@ export const PIECE: WordsPiece = {
     "0rej0\t広告代理店\tこうこくだいりてん\tn¦¦advertising agency¦advertising firm¦advertising company",
     "0reja\t広告塔\tこうこくとう\tn¦¦billboard¦advertising tower\tn¦¦face (of a company, group, etc.)¦poster girl¦poster boy",
     "0rejk\t広告板\tこうこくばん\tn¦¦billboard¦(advertising) hoarding",
-    "0rek4\t広州|廣州~sK\tこうしゅう\tn¦¦Guangzhou (China)¦Canton",
-    "0reke\t広場\tひろば\tn¦¦public square¦square¦plaza¦piazza¦forum\tn¦¦open space¦clearing",
-    "0reko\t広大|宏大~rK|弘大~rK\tこうだい\tadj-na,n¦¦vast¦extensive¦immense¦huge¦large¦grand¦magnificent",
-    "0reky\t広島県|廣島縣~sK\tひろしまけん\tn¦¦Hiroshima prefecture (Chūgoku area)",
-    "0rel8\t広東|廣東~sK\tカントン\tn¦¦Guangdong (China)¦Kwangtung\tn¦¦Guangzhou (China)¦Canton¦広州",
-    "0reli\t広東語\tカントンご\tn¦¦Cantonese (language)",
-    "0rels\t広漠|宏漠~rK\tこうばく\tadj-t,adv-to¦¦vast¦wide¦boundless",
-    "0remc\t広範|広汎|廣汎\tこうはん\tadj-na,adj-no¦¦wide¦extensive¦comprehensive¦far-reaching¦widespread",
-    "0remm\t広範囲\tこうはんい\tadj-na,n¦¦extensive¦vast range¦wide scope",
-    "0remw\t広報官\tこうほうかん\tn¦¦public relations officer",
-    "0ren6\t広報情報\tこうほうじょうほう\tn¦¦public relations information",
-    "0reng\t広野|曠野\tこうや|ひろの~~広野\tn¦¦wide plain",
   ],
 };

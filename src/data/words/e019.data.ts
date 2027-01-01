@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 20 of 220, from "0q9ly". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 20 of 220, from "0q9j". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0q9j6\t欺き惑わす\tあざむきまどわす\tv5s¦¦to deceive and lead astray",
+    "0q9jg\t欺く\tあざむく\tv5k,vt¦¦to deceive¦to delude¦to trick¦to fool\tv5k,vt¦¦to be as ... as ... (e.g. \"as bright as day\", \"as beautiful as a rose\")¦in form Ａを欺くＢ",
+    "0q9jq\t欺瞞|欺まん~sK\tぎまん\tn,vs,vt¦¦deception¦deceit",
+    "0q9k0\t欺騙\tきへん|ぎへん\tn,vs¦¦deception¦deceit¦cheating\tn,vs¦¦military deception¦esp. ぎへん",
+    "0q9ka\t犠牲\tぎせい\tn¦¦sacrifice\tn¦abbr¦victim (esp. someone killed)¦casualty¦犠牲者\tn¦¦sacrifice (to a deity)¦生け贄・1",
+    "0q9kk\t犠牲者\tぎせいしゃ\tn¦¦victim (esp. someone killed)¦casualty",
+    "0q9ku\t犠打\tぎだ\tn¦baseb¦sacrifice (bunt or fly)¦犠牲バント|犠牲フライ",
+    "0q9l4\t疑\tぎ\tn¦¦doubt¦distrust¦suspicion (of)",
+    "0q9le\t疑い\tうたがい\tn¦¦doubt¦question¦uncertainty¦skepticism¦scepticism¦suspicion¦distrust",
+    "0q9lo\t疑い深い\tうたがいぶかい\tadj-i¦¦doubting¦distrustful¦incredulous¦suspicious",
     "0q9ly\t疑う\tうたがう\tv5u,vt¦¦to doubt¦to distrust¦to be suspicious of¦to suspect",
     "0q9m8\t疑り\tうたぐり\tn¦¦doubt¦question¦uncertainty¦skepticism¦scepticism¦suspicion¦distrust",
     "0q9mi\t疑わしい\tうたがわしい\tadj-i¦¦doubtful¦questionable¦uncertain¦disputable¦suspicious",
@@ -1065,14 +1075,5 @@ export const PIECE: WordsPiece = {
     "0qi4c\t強弁|強辯~oK\tきょうべん\tn,vs,vt¦¦insisting (unreasonably)¦obstinate insistence¦far-fetched argument¦arguing against all reason",
     "0qi4m\t強膜|鞏膜\tきょうまく\tn¦anat¦sclera",
     "0qi56\t強綿薬\tきょうめんやく\tn¦¦guncotton",
-    "0qi5g\t強要\tきょうよう\tn,vs,vt¦¦coercion¦extortion¦compulsion¦force",
-    "0qi5q\t強欲|強慾~rK\tごうよく\tadj-na,n¦¦greedy¦avaricious¦rapacious¦insatiable",
-    "0qi60\t強力\tきょうりょく\tadj-na,n¦¦powerful¦strong",
-    "0qi6a\t強力粉\tきょうりきこ\tn¦¦bread flour (high gluten)¦strong flour¦hard flour",
-    "0qi6k\t強烈\tきょうれつ\tadj-na,n¦¦strong¦intense¦severe",
-    "0qi6u\t怯える|脅える|悸える~sK\tおびえる\tv1,vi¦¦to become frightened¦to be frightened (of)¦to be scared (of)",
-    "0qi74\t怯む\tひるむ\tv5m,vi¦uk¦to falter¦to flinch (from)¦to recoil (from)¦to quail (at)¦to be intimidated¦to feel daunted¦to be discouraged¦to hesitate",
-    "0qi7e\t恐らく\tおそらく\tadv¦uk¦probably¦(most) likely¦in all likelihood¦I suspect¦I dare say¦I'm afraid¦oft. used when predicting a negative outcome",
-    "0qi7o\t恐れ|怖れ~rK|虞~rK|畏れ~rK|虞れ~sK\tおそれ\tn¦¦fear¦horror¦anxiety¦concern¦uneasiness¦reverence\tn¦uk¦risk¦danger¦likelihood¦fear\tn¦¦awe¦reverence",
   ],
 };

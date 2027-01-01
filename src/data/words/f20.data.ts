@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 21 of 70, from "原稿". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 21 of 70, from "原票". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "原票\tげんぴょう",
+    "原種\tげんしゅ",
     "原稿\tげんこう",
     "原稿を寄せる\tげんこうをよせる",
     "原稿台\tげんこうだい",
@@ -72,6 +74,7 @@ export const PIECE: WordsPiece = {
     "原風景\tげんふうけい",
     "厠\tかわや",
     "厠の神\tかわやのかみ",
+    "厠上\tしじょう",
     "厥冷\tけつれい",
     "厨\tくりや",
     "厨二\tちゅうに",
@@ -3131,7 +3134,5 @@ export const PIECE: WordsPiece = {
     "台風の目\tたいふうのめ",
     "台風の眼\tたいふうのめ",
     "台風一過\tたいふういっか",
-    "台風並み\tたいふうなみ",
-    "台風眼\tたいふうがん",
   ],
 };

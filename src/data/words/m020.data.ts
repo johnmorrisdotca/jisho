@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 21 of 173, from "boundless ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 21 of 173, from "boundi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "bounding\tスキップ|きょうかいりろん",
+    "boundless\tかぎりない|きりがない|キリがない|ゆうゆう|きわまりない|はてしない|そこぬけ|むへん|こうだいむへん|びょうびょう|ゆうきどうどう|ひょうびょう|びょう",
     "boundless e\tきわまりない",
     "boundlessness\tきりなし",
     "bounds\tげんど|かぎり|さいげん|ほど|らち|じょうげげん|らっち|ワンタッチ|ワン・タッチ|たいがい|きわまりない|アウトオブバウンズ|アウト・オブ・バウンズ|らちがい|らちない|たいがいにする|りせいのたが|りせいのタガ|とどまるところをしらない|じょうしきのはんいない",
@@ -257,7 +259,9 @@ export const PIECE: WordsPiece = {
     "bran\tひこう|ぬか|ヌカ|ふすま|ぬかみそ|こぬか|こめあぶら|こめぬか|ぬかみそづけ|ぬかあぶら|そうこう|どぶづけ|ぬかどこ|ぬかぶくろ|もみじぶくろ|じんだ|じんた|ぬかづけ|さんぺいじる|でんきブラン",
     "branca\tカサブランカ",
     "branch\tしぶ|えだ|わかれる|ししょ|ブランチ|ぶんかい|ぶんいん|ぶもん|しりゅう|わかれ|しきょく|してん|もん|してんちょう|げか|ししゃ|しゅってん|がくもん|か|はしゅつじょ",
-    "branch family\tぶんけ|ほんもと",
+    "branch e\tしりゅう",
+    "branch facility\tサテライト",
+    "branch family\tぶんけ|しりゅう|ほんもと",
     "branch hospital\tぶんいん",
     "branch institution\tぶんいん",
     "branch learning\tがくもん|もん",
@@ -562,7 +566,7 @@ export const PIECE: WordsPiece = {
     "brics\tブリックス",
     "bridal\tブライダル|うちかけ|ブライダルブーケ|ブライダル・ブーケ|ブライダルマーケット|ブライダル・マーケット|しょや|そや|じゅだい|にいまくら|はなよめいしょう|ブライダルベール|ブライダル・ベール|ブライダルインナー|ブライダル・インナー|シジミバナ|しじみばな|ブライダルショップ|ブライダル・ショップ",
     "bridal robe\tうちかけ",
-    "bride\tよめ|はなよめ|しんぷ|よめご|はなよめごりょう|ブライド|ジューンブライド|ジューン・ブライド|よめいり|いろなおし|ショットガンブライド|ショットガン・ブライド|こいむこ|しんろうしんぷ|むこいり|あしいれこん|はなよめはなむこ|おさなづま|おいろなおし|はなよめすがた",
+    "bride\tよめ|はなよめ|しんぷ|よめご|はなよめごりょう|ブライド|ジューンブライド|ジューン・ブライド|よめいり|いろなおし|ショットガンブライド|ショットガン・ブライド|こいむこ|しんろうしんぷ|むこいり|あしいれこん|しろむく|はなよめはなむこ|おさなづま|おいろなおし",
     "bride groom\tいろなおし",
     "bride's\tさとがえり|わたぼうし|つのかくし|むこいりこん|しょうせいこん",
     "bride's first\tさとがえり",
@@ -599,7 +603,8 @@ export const PIECE: WordsPiece = {
     "brief space\tつかのま|いっちょういっせき",
     "briefcase\tかばん|カバン|ブリーフケース|おりかばん|しょるいかばん|しょるいカバン|ブリーフケースコンピュータ|ブリーフケース・コンピュータ",
     "briefer\tせつめいしゃ",
-    "briefing\tくんじ|ブリーフィング|じょうきょうせつめい|うちあわせ|はいけいせつめい|ムンテラ|ムントテラピー|ムント・テラピー|ブリーフィングルーム|ブリーフィング・ルーム",
+    "briefing\tくんじ|ブリーフィング|じょうきょうせつめい|オリエンテーション|うちあわせ|はいけいせつめい|ムンテラ|ムントテラピー|ムント・テラピー|ブリーフィングルーム|ブリーフィング・ルーム",
+    "briefing advertising\tオリエンテーション",
     "briefing session\tうちあわせ",
     "briefly\tざっと|ちょっと|ちょと|チョット|ちょいと|チョッと|いったん|ひととおり|てみじかにいえば|はいが|とりわさ|ひとはなさかせる|ビザラン|ふとくみじかく",
     "briefly look\tひととおり",
@@ -611,12 +616,5 @@ export const PIECE: WordsPiece = {
     "brigades\tあかいりょだん",
     "brigadier\tじゅんしょう|だいしょう",
     "brigadier general\tじゅんしょう",
-    "brigand\tさんぞく|やとう",
-    "brigantine\tブリガンチン",
-    "bright\tあきらか|はればれ|あざやか|あかるい|しろい|めいろう|えいめい|さえる|ほがらか|バラいろ|きぼう|はなやか|まっか|こうみょう|こうめい|カッと|かっと|からり|コロコロ|ころころ",
-    "bright beautiful\tはなやか",
-    "bright blue\tまっさお",
-    "bright clear\tからり",
-    "bright colour\tあかるい",
   ],
 };

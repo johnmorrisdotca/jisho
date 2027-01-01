@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 64 of 173, from "gains l". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 64 of 173, from "gaining ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "gaining eyesight\tかいがん",
+    "gaining fame\tこうみょう|こうめい",
+    "gaining possession\tしゅとく",
+    "gaining total\tせいあつ",
+    "gains\tりえき|りやく|えき|やく|よう|うるおい|リターン|ちょうけし|りょう|せんか|そんじる|じょうとしょとく|たからさかっているときはさかってでる|しほんりとくぜい|キャピタルゲインかぜい|じょうとえき",
+    "gains accurate\tりょう",
     "gains losses\tちょうけし",
     "gaisha\tごうどうがいしゃ|もちぶんがいしゃ",
     "gait\tあしどり|あし|あしもと|あしくせ|あしぐせ|こしつき|あしはこび|ほよう|はやあし|そくほ|めいていほこう|くほ|かけあし|じょうほ|なみあし|けいはやあし|しゅうほ|とうほへんかん|たんじゅんとうほへんかん|ピアッフェ",
@@ -695,8 +701,5 @@ export const PIECE: WordsPiece = {
     "generalship\tとうそつ",
     "generate\tジェネレート|イベントをせいせいする|えんじょうしょうほう|えんじょうマーケティング|インプレゾンビ",
     "generated\tしょうずる|しょうじる|ゆうげんせいせい|めちゃ|はつじゅでんでんりょくりょう|はつじゅでん|ユーザーせいせいコンテンツ|ユー・ジー・シー|ユージーシー",
-    "generates\tさかむし|さけむし|しゅちゅう|そうしょう|そうじょう|そうせい",
-    "generating\tぼせん|ぼかんすう|せきりつぼかんすう|スチーマー|そうしょう|そうじょう|そうせい",
-    "generation\tせだい|いっせい|いちだい|ジェネレーション|ゼネレーション|はっせい|ねんだい|そうしゅつ|せいせい|げんぱつ|はつでん|しょだい|せいしょうねん|だいだい|にせい|じゅうだい|だんかい|さんだい|せんだい|こうしん",
   ],
 };

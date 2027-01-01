@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 17 of 220, from "0plja". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 17 of 220, from "0plgi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0plgi\t火鉢|火ばち~sK\tひばち\tn¦¦brazier¦hibachi",
+    "0plgs\t火付き|火つき~sK\tひつき\tn¦¦kindling a fire¦lighting a fire",
+    "0plh2\t火夫\tかふ\tn¦¦fireman¦stoker",
+    "0plhc\t火砲\tかほう\tn¦¦(large) gun¦artillery¦cannon",
+    "0plhm\t火木土\tかもくど\tn¦¦Tue-Thurs-Sat",
+    "0plhw\t火薬\tかやく\tn¦¦gunpowder¦powder",
+    "0pli6\t火遊び|火あそび~sK\tひあそび\tn,vs,vi¦¦playing with fire\tn,vs,vi¦id¦doing something dangerous¦playing with fire\tn,vs,vi¦¦playing around (with someone)¦flirting¦having an affair",
+    "0plig\t火曜\tかよう\tn¦¦Tuesday¦火曜日",
+    "0pliq\t火曜日\tかようび\tn,adv¦¦Tuesday",
+    "0plj0\t火力\tかりょく\tn¦¦heating power¦thermal power\tn¦mil¦firepower",
     "0plja\t火力支援\tかりょくしえん\tn¦¦fire support",
     "0pljk\t火力支援計画\tかりょくしえんけいかく\tn¦¦fire support plan",
     "0plju\t火力支援調整線\tかりょくしえんちょうせいせん\tn¦¦fire support coordination line",
@@ -612,7 +622,7 @@ export const PIECE: WordsPiece = {
     "0pqbs\t懐ける\tなつける\tv1,vt¦¦to win over¦to win another's heart",
     "0pqc2\t懐疑\tかいぎ\tn,vs,vt,vi¦¦doubt¦skepticism¦scepticism¦disbelief",
     "0pqcc\t懐旧\tかいきゅう\tn¦¦reminiscence¦nostalgia¦thinking fondly of the past¦recalling the old days",
-    "0pqcm\t懐古\tかいこ\tn,vs,vi¦¦reminiscence¦nostalgia¦thinking fondly of the past¦recalling the old days",
+    "0pqcm\t懐古\tかいこ\tn,vs,vi¦¦reminiscence¦nostalgia¦anemoia¦thinking fondly of the past¦recalling the old days",
     "0pqcw\t懐柔\tかいじゅう\tn,vs,vt¦¦winning over¦placation¦gentle persuasion",
     "0pqd6\t懐石料理\tかいせきりょうり\tn¦¦traditional Japanese meal brought in courses¦会席料理\tn¦¦tea-ceremony dishes",
     "0pqdg\t懐胎\tかいたい\tn,vs,vt¦¦conception¦becoming pregnant¦pregnancy",
@@ -969,7 +979,7 @@ export const PIECE: WordsPiece = {
     "0pt7o\t外来語\tがいらいご\tn¦¦loanword (in Japanese, esp. one of Western origin)¦word of foreign origin",
     "0pt7y\t外乱\tがいらん\tn¦¦noise (interference)",
     "0pt88\t外郎|外良~rK\tういろう|ういろ\tn¦uk,food¦sweet rice jelly\tn¦hist,uk¦Edo-period herbal medicine used as an antitussive and a breath freshener¦ういろう¦orig. meaning",
-    "0pt8i\t外枠\tそとわく\tn¦¦border",
+    "0pt8i\t外枠\tそとわく\tn¦¦outer frame¦border\tn¦horse¦outside starting stall",
     "0pt8s\t咳\tせき|しわぶき\tn¦¦cough¦coughing¦tussis",
     "0pt92\t咳払い|咳ばらい~sK|せき払い~sK|咳き払い~sK\tせきばらい\tn,vs,vi¦¦clearing one's throat¦cough",
     "0pt9c\t咳嗽\tがいそう\tn¦¦cough¦coughing¦咳",
@@ -1015,15 +1025,5 @@ export const PIECE: WordsPiece = {
     "0ptla\t骸骨|がい骨~sK\tがいこつ|ガイコツ~~~!\tn¦¦skeleton",
     "0ptlk\t蛙の子は蛙|カエルの子はカエル|かえるの子はかえる~sK|蛙の子はカエル~sK|蛙のコはカエル~sK\tかえるのこはかえる\texp¦proverb¦like father, like son¦the apple doesn't fall far from the tree¦the child of a frog is a frog",
     "0ptlu\t蛙飛び|蛙跳び|蛙とび~sK|かえる跳び~sK|蛙飛~sK|かえる飛び~sK|蛙跳~sK\tかえるとび|かわずとび\tn¦¦(game of) leapfrog¦leapfrogging",
-    "0ptm4\t垣|牆~rK|籬~rK\tかき\tn¦¦fence¦hedge¦railing\tn¦¦barrier¦wall",
-    "0ptme\t垣間見る|かいま見る\tかいまみる\tv1,vt¦¦to take a peep at¦to catch a glimpse of",
-    "0ptmo\t垣根\tかきね\tn¦¦hedge¦fence\tn¦¦border¦limit",
-    "0ptmy\t柿|柹~rK\tかき|カキ~~~!\tn¦¦kaki¦Japanese persimmon (Diospyros kaki)",
-    "0ptn8\t鈎虫\tこうちゅう\tn¦¦hookworm",
-    "0pto2\t画時代的|劃時代的\tかくじだいてき\tadj-na¦rare¦epoch-making¦画期的",
-    "0ptoc\t各\tかく\tpref¦¦each¦every¦all",
-    "0ptom\t各位\tかくい\tn¦¦everyone¦each and every one (of you)¦ladies and gentlemen",
-    "0ptow\t各員\tかくいん\tn,adv¦¦each one",
-    "0ptp6\t各駅\tかくえき\tn¦¦every station\tn¦col,abbr¦local train¦train that stops at every station¦各駅停車",
   ],
 };

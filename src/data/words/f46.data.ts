@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 47 of 70, from "牧歌的". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 47 of 70, from "牧歌". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "牧歌\tぼっか",
     "牧歌的\tぼっかてき",
     "牧民\tぼくみん",
     "牧牛\tぼくぎゅう",
@@ -3064,6 +3065,5 @@ export const PIECE: WordsPiece = {
     "瑠璃虎の尾\tるりとらのお",
     "瑠璃蜚蠊\tるりごきぶり",
     "瑠璃貝\tるりがい",
-    "瑠璃野路子\tるりのじこ",
   ],
 };

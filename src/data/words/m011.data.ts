@@ -229,7 +229,6 @@ export const PIECE: WordsPiece = {
     "arts science\tマスター|マスタ",
     "arts sciences\tがくげい",
     "arts training\tどうじょう",
-    "arts wisdom\tべんてん",
     "artwork\tはんした|アートワーク|はんにゅう|オブジェ|はんしゅつ|にゅうこう|かきおろす|いたえ|えぐみ|へたうま|ヘタウマ|かきおろし|ラッピングカー|ラッピング・カー|トレパク",
     "artwork furniture\tはんにゅう|はんしゅつ",
     "artworks\tがろう",

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 11 of 320, from "あらくれも". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 11 of 320, from "あらくれお". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "あらくれおとこ\t荒くれ男\t#1jpuk\t¦rowdy fellow¦tough¦bully",
     "あらくれもの\t荒くれ者\t#ztl0\t¦ruffian¦rowdy (person)",
     "あらけずり\t粗削り|荒削り\tn~m33#y0co\t¦rough-hewn¦incomplete¦unrefined",
     "アラゲアルマジロ\t\t#1lx6o\t¦hairy armadillo (Chaetophractus villosus)",
@@ -830,15 +831,14 @@ export const PIECE: WordsPiece = {
     "アレイプロセッサ\t\t#1cwge\tcomp¦array processor",
     "アレイプロセッサー\t\t#1cwge\tcomp¦array processor",
     "あれいらい\tあれ以来\t#16gvq\t¦since then",
-    "アレインメント\t\t#1hpp2\t¦arraignment",
   ],
   senseTags: [
-    "74 75 74 74 74 74 74 iyo 74 74 75,75 3cw,3cw,74 74 3cw j5s,j5s 74 74 cxs 75 k 74 74,74,3cw 74 74 74,74,74,74 74,74,3cw 74 74 74 74 74 7k iyo,cqo cn8 74 cnk 74 74 3cw iyo,iyo,m4o 74 74 74 74 74 74 74 74 74 g,g h k 74 74 crk,co0 74 74,74 cn4 cn4 74 1 cn4 cqo,cqo,cqo h 1 3cw h 74 1 74,74 5,5 1 3cw 7k 74 3cw 1 l cqo,cqo,cqo,cqo iys,iys sg,74 2,2 iyo,iyo,iyo,iyo 3cw cqo,cqo iyo,iyo 74 j5s,j5s 74 1,1 74 75,75,75 74 74 5 75,74 74 74 74 74 1,1,1 g 74 7k j5s 3cw cnk 74 78 g 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 7k",
-    "7k 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw sg 74 j5t 74 74 cqs 75 75 74 74 74 74,74 74 1 7c 74,74 74 74 74 74 7k 1,cqw 7k 74 g 74 74 74,74 74 g g 74,74 74 74,2 5 84 3cw 74 74 74 74 74 74 74 75,75 74 74 74 74 74 3cw g 74 1 74,74 g g g 74,78 74,78 iyo g g 74 3cw 74 j5s,j5s 74 3cx 74,3cw,3cw 3cw 74 78 3cw h,h 1,1 74 74,74 iyo iyo,iyo,iyo,iyo cnk cqs,cqs 74 cqo cqo,cqo cnk 74 j g 74 74 3cw 74 g 74 g 74 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw",
-    "3cw 3cw g 74 74 75,7d,cqo g 3cw cqo 74,74 74 74 74 cqo 2 74 cqo 75 cqo 74 74 74 cqs 74 h,h 1,1 g 3cw 1,1 74 cqo o o 74 74,74 74 74 74 o 1 g iyo cnk cnk 74 g 74 74 75 g 1 o g g g g o g o 74 1 75 78 74 75 74 74 74 74 74 h 75 74 74 74 74 74 74 74 74 1,1 75,75 3cw 74,74 74,74 74,3cw 74 74 74,74 74 1 74 74 74 1 g 74 74 76 74 74 76 74 74 74 75,2 o 74 cqo 74 75 2 h 74 74 74 74 74 74,74 74 cnk cnk 74 74 74 7k,7k 77 74",
-    "g 74 74 74 74 74 74 74 74 1 cqo 74 74 74 74 74 h 74 74 74 g,8,g g,8,g g g g g,368 3cw g,8,g 74 74,74 3cw 74 74 74 74 74 3cw 75 74,74,74 o o 74 3cw 3cw 3cw 7c 7c 75 75 k 74,74 74 74 cqo,cqo,cqo,cqo 1 74 o o,7c 74 74 sg,2,2 g g g 3cw 74 74 74 1 3cw 3cw 74 74,7m 75 g,h g 3cw 74 74 74 74 74 3cw 3cx 74 74 74 74 3cw 3cw 74 3cw 74 7n 75,78 74 78 cu8 cn4 cu8 74,74 74 cqo,cqo cn4 cn4 74 iyo 74 74 cn4 74 cqo 74 74 3dc 74 74 cu8 74 74 74 74 74 74 74 3cw 74 74",
-    "74 74 3cw cqo,cqo 3cw 3cw 74 74 74 3cw 3cw 7k 74 3cw,74,74 3cw 74 74 3cw,74,74 3cw 3cw 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 3cw 75 3cw 3cw,3cw 74 74 74 74 74 3cw 1 74 74,78 74 74 74 74 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 3cw g g 74 3cw 74 7c,7c 3cw 74 74 74 3cw 3cw 74 74 74 74 74 1,74 3cw j g 74 74 3cw 74 74 74 74 3cw 74 74 3cx 3cw 74 j 74 3cw 74 g g 74 74 3cw 74 3cw 74 74",
-    "74 74 g 4 74 74 74 74 cnk,cnk cnk 2,sg 74 74 74 cxs,74 74 74 74 74 74,3cw 74 74 74 74 74,3cw 74 74 74 74 74 74 3cw 7k 7k 74 74 74 74 74 74 74 cxs 74 74 74 74 3cw 3cw 3cw 3cw g g g 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 74 74 74 74 3cw 74 74 74 74 3cw 3cw 3cw 3cw 3cw 74 74 74 3cw 74,74 74 74 74 74 74 74 74 3cw 74 1 7k 3cw 3cw,3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74,74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 1 74 74",
-    "74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 h p p 1 74 74 74 74 74 74 74 3cx 74 74 74,74,74,74 g g,sg 74,74,74,74 74 g g 74 74 74 74,3cw,3cw 3cw 3cw 3cw 3cw 3cw 3cw g 74",
+    "74 74 75 74 74 74 74 74 iyo 74 74 75,75 3cw,3cw,74 74 3cw j5s,j5s 74 74 cxs 75 k 74 74,74,3cw 74 74 74,74,74,74 74,74,3cw 74 74 74 74 74 7k iyo,cqo cn8 74 cnk 74 74 3cw iyo,iyo,m4o 74 74 74 74 74 74 74 74 74 g,g h k 74 74 crk,co0 74 74,74 cn4 cn4 74 1 cn4 cqo,cqo,cqo h 1 3cw h 74 1 74,74 5,5 1 3cw 7k 74 3cw 1 l cqo,cqo,cqo,cqo iys,iys sg,74 2,2 iyo,iyo,iyo,iyo 3cw cqo,cqo iyo,iyo 74 j5s,j5s 74 1,1 74 75,75,75 74 74 5 75,74 74 74 74 74 1,1,1 g 74 7k j5s 3cw cnk 74 78 g 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74",
+    "7k 7k 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw sg 74 j5t 74 74 cqs 75 75 74 74 74 74,74 74 1 7c 74,74 74 74 74 74 7k 1,cqw 7k 74 g 74 74 74,74 74 g g 74,74 74 74,2 5 84 3cw 74 74 74 74 74 74 74 75,75 74 74 74 74 74 3cw g 74 1 74,74 g g g 74,78 74,78 iyo g g 74 3cw 74 j5s,j5s 74 3cx 74,3cw,3cw 3cw 74 78 3cw h,h 1,1 74 74,74 iyo iyo,iyo,iyo,iyo cnk cqs,cqs 74 cqo cqo,cqo cnk 74 j g 74 74 3cw 74 g 74 g 74 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw",
+    "3cw 3cw 3cw g 74 74 75,7d,cqo g 3cw cqo 74,74 74 74 74 cqo 2 74 cqo 75 cqo 74 74 74 cqs 74 h,h 1,1 g 3cw 1,1 74 cqo o o 74 74,74 74 74 74 o 1 g iyo cnk cnk 74 g 74 74 75 g 1 o g g g g o g o 74 1 75 78 74 75 74 74 74 74 74 h 75 74 74 74 74 74 74 74 74 1,1 75,75 3cw 74,74 74,74 74,3cw 74 74 74,74 74 1 74 74 74 1 g 74 74 76 74 74 76 74 74 74 75,2 o 74 cqo 74 75 2 h 74 74 74 74 74 74,74 74 cnk cnk 74 74 74 7k,7k 77",
+    "74 g 74 74 74 74 74 74 74 74 1 cqo 74 74 74 74 74 h 74 74 74 g,8,g g,8,g g g g g,368 3cw g,8,g 74 74,74 3cw 74 74 74 74 74 3cw 75 74,74,74 o o 74 3cw 3cw 3cw 7c 7c 75 75 k 74,74 74 74 cqo,cqo,cqo,cqo 1 74 o o,7c 74 74 sg,2,2 g g g 3cw 74 74 74 1 3cw 3cw 74 74,7m 75 g,h g 3cw 74 74 74 74 74 3cw 3cx 74 74 74 74 3cw 3cw 74 3cw 74 7n 75,78 74 78 cu8 cn4 cu8 74,74 74 cqo,cqo cn4 cn4 74 iyo 74 74 cn4 74 cqo 74 74 3dc 74 74 cu8 74 74 74 74 74 74 74 3cw 74",
+    "74 74 74 3cw cqo,cqo 3cw 3cw 74 74 74 3cw 3cw 7k 74 3cw,74,74 3cw 74 74 3cw,74,74 3cw 3cw 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 3cw 75 3cw 3cw,3cw 74 74 74 74 74 3cw 1 74 74,78 74 74 74 74 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 3cw g g 74 3cw 74 7c,7c 3cw 74 74 74 3cw 3cw 74 74 74 74 74 1,74 3cw j g 74 74 3cw 74 74 74 74 3cw 74 74 3cx 3cw 74 j 74 3cw 74 g g 74 74 3cw 74 3cw 74",
+    "74 74 74 g 4 74 74 74 74 cnk,cnk cnk 2,sg 74 74 74 cxs,74 74 74 74 74 74,3cw 74 74 74 74 74,3cw 74 74 74 74 74 74 3cw 7k 7k 74 74 74 74 74 74 74 cxs 74 74 74 74 3cw 3cw 3cw 3cw g g g 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 74 74 74 74 3cw 74 74 74 74 3cw 3cw 3cw 3cw 3cw 74 74 74 3cw 74,74 74 74 74 74 74 74 74 3cw 74 1 7k 3cw 3cw,3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74,74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 1 74",
+    "74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 h p p 1 74 74 74 74 74 74 74 3cx 74 74 74,74,74,74 g g,sg 74,74,74,74 74 g g 74 74 74 74,3cw,3cw 3cw 3cw 3cw 3cw 3cw 3cw g",
   ],
 };

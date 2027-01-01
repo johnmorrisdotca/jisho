@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 86 of 173, from "laboratory ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 86 of 173, from "labor ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "labor agreement\tろうどうきょうやく",
+    "labor cost\tこうちん|じんけんひ",
+    "labor costs\tじんけんひ",
+    "labor cut\tひとべらし",
+    "labor dispute\tろうどうそうぎ|とうそう|ちょうてい",
+    "labor force\tマンパワー",
+    "labor hard\tちょうえき",
+    "labor management\tろうし",
+    "labor minister\tろうしょう",
+    "labor movement\tろうどううんどう",
+    "labor offensive\tしゅんとう",
+    "labor pains\tじんつう",
+    "labor party\tろうどうとう",
+    "labor prison\tじゅうろうどう",
+    "labor relations\tちょうてい|ろうどういいんかい",
+    "labor saving\tしょうりょく",
+    "labor standards\tろうどうきじゅんほう|ろうどうきじゅんきょく",
+    "labor union\tろうそ|ろうくみ|ろうどうくみあい|くみあい|ろうれん|けっしょう",
+    "labor's\tろうどうぶんぱいりつ",
+    "laboratories\tラボラトリーズ|コミュニケーションかがくきそけんきゅうしょ|ベルけんきゅうしょ",
+    "laboratory\tけんきゅうしつ|じっけんしつ|けんきゅうじょ|けんきゅうしょ|しけんじょう|ラボラトリー|ラボラトリ|じっけんしょ|しけんしつ|しょちょう|しつちょう|フラスコ|マウス|こうくううちゅうぎじゅつけんきゅうじょ|シャーレ|ホットラボ|ラボラトリーオートメーション|ラボラトリー・オートメーション|ランゲージラボラトリー|ランゲージ・ラボラトリー",
     "laboratory etc\tしょちょう",
     "laboratory flask\tフラスコ",
     "laboratory manager\tしつちょう",
@@ -775,30 +796,5 @@ export const PIECE: WordsPiece = {
     "late july\tどよう",
     "late marriage\tばんこん",
     "late morning\tあさねぼう",
-    "late muromachi\tなんばん",
-    "late night\tしんや|よふけ|やしょく|よふかし",
-    "late riser\tねぼう|あさねぼう",
-    "late spring\tばんしゅん",
-    "late stage\tこうき",
-    "late start\tでおくれる",
-    "late summer\tばんか|ざんしょ",
-    "late teens\tハイティーン|ハイ・ティーン",
-    "late wife\tせんさい",
-    "latecomer\tちこくしゃ",
-    "latecomers\tかけつけさんばい",
-    "latecomers party\tかけつけさんばい",
-    "lately\tちかごろ|さいきん|こんど|このあいだ|このかん|このところ|ばんきん",
-    "latency\tせんざい|ちえん|せんぷく|せんじ|せんぷくせい|レイテンシー|レイテンシ|リングちえん",
-    "lateness\tちこく|ちえんしょうめいしょ",
-    "latent\tいんぜん|せんざいてき|けんざい|そこぢから|せんねつ|せんせいりょく|せんぞう|そこいじ|せんざいへんすう|せんねつちくねつ",
-    "latent energy\tそこぢから",
-    "lateolabrax\tすずき|スズキ|ひらすずき|ヒラスズキ",
-    "later\tのち|あと|ごじつ|ごにち|あとから|あとで|あとのほう|のちほど|こうしゅつ|ごこく|ばんねん|ひっちゃく|ねんご|つけ|ツケ|いずれ|いってきます|またね|ではまた|じゃあまた",
-    "later date\tじゅんえん",
-    "later payment\tつけ|ツケ",
-    "later than\tひっちゃく",
-    "later welcoming\tおくりむかえ",
-    "later years\tばんねん|こうねん",
-    "lateral\tそくめんおん|ラテラル|そくあつ|そっこん|すいへいしこう|さゆうじく|すいへいおうりょく|エー・エル・エス|そくが|すいちょくパリティ|がいそくこう|きんいしゅくせいそくさくこうかしょう|そくさく|げんぱつせいそくさくこうかしょう|はぐきそくめんはじきおん|しけいそくめんせっきんおん|そくばん|がいそくもうたい|そくほうたいせき|そくたいせき",
   ],
 };

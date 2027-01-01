@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 144 of 320, from "じゅういちじ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 144 of 320, from "じゅうあ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,24 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "じゅうあい\t重愛\t#smu0\t¦endearment",
+    "じゅうあく\t十悪\t#1b184\thist¦the ten abominations (the ten most grievous offenses under traditional Chinese law)\tBuddh¦the ten evil deeds",
+    "じゅうあこう\t獣亜綱\t#1lsua\t¦Theria (mammalian subclass)",
+    "じゅうあつ\t重圧\tC~n13#smua\t¦strong pressure¦heavy pressure",
+    "じゅうあつかん\t重圧感\t#15jdc\t¦feeling of oppression",
+    "じゅうい\t獣医\tC~n13#smka\t¦veterinarian¦veterinary surgeon¦vet",
+    "じゅうい\t重囲\ts#xv2y\t¦close siege",
+    "じゅういがく\t獣医学\t#10fmw\t¦veterinary medicine",
+    "じゅういがくぶ\t獣医学部\t#1pauv\t¦department of veterinary medicine¦school of veterinary medicine",
+    "じゅういし\t獣医師\t#18x58\t¦veterinarian¦veterinary surgeon¦vet",
+    "じゅういせつぞくし\t従位接続詞\t#1cawu\tgramm¦subordinating conjunction¦subordinator",
+    "じゅういち\t十一|１１|一一\tC~n01#slom^011\t¦eleven¦11\tcards¦jack",
+    "じゅういち\t什一\t#sl7y\t¦tithe",
+    "じゅういち\t十一\tU#1p7m7\tuk¦rufous hawk-cuckoo (Hierococcyx hyperythrus)¦northern hawk-cuckoo",
+    "ジュウイチ\t\tU#1p7m7\tuk¦rufous hawk-cuckoo (Hierococcyx hyperythrus)¦northern hawk-cuckoo",
+    "じゅういちがつ\t１１月|十一月|一一月\tC~ns01#slow^001\t¦November\t¦eleventh month of the lunar calendar",
+    "じゅういちがつかくめい\t十一月革命\t#1hmfu\thist¦October Revolution (Russia, 1917)\thist¦German Revolution (1918-1919)",
+    "じゅういちけんきん\t什一献金\t#slp6\t¦tithes",
     "じゅういちじ\t１１時|十一時\t#1ozi2^01\t¦eleven o'clock",
     "じゅういちにち\t１１日|十一日|一一日\tC~s#1md5e^001\t¦11th day of the month\t¦11 days",
     "じゅういちめんかんぜおん\t十一面観世音\t#slpq\t¦Ekadasamukha (eleven-faced Avalokitesvara)",
@@ -250,7 +268,7 @@ export const PIECE: WordsPiece = {
     "じゅうしょへんこう\t住所変更\t#1n8xu\t¦change of address",
     "じゅうしょろく\t住所録\t#sle2\t¦address book¦list of addresses¦mailing list",
     "じゅうしるい\t獣歯類\t#1lsyg\t¦Theriodontia¦theriodonts",
-    "じゅうしん\t重心\tC~ni20#sn54\t¦centre of gravity (center)\t¦centroid¦barycenter\t¦(one's) balance",
+    "じゅうしん\t重心\tC~ni20#sn54\t¦center of gravity\t¦centroid¦barycenter\t¦(one's) balance",
     "じゅうしん\t重臣\t~m45#sn5e\t¦chief vassal¦senior statesman",
     "じゅうしん\t銃身\t~m47#snok\t¦gun barrel",
     "じゅうしん\t獣心\t#z2a8\t¦brutal heart",
@@ -794,32 +812,14 @@ export const PIECE: WordsPiece = {
     "じゅきしゃ\t受寄者\t#1pfj7\tlaw¦bailee",
     "じゅきゅう\t需給\tC~n07#sike\t¦supply and demand",
     "じゅきゅう\t受給\tsC~n12#zk6y\t¦receiving payments (pension, ration)",
-    "じゅきゅうかんけい\t需給関係\t#1p5h6\t¦relation between supply and demand",
-    "じゅきゅうしゃ\t受給者\t#10e0k\t¦recipient (of payments)¦beneficiary¦pensioner",
-    "じゅきゅうひっぱく\t需給逼迫\t#1p7uv\t¦supply and demand tightness¦supply-demand crunch",
-    "じゅきょう\t儒教\tC~n22#shuu\t¦Confucianism",
-    "じゅきょう\t誦経\ts#xpio\t¦chanting or reading the sutras",
-    "じゅきょうしゅぎ\t儒教主義\t#shv4\t¦Confucianism",
-    "じゅきょうてき\t儒教的\tn#shve\t¦Confucian",
-    "じゅぎょ\t入御\ts#vf7w\t¦emperor's return to the imperial palace",
-    "じゅぎょう\t授業\tsC~ni03#sigi\t¦lesson¦class¦teaching",
-    "じゅぎょうけいかく\t授業計画\t#18dx0\t¦syllabus",
-    "じゅぎょうさんかん\t授業参観\tC~s#1bn28\t¦parents' day (day when parents observe their children in school)",
-    "じゅぎょうさんかんび\t授業参観日\t#1pblq\t¦parents' day¦class observation day¦open classroom day",
-    "じゅぎょうじかん\t授業時間\t#15j3c\t¦school hours¦hours of teaching (instruction)",
-    "じゅぎょうちゅう\t授業中\tC~s#14ev0\t¦while in class",
-    "じゅぎょうりょう\t授業料\tC~n13#sih2\t¦tuition fee¦course fee",
-    "じゅぎょうをうける\t授業を受ける\ti#sigs\t¦to take a class",
-    "じゅく\t塾\tC~ni03#so8k\t¦cram school¦private tutoring school¦juku",
-    "じゅく\t受苦\t#1oxq9\t¦suffering pain¦experiencing hardship",
   ],
   senseTags: [
-    "74 74,74 74 74 cxs cu8,74 74 74 74 cu8 3cw 74 74 74 74 74 1 3cw 74 7c 75,75,75 3cw 3cw 74 75 74 75 75 74 74 74 3cw,74 3cw 74,74 74 74 74 74 74 3cw 3cw 3cw 74 74 74 74 3cw 74 3cw 74 1 cxs 74 74 74 3cw 74 cu8 74,74 3cw 74 74 74 74 74 74 74,74 78 74 74 74 74 74 74 3cw 74 74 74 74 74 74 cxs 74 3cw 74 74 74 74 74 74,3cw 3cw 74 78 74 74 74 3cw 74 cxs 74 74 74 74 74 74 74 74,74,7g 74 74 74 cxs 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 g3k 74 3cw",
-    "74,74 74 74 368 j5s 74 74 74,74 3cw 74 75 74 74 74 3cw 1 74 74 75 74 cu8 74 74 74 74 cxt 3cw 74 74 74 74 g3k 74 3cw 3cw 74 74,74 3cw 74 74 74 74 j5s 3cw j5s 74 74,3cw 74 74 74 74 74 74,74 3cw 74 74 75 74 74 j5s 74 74 3cw 3cw,3cw 1 74 74 74 74 74 74,74 1 74 74 74 74 74 74 g00 74 74 cxs 74 74 75 74 j5s 74 74,74 cxs 74 3cw 3cw 74 74 74 74 74 3cw 74 3cw 74 74 3cw 3cw 74 74 74 75 g 74 74 74 74,74,74 74 74 74 3cw cnk 74,3cw cxs cu8 3cw 74 74 74 74 1",
-    "74 cnk 74 74 74,74,74 74 74 75 3cw 74 3cw 74 cxs,cxs,cxs 74 2 74 74 74 74 74 75 ea 3,2 3cw 3cw 74 75 74 74 cxv,mf4 74 ftc 3cw 74 cqo 74 3cw 74 sg cqo 74 3cw 74 74 74 cu8 3cw cu8 3cw,74 74 74 74,74,3cw 74 75 75 75 3cw,74 3cw 78 cxs cxt j5s cxs,cxs 74 74 74 74 74 74 74 1 74,1 74 j9c j9c 74 3cw 3dc 3cw 3cw 3cw cxt 74 3cw 74,3cw 3cw 74 3cw 3cw 3cw 1 3cw 3cw cxs,cxs 74 74,74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74",
-    "74 74 74 1 74 74 74 74 74 74 74 75 74,74 74 cu8 cu8 74 74 3cw 74 74 74 cxs,j5s 74 1 74 74 74 74 76 74 74 ea 74 74 74 1 1 3cw 74,74,74 j5s 74 74 74 1 3cw 3cw 74 3cw j9c,j9k 1,74 74 74 74 74,7c 74 74 75 74 74 3cw j5s 3cw 74 3cw 75 3cw 3cw,3cw 74 75 74,74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74,74 75,74 74 74 74 74 74 74 74,3cw 74 3cw 3cw 74 3cw 3cw 3cw 74 74,74 74 3cw 74 74 74 3cx 3cw 74 74 3cw 74 3cw 74 3cw 74 74 74,74 74,74 74 75 3cw 3cw 3cw 74",
-    "3cw 74 74,7c 74,cu8 74 7k 75 74 74 cu8 74 74 3cw,74 74 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74,74 74,74,74 3cw 3cw j5s 75 cu8,cu8 74 74 74 74 74 74 74 74 7k cnk cnk cnk 74 74 74 74 cu8 74 75 74 cxt 3cw 3cx 74 74 1,2,j5s 3cx,75 3cw 74 74 7k 7k 3cw 74 3cw 3cw 75 3cx 3cw 74 74 74 74 74 3cw 3cw 74 cu8,cu8 74 74 3cw 74 cxs 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 75 3cw 3cw,78 74,3cw 74 3cw 3cw 3cw 1,1 74 3cw 3cw 3cw 3cw 74 74 75 74 74 74 2 3cw",
-    "3cw 74,74 j5s 74 74 74 cu8 74 74 1 j5s j5s 74 74 74 74 3cw,74 j5s 74 74 74 3cw 74 74 74 3cw 3cw 74 3cw 74 74 74 74 cnk 74 74,74 cu8 74 76,1 75 74 3 74 j5s 74 74 74 74 3cw 74 1 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 74,1 74 74 3cw 74 74 3cw 3cw 3cw 3cw 74 74 3cw 3cw 74 3cw 74 3cw 3cw 3cw 3cw 3cw j5s 74 75 74 74 74 j9c 74 74 74,74 74 75 3cw 75 3cw 74 74 74,74 3cw 3cw 3cw 74 3cw 74 g 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
-    "74 74 g3k g3k 74 74 74 74 74 74 74 74 74 3cw 3cw 74 j5s 74 74 74 74 j9c 74 1 cu8 cxs 74 74 74 74 74 74 cnk 74 74",
+    "74 3cw,3cw 74 74 74 74 j5s 74 74 74 3cw 74,3cw 74 74 74 74,74 3cw,3cw 74 74 74,74 74 74 cxs cu8,74 74 74 74 cu8 3cw 74 74 74 74 74 1 3cw 74 7c 75,75,75 3cw 3cw 74 75 74 75 75 74 74 74 3cw,74 3cw 74,74 74 74 74 74 74 3cw 3cw 3cw 74 74 74 74 3cw 74 3cw 74 1 cxs 74 74 74 3cw 74 cu8 74,74 3cw 74 74 74 74 74 74 74,74 78 74 74 74 74 74 74 3cw 74 74 74 74 74 74 cxs 74 3cw 74 74 74 74 74 74,3cw 3cw 74 78 74 74 74 3cw 74 cxs 74 74 74 74 74 74 74 74,74,7g 74 74 74",
+    "cxs 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 g3k 74 3cw 74,74 74 74 368 j5s 74 74 74,74 3cw 74 75 74 74 74 3cw 1 74 74 75 74 cu8 74 74 74 74 cxt 3cw 74 74 74 74 g3k 74 3cw 3cw 74 74,74 3cw 74 74 74 74 j5s 3cw j5s 74 74,3cw 74 74 74 74 74 74,74 3cw 74 74 75 74 74 j5s 74 74 3cw 3cw,3cw 1 74 74 74 74 74 74,74 1 74 74 74 74 74 74 g00 74 74 cxs 74 74 75 74 j5s 74 74,74 cxs 74 3cw 3cw 74 74 74 74 74 3cw 74 3cw 74 74 3cw 3cw 74 74 74 75 g",
+    "74 74 74 74,74,74 74 74 74 3cw cnk 74,3cw cxs cu8 3cw 74 74 74 74 1 74 cnk 74 74 74,74,74 74 74 75 3cw 74 3cw 74 cxs,cxs,cxs 74 2 74 74 74 74 74 75 ea 3,2 3cw 3cw 74 75 74 74 cxv,mf4 74 ftc 3cw 74 cqo 74 3cw 74 sg cqo 74 3cw 74 74 74 cu8 3cw cu8 3cw,74 74 74 74,74,3cw 74 75 75 75 3cw,74 3cw 78 cxs cxt j5s cxs,cxs 74 74 74 74 74 74 74 1 74,1 74 j9c j9c 74 3cw 3dc 3cw 3cw 3cw cxt 74 3cw 74,3cw 3cw 74 3cw 3cw 3cw 1 3cw 3cw cxs,cxs 74 74,74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 1 74 74 74 74 74 74 74 75 74,74 74 cu8 cu8 74 74 3cw 74 74 74 cxs,j5s 74 1 74 74 74 74 76 74 74 ea 74 74 74 1 1 3cw 74,74,74 j5s 74 74 74 1 3cw 3cw 74 3cw j9c,j9k 1,74 74 74 74 74,7c 74 74 75 74 74 3cw j5s 3cw 74 3cw 75 3cw 3cw,3cw 74 75 74,74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74,74 75,74 74 74 74 74 74 74 74,3cw 74 3cw 3cw 74 3cw 3cw 3cw 74 74,74 74 3cw 74 74 74 3cx",
+    "3cw 74 74 3cw 74 3cw 74 3cw 74 74 74,74 74,74 74 75 3cw 3cw 3cw 74 3cw 74 74,7c 74,cu8 74 7k 75 74 74 cu8 74 74 3cw,74 74 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74,74 74,74,74 3cw 3cw j5s 75 cu8,cu8 74 74 74 74 74 74 74 74 7k cnk cnk cnk 74 74 74 74 cu8 74 75 74 cxt 3cw 3cx 74 74 1,2,j5s 3cx,75 3cw 74 74 7k 7k 3cw 74 3cw 3cw 75 3cx 3cw 74 74 74 74 74 3cw 3cw 74 cu8,cu8 74 74 3cw 74 cxs 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 75 3cw 3cw,78 74,3cw",
+    "74 3cw 3cw 3cw 1,1 74 3cw 3cw 3cw 3cw 74 74 75 74 74 74 2 3cw 3cw 74,74 j5s 74 74 74 cu8 74 74 1 j5s j5s 74 74 74 74 3cw,74 j5s 74 74 74 3cw 74 74 74 3cw 3cw 74 3cw 74 74 74 74 cnk 74 74,74 cu8 74 76,1 75 74 3 74 j5s 74 74 74 74 3cw 74 1 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 74,1 74 74 3cw 74 74 3cw 3cw 3cw 3cw 74 74 3cw 3cw 74 3cw 74 3cw 3cw 3cw 3cw 3cw j5s 74 75 74 74 74 j9c 74 74 74,74 74 75 3cw 75 3cw 74 74 74,74 3cw 3cw 3cw",
+    "74 3cw 74 g 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 g3k g3k 74 74 74 74 74 74 74 74 74 3cw 3cw 74 j5s",
   ],
 };

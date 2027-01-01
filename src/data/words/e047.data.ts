@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 48 of 220, from "0wgti". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 48 of 220, from "0wgne". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0wgne\t補習教育\tほしゅうきょういく\tn¦¦further education¦supplementary education",
+    "0wgno\t補充\tほじゅう\tn,vs,vt¦¦replenishment¦supplementation¦supplement¦replacement¦refilling",
+    "0wgny\t補助|輔助~rK\tほじょ\tn,vs,vt¦¦assistance¦support¦help¦aid\tn,vs,vt¦¦subsidy¦supplement¦subvention¦grant-in-aid\tn,vs,vt¦¦spotting (in weight training)",
+    "0wgo8\t補助漢字\tほじょかんじ\tn¦comp¦supplementary kanji¦5,801 kanji coded in JIS X 0212 to supplement those in JIS X 0208",
+    "0wgoi\t補助艦艇\tほじょかんてい\tn¦¦auxiliary vessel",
+    "0wgos\t補助記憶装置\tほじょきおくそうち\tn¦comp¦auxiliary storage¦secondary storage",
+    "0wgp2\t補助金\tほじょきん\tn¦¦subsidy¦grant¦subvention",
+    "0wgpc\t補助動詞\tほじょどうし\tn¦gramm¦subsidiary verb (in Japanese)¦auxiliary verb",
+    "0wgpm\t補償\tほしょう\tn,vs,vt¦¦compensation¦reparation",
+    "0wgpw\t補償金\tほしょうきん\tn¦¦compensation payment¦reparation",
+    "0wgq6\t補数\tほすう\tn¦math¦complement (of a number)",
+    "0wgqg\t補正\tほせい\tn,vs,vt¦¦correction¦revision¦compensation (e.g. to a pendulum)",
+    "0wgqq\t補則\tほそく\tn¦¦supplementary rules",
+    "0wgr0\t補足\tほそく\tn,adj-no,vs,vt¦¦supplement¦complement",
+    "0wgra\t補題\tほだい\tn¦¦lemma¦lemmata",
+    "0wgrk\t補聴器\tほちょうき\tn¦¦hearing aid",
+    "0wgru\t補綴\tほてつ|ほてい\tn,vs,vt,adj-no¦¦mending¦revision¦supplementation\tn,vs,vt,adj-no¦¦(dental) prosthesis¦prosthetic¦ほてつ",
+    "0wgse\t補導|輔導~rK\tほどう\tn,vs,vt¦¦guidance¦direction¦leading\tn,vs,vt¦¦guidance of juveniles to prevent delinquency¦taking into custody (esp. of minors) for their protection",
+    "0wgso\t輔弼|補弼\tほひつ\tn,vs,vt¦¦giving the Emperor advice on affairs of state¦assistance¦counsel",
+    "0wgsy\t輔翼|補翼\tほよく\tn,vs¦¦aid¦assistance",
+    "0wgt8\t穂|穗~oK\tほ\tn¦¦ear (of a cereal plant)¦head¦spike\tn¦¦point (of a brush, spear, etc.)¦tip¦(pointed) head\tn¦¦crest (of a wave)\tn¦¦scion (in grafting)",
     "0wgti\t穂先|鋒先\tほさき\tn¦¦tip of an ear (of wheat, etc.)¦穂先\tn¦¦tip (of a brush, spear, etc.)¦point¦spearhead",
     "0wgts\t募る\tつのる\tv5r,vi¦¦to become stronger¦to grow in intensity¦to grow violent¦to become worse\tv5r,vt¦¦to invite contributions, etc.¦to solicit help, participation, etc.¦to recruit (e.g. soldiers)",
     "0wgu2\t募金\tぼきん\tn,vs,vi¦¦fundraising¦collection of contributions\tn,vs,vt,vi¦col¦donating¦donation¦contribution",
@@ -284,8 +305,8 @@ export const PIECE: WordsPiece = {
     "0wizu\t砲手\tほうしゅ\tn¦¦gunner",
     "0wj04\t砲弾\tほうだん\tn¦¦shell¦cannonball",
     "0wj0e\t砲兵\tほうへい\tn¦¦artillery¦gunner",
-    "0wj0o\t縫い\tぬい\tn¦¦embroidery¦sewing",
-    "0wj18\t縫い合わせる|縫い合せる~sK|縫合わせる~sK|縫合せる~sK|縫いあわせる~sK|ぬい合わせる~sK\tぬいあわせる\tv1,vt¦¦to sew together¦to stitch together¦to sew up¦to switch up",
+    "0wj0o\t縫い\tぬい\tn¦¦embroidery¦sewing¦stitching\tn¦¦seam¦line of stitches",
+    "0wj18\t縫い合わせる|縫い合せる~sK|縫合わせる~sK|縫合せる~sK|縫いあわせる~sK|ぬい合わせる~sK\tぬいあわせる\tv1,vt¦¦to sew together¦to stitch together¦to sew up¦to stitch up",
     "0wj1i\t縫い込む\tぬいこむ\tv5m,vt¦¦to sew in",
     "0wj1s\t縫い付ける|縫いつける\tぬいつける\tv1,vt¦¦to sew on",
     "0wj22\t縫いぐるみ|縫い包み\tぬいぐるみ|ヌイグルミ~~~!\tn¦uk¦stuffed toy¦stuffed animal¦plush toy¦soft toy¦cuddly toy\tn¦uk¦full-body animal or character costume¦着ぐるみ",
@@ -1016,25 +1037,5 @@ export const PIECE: WordsPiece = {
     "0woya\t末恐ろしい\tすえおそろしい\tadj-i¦¦frightening (of the future)¦worrying¦scary¦ominous¦portentous",
     "0woyk\t末枯れ|うら枯れ~sK\tうらがれ\tn¦¦dying of the little twigs and branches",
     "0woyu\t末広\tすえひろ\tn¦¦spreading out like an open fan\tn¦¦becoming prosperous\tn¦¦folding fan¦ceremonial folding fan",
-    "0woz4\t末広がり\tすえひろがり\tn¦¦spreading out like an open fan¦末広・すえひろ・1\tn¦¦becoming prosperous¦末広・すえひろ・2\tn¦¦folding fan¦ceremonial folding fan¦末広・すえひろ・3",
-    "0woze\t末項\tまっこう\tn¦¦the last paragraph",
-    "0wozo\t末座\tまつざ\tn¦¦lowest seat",
-    "0wozy\t末始終\tすえしじゅう\tadv,n¦¦forever¦for life",
-    "0wp08\t末寺\tまつじ\tn¦¦branch temple",
-    "0wp0i\t末社\tまっしゃ\tn¦¦subordinate shrine¦本社・1\tn¦¦professional entertainer¦太鼓持ち・1",
-    "0wp0s\tうら若い|末若い~sK|裏若い~sK\tうらわかい\tadj-i¦¦young¦youthful",
-    "0wp12\t末女\tまつじょ\tn¦¦youngest daughter",
-    "0wp1c\t末梢\tまっしょう\tn¦¦tip of a twig\tn¦¦tip¦end\tn¦¦trifles¦trivial matters¦minor details¦末梢的",
-    "0wp1m\t末梢神経\tまっしょうしんけい\tn¦anat¦peripheral nerve",
-    "0wp1w\t末梢的\tまっしょうてき\tadj-na¦¦trivial¦minor¦insignificant¦peripheral",
-    "0wp26\t末世\tまっせ|まっせい\tn¦¦degenerate age¦corrupt world\tn¦Buddh¦age of the decline of Buddhism¦latter days of the law¦末法",
-    "0wp2g\t末生り|末成り|末成~io\tうらなり\tn¦¦fruit grown near the tip of the vine (hence stunted and unripe)¦本生り\tn¦¦weak-looking fellow¦pale-faced man¦pasty-faced man¦pallid man",
-    "0wp2q\t末生\tすえなり\tn¦¦fruit near end of the vine¦weak-looking fellow",
-    "0wp30\t末席を汚す\tまっせきをけがす|ばっせきをけがす\texp,v5s¦id,hum¦to have the honour of being present (at a meeting, etc.)¦to have the honour of being a member (of a society, etc.)¦to soil the lowest seat by one's presence",
-    "0wp3a\t末節\tまっせつ\tn¦¦minor details¦nonessentials",
-    "0wp3k\t末代\tまつだい\tn¦¦all ages to come¦all generations¦eternity",
-    "0wp3u\t末端\tまったん\tn,adj-no¦¦end¦tip¦extremities¦terminal¦末端価格|末端消費者\tn¦¦rank and file¦part of an organisation furthest from the centre",
-    "0wp44\t末男\tまつなん|ばつなん\tn¦¦youngest son",
-    "0wp4y\t末日\tまつじつ\tn¦¦last day (of a month)",
   ],
 };

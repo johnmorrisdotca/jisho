@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 151 of 320, from "すからっ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 151 of 320, from "すかすか". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "スカスカ\t\tn#1cbro\ton-mim¦full of openings¦half empty¦spongy\ton-mim¦cleanly¦(cutting) sharply\ton-mim,arch¦(progressing) smoothly",
+    "すかすか\t\tn#1cbro\ton-mim¦full of openings¦half empty¦spongy\ton-mim¦cleanly¦(cutting) sharply\ton-mim,arch¦(progressing) smoothly",
+    "すかせる\t空かせる\ti#1c5uc\t¦to feel hungry¦to get hungry",
+    "スカッシュ\t\tC~g#mvso\t¦squash (drink)\t¦squash (sport)",
+    "スカッシングかんすう\tスカッシング関数\t#mvsy\t¦squashing function",
+    "スカッチャー\t\t#1pem3\t¦scutcher¦scutching machine",
+    "スカッと\t\ts#lkc2\ton-mim¦refreshingly¦with a feeling of relief¦pleasantly\ton-mim¦smartly¦(wearing, etc. something) elegantly¦stylishly",
+    "スカっと\t\ts#lkc2\ton-mim¦refreshingly¦with a feeling of relief¦pleasantly\ton-mim¦smartly¦(wearing, etc. something) elegantly¦stylishly",
+    "すかっと\t\ts#lkc2\ton-mim¦refreshingly¦with a feeling of relief¦pleasantly\ton-mim¦smartly¦(wearing, etc. something) elegantly¦stylishly",
+    "スカッド\t\t#1os2v\t¦Scud (missile)",
+    "スカッド\t\t#1pcn9\tsports¦squad (esp. in soccer)",
+    "スカッパー\t\t#1hhm8\t¦scupper",
+    "スカトロ\t\t#19iha\tabbr¦scatology\tabbr¦scatophagy¦scat",
+    "スカトロジー\t\t#mvt8\t¦scatology",
+    "スカベンジャ\t\t#1onul\t¦scavenger",
+    "スカベンジャー\t\t#1onul\t¦scavenger",
+    "スカポライト\t\t#1hhi2\t¦scapolite",
+    "スカラ\tＳｃａｌａ\t#1oyeq\tcomp¦Scala (programming language)",
+    "スカラシップ\t\tC~g#mvts\t¦scholarship",
+    "スカラち\tスカラ値\t#1dd4o\tcomp¦scalar value",
     "スカラップ\t\t#mvu2\t¦scallop",
     "スカラップハンマーヘッド\t\t#1k4pa\t¦scalloped hammerhead (Sphyrna lewini)¦bronze hammerhead shark",
     "スカラップボンネットヘッド\t\t#1irbi\t¦scalloped bonnethead (Sphyrna corona)",
@@ -882,27 +902,14 @@ export const PIECE: WordsPiece = {
     "すごす\t過ごす|過す\tgC~mi31#pmu8^01\t¦to spend (time)¦to pass¦to lead (a life)\t¦to overdo (esp. alcohol consumption)¦to drink (alcohol)¦to carry too far\tdated¦to take care of¦to support\t¦to overdo¦to do too much",
     "すごすご\t悄悄\tU#1pe6v^2\tuk¦dejectedly¦sorrowfully¦crestfallen",
     "すごみ\t凄み|凄味\t#tgnc^01\t¦ghastliness¦dreadfulness¦grimness\t¦intimidation¦menace¦threat",
-    "すごみをきかす\t凄みを利かす|凄みを効かす\tg#1leou^01\trare¦to threaten¦to intimidate",
-    "すごみをきかせる\t凄みを利かせる|凄みをきかせる|凄みを効かせる\ti#1leok^011\t¦to threaten¦to intimidate",
-    "すごむ\t凄む\tg#tgm8\t¦to threaten¦to intimidate¦to be threatening",
-    "すごもり\t巣ごもり|巣篭もり|巣籠もり|巣篭り|巣籠り\ts#12zuw^01111\t¦nesting¦hibernation\tcol¦shutting oneself in at home¦staying at home",
-    "すごもりしょうひ\t巣ごもり消費|巣籠もり消費\t#1jgng^01\t¦consumption of goods and services by young working adults who live at home, with their basic living expenses covered by their parents",
-    "すごもりじゅよう\t巣ごもり需要\t#1p3k6\t¦stay-at-home demand (e.g. during the COVID-19 pandemic)",
-    "すごもる\t巣籠る|巣ごもる\tg#u0mi^01\t¦to nest",
-    "すごもんく\t凄文句\t#tgn2\t¦intimidating language",
-    "すごろく\t双六|双陸|寿語録\tU#tzgk^022\tuk¦race game (board game played with dice in which the object is to reach the end of a track)\t¦ban-sugoroku¦sugoroku",
-    "スゴロク\t\tU#tzgk\tuk¦race game (board game played with dice in which the object is to reach the end of a track)\t¦ban-sugoroku¦sugoroku",
-    "すごろくばん\t双六盤\t#1p1hq\t¦ban-sugoroku board (usu. wooden)¦sugoroku board",
-    "すごわざ\t凄技|すご技\t#1iuis^11\tcol¦amazing trick¦amazing skill",
-    "スゴわざ\tスゴ技\t#1iuis\tcol¦amazing trick¦amazing skill",
   ],
   senseTags: [
-    "74 74 74 74 74 74 3cw 74,74 74 74 74 74 3cw 74 74 74 3cw 74 74 74,74,ea 74 74 74 74 74,74 74,74 74,74 74 74 3cw 74 g 75,75 74 74 74 74 74 74 74 74 74,3cw 1 1 74 74 7c d1e,d1e 3cw,74 3cw 74 74 7k 3cw 74 74 74 74 74 74 74 74 74,74 74,74,74 74 3cw 74 1 1 74,74,74,74 74 75 74 3cw 74 74 74 3cw 74 cnk cnk cnk cnk cnk cnk 74 74 iyo 74 74 74,74,74,74 cqo cqo,cqo,cqo 78,78 78 cqo,cqo 75,75,75,75 74 74,74,74,74 74,74 74 cqo 74 74 74 74 74 74 7s 7s 74 74 j5s 74 iyo iyo iyo 75 74 9 74 g 74 iyo g 74 3cw 74",
-    "cn4 3cw 74 74 74 3cw,74 74 74 d1e,cn6 d1e,cn6 d1e,cn6 74 75 74 74 74 7c 74 74 cxs,cxs,74 74 74 3cw,74 g cn4 cqo,cqo 74 74 7c 74,74 i g i 74 cnk cnk 75 74 74 74 74 74 cu8 7c 7c 7c 74 77 74,74,74 74,74 74 74 74 74 3cw 2 7k 3cw 3cw,3d0 j5s 74 74,cu8 74 74,74 74,74 74 i 74 3cw 74 3cw 74 74 74 74 3cw 74 74 74 74 j5s 3cw 74 74 3cw 3cw j5s 3cw 3cw 3cw 1 74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 3cw 74 74 74 3cw 3cw 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 j9c 74 3cw 3cw 74",
-    "1 j9c 74 74 74 cnk cnk cnk 74,7c,3cw 74 74 74 74 74 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 7k 74 74 74 74 74 cu8 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 cqo 74 8 74 74 74 74 74 74 74,74 g,g 74 74 74 74 cqo 74 1 74 7k 74 g g 74 74 74 74 74 74 74 74 7k 7k 74 74 74 74 74 74 74 74 74 74 cqo j5s,mbk 3cw,3cw,3cw cqo,cqo,cqo,cqo 74 cqo,cqo iyo cqo iyo,iyo iyo",
-    "iyo iyo 74 74 74,74,74 74 iyo cn4 74 74 g00,cu8 3cw 3cw 3cw 3cw 3cw 3cw iyo iyo 74 74 iyo 3cw 74,3cw 7k h h 74 74 74 j5s,74,74 74,74,1,74 iyo,iyo iyo,iyo cqo,cqo,cqo 74 74,74,1,74 74 74 74 74 74,74,1,74 74,74,1,74 74,74,1,74 74 74 74 74 74 74 74 74 74 74 74 74,74,1,74 74 3cw 3cw 74 74 mbk ea 3cw 1 2 1 2 h cr4 2 g cn4 1 84,78 74 3cw cqo 74 74 74 cqo,cqo iyo 75 74 74 74 74 74 cu8 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74,j5s,74 74 74 74 74,74 74 3cw,74 74 3cw 74 74 74 3cw 74 74 3cw 74 74 74 74 74,74,74,74 3cw 74",
-    "3cw 3cw 3cw 3cw 74 74 3cw 74 74 74 74 3cw 74,74,3cw 3cw 74 74 74 3cw 3cw 74 3cw 74 74 3cw 74 74 3cw 3cw 74 74 74 3cw 3cw 3cw 74,74 74 74,74 74 74 3cw 74 74,74 74 74,74 j5s 74 3cw 74,74,3cw,74 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 74 74,3cw 74 74 3cw,74 74 74 74 74 74 3cw,74 74 74 3cw mbk mf4 3cw 74 mf4 3cw 74 74 74 h cqo,cqo,cqo 74 74 74 74 74 74 74 74 74 j5s,74 74 74 74 74,74 74 74 74 74 3cw 74 74",
-    "74 74 74 74,74 74 74 74 3cw 76,76,76,76 cqs,cqs,cqs,cqs 3cw 2 3,3 74 74 2,2 2 g 2 74 74 74,74 74,74 74 iyo 1 2 1 74 74 cqo 74,74 74 74,7c 74,7c 3d0 7c g3k,3cw 74,74 7c 74 74,74 74,74 74 74 74 74 74 1 1 j9c 74 74 cxs,74 j5s 74 74 74 74 74 74,74 74 74 74 cn4 cnk 74 74 74 74 7c 7c 7c 74 74 74 74 74,74 74 74 74,74 74,74 7c,7c 74 cqo 3cw 3cw 3cw 74,74,74,3cw 74 cuc 74 74 cu8 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 75 3cw 3cw 3cw 74 3cw,3cw 3cw 74,74,3cw,74 3cw cu8 74 74 74 74 74 74 o o o o o o",
-    "iyo,iyo 74 78 1 iyo o o 7d 74,3cw 74 74 74 3cw 3cw 74 3cw 3cw 3cw 3cw 74 2,2,2 g 2 g g 2 cnk 2 g g g 2 h ea 74 74,74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 74 2 1 74 74 3cw 74 75 74 3cw 1 3cw 74 74 75 74 3cw 74 74 74,74 74 74 74,74,3cw 74 3cw 3cw 74 74 g 3cw j5t,74 1,1,1,a 1,1,1,a 1,1,1,a 1,1,1,a cnk cnk 75,74 2 iyo,iyo,iyo,cn4 2 74,74 cnk cnk cqo 74,cug 74 74 cqo 74 74,74 74,74 74 7c 7c",
+    "e9,ea,ee e9,ea,ee cn4 74,74 74 74 d1e,d1e d1e,d1e d1e,d1e 74 3cw 74 75,74 74 74 74 74 3cw 74 3cw 74 74 74 74 74 74 3cw 74,74 74 74 74 74 3cw 74 74 74 3cw 74 74 74,74,ea 74 74 74 74 74,74 74,74 74,74 74 74 3cw 74 g 75,75 74 74 74 74 74 74 74 74 74,3cw 1 1 74 74 7c d1e,d1e 3cw,74 3cw 74 74 7k 3cw 74 74 74 74 74 74 74 74 74,74 74,74,74 74 3cw 74 1 1 74,74,74,74 74 75 74 3cw 74 74 74 3cw 74 cnk cnk cnk cnk cnk cnk 74 74 iyo 74 74 74,74,74,74 cqo cqo,cqo,cqo 78,78 78 cqo,cqo 75,75,75,75 74 74,74,74,74 74,74 74 cqo 74 74 74 74 74 74",
+    "7s 7s 74 74 j5s 74 iyo iyo iyo 75 74 9 74 g 74 iyo g 74 3cw 74 cn4 3cw 74 74 74 3cw,74 74 74 d1e,cn6 d1e,cn6 d1e,cn6 74 75 74 74 74 7c 74 74 cxs,cxs,74 74 74 3cw,74 g cn4 cqo,cqo 74 74 7c 74,74 i g i 74 cnk cnk 75 74 74 74 74 74 cu8 7c 7c 7c 74 77 74,74,74 74,74 74 74 74 74 3cw 2 7k 3cw 3cw,3d0 j5s 74 74,cu8 74 74,74 74,74 74 i 74 3cw 74 3cw 74 74 74 74 3cw 74 74 74 74 j5s 3cw 74 74 3cw 3cw j5s 3cw 3cw 3cw 1 74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 3cw 74 74 74 3cw 3cw",
+    "74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 j9c 74 3cw 3cw 74 1 j9c 74 74 74 cnk cnk cnk 74,7c,3cw 74 74 74 74 74 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 7k 74 74 74 74 74 cu8 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 cqo 74 8 74 74 74 74 74 74 74,74 g,g 74 74 74 74 cqo 74 1 74 7k 74 g g 74 74 74 74 74 74 74 74 7k 7k",
+    "74 74 74 74 74 74 74 74 74 74 cqo j5s,mbk 3cw,3cw,3cw cqo,cqo,cqo,cqo 74 cqo,cqo iyo cqo iyo,iyo iyo iyo iyo 74 74 74,74,74 74 iyo cn4 74 74 g00,cu8 3cw 3cw 3cw 3cw 3cw 3cw iyo iyo 74 74 iyo 3cw 74,3cw 7k h h 74 74 74 j5s,74,74 74,74,1,74 iyo,iyo iyo,iyo cqo,cqo,cqo 74 74,74,1,74 74 74 74 74 74,74,1,74 74,74,1,74 74,74,1,74 74 74 74 74 74 74 74 74 74 74 74 74,74,1,74 74 3cw 3cw 74 74 mbk ea 3cw 1 2 1 2 h cr4 2 g cn4 1 84,78 74 3cw cqo 74 74 74 cqo,cqo iyo 75 74 74 74 74 74 cu8 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74,j5s,74 74 74",
+    "74 74,74 74 3cw,74 74 3cw 74 74 74 3cw 74 74 3cw 74 74 74 74 74,74,74,74 3cw 74 3cw 3cw 3cw 3cw 74 74 3cw 74 74 74 74 3cw 74,74,3cw 3cw 74 74 74 3cw 3cw 74 3cw 74 74 3cw 74 74 3cw 3cw 74 74 74 3cw 3cw 3cw 74,74 74 74,74 74 74 3cw 74 74,74 74 74,74 j5s 74 3cw 74,74,3cw,74 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 74 74,3cw 74 74 3cw,74 74 74 74 74 74 3cw,74 74 74 3cw mbk mf4 3cw 74 mf4 3cw 74 74 74 h cqo,cqo,cqo 74",
+    "74 74 74 74 74 74 74 74 j5s,74 74 74 74 74,74 74 74 74 74 3cw 74 74 74 74 74 74,74 74 74 74 3cw 76,76,76,76 cqs,cqs,cqs,cqs 3cw 2 3,3 74 74 2,2 2 g 2 74 74 74,74 74,74 74 iyo 1 2 1 74 74 cqo 74,74 74 74,7c 74,7c 3d0 7c g3k,3cw 74,74 7c 74 74,74 74,74 74 74 74 74 74 1 1 j9c 74 74 cxs,74 j5s 74 74 74 74 74 74,74 74 74 74 cn4 cnk 74 74 74 74 7c 7c 7c 74 74 74 74 74,74 74 74 74,74 74,74 7c,7c 74 cqo 3cw 3cw 3cw 74,74,74,3cw 74 cuc 74 74 cu8 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 75 3cw",
+    "3cw 3cw 74 3cw,3cw 3cw 74,74,3cw,74 3cw cu8 74 74 74 74 74 74 o o o o o o iyo,iyo 74 78 1 iyo o o 7d 74,3cw 74 74 74 3cw 3cw 74 3cw 3cw 3cw 3cw 74 2,2,2 g 2 g g 2 cnk 2 g g g 2 h ea 74 74,74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 74 2 1 74 74 3cw 74 75 74 3cw 1 3cw 74 74 75 74 3cw 74 74 74,74 74 74 74,74,3cw 74 3cw 3cw 74 74 g 3cw j5t,74 1,1,1,a 1,1,1,a 1,1,1,a 1,1,1,a cnk cnk 75,74 2 iyo,iyo,iyo,cn4 2 74,74",
   ],
 };

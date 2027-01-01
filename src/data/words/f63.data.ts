@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 64 of 70, from "通理". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 64 of 70, from "通流". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "通流\tつうりゅう",
+    "通牒\tつうちょう",
+    "通物\tとおりもの",
+    "通特\tつうとく",
     "通理\tつうり",
     "通産大臣\tつうさんだいじん",
     "通産相\tつうさんしょう",
@@ -3082,9 +3086,5 @@ export const PIECE: WordsPiece = {
     "郎子\tいらつこ",
     "郎等\tろうどう|ろうとう",
     "郡\tぐん|こおり",
-    "郡の司\tこおりのつかさ",
-    "郡の造\tこおりのみやつこ",
-    "郡代\tぐんだい",
-    "郡保安官\tぐんほあんかん",
   ],
 };

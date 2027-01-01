@@ -290,7 +290,7 @@ export const PIECE: WordsPiece = {
     "いろおんな\t色女\t#t3oo\t¦good-looking woman\t¦concubine",
     "いろきちがい\t色狂い|色気違い\t#t3lc^01\tsens¦erotomania¦sexual obsession\t¦sexual maniac",
     "いろぐるい\t色狂い\t#t3lc\tsens¦erotomania¦sexual obsession\t¦sexual maniac",
-    "いろけ\t色気\tC~n20#t3l2\t¦colouring¦coloring¦shade of colour (color)\t¦sex appeal (esp. of women)¦sexiness¦sexual allure\t¦interest in the opposite sex¦sexual feelings¦sexual urge\t¦charm¦elegance¦romance",
+    "いろけ\t色気\tC~n20#t3l2\t¦coloring¦shade of color\t¦sex appeal (esp. of women)¦sexiness¦sexual allure\t¦interest in the opposite sex¦sexual feelings¦sexual urge\t¦charm¦elegance¦romance",
     "いろけづく\t色気づく|色気付く\tg#1orpq^01\t¦to become sexually aware¦to awaken to sex¦to start having interest in the opposite sex",
     "いろけムンムン\t色気ムンムン\t#1pjc7\tcol¦oozing with sex appeal¦very sexy",
     "いろこ\t色子\t#1jjx8\t¦kabuki actor who is also a male prostitute",

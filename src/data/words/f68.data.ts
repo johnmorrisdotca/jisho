@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 69 of 70, from "顕示的". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 69 of 70, from "顕正会". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "顕正会\tけんしょうかい",
+    "顕然\tけんぜん",
+    "顕熱\tけんねつ",
+    "顕現\tけんげん",
+    "顕生代\tけんせいだい",
+    "顕界\tげんかい",
+    "顕示\tけんじ",
+    "顕示性\tけんじせい",
     "顕示的消費\tけんじてきしょうひ",
     "顕示選好\tけんじせんこう",
     "顕職\tけんしょく",
@@ -714,8 +722,6 @@ export const PIECE: WordsPiece = {
     "飛込自殺\tとびこみじさつ",
     "飛過\tとびすぎ",
     "飛道具\tとびどうぐ",
-    "飛降り自殺\tとびおりじさつ",
-    "飛降自殺\tとびおりじさつ",
     "飛雪\tひせつ",
     "飛雲\tひうん",
     "飛電\tひでん",
@@ -3187,7 +3193,5 @@ export const PIECE: WordsPiece = {
     "高望み\tたかのぞみ",
     "高木\tこうぼく",
     "高木仁三郎市民科学基金\tたかぎじんざぶろうしみんかがくききん",
-    "高木層\tこうぼくそう",
-    "高木関数\tたかぎかんすう",
   ],
 };

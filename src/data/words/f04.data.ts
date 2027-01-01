@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 5 of 70, from "アンゲ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 5 of 70, from "アンケート調". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "アンケート調査\tアンケートちょうさ",
     "アンゲリカ酸\tアンゲリカさん",
     "アンコウ鍋\tあんこうなべ",
     "アンコール放送\tアンコールほうそう",
@@ -2198,6 +2199,5 @@ export const PIECE: WordsPiece = {
     "クリッター2\tクリッターツー",
     "クリッター3\tクリッタースリー",
     "クリッター4\tクリッターフォー",
-    "クリティカルパス法\tクリティカルパスほう",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 57 of 220, from "0yaag". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 57 of 220, from "0ya6u". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ya6u\tなだれ込む|雪崩れ込む|雪崩込む|傾れ込む~rK\tなだれこむ\tv5m,vi¦¦to rush into¦to surge into¦to crowd into",
+    "0ya74\t夏祭り|夏まつり|夏祭\tなつまつり\tn¦¦summer festival¦summer matsuri",
+    "0ya7e\t夏向|夏向き\tなつむき\tn¦¦for summer",
+    "0ya7o\t夏やせ|夏痩せ|夏痩\tなつやせ\tn,vs,vi¦¦losing weight over the summer",
+    "0ya7y\tなで斬り|なで切り|撫で斬り|撫で切り|撫斬り~sK|撫切り~sK\tなでぎり\tn¦¦slashing (with the blade pressed against the object)\tn¦¦mowing down (the enemy)¦cutting down (one after the other)\tn¦¦clean sweep¦sweeping conquest",
+    "0ya88\t何くれとなく|何呉と無く|何呉となく\tなにくれとなく\tadv¦¦in various ways",
+    "0ya8i\t何気ない|何気無い|何げない~sK\tなにげない\tadj-i¦¦casual¦unconcerned¦nonchalant¦indifferent¦offhand\tadj-i¦col¦ordinary¦normal¦regular¦everyday¦unremarkable",
+    "0ya8s\t何々|何何\tなになに\tpn¦¦what¦used when asking about or referring to multiple unspecified things\tpn¦¦so-and-so¦such and such¦something (or other)¦used when listing things that are unknown or do not need to be specified\tint¦¦what?¦wait¦hang on¦used when asking for confirmation upon hearing something surprising\tint¦¦well, well¦let's see¦used when about to read a letter or document\tint¦¦no¦oh (not at all)¦please¦there, there¦used to dismiss someone's words or concerns",
+    "0ya92\t何もかも|何も彼も~rK\tなにもかも\texp,n,adv¦¦anything and everything¦just about everything",
+    "0ya9m\t生々しい|生生しい\tなまなましい\tadj-i¦¦vivid (memory, description, etc.)¦fresh¦graphic¦raw¦true-to-life¦first-hand (experience)\tadj-i¦¦fresh (blood, scar, etc.)¦still new¦recent¦just occurred",
+    "0ya9w\t並|並み\tなみ\tadj-no,n¦¦average¦medium¦common¦ordinary\tn,adj-no¦¦mid-grade (item)¦regular grade\tn-suf¦¦same level as¦equal to¦equivalent to¦on par with\tn-suf¦¦each (e.g. month)¦every\tn-suf¦¦row of (teeth, houses, etc.)¦line of",
+    "0yaa6\t並み足|並足|並み歩\tなみあし\tn¦¦walking pace¦slow march",
     "0yaag\t並木|並樹~rK|並み木~sK\tなみき\tn¦¦roadside trees¦row of trees",
     "0yaaq\t並々|並並~sK|並み並み~sK\tなみなみ\tadj-na,n¦¦ordinary¦commonplace¦並々ならぬ¦usu. followed by a negative",
     "0yab0\t並々ならぬ|並並ならぬ~sK|並み並みならぬ~sK\tなみなみならぬ\tadj-pn¦¦extraordinary¦uncommon",
@@ -42,7 +54,7 @@ export const PIECE: WordsPiece = {
     "0yais\t大蒜~rK|蒜~rK|葫~rK\tにんにく|ニンニク~~~!\tn¦uk¦garlic (Allium sativum)",
     "0yaj2\t縫い針|縫針|ぬい針~sK\tぬいばり|ぬいはり\tn¦¦sewing needle",
     "0yajc\t縫い目|縫目\tぬいめ\tn¦¦seam¦stitch¦suture",
-    "0yajm\t温々~rK|温温~rK\tぬくぬく\tadv,adv-to,vs¦uk¦snugly¦cosily¦warmly¦comfortably\tadv,adv-to¦uk¦carefree¦easily¦safely¦without hardship\tadj-no¦uk¦freshly made and still warm\tadv,adv-to¦uk¦imprudently¦shamelessly",
+    "0yajm\t温々~rK|温温~rK\tぬくぬく\tadv,adv-to,vs¦uk,on-mim¦snugly¦cosily¦warmly¦comfortably\tadv,adv-to¦uk,on-mim¦carefree¦easily¦safely¦without hardship\tadj-no¦uk,on-mim¦freshly made and still warm\tadv,adv-to¦uk,on-mim¦imprudently¦shamelessly",
     "0yajw\t抜け穴|抜穴\tぬけあな\tn¦¦secret passage¦underground passage\tn¦¦loophole\tn¦¦hole one can go through¦opening",
     "0yak6\t抜け道|抜け路~rK|抜道~sK|抜路~sK\tぬけみち\tn¦¦byway¦bypath¦byroad¦secret path¦shortcut¦way of escape\tn¦¦loophole¦way out (of trouble)¦excuse",
     "0yakg\t塗りたて|塗り立て|塗立て\tぬりたて\tadj-no,n¦¦freshly painted¦freshly plastered",
@@ -641,7 +653,7 @@ export const PIECE: WordsPiece = {
     "0yf88\t読み出し|読出し\tよみだし\tn¦comp¦reading¦readout (computer)",
     "0yf8i\t読み取り|読取り|読取~io|読み取~io\tよみとり\tn,vs,vt¦¦reading (e.g. by a scanner)",
     "0yf8s\t黄泉の国|黄泉国~sK|夜見の国~sK|よみの国~sK|黄泉の國~sK|黄泉國~sK|黄泉のくに~sK|夜見国~sK|黄泉之国~sK|夜見の國~sK\tよみのくに\tn¦¦Hades¦land of the dead¦netherworld¦黄泉・1",
-    "0yf92\t読み物|読物|読みもの~sK\tよみもの\tn¦¦reading matter¦reading material",
+    "0yf92\t読み物|読物|読みもの~sK\tよみもの\tn¦¦reading matter¦reading material\tn¦hist¦story performed by a kōdan storyteller¦講談師",
     "0yf9c\t夜々|夜夜\tよよ\tn,adv¦¦every evening¦night after night",
     "0yf9m\t代々|代代\tだいだい\tadv,n,adj-no¦¦for generations¦from generation to generation¦generation after generation¦through the ages",
     "0yf9w\t世々限り無く|世世限り無く|世々限りなく|世世限りなく\tよよかぎりなく\tn¦¦forever and ever",
@@ -659,23 +671,5 @@ export const PIECE: WordsPiece = {
     "0yfdi\t乱費|濫費\tらんぴ\tn,vs,vt¦¦wasteful spending¦lavish spending¦dissipation",
     "0yfds\t理屈|理窟~rK\tりくつ\tn¦¦theory¦reason¦logic\tn¦¦(unreasonable) argument¦strained logic¦excuse¦pretext",
     "0yfe2\t略奪|掠奪\tりゃくだつ\tn,vs,vt¦¦pillage¦plunder¦looting¦robbery",
-    "0yfec\t隆々|隆隆\tりゅうりゅう\tadj-t,adv-to¦¦prosperous¦flourishing¦thriving\tadj-t,adv-to¦¦muscular¦brawny",
-    "0yfem\t凌駕|陵駕~rK\tりょうが\tn,vs,vt¦¦excelling¦surpassing¦outdoing",
-    "0yfew\t了承|諒承~rK|領承~rK\tりょうしょう\tn,vs,vt¦¦acknowledgement¦acknowledgment¦understanding¦approval¦consent¦ご了承",
-    "0yff6\t両棲動物|両生動物\tりょうせいどうぶつ\tn¦¦amphibious animal",
-    "0yffg\t両刀使い|両刀遣い|両刀づかい~sK|両刀つかい~sK\tりょうとうづかい|りょうとうつかい\tn¦¦double-sword fencing¦two-sword fencer¦使い・4\tn¦¦being skilled in two fields¦(an) expert in two fields\tn¦¦liking both alcohol and sweets¦person who likes alcohol and sweets equally well\tn¦col¦bisexual (person)",
-    "0yfg0\t両々|両両\tりょうりょう\tn¦¦both¦two each",
-    "0yfga\t凛々しい|凜々しい|凛凛しい|凜凜しい|律々しい~rK|律律しい~rK\tりりしい\tadj-i¦¦gallant¦manly¦brave¦imposing¦awe-inspiring¦chivalrous¦dignified",
-    "0yfgk\t稟議|禀議~rK\tりんぎ|ひんぎ\tn,vs¦¦reaching a decision by using a circular letter¦reaching a decision via a document circulated to all employees",
-    "0yfgu\t凛々|凛凛|凜々|凜凜\tりんりん\tadj-t,adv-to¦¦severe¦intense¦awe-inspiring¦commanding\tadj-t,adv-to¦¦biting¦bitter (cold)¦piercing¦frigid",
-    "0yfh4\t凛冽|凛烈|凜烈~sK|凜冽~sK\tりんれつ\tadj-na,adj-t,adv-to¦form¦biting (cold)¦severe¦intense¦piercing",
-    "0yfhe\t類型|類形~sK\tるいけい\tn¦¦type¦pattern¦shape¦genre¦breed\tn¦¦similar type¦similar pattern",
-    "0yfho\t累々|累累\tるいるい\tadj-t,adv-to¦¦in heaps",
-    "0yfhy\t麗々しい|麗麗しい\tれいれいしい\tadj-i¦¦ostentatious¦gaudy¦showy",
-    "0yfi8\t暦年|歴年\tれきねん\tn¦¦calendar year¦civil year¦time¦year after year",
-    "0yfii\t歴々|歴歴\tれきれき\tn,adj-t,adv-to¦¦notables¦dignitaries¦illustrious families\tn,adj-t,adv-to¦¦clear¦plain¦obvious¦たる adjective",
-    "0yfj2\t冽々|冽冽\tれつれつ\tn¦¦extremely cold",
-    "0yfjm\t労働|労動~sK\tろうどう\tn,vs,vi¦¦labor¦labour¦work\tn¦abbr¦Labour Party¦労働党",
-    "0yfjw\t朗々|朗朗\tろうろう\tadj-t,adv-to¦¦clear¦sonorous¦full-sounding¦resonant¦bright",
   ],
 };

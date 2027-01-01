@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 14 of 220, from "0owtu". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 14 of 220, from "0owrm". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0owrm\t一元\tいちげん\tn,adj-no¦¦single element¦unitary\tn¦¦one era\tn¦math¦one unknown",
+    "0owrw\t一元化\tいちげんか\tn,vs,vt,vi¦¦unification¦centralization¦centralisation",
+    "0ows6\t一元的\tいちげんてき\tadj-na¦¦monistic¦unitary¦unified¦centralized¦centralised",
+    "0owsg\t一元論\tいちげんろん\tn¦¦monism",
+    "0owsq\t一弦琴|一絃琴\tいちげんきん\tn¦¦single-stringed Japanese zither",
+    "0owt0\t一言一行\tいちげんいっこう\tn¦yoji¦every word and act¦just a word or an act",
+    "0owta\t一言居士\tいちげんこじ|いちごんこじ\tn¦yoji¦person who is ready to comment on every subject¦ready critic",
+    "0owtk\t一言二言\tひとことふたこと\texp¦¦a word or two",
     "0owtu\t一個|１個|一箇~rK|一ヶ~sK|一ケ~sK\tいっこ\tn¦¦one (thing)¦one piece¦one item",
     "0owu4\t一己\tいっこ\tn,adj-no¦¦personal¦private¦oneself",
     "0owue\t一戸\tいっこ\tn¦¦one house¦household",
@@ -916,12 +924,5 @@ export const PIECE: WordsPiece = {
     "0p49c\t雨蛙|雨がえる\tあまがえる|アマガエル~~~!\tn¦uk¦tree frog (esp. the Japanese tree frog, Hyla japonica)",
     "0p49m\t雨笠\tあまがさ\tn¦¦rain hat",
     "0p49w\t雨具\tあまぐ\tn¦¦rain gear",
-    "0p4a6\t雨空\tあまぞら\tn¦¦rainy sky¦sky as it looks when it is about to rain¦threatening sky",
-    "0p4ag\t雨靴|雨ぐつ~sK\tあまぐつ\tn¦¦waterproof shoes¦rubber boots¦Wellington boots¦gumboots¦overshoes¦galoshes¦rubbers",
-    "0p4aq\t雨戸\tあまど\tn¦¦sliding storm shutter",
-    "0p4ba\t雨乞い|雨請い~rK|雨ごい~sK\tあまごい\tn,vs,vi¦¦praying for rain",
-    "0p4bk\t雨降って地固まる\tあめふってじかたまる\texp,v5r¦proverb¦adversity strengthens the foundations¦after a storm comes a calm¦what doesn't kill you makes you stronger¦the ground hardens after it rains",
-    "0p4bu\t雨合羽~ateji|雨ガッパ|雨がっぱ\tあまガッパ\tn¦¦raincoat¦oilcoat",
-    "0p4c4\t雨混じりの雪\tあめまじりのゆき\tn¦¦snow mingled with rain",
   ],
 };

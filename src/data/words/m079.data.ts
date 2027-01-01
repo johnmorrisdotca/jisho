@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 80 of 173, from "intensity ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 80 of 173, from "intense ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,19 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "intense cold\tげんかん|ごっかん|ごくかん|こっかん|こくかん",
+    "intense concentration\tさんまい",
+    "intense e\tきょうど|きびしい|ふかい",
+    "intense emotion\tひ|ほのお|ほむら",
+    "intense heat\tこくしょ|こうねつ|えんしょ",
+    "intense pain\tげきつう",
+    "intensely\tむしょうに|みっちり|のろう|にらむ|つうかい",
+    "intensely pleasurable\tつうかい",
+    "intensification\tげきか|げっか|しんこくか",
+    "intensify\tたかまる|ふかめる|ふかまる|すすむ|げきする|げきす|ガン|がん",
+    "intensifying\tきょうか",
+    "intension\tないほう",
+    "intensity\tきびしさ|きょうど|インテンシティ|インテンシティー|つのる|しんど|じゃく|しょうど|あまあし|あめあし|うきゃく|こうど|こうりょく|いじょうしんいき|こうじる|ようそしゅうやくど|こうずる|カンデラ|しんどかいきゅう|にっしゃりょう",
     "intensity illumination\tしょうど",
     "intensive\tインテンシブ|しゅうやくてき|しゅうちゅうてき|とっくん|もうばく|しゅうちゅうちりょうしつ|ちしきしゅうやくがたさんぎょう|しゅうやくのうぎょう|もうれんしゅう|もうとっくん|たんきしゅうちゅうこうざ|とくべつようごろうじんホーム|とくよう|ろうどうしゅうやくさんぎょう|しほんしゅうやく|ろうどうしゅうやく|データインテンシブ|データ・インテンシブ|せいしゅう|しゅうちゅうこうざ",
     "intensive bombing\tもうばく",
@@ -537,13 +550,5 @@ export const PIECE: WordsPiece = {
     "investigation historical\tこうしょう",
     "investigation inspection\tりんけん",
     "investigation interrogation\tちょうしょ",
-    "investigation tax\tささつ",
-    "investigational\tちけんやく",
-    "investigations\tそうさ",
-    "investigative\tけんとういいんかい|ちょうさほう|ちょうさほうどう",
-    "investigator\tそうさかん|たんてい|たんきゅうしゃ|ちょうさいん|そうさいん|とりしらべかん|しんもんかん|けんし|たんさくしゃ|けんしょう|しゅさ|けんきゅうせきにんしゃ|そうさしゅにん|おとりそうさかん|きょうじゅつちょうしょ|きょうじゅつろくしゅしょ",
-    "investigator etc\tけんしょう",
-    "investing\tじことうし|カントリーリスク|カントリー・リスク|しんにんしき|かいげんくよう|チャイナリスク|チャイナ・リスク|りしょくしょうほう|インパクトとうし|かぶクラ",
-    "investiture\tにんかん|じょい|じょにん|にんめいしき|りったいし|さくりつ|さくりゅう|りったいししき|にんしょうしき",
   ],
 };

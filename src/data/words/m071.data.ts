@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 72 of 173, from "help us". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 72 of 173, from "helod". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "heloderm\tどくとかげ|ドクトカゲ",
+    "heloderma\tどくとかげ|ドクトカゲ|アメリカどくとかげ|アメリカドクトカゲ",
+    "helogale\tコビトマングースぞく|ヒガシコビトマングース|コビトマングース",
+    "heloniopsis\tしょうじょうばかま|ショウジョウバカマ",
+    "helophyte\tしょうたくしょくぶつ",
+    "helostoma\tキッシンググラミー|キッシング・グラミー",
+    "help\tすくい|てだすけ|かいじょ|ちからぞえ|て|きょうりょく|おうえん|ほじょ|きゅうさい|しんぱい|せわ|ほさ|えんご|ぶにん|むにん|つのる|てつだい|たすけ|じじょ|かりる",
+    "help doing\tたまらない|ざるをえない",
+    "help each\tたすけあう",
+    "help etc\tもうしわけありません|もうしわけない|さしのべる",
+    "help feeling\tならない",
+    "help me\tよろしくおねがいします|よろしくおねがいいたします",
+    "help one\tこやし",
+    "help out\tすくう",
+    "help participation\tつのる",
+    "help up\tひきおこす",
     "help usu\tじょちょう",
     "help wisdom\tかりる",
     "help without\tたりき",
@@ -31,7 +47,7 @@ export const PIECE: WordsPiece = {
     "helsinki finland\tヘルシンキ",
     "helvetia\tヘルベチア",
     "helvetica\tヘルベチカ|ヘルヴェティカ|ヘルベティカ",
-    "hem\tヘム|すそ|ボトム|くちごもる|おりかえす|はっかけ|えりした|しりはしょり|しりばしょり|しりはしおり|しりからげ|しりっぱしょり|ふき|すそあげ",
+    "hem\tヘム|すそ|ボトム|くちごもる|おりかえす|はっかけ|えりした|しりはしょり|しりばしょり|しりはしおり|しりからげ|しりっぱしょり|ふき|すそあげ|かいどり",
     "hem haw\tくちごもる",
     "hem sleeves\tおりかえす",
     "hem trousers\tボトム",
@@ -717,24 +733,5 @@ export const PIECE: WordsPiece = {
     "hill\tおか|こやま|きゅうりょう|やま|さか|たかだい|ヒル|こうりょう|りょうきゅう|りょう|のやま|おいあげる|さかみち|うらやま|さきゅう|しゃきゅう|ふもと|さんすい|かいさん|すなやま",
     "hill behind\tうらやま",
     "hill dale\tのやま",
-    "hill garden\tつきやま",
-    "hill pond\tさんすい",
-    "hill road\tさかみち",
-    "hill stairs\tかけあがる",
-    "hill top\tかいさん",
-    "hill tree\tおいあげる",
-    "hillbilly\tヒルビリー|ヒルビリーミュージック|ヒルビリー・ミュージック",
-    "hillock\tつか|きゅうりょう|しょうきゅう|じくさくしょうきゅう",
-    "hills\tきゅうりょう|さんや|のやま|さんすい|やまみず|ていきゅうりょう|さんりょう|とおきははなのかちかきはくそのか|ビバリーヒルズコップツー|ビバリーヒルズコップスリー",
-    "hills fields\tさんや|のやま",
-    "hills rivers\tさんすい|やまみず",
-    "hillside\tさんぷく|きりはた|きよみずのぶたい",
-    "hilltop\tきゅうじょう",
-    "hilly\tやまて|さんち|やまのて|きりどおし|きりとおし",
-    "hilly district\tさんち",
-    "hilly residential\tやまのて",
-    "hilly section\tやまて|やまのて",
-    "hilt\tつか|はへい|めくぎ|ひじりづか|めぬき|たかび|さげもの",
-    "hilton\tハノイヒルトン",
   ],
 };

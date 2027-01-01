@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 67 of 173, from "good ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 67 of 173, from "goniu". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "goniurosaurus\tくろいわとかげもどき|クロイワトカゲモドキ",
+    "gonochorism\tしゆういたい",
+    "gonococcus\tりんきん",
+    "gonorrhea\tりんびょう|りんしつ",
+    "gonorrheal\tふうがん",
+    "gonorrhoea\tトリッペル|りんどく",
+    "gonorrhoeae\tりんきん",
+    "goo\tバブー|ばぶう|バブバブ|ばぶばぶ|ばぶー|ばぶぅ",
+    "good\tぜん|りょう|よい|ため|りょうこう|かいちょう|グー|グッド|ボン|よろしい|けいき|せいか|りえき|りやく|じつ|じょうしき|せわ|ひょうしょう|かつよう|だいじょうぶ",
     "good afternoon\tこんにちは",
     "good atmosphere\tムーディー|ムーディ",
     "good bad\tよしあし|よしわるし|おりあい|ジンクス|あわせもつ|くちうら|きごこち",
@@ -102,6 +111,7 @@ export const PIECE: WordsPiece = {
     "good results\tこうせいせき|みのる",
     "good run\tこうそう",
     "good sense\tりょうしき|じょうしき|ふんべつ|わけ",
+    "good service\tこうよう",
     "good sleep\tあんみん|かいみん",
     "good taste\tがち|じょうそう",
     "good tasting\tおいしい",
@@ -490,6 +500,7 @@ export const PIECE: WordsPiece = {
     "grand champion\tよこづな|つな|きんぼし",
     "grand champion's\tつな",
     "grand council\tきょう",
+    "grand duke\tたいこう",
     "grand event\tたいかい",
     "grand festival\tたいさい",
     "grand piano\tグランドピアノ|グランド・ピアノ",
@@ -579,7 +590,8 @@ export const PIECE: WordsPiece = {
     "grapple\tかくとう|とりくむ|とっくみあい|くむ|とっくみあう|くみつく|くみうち|つかみあう|とっくむ|くんずほぐれつ|くんづほぐれつ",
     "grappler\tグラップラーバキ",
     "grapples\tよつにくむ",
-    "grappling\tかくとう|グラップリング|かぎなわ|ひっかけかぎ|かためわざ|がっぷりよつ",
+    "grappling\tかくとう|グラップリング|くまで|かぎなわ|ひっかけかぎ|かためわざ|がっぷりよつ",
+    "grappling hook\tくまで",
     "grapsoid\tべんけいがに|ベンケイガニ",
     "graptolite\tふでいし|フデイシ",
     "graptolithina\tフデイシこう",
@@ -664,10 +676,5 @@ export const PIECE: WordsPiece = {
     "gravitino\tグラビティーノ|グラヴィティーノ",
     "graviton\tじゅうりょくし|グラビトン",
     "gravity\tじゅうりょく|おもさ|じゅうようせい|けいちょう|けいじゅう|グラビティ|グラビティー|グラヴィティ|グラヴィティー|いこう|ひじゅう|むじゅうりょう|じゅうしん|むじゅうりょく|かんろくぶそく|じゅうりょくダム|ていじゅうりょく|こうじゅうりょく|じゅうりょくいど|エントロピックじゅうりょく",
-    "gravity center\tじゅうしん",
-    "gravlax\tグラブラックス|グラブラクス|グラヴラクス",
-    "gravure\tグラビア|グラビュール|グラビール|グラビアページ|グラビア・ページ",
-    "gravy\tグレービー|グレイビー|かけじる|グレービーソース|グレイビーソース|グレービー・ソース|グレイビー・ソース|グレイビーボート|グレービーボート|グレイビー・ボート|グレービー・ボート",
-    "gray\tはいいろ|グレー|グレイ|あおい|かいはく|しもをおいた|みめい|しらが|はくはつ|グレーゾーン|グレー・ゾーン|しも|れいめい|ネズミ|ねずみ|グレーカラー|シルバーグレー|シルバーグレイ|シルバー・グレー|シルバー・グレイ",
   ],
 };

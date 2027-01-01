@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 15 of 70, from "何の". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 15 of 70, from "何によ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "何によらず\tなにによらず",
+    "何に依らず\tなにによらず",
     "何の\tどの|なんの",
     "何のあたり\tどのあたり",
     "何のかんの\tなんのかんの",
@@ -3227,7 +3229,5 @@ export const PIECE: WordsPiece = {
     "偸閑\tあからさま",
     "偽\tにせ|ぎ",
     "偽らざる\tいつわらざる",
-    "偽り\tいつわり",
-    "偽り者\tいつわりもの",
   ],
 };

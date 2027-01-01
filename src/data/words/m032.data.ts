@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 33 of 173, from "commitments". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 33 of 173, from "commitment ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "commitment funds\tとうにゅう",
     "commitments\tザコミットメンツ",
     "commits\tれんざせい|かくだいれんざせい",
     "committal\tふたく",
@@ -273,7 +274,8 @@ export const PIECE: WordsPiece = {
     "compel\tせまる|しいる|よぎなくさせる",
     "compelled\tなきねいり|ミツグくん|ずにはいられない|ないではいられない",
     "compelled accept\tなきねいり",
-    "compendium\tたいけい|そうらん|ろっぽうぜんしょ",
+    "compendium\tたいけい|そうらん|たいかん|ろっぽうぜんしょ",
+    "compendium covering\tたいかん",
     "compensate\tうめる|カバー|カヴァー|つぐなう|つぐのう|うめあわせる|おぎなう",
     "compensate e\tカバー|カヴァー",
     "compensated\tおいつく|パパかつ|ママかつ|ピーかつ",
@@ -557,6 +559,5 @@ export const PIECE: WordsPiece = {
     "computer connected\tじょうい",
     "computer data\tコンバート",
     "computer display\tディスプレイ|ディスプレー",
-    "computer etc\tがめん|トラブル|きょうたい|てうち",
   ],
 };

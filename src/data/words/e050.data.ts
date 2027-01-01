@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 51 of 220, from "0x5l". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 51 of 220, from "0x5f". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0x5f2\t要因\tよういん\tn,adj-no¦¦main cause¦primary factor",
+    "0x5fc\t要求\tようきゅう\tn,vs,vt¦¦demand¦firm request¦requisition¦requirement¦desire",
+    "0x5fm\t要求者\tようきゅうしゃ\tn¦¦claimant¦requester",
+    "0x5fw\t要求送信\tようきゅうそうしん\tn¦¦send a request",
+    "0x5g6\t要撃機|邀撃機\tようげきき\tn¦¦interceptor (aircraft)",
+    "0x5gg\t要撃戦闘機\tようげきせんとうき\tn¦¦fighter interceptor",
+    "0x5gq\t要件\tようけん\tn¦¦important matter\tn¦¦requirement¦requisite¦necessary condition¦sine qua non",
+    "0x5h0\t要綱\tようこう\tn¦¦main principle¦gist¦general plan¦guidelines¦outline",
+    "0x5ha\t要項|要頂~sK\tようこう\tn¦¦important points¦main points¦gist¦list of requirements",
+    "0x5hk\t要塞\tようさい\tn¦¦fort¦stronghold¦fortification",
+    "0x5hu\t要旨\tようし\tn¦¦(main) point¦gist¦key points¦essentials¦substance¦summary¦outline¦abstract",
+    "0x5i4\t要請\tようせい\tn,vs,vt,vi¦¦appeal¦call for something¦request¦claim¦demand\tn¦¦axiom",
+    "0x5ie\t要石\tかなめいし\tn¦¦keystone",
+    "0x5io\t要素\tようそ\tn¦¦element¦component¦factor¦item (e.g. in list)\tn¦comp¦element (e.g. in array)¦member (e.g. data structure)",
+    "0x5j8\t要点\tようてん\tn¦¦gist¦main point",
+    "0x5ji\t要望\tようぼう\tn,vs,vt¦¦demand for¦request",
+    "0x5js\t要目\tようもく\tn¦¦syllabus¦main items",
+    "0x5k2\t要領\tようりょう\tn¦¦point¦gist¦essentials¦tenets¦outline¦要領を得る\tn¦¦knack¦trick¦the ropes",
+    "0x5kc\t謡|謡い~io\tうたい\tn¦¦noh chanting¦noh chant",
+    "0x5km\t謡曲\tようきょく\tn¦¦noh song",
+    "0x5kw\t踊り|躍り~sK\tおどり\tn¦¦dancing¦dance¦踊る・1\tn¦abbr¦iteration mark (used to represent repetition of the previous character)¦踊り字\tn¦abbr¦Bon Festival dance¦Lantern Festival dance¦盆踊り\tn¦abbr,food¦eating live seafood (e.g. squid, ice gobies) while it is still moving¦踊り食い¦occ. written 躍り\tn¦¦soft spot (in the skull of an infant)¦fontanelle¦fontanel¦ひよめき\tn¦food¦live shrimp (as a sushi dish)\tn¦hist¦doubling of loan interest upon bill renewal if failed to repay (Edo period)¦double interest¦歩・ぶ・2¦from 踊り歩",
     "0x5l6\t踊り狂う\tおどりくるう\tv5u¦¦to dance in ecstasy",
     "0x5lg\t踊り子|踊子~io\tおどりこ\tn¦¦dancer (usu. female)\tn¦anat¦fontanelle¦soft spot (on an infant's head)¦ひよめき",
     "0x5lq\t踊り場|踊場\tおどりば\tn¦¦place for dancing¦dance floor\tn¦¦landing (of a staircase)\tn¦¦leveling off (e.g. in the economy)¦cooling off¦(period of) stagnation¦lull¦plateau",
@@ -168,7 +189,7 @@ export const PIECE: WordsPiece = {
     "0x6uq\t落ち|落~io\tおち|オチ~~~!\tn¦¦slip¦omission\tn¦¦upshot¦denouement¦outcome¦final result\tn¦uk¦punch line (of a joke)¦often オチ",
     "0x6v0\t落ちぶれる|零落れる~rK|落魄れる~rK\tおちぶれる\tv1,vi¦¦to come down in the world¦to fall low¦to be ruined¦to be reduced to poverty¦to fall on hard times",
     "0x6va\t落ちる|墜ちる|落る~io\tおちる\tv1,vi¦¦to fall¦to drop¦to come down¦to crash¦to collapse¦to cave in¦to give way\tv1,vi¦¦to set (of the sun or moon)¦to sink¦to dip¦to go down\tv1,vi¦¦to decrease (of popularity, quality, speed, sales, etc.)¦to fall¦to drop¦to go down¦to decline¦to deteriorate¦to abate (of wind)\tv1,vi¦¦to be inferior (to)¦to be not as good (as)¦to fall short (of)\tv1,vi¦¦to come off (of dirt, paint, makeup, etc.)¦to come out (of a stain)¦to fade (of colour)¦to be removed (of an illness, possessing spirit, etc.)\tv1,vi¦¦to disappear (of excess fat)¦to become thinner¦to become leaner\tv1,vi¦¦to be left out¦to be omitted¦to be missing\tv1,vi¦¦to fail (an exam)¦to lose (a contest, election, etc.)¦to be unsuccessful\tv1,vi¦¦to decline (of morals, character, etc.)¦to become vulgar (e.g. of a conversation)¦to stoop (to)¦to sink (so low)¦also written as 堕ちる\tv1,vi¦¦to be ruined¦to go under¦to fall (into hell)¦also written as 堕ちる\tv1,vi¦¦to fall (in love, asleep, etc.)¦恋に落ちる|眠りに落ちる\tv1,vi¦¦to fall (into someone's hands)¦to be accepted (of a bid)¦to be won (of a tender)¦to be honoured (of a bill)\tv1,vi¦¦to fall into (a trap)¦to fall for (a trick)\tv1,vi¦¦to give in\tv1,vi¦¦to confess¦to own up\tv1,vi¦¦to come to (a conclusion, topic, etc.)¦to arrive at (in the end)\tv1,vi¦¦to leave (a city, castle, etc.)¦to (be defeated and) flee\tv1,vi¦¦to sink in¦to be accepted (in one's heart)¦腑に落ちない|胸に落ちる\tv1,vi¦¦to fall (to the enemy)¦to be defeated\tv1,vi¦¦to come in (of money)\tv1,vi¦¦to fall (upon; of light, a shadow, one's gaze, etc.)\tv1,vi¦¦to pass out (in judo)¦to fall unconscious\tv1,vi¦comp¦to go down (of a website, server, etc.)¦to crash\tv1,vi¦sl¦to log out (of an online game, chat room, etc.)¦to drop out¦to leave¦to go offline\tv1,vi¦¦to move to deeper water (of a fish in cold weather)\tv1,vi¦¦to die (of an animal)\tv1,vi¦¦to strike (of lightning)¦雷が落ちる・1\tv1,vi¦¦to be lying around (of something dropped or left unclaimed)",
-    "0x6vk\t落ち合う|落合う\tおちあう\tv5u,vi¦¦to meet up (as arranged)¦to rendezvous¦to get together\tv5u,vi¦¦to join (of roads, rivers, etc.)¦to flow together",
+    "0x6vk\t落ち合う|落合う~sK|落ちあう~sK\tおちあう\tv5u,vi¦¦to meet up (as arranged)¦to rendezvous¦to get together\tv5u,vi¦¦to join (of roads, rivers, etc.)¦to flow together",
     "0x6vu\t落ち込む|落込む~sK|落ちこむ~sK\tおちこむ\tv5m,vi¦¦to feel down¦to feel sad¦to be depressed¦to be in low spirits\tv5m,vi¦¦to be in a slump (business, economy, etc.)¦to be in an unfavourable condition\tv5m,vi¦¦to fall into (e.g. a hole)\tv5m,vi¦¦to sink in¦to become hollow",
     "0x6w4\t落ち着いた|落ちついた\tおちついた\tadj-f¦¦calm¦composed¦cool\tadj-f¦¦settled¦fixed¦established\tadj-f¦¦unobtrusive¦quiet¦subdued¦low-key (color)",
     "0x6we\t落ち着き|落着き|落ち付き|落付き\tおちつき\tn¦¦calmness¦composure¦presence of mind\tn¦¦stability¦steadiness",
@@ -722,7 +743,7 @@ export const PIECE: WordsPiece = {
     "0xbc4\t料理道具\tりょうりどうぐ\tn¦¦cookware¦cooking gear",
     "0xbce\t料理法\tりょうりほう\tn¦¦way of cooking¦cookery¦recipe",
     "0xbco\t料率\tりょうりつ\tn¦¦tariff¦rates",
-    "0xbcy\t涼しい|凉しい~rK\tすずしい\tadj-i¦¦cool¦refreshing\tadj-i¦¦clear (e.g. eyes)¦bright\tadj-i¦¦clear¦distinct\tadj-i¦¦composed (facial expression)¦unruffled¦unconcerned¦涼しい顔・すずしいかお\tadj-i¦arch¦pure¦upright¦innocent",
+    "0xbcy\t涼しい|凉しい~rK\tすずしい\tadj-i¦¦cool¦refreshing\tadj-i¦¦clear (e.g. eyes)¦bright\tadj-i¦¦clear¦distinct\tadj-i¦¦composed (facial expression)¦unruffled¦unconcerned¦涼しい顔・すずしいかお・2\tadj-i¦arch¦pure¦upright¦innocent",
     "0xbd8\t涼む|凉む~sK\tすずむ\tv5m,vi¦¦to cool oneself¦to cool off¦to enjoy the cool air",
     "0xbds\t涼気\tりょうき\tn¦¦cool air",
     "0xbe2\t涼味\tりょうみ\tn¦¦cool¦coolness",
@@ -913,32 +934,5 @@ export const PIECE: WordsPiece = {
     "0xcx2\t例会\tれいかい\tn¦¦regular meeting",
     "0xcxc\t例解\tれいかい\tn,vs,vt¦¦illustration¦example",
     "0xcxm\t例外\tれいがい\tn,adj-no¦¦exception",
-    "0xcxw\t例外処理\tれいがいしょり\tn¦comp¦exception handling",
-    "0xcy6\t例外的\tれいがいてき\tadj-na¦¦exceptional¦unusual",
-    "0xcyg\t例外なく|例外無く\tれいがいなく\tadv¦¦without exception",
-    "0xcyq\t例規\tれいき\tn¦¦established rule¦statute",
-    "0xcz0\t例月\tれいげつ\tn,adv¦¦every month",
-    "0xcza\t例言\tれいげん\tn,vs¦¦preface¦foreword",
-    "0xczk\t例刻\tれいこく\tn,adv¦¦the regular time",
-    "0xczu\t例祭\tれいさい\tn¦¦regular festival¦annual festival",
-    "0xd04\t例時\tれいじ\tn¦¦the usual time",
-    "0xd0e\t例示\tれいじ\tn,vs,vt¦¦exemplification¦illustrating by example",
-    "0xd0o\t例式\tれいしき\tn¦¦regular ceremony¦established form",
-    "0xd0y\t例証|例證~oK\tれいしょう\tn,vs,vt¦¦exemplification¦illustration¦example",
-    "0xd18\t例数\tれいすう\tn¦¦number of cases",
-    "0xd1i\t例題\tれいだい\tn¦¦example¦exercise (for the reader)",
-    "0xd1s\t例日\tれいじつ\tn,adv¦¦week day¦ordinary day¦appointed day",
-    "0xd22\t例年\tれいねん\tn,adv¦¦average (normal, ordinary) year\tn,adv¦¦every year¦annually¦毎年",
-    "0xd2c\t例年祭\tれいねんさい\tn¦¦annual festival",
-    "0xd2m\t例文\tれいぶん\tn¦¦example sentence¦illustrative sentence¦model sentence",
-    "0xd2w\t例話\tれいわ\tn¦¦illustration",
-    "0xd36\t冷\tれい\tn¦abbr¦refrigerator¦冷蔵庫¦on floor plans\tadj-na,n¦rare¦cold¦cool\tn¦abbr,rare¦cold sake¦冷酒・れいしゅ",
-    "0xd3g\t冷え\tひえ\tn¦¦chilliness¦coldness",
-    "0xd3q\t冷える\tひえる\tv1,vi¦¦to grow cold¦to get chilly¦to cool down\tv1,vi¦¦to cool (of affection, enthusiasm, relations, etc.)¦to wane\tv1,vi¦econ¦to cool (of the economy, consumer spending, etc.)¦to slump",
-    "0xd40\t冷え込む|冷えこむ~sK\tひえこむ\tv5m,vi¦¦to get (very) cold¦to get (much) colder\tv5m,vi¦¦to feel very cold (of the body)¦to be chilled to the bone\tv5m,vi¦¦to worsen (of relations, economic conditions, etc.)¦to decline",
-    "0xd4a\t冷え上がる\tひえあがる\tv5r,vi¦¦to get completely chilled",
-    "0xd4k\t冷え性|冷え症|冷性~sK\tひえしょう\tn¦¦sensitivity to cold¦poor circulation",
-    "0xd4u\t冷え切る|冷えきる\tひえきる\tv5r,vi¦¦to become completely chilled",
-    "0xd54\t冷え入る\tひえいる\tv5r,vi¦¦to become completely chilled",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 13 of 70, from "二次配". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 13 of 70, from "二次資". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "二次資料\tにじしりょう",
+    "二次避難所\tにじひなんじょ",
     "二次配布\tにじはいふ",
     "二次関数\tにじかんすう",
     "二次障害\tにじしょうがい",
@@ -2907,8 +2909,5 @@ export const PIECE: WordsPiece = {
     "仕入れ高\tしいれだか",
     "仕入先\tしいれさき",
     "仕入単価\tしいれたんか",
-    "仕入費用\tしいれひよう",
-    "仕入高\tしいれだか",
-    "仕兼ねない\tしかねない",
   ],
 };

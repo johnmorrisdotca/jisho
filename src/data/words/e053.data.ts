@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 54 of 220, from "0xt7g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 54 of 220, from "0xt1w". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0xt1w\t河口|川口\tかこう~~河口|かわぐち\tn,adj-no¦¦mouth of river¦estuary",
+    "0xt26\t火傷|熱傷~sK\tやけど~gikun|ヤケド~sk\tn,vs,vi¦uk¦burn¦scald\tn,vs,vi¦uk¦getting one's fingers burned (e.g. poor investment, mixing with the wrong people)",
+    "0xt2g\t火矢|火箭\tひや|かせん~~火箭\tn¦¦fire arrow¦incendiary arrow\tn¦¦rocket",
+    "0xt2q\t花園\tはなぞの|かえん\tn¦¦flower garden",
+    "0xt3a\t荷役\tにやく\tn,vs,vi¦¦handling cargo¦loading and unloading¦cargo work",
+    "0xt3k\t過ぎ行く|過ぎゆく|過行く\tすぎゆく|すぎいく~~過ぎ行く,過行く\tv5k-s,vi¦¦to pass¦to go past",
+    "0xt3u\t画工\tがこう\tn¦¦painter¦artist",
+    "0xt44\t絵師|画師\tえし|がし~~画師\tn¦¦painter¦artist\tn¦net-sl¦illustrator¦えし",
+    "0xt4e\t臥龍|臥竜\tがりゅう|がりょう\tn¦¦unrecognized genius¦exceptional person hidden among the masses\tn¦¦reclining dragon",
+    "0xt4o\t海神|綿津見\tかいじん|かいしん~~海神|わたつみ|わだつみ\tn¦¦sea god¦Poseidon¦Neptune\tn¦¦sea¦ocean¦わたつみ|わだつみ",
+    "0xt4y\t海鳥\tうみどり|かいちょう\tn¦¦sea bird",
+    "0xt58\t絵馬\tえま|えうま\tn¦Buddh,Shinto¦votive tablet¦wooden tablet usu. filled out with a prayer and one's name and hung up at a shrine or temple; orig. picturing a horse, as a stand-in for a donation of a live horse",
+    "0xt5i\t外界\tがいかい\tn,adj-no¦¦outside world¦physical world¦内界",
+    "0xt5s\t外側|外がわ~sK\tそとがわ|がいそく\tn,adj-no¦¦exterior¦outside¦outer¦external¦lateral¦内側",
+    "0xt62\t外庭\tがいてい|そとにわ\tn¦¦outer court",
+    "0xt6c\t蛙|蛤~rK|蝦~rK\tかえる|カエル~~~!\tn¦uk¦frog",
+    "0xt6m\t各回\tかくかい|かっかい\tn¦¦each time",
+    "0xt6w\t各項\tかくこう|かっこう\tn¦¦each item¦each clause",
+    "0xt76\t格好いい|格好良い|カッコ良い~sK|かっこ良い~sK|格好よい~sK\tかっこいい|かっこよい~~格好良い|かっこういい|カッコイイ~~~!|カッコいい~~~!|かっこええ~sk|カッコよい~sk\tadj-ix¦uk¦attractive¦good-looking¦stylish¦cool¦smooth¦neat¦with-it¦groovy",
     "0xt7g\t角界\tかくかい|かっかい\tn¦sumo¦the world of sumo",
     "0xt7q\t顎骨|あご骨\tがっこつ~~顎骨|がくこつ~~顎骨|あごぼね\tn¦¦jawbone¦mandible",
     "0xt80\t割賦\tかっぷ|わっぷ\tn¦¦allotment¦quota¦payment in installments¦payment in instalments¦hire-purchase",
@@ -779,20 +798,5 @@ export const PIECE: WordsPiece = {
     "0xz7p\t老弱\tろうじゃく\tn,adj-na¦¦infirmities of old age\tn,adj-na¦obs¦young and old¦all ages¦老若",
     "0xz7u\t老舗\tしにせ~gikun\tn¦¦long-established shop¦shop of long standing¦old shop",
     "0xz8e\t六|６|陸\tろく|む|むう\tnum¦¦six¦6¦陸 is used in legal documents",
-    "0xz8j\t六つ|６つ\tむっつ|むつ\tnum¦¦six\tn¦¦six years of age\tn¦¦six o'clock (old time system)",
-    "0xz8o\t肋骨|あばら骨~sK|ろっ骨~sK\tあばらぼね|ろっこつ\tn¦¦rib\tn¦¦frame (of a ship)¦ろっこつ",
-    "0xz8y\t大和|倭\tやまと\tn¦hist¦(ancient) Japan¦Yamato kingdom¦state of Yamato\tn¦hist¦Yamato (former province located in present-day Nara Prefecture)\tn¦hist¦Yamato (battleship)¦大和",
-    "0xz98\t和太鼓\tわだいこ|わたいこ\tn¦¦Japanese drum",
-    "0xz9i\t和名|倭名~rK\tわめい~~和名|わみょう\tn¦¦Japanese name (esp. for a plant or animal)",
-    "0xz9s\t歪む\tゆがむ|いがむ\tv5m,vi¦¦to warp¦to bend¦to contort\tv5m,vi¦¦to be perverted¦to be warped (of a view, mind, etc.)¦to be distorted¦to be cross-grained",
-    "0xza2\t歪める\tゆがめる|いがめる~ok\tv1,vt¦¦to bend¦to curve¦to warp¦to distort¦to disfigure\tv1,vt¦¦to bend (the truth)¦to falsify¦to twist\tv1,vt¦¦to corrupt¦to sully",
-    "0xzam\t佚\tいつ\tn¦¦being comfortable¦relaxing",
-    "0xzb6\t儘~rK|侭~rK\tまま|まんま|ママ~~~!\tn,adv¦uk¦as (it is)¦remaining (in a state)¦keeping (the same)¦leaving (unchanged)\tn,adv¦uk¦with (e.g. one's eyes closed, the light on)¦while (e.g. standing, alive)¦as¦after a past-tense verb describing a state\tn¦uk¦as (one pleases, one is told, etc.)¦according to¦as 〜に\tn¦¦sic¦ママ¦原文のママ¦indicating that the quoted matter has been transcribed exactly as found in the source text",
-    "0xzbg\t虜|擒|俘虜\tとりこ\tn¦¦captive¦prisoner\tn¦¦victim (of love, etc.)¦slave (to one's lust, etc.)",
-    "0xzc0\t倅|伜|悴~rK|忰~rK\tせがれ\tn¦uk,hum¦son\tn¦uk¦punk¦brat",
-    "0xzca\t倩々~rK|熟々~rK|倩~rK|熟~rK\tつらつら\tadv,adv-to¦on-mim,uk¦carefully¦closely¦attentively¦profoundly¦deeply¦at length",
-    "0xzck\t偖~rK|扨~rK|扠~rK\tさて\tconj,int¦uk¦well¦now¦then",
-    "0xzd4\t傀儡\tかいらい|くぐつ~gikun\tn¦¦puppet¦marionette\tn¦¦puppet (person, organization, government, etc.)¦figurehead¦stooge¦dummy",
-    "0xzdo\t佝僂|痀瘻\tくる\tn¦uk¦rickets¦くる病\tn¦uk¦person with rickets¦hunchback",
   ],
 };

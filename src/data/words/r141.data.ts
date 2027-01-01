@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 142 of 320, from "じっしけ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 142 of 320, from "じっこうようけいさんきき". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "じっこうようけいさんききじゅつこう\t実行用計算機記述項\t#1emf8\tcomp¦object computer entry",
+    "じっこうようプログラム\t実行用プログラム\t#1emeo\tcomp¦object program",
+    "じっこうりょく\t実行力\t#10kgs\t¦ability to get things done",
+    "じっこうりようしゃアイディー\t実効利用者ＩＤ\t#1em76\tcomp¦effective user ID",
+    "じっこうレベル\t実行レベル\t#1em8k\tcomp¦run level",
+    "じっこん\t昵懇|入魂\tn#xls8^01\t¦intimacy¦familiarity¦closeness",
+    "じっさい\t実際\tC~ni02#sbdi\t¦reality¦actuality¦truth\t¦practice (as opposed to theory)\t¦truly¦really¦indeed\tBuddh¦bhutakoti (limit of reality)",
+    "じっさい\t十歳|十才|１０歳|１０才\t#1n7uy^0111\t¦ten-year-old¦ten year old",
+    "じっさいか\t実際家\t#10kou\t¦practical individual",
+    "じっさいせい\t実際性\t#15isi\t¦practicality",
+    "じっさいてき\t実際的\tn~m38#10kok\t¦practical¦realistic¦pragmatic",
+    "じっさいに\t実際に\t#sbds\t¦actually¦really¦truly\t¦in practice¦practically",
+    "じっさいにあった\t実際にあった|実際に有った\t#1k0ao^01\t¦real¦actual¦true",
+    "じっさいのしょうすうてん\t実際の小数点\t#1emfi\tcomp¦actual decimal point",
+    "じっさいのところ\t実際のところ|実際の所\t#1onxg^01\t¦actually¦in fact¦as a matter of fact",
+    "じっさいは\t実際は\tC~s#1ont4\t¦in fact¦as a matter of fact¦actually",
+    "じっさいめんで\t実際面で\t#1jowe\t¦in practical terms",
+    "じっさいもんだい\t実際問題\t#15iss\t¦practical question¦practical problem¦practical matter",
+    "じっさつ\t十刹\t#18vvy\tBuddh¦ten important Rinzai temples, second in significance to the Kyoto Gozan",
+    "じっし\t実施\tsC~ni01#sbec\t¦enforcement¦implementation¦putting into practice",
+    "じっし\t実子\tC~n24#zjva\t¦biological child¦one's own child",
+    "じっし\t十指\t~m43#xv1a\t¦the ten fingers",
+    "じっし\t実姉\t~m46#z1rw\t¦biological older sister¦real elder sister",
+    "じっしいっしょう\t十死一生\t#19ai2\tyoji¦narrow escape from the jaws of death¦cheating death\tyoji¦there being barely a chance of escaping death¦life-threatening danger",
     "じっしけいたい\t実施形態\t#1g8wi\t¦embodiment",
     "じっしこうもく\t実施項目\t#1emg2\tcomp¦working item",
     "じっしじょうきょう\t実施状況\t#1jq1s\t¦status of implementation¦state of achievement",
@@ -773,35 +797,14 @@ export const PIECE: WordsPiece = {
     "じぶんなり\t自分なり\t#1952i\t¦(in) one's own way",
     "じぶんのくびをしめる\t自分の首を絞める\ti#1j348\tid¦to cut one's own throat¦to dig one's own grave¦to cause oneself harm",
     "じぶんのことのように\t自分のことのように|自分の事のように|自分のことの様に\t#1p054^011\t¦as if it were about oneself",
-    "じぶんのことはたなにあげる\t自分のことは棚に上げる|自分の事は棚に上げる\ti#1p9rq^01\tid¦to ignore one's own shortcomings¦to shut one's eyes to one's own faults¦to act hypocritically",
-    "じぶんのことをたなにあげる\t自分のことを棚に上げる|自分の事を棚に上げる\ti#1p9t5^01\tid¦to ignore one's own shortcomings¦to shut one's eyes to one's own faults¦to act hypocritically",
-    "じぶんのために\t自分のために|自分の為に\t#14ejm^01\t¦for oneself¦for one's own sake¦on one's own account",
-    "じぶんのちから\t自分の力\t#17ltw\t¦one's own strength or effort¦(by) oneself",
-    "じぶんのてがらにする\t自分の手柄にする\ts#1nqy6\t¦to take credit for",
-    "じぶんのぶん\t自分の分\t#14ejw\t¦one's share¦one's portion",
-    "じぶんひとり\t自分一人|自分ひとり|自分独り\t#1p22k^011\t¦(on) one's own¦(by) oneself",
-    "じぶんほんい\t自分本位\t#17v1u\t¦self-centeredness¦selfishness¦egotism",
-    "じぶんみがき\t自分磨き\t#1m7ly\t¦self-improvement",
-    "じぶんもち\t自分持ち\ts#1osge\t¦paying for oneself¦(at) one's own expense",
-    "じぶんゆうせん\t自分優先\t#1pdfe\t¦putting oneself first¦prioritizing oneself",
-    "じぶんよう\t自分用\t#1oyiw\t¦personal use¦(for) one's own use¦private use",
-    "じぶんらしい\t自分らしい\ta#1onw4\t¦characteristic¦like oneself¦worthy of oneself",
-    "じぶんらしさ\t自分らしさ\t#1b4n6\t¦individuality¦personality¦sense of oneself",
-    "じぶんりゅう\t自分流\t#1nl1o\t¦one's own way",
-    "じぶんをもつ\t自分を持つ|自分をもつ\tg#1osgd^01\t¦to use one's own judgement¦to not be swayed by others¦to have confidence in oneself",
-    "ジブ・クレーン\t\t#1hbom\t¦jib crane",
-    "ジプシーおんがく\tジプシー音楽\t#1640o\t¦gypsy music",
-    "ジプシーご\tジプシー語\t#1peda\t¦Romani (language)¦Gypsy",
-    "ジプシールック\t\t#mtng\trare¦gypsy look (fashion style)",
-    "ジプシー・ルック\t\t#mtng\trare¦gypsy look (fashion style)",
   ],
   senseTags: [
-    "74 3cw 74 74 75 74,1,2,3cw 74 74 74 74 74 3 74 74 74 1 74 74 cnk 74 74,j5s,j5s j5s 74,74 74,74 j5s 74 j5s 74 74 74 j9d 74 3cw 74 74 74 1 74 74 3cw j5s 74 1 78 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 3cw,74 74 3cw 3cw 74 75 74 74 74 74 mbk 74 3cw cnk 74 3cw j5s,3cw 74,74 74 74 j9c 74 74 74 74 1 74 74 74 74 3dc 74 74 74 74,3cw cu8 3cw 3cw 3cw j5s 74 74 3cw 74 74 3cw cu8,g00 3cw 3cw 74 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 74 3cw 3cw 3cw 74,74 74 74 74 74 74 74 74,74 74",
-    "76 75 74 74 74 75 74 3cw 74 74 d1e,d1e,ea,ea 74,74 74 3cw 3cw cn4 cnk d1e d1e 75 eb 74 74,74 74 74 74 74 3cw 3dc 74 74 74 74 74 3cw 74 74,74 3cw 74 3cw 74 75,75,75,75 3cw 3cw 74 74 74 j5s 3cx 74 74 j5s,j5s cu8 74 3cw 74 74 74 74 2 74 74 74 3cw 3cw 74 74 74 74 74 74 1,74 74 74 75 3cw cu8 74,74 74 j9c 3cw 1 75 3cw 3cw 3cw 74 3cw 74,74 cxt 74 3cw,3cw 3cw 3cw 3cw 3cw 74 74 74 3cw 74 74 3cw 74 3cw 74 74 3cw,74 cxt 75 74 1 74 74,7c 74 74 75,75 74 3cw cxs cxt 74 74 2 i 74,74 74 3cw",
-    "1,1 h 7k g i i 74 3cw 3cw 3cw 3cw 3cw 75 75 74 3cw 74 74 74 74 74 74,74 74 74 74 3cw 1 74 3cw 74 74 cu8 74 3cx 74 74 74 3cw 74 74 74 1 74 75 1 74 74 75 74 1 74 74,74 j 74 74 74 74 74 74 74 74 74 75 74 74 74 75 cnk i i i 74 74,74,3cw 74 74 3cw cxs 3cw 74 74 74 74 74 g3k,cxs 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cnk 3cw 3cw cnk 74 74 cnk 74 3cw 74 74 3cw,3cw 74 78 3cw 3cw 74 3cw cu8,cu8,cu8 d1f ea,ea ea,ea ea,ea",
-    "74 74,74 d1e d1e 74 74 75,3cw 74 74 74 74 3cw 74 74 j5s 74 74 74 74 3cw 3cw 3cx 74 74 74 74 74 74 3cw 3cw 74 3cw 3cw 74 74 3cw 74 74 74 74 3cw 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 75 3cw 3cw 74 74 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 35t 74 74 75 74 74 j5s 3cw 74 3cw 74 3cw 3cw 74 cu8 cu8 74 75 74 74 74 3cw 3cw 35t 74 74 3cw 1 3cw 78 3cw 74",
-    "74 74 3cw 3cw 3cw 74 74 74 7k 7k 3cw 35t 3cw 74 74 74 74 74 74 3cw 3cw 74 74 74 3cw 3cw 3cw 74 74 74 74 74 3cw 3cw 74 74 3cw 3cw g00 74 74 74 3cw 74 3cw 3cw 3cw 3cw 3cw 74 74 74 74 3cw 74 74 3cw 74 74 74,3cw,3cw,74 74,74 j9c 74 74 74 74 74 74 74 74 74 74 cxs,cxs,74 74 74 74 74 74 74 3cw 74 cxs j9c j5s,j5s 78 3cw 74 cu8 74 74 75 74 3cw 3cw 74 74 74 76 74 74 74 74 74 74 7k 74 74 3cw j5s 74 74,74,74,74 74,3cw 74 74 74 1 74 sg 74,74 3cw 74 74 74 74,74 75,74 74 74 74",
-    "cxt cu8 7c 74 74 74 74 74 74 74 74 1 74,74 cnk cu8 74,74,74 74 74 74 74 74 cxs,cxs 3cw 74 75,74 74 74 j5t 74 74 74 74 75 74 1 74 74 74 74 cxs 78 74 74 74 3cw 74 74 74 74 74 3cw,3cw 74,74 74 3cw 3cw 74 74,74 74 74 74 cxs 74 74 3cw 3cw 3cw 3cw 3cx 74 3cw 3cw 3cw 3cx 74 3cw 74 3cw 3dc 74 cxs cxs 3cw 3cw 74 74 74 3cw 74 74 74 74 3cw 74 3cw 74 74 3cw 74,74,74 74,74 74 75 3cw,3cw 3cw 3cw 3cw 3cw g 7c 75 7c 74 74 74 74 1 g g g,g 74 cu8 g h cnk g cnk cnk i 7k",
-    "cnk 7k 7k 75 74 cu8 75 75 1 74 74 cnk 74 74 74 74 74",
+    "3cw 3cw 74 3cw 3cw 75 75,74,2,3cw 75 74 74 1 2,2 h 3cw i i g 74 3cw j5s 74 74 74 74,74 74 3cw 74 74 75 74,1,2,3cw 74 74 74 74 74 3 74 74 74 1 74 74 cnk 74 74,j5s,j5s j5s 74,74 74,74 j5s 74 j5s 74 74 74 j9d 74 3cw 74 74 74 1 74 74 3cw j5s 74 1 78 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 3cw,74 74 3cw 3cw 74 75 74 74 74 74 mbk 74 3cw cnk 74 3cw j5s,3cw 74,74 74 74 j9c 74 74 74 74 1 74 74 74 74 3dc 74 74 74 74,3cw cu8 3cw 3cw 3cw j5s 74 74 3cw 74 74 3cw cu8,g00 3cw",
+    "3cw 74 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 74 3cw 3cw 3cw 74,74 74 74 74 74 74 74 74,74 74 76 75 74 74 74 75 74 3cw 74 74 d1e,d1e,ea,ea 74,74 74 3cw 3cw cn4 cnk d1e d1e 75 eb 74 74,74 74 74 74 74 3cw 3dc 74 74 74 74 74 3cw 74 74,74 3cw 74 3cw 74 75,75,75,75 3cw 3cw 74 74 74 j5s 3cx 74 74 j5s,j5s cu8 74 3cw 74 74 74 74 2 74 74 74 3cw 3cw 74 74 74 74 74 74 1,74 74 74 75 3cw cu8 74,74 74 j9c 3cw 1 75 3cw 3cw 3cw 74 3cw 74,74 cxt 74 3cw,3cw 3cw 3cw 3cw 3cw 74 74 74 3cw 74 74 3cw 74",
+    "3cw 74 74 3cw,74 cxt 75 74 1 74 74,7c 74 74 75,75 74 3cw cxs cxt 74 74 2 i 74,74 74 3cw 1,1 h 7k g i i 74 3cw 3cw 3cw 3cw 3cw 75 75 74 3cw 74 74 74 74 74 74,74 74 74 74 3cw 1 74 3cw 74 74 cu8 74 3cx 74 74 74 3cw 74 74 74 1 74 75 1 74 74 75 74 1 74 74,74 j 74 74 74 74 74 74 74 74 74 75 74 74 74 75 cnk i i i 74 74,74,3cw 74 74 3cw cxs 3cw 74 74 74 74 74 g3k,cxs 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
+    "74 cnk 3cw 3cw cnk 74 74 cnk 74 3cw 74 74 3cw,3cw 74 78 3cw 3cw 74 3cw cu8,cu8,cu8 d1f ea,ea ea,ea ea,ea 74 74,74 d1e d1e 74 74 75,3cw 74 74 74 74 3cw 74 74 j5s 74 74 74 74 3cw 3cw 3cx 74 74 74 74 74 74 3cw 3cw 74 3cw 3cw 74 74 3cw 74 74 74 74 3cw 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 3cw 75 3cw 3cw 74 74 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 35t 74 74 75 74 74 j5s 3cw",
+    "74 3cw 74 3cw 3cw 74 cu8 cu8 74 75 74 74 74 3cw 3cw 35t 74 74 3cw 1 3cw 78 3cw 74 74 74 3cw 3cw 3cw 74 74 74 7k 7k 3cw 35t 3cw 74 74 74 74 74 74 3cw 3cw 74 74 74 3cw 3cw 3cw 74 74 74 74 74 3cw 3cw 74 74 3cw 3cw g00 74 74 74 3cw 74 3cw 3cw 3cw 3cw 3cw 74 74 74 74 3cw 74 74 3cw 74 74 74,3cw,3cw,74 74,74 j9c 74 74 74 74 74 74 74 74 74 74 cxs,cxs,74 74 74 74 74 74 74 3cw 74 cxs j9c j5s,j5s 78 3cw 74 cu8 74 74 75 74 3cw 3cw 74 74 74 76 74 74 74 74 74 74",
+    "7k 74 74 3cw j5s 74 74,74,74,74 74,3cw 74 74 74 1 74 sg 74,74 3cw 74 74 74 74,74 75,74 74 74 74 cxt cu8 7c 74 74 74 74 74 74 74 74 1 74,74 cnk cu8 74,74,74 74 74 74 74 74 cxs,cxs 3cw 74 75,74 74 74 j5t 74 74 74 74 75 74 1 74 74 74 74 cxs 78 74 74 74 3cw 74 74 74 74 74 3cw,3cw 74,74 74 3cw 3cw 74 74,74 74 74 74 cxs 74 74 3cw 3cw 3cw 3cw 3cx 74 3cw 3cw 3cw 3cx 74 3cw 74 3cw 3dc 74 cxs cxs 3cw 3cw 74 74 74 3cw 74 74 74 74 3cw 74 3cw 74 74 3cw 74,74,74 74,74 74 75 3cw,3cw 3cw 3cw",
+    "3cw 3cw g 7c 75 7c 74 74 74 74 1 g g g,g 74 cu8 g h cnk g",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 23 of 173, from "bulk ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 23 of 173, from "buli". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "bulimia\tかしょくおうと|しんけいせいたいしょくしょう|しんけいせいかしょくしょう",
+    "bulimic\tはきだこ",
+    "bulk\tかさ|ボリューム|バルク|ばらづみ|かいだし|ばらに|バルクキャリア|バルクキャリアー|バルク・キャリア|バルク・キャリアー|バルクライン|バルク・ライン|いっかつばいばい|まとめがい|はいさぎょうしゅにんしゃ|バルクひん|バルクカーゴ|バルク・カーゴ|かさみつど|バルクけいすう",
     "bulk purchasing\tかいだし",
     "bulker\tバルカー",
     "bulkhead\tかくへき|しゃだんへき|あつりょくかくへき",
@@ -494,6 +497,7 @@ export const PIECE: WordsPiece = {
     "butterflyfishes\tチョウチョウウオぞく|アンフィカエトドンぞく",
     "butterhead\tサラダな",
     "buttermilk\tバターミルク",
+    "butternut\tバターナッツ|バターナット|バターナッツかぼちゃ|バターナッツカボチャ|バターナットカボチャ|バターナットかぼちゃ",
     "butterscotch\tバターボール|バタースコッチ|バタースカッチ",
     "butterwort\tコウシンソウ|こうしんそう|ムシトリスミレ|むしとりすみれ",
     "butting\tくちだし|よこレス|バッティング|わりこみレス|ずつき",
@@ -633,15 +637,5 @@ export const PIECE: WordsPiece = {
     "cabin cable\tゴンドラ",
     "cabin cruiser\tクルーザー",
     "cabin plane\tきゃくしつ",
-    "cabinet\tないかく|かくない|キャビネット|きょうたい|たんす|タンス|かくのうばこ|かくりょう|かくぎ|かんぼうちょうかん|そうり|だいじん|せいれい|そかく|そうりだいじん|にゅうかく|こうてつ|かげのないかく|ないかくほうせいきょく|ないかくかんぼう",
-    "cabinet arcade\tきょうたい",
-    "cabinet government\tないかく|そうり|そうりだいじん",
-    "cabinet legislation\tないかくほうせいきょく|ほうせいきょく",
-    "cabinet meeting\tかくぎ",
-    "cabinet minister\tだいじん|こくむだいじん",
-    "cabinet ministers\tかくりょう",
-    "cabinet office\tないかくふ",
-    "cabinet order\tせいれい",
-    "cabinet secretariat\tないかくかんぼう",
   ],
 };

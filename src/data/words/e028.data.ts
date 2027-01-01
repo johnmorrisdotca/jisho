@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 29 of 220, from "0sb2y". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 29 of 220, from "0sayi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0sayi\t疾っくに~rK\tとっくに\tadv¦uk¦long ago¦a long time ago¦already",
+    "0says\t疾患\tしっかん\tn¦med¦disease¦illness¦disorder¦condition¦ailment",
+    "0saz2\t疾走\tしっそう\tn,vs,vi¦¦sprint¦dash¦scampering",
+    "0sazc\t疾病\tしっぺい\tn¦¦illness¦disease",
+    "0sazm\t疾風|早手\tしっぷう~~疾風|はやて\tn¦¦gale¦strong wind¦swift wind¦fresh breeze (Beaufort scale)",
+    "0sazw\t疾風迅雷\tしっぷうじんらい\tn¦yoji¦with lightning speed",
+    "0sb06\t疾風怒濤|疾風怒涛\tしっぷうどとう\tn¦yoji¦storm and stress¦Sturm und Drang",
+    "0sb0g\t質\tしつ\tn,n-suf¦¦quality¦value\tn¦¦nature¦inherent quality¦character\tn¦¦logical quality",
+    "0sb0q\t質\tたち|タチ~~~!\tn¦uk¦nature (of a person)¦disposition¦temperament\tn¦uk¦nature (of something)¦character¦kind¦sort",
+    "0sb10\t質す|正す~iK\tただす\tv5s,vt¦uk¦to ask (about)¦to inquire¦to enquire¦to question¦to make sure of",
+    "0sb1a\t質屋\tしちや\tn¦¦pawnshop",
+    "0sb1k\t質疑\tしつぎ\tn,vs¦¦question\tn,vs¦¦interpellation",
+    "0sb1u\t質疑応答\tしつぎおうとう\tn¦yoji¦question and answer session",
+    "0sb24\t質実剛健\tしつじつごうけん\tn,adj-na¦yoji¦unaffected and sincere, with fortitude and vigor (vigour)",
+    "0sb2e\t質素\tしっそ\tadj-na,n¦¦simple¦plain\tadj-na,n¦¦modest¦frugal¦reserved",
+    "0sb2o\t質的\tしつてき\tadj-na¦¦qualitative",
     "0sb2y\t質点\tしつてん\tn¦physics¦point mass¦particle¦material point",
     "0sb38\t質点系\tしつてんけい\tn¦physics¦system of particles¦system of material points",
     "0sb3i\t質朴|質樸~rK\tしつぼく\tadj-na,n¦¦simple (and honest)¦simple-hearted¦unsophisticated",
@@ -766,7 +782,7 @@ export const PIECE: WordsPiece = {
     "0sh4g\t朱色\tしゅいろ|しゅしょく\tn,adj-no¦¦vermilion (colour)¦cinnabar",
     "0sh4q\t朱唇|朱脣~rK\tしゅしん\tn¦form¦red lips",
     "0sh50\t朱点\tしゅてん\tn¦¦red mark¦red dot",
-    "0sh5a\t朱塗り|朱塗\tしゅぬり\tn,adj-no,vs¦¦painting something vermillion¦lacquering something vermillion¦vermillion-lacquered object",
+    "0sh5a\t朱塗り|朱塗~sK\tしゅぬり\tadj-no,n¦¦vermillion-painted¦vermillion\tn¦¦vermillion-painted object¦item laquered in vermillion",
     "0sh5k\t朱肉\tしゅにく\tn¦¦thick red ink (used for signature seals)¦red ink pad¦vermillion ink¦cinnabar ink",
     "0sh5u\t朱筆\tしゅひつ\tn¦¦red-ink brush",
     "0sh6e\t朱文金\tしゅぶんきん\tn¦¦Japanese shubunkin goldfish variety",
@@ -936,21 +952,5 @@ export const PIECE: WordsPiece = {
     "0sih2\t授業料\tじゅぎょうりょう\tn¦¦tuition fee¦course fee",
     "0sihc\t授爵\tじゅしゃく\tn,vs,vt¦¦elevation to peerage",
     "0sihm\t授受|受授~iK\tじゅじゅ\tn,vs,vt¦¦giving and receiving¦transferring¦transfer¦changing hands",
-    "0sihw\t授賞\tじゅしょう\tn,vs,vt,vi¦¦awarding a prize¦giving an award¦受賞",
-    "0sii6\t授乳\tじゅにゅう\tn,vs,vi¦¦breastfeeding¦nursing¦suckling",
-    "0siig\t授与\tじゅよ\tn,vs,vt¦¦awarding¦conferment¦granting¦presentation",
-    "0siiq\t樹脂\tじゅし\tn,adj-no¦¦resin¦rosin",
-    "0sij0\t樹皮\tじゅひ\tn¦¦bark (of a tree, etc.)",
-    "0sija\t樹氷\tじゅひょう\tn¦¦frost on trees¦hoarfrost (on trees)\tn¦¦snow monsters (frost-covered trees)",
-    "0sijk\t樹木\tじゅもく\tn¦¦tree¦trees and shrubs",
-    "0siju\t樹立\tじゅりつ\tn,vs,vt,vi¦¦establishment¦founding¦setting (a record)",
-    "0sik4\t樹齢\tじゅれい\tn¦¦age of a tree",
-    "0sike\t需給\tじゅきゅう\tn¦¦supply and demand",
-    "0siko\t需品\tじゅひん\tn¦¦supplies\tadj-f¦mil¦quartermaster",
-    "0siky\t需要\tじゅよう\tn¦¦demand¦need\tn¦econ¦demand¦供給・2",
-    "0sil8\t需要供給\tじゅようきょうきゅう\tn¦¦supply and demand",
-    "0sili\t囚人\tしゅうじん|めしゅうど|めしうど\tn¦¦prisoner¦convict",
-    "0sils\t囚人労働\tしゅうじんろうどう\tn¦¦prison labor¦prison labour¦forced labor¦forced labour",
-    "0sim2\t収まる|納まる|収る~sK\tおさまる\tv5r,vi¦¦to fit into (a box, frame, category, etc.)¦to be contained within¦to fall within (e.g. a budget)\tv5r,vi¦¦to settle down (into)¦to be installed (in one's rightful place)¦to be returned (to one's original position)\tv5r,vi¦¦to settle into (one's position)¦to take up (a post)¦to occupy (a role)¦esp. 納まる\tv5r,vi¦¦to be delivered¦to be paid (e.g. taxes)¦納まる\tv5r,vi¦¦to be settled (dispute, conflict, etc.)¦to be sorted¦to subside (e.g. wind)¦to calm down¦to abate¦収まる¦治まる・1\tv5r,vi¦¦to be satisfied (e.g. with an answer)¦to consent¦to agree",
   ],
 };

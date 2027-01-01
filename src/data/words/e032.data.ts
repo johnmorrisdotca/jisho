@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 33 of 220, from "0t5p". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 33 of 220, from "0t5j". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0t5j2\t寝息\tねいき\tn¦¦breathing of a sleeping person",
+    "0t5jc\t寝損なう|寝損う~io\tねそこなう\tv5u¦¦to miss a chance to sleep¦to be wakeful",
+    "0t5jm\t寝袋\tねぶくろ\tn¦¦sleeping bag",
+    "0t5jw\t寝台券\tしんだいけん\tn¦¦ticket (sleeping car)",
+    "0t5k6\t寝台車\tしんだいしゃ\tn¦¦sleeping car¦sleeper",
+    "0t5kg\t寝台虫\tしんだいむし\tn¦¦bedbug",
+    "0t5kq\t寝直す|寝なおす\tねなおす\tv5s¦¦to go back to bed",
+    "0t5l0\t寝道具\tねどうぐ\tn¦¦bedding",
+    "0t5la\t寝不足\tねぶそく\tadj-na,n¦¦lack of sleep¦insufficient sleep",
+    "0t5lk\t寝付く|寝つく~sK\tねつく\tv5k,vi¦¦to go to bed¦to go to sleep¦to fall asleep\tv5k,vi¦¦to be laid up (with a cold)¦to be ill in bed",
+    "0t5m4\t寝物語\tねものがたり\tn¦¦pillow talk¦conversation in bed\tn¦¦bedtime story",
+    "0t5me\t寝返る\tねがえる\tv5r,vi¦¦to change sides¦to double-cross¦to betray\tv5r,vi¦¦to roll over (in bed)¦to turn over",
+    "0t5mo\t寝坊|寐坊~sK\tねぼう\tn,vs,vi,adj-na,adj-no¦¦sleeping in late¦oversleeping\tn¦¦late riser¦sleepyhead",
+    "0t5my\t寝様\tねざま\tn¦¦sleeping posture",
+    "0t5n8\t寝乱れ髪\tねみだれがみ\tn¦¦hair messed up in sleep",
+    "0t5ni\t寝淋しい\tねさびしい\texp¦¦missing a sleeping companion",
+    "0t5ns\t審議\tしんぎ\tn,vs,vt¦¦deliberation¦discussion¦consideration",
+    "0t5o2\t審議会\tしんぎかい\tn¦¦council (deliberative, consultative)¦commission of inquiry (enquiry)",
+    "0t5oc\t審査\tしんさ\tn,vs,vt¦¦judging¦inspection¦examination¦investigation¦review",
+    "0t5om\t審査員\tしんさいん\tn¦¦examiner¦judge",
+    "0t5ow\t審査官\tしんさかん\tn¦¦examiner (e.g. patent examiner)",
     "0t5p6\t審判\tしんぱん|しんばん\tn,vs,vt¦¦judgement¦judgment¦decision¦verdict¦sentence\tn,vs,vt¦¦refereeing¦umpiring¦judging\tn,vs,vt¦Christn¦judgement (of God)\tn¦¦referee¦umpire¦judge",
     "0t5pg\t審判役\tしんぱんやく\tn¦¦umpire¦referee",
     "0t5pq\t審美\tしんび\tn¦¦aesthetic appreciation",
@@ -571,8 +592,8 @@ export const PIECE: WordsPiece = {
     "0ta92\t震える|慄える~sK|顫える~sK\tふるえる\tv1,vi¦¦to shiver¦to shake¦to quake¦to tremble¦to quaver¦to quiver",
     "0ta9c\t震え上がる|震えあがる\tふるえあがる\tv5r,vi¦¦to tremble violently¦to shudder up¦to shake",
     "0ta9m\t震わせる\tふるわせる\tv1,vt¦¦to (make something) quiver¦to shake¦to tremble¦to vibrate",
-    "0ta9w\t震央\tしんおう\tn¦¦epicentre (of an earthquake)¦epicenter¦震源",
-    "0taa6\t震源\tしんげん\tn¦¦hypocentre (of an earthquake)¦hypocenter¦focus¦震央",
+    "0ta9w\t震央\tしんおう\tn¦¦epicentre (of an earthquake)¦epicenter¦震源・1",
+    "0taa6\t震源\tしんげん\tn¦¦hypocentre (of an earthquake)¦hypocenter¦focus¦震央\tn¦¦source (of a disturbance)¦origin (e.g. of a rumor)¦cause",
     "0taag\t震災\tしんさい\tn¦¦earthquake disaster",
     "0taaq\t震災地\tしんさいち\tn¦¦area of an earthquake disaster",
     "0tab0\t震度\tしんど\tn¦¦seismic intensity¦震度階級",
@@ -980,16 +1001,5 @@ export const PIECE: WordsPiece = {
     "0tdm6\t吹き抜き|吹き抜|吹抜き|吹き貫き|吹き貫|吹貫き\tふきぬき\tn¦¦stairwell¦atrium¦吹き抜け・ふきぬけ・1\tn¦¦streamer¦pennant",
     "0tdmg\t吹き抜く\tふきぬく\tv5k¦¦to blow through¦to blow over¦to blow itself out",
     "0tdmq\t吹き飛ばす|吹飛ばす\tふきとばす\tv5s,vt¦¦to blow away¦to blow off¦to blow up\tv5s,vt¦¦to dispel¦to drive away\tv5s,vt¦¦to talk big",
-    "0tdn0\t吹き飛ぶ|吹飛ぶ~sK|吹きとぶ~sK\tふきとぶ\tv5b,vi¦¦to be blown off¦to blow off¦to blow away\tv5b,vi¦¦to vanish¦to disappear¦to be dispelled",
-    "0tdna\t吹き頻る|吹きしきる\tふきしきる\tv5r¦¦to blow violently¦to blow incessantly¦to blow hard (e.g. the wind)",
-    "0tdnk\t吹き払う\tふきはらう\tv5u,vt¦¦to blow off",
-    "0tdnu\t吹き返す\tふきかえす\tv5s,vt¦¦to blow in the opposite direction¦to revive",
-    "0tdo4\t吹き募る\tふきつのる\tv5r,vi¦¦to blow harder and harder",
-    "0tdoe\t吹き落とす\tふきおとす\tv5s¦¦to blow down (fruit)",
-    "0tdoo\t吹く\tふく\tv5k,vi¦¦to blow (of the wind)\tv5k,vt¦¦to blow (one's breath)¦to breathe out¦to blow on (hot tea, candles, etc.)¦to puff\tv5k,vt¦¦to play (a wind instrument)¦to blow (a whistle, trumpet, etc.)¦to whistle (a tune)\tv5k,vt,vi¦¦to emit (smoke, fire, etc.)¦to spout¦to spew¦to puff out¦噴く\tv5k,vt,vi¦¦to sprout¦to put forth (buds)\tv5k,vt,vi¦¦to appear (on the surface)¦to form¦to be coated with (powder, rust, etc.)\tv5k,vi¦sl¦to burst out laughing¦to burst into laughter¦吹き出す・3\tv5k,vt¦¦to brag¦to talk big\tv5k,vt¦¦to smelt¦to mint",
-    "0tdoy\t吹っ飛ぶ|ふっ飛ぶ|吹っとぶ~sK\tふっとぶ\tv5b,vi¦¦to be blown off¦to be blown away¦to go flying\tv5b,vi¦¦to disappear¦to vanish\tv5b,vi¦¦to rush¦to hurry",
-    "0tdp8\t吹雪|乱吹~rK\tふぶき\tn¦¦snow storm¦blizzard",
-    "0tdpi\t吹奏\tすいそう\tn,vs,vt¦¦playing (a wind instrument)¦blowing",
-    "0tdps\t吹奏楽\tすいそうがく\tn¦¦wind music¦wind instrument music",
   ],
 };

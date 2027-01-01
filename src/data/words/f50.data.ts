@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 51 of 70, from "硝酸銅". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 51 of 70, from "硝酸菌". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "硝酸菌\tしょうさんきん",
+    "硝酸銀\tしょうさんぎん",
     "硝酸銅\tしょうさんどう",
     "硨磲\tしゃこ",
     "硨磲貝\tしゃこがい",
@@ -1207,7 +1209,7 @@ export const PIECE: WordsPiece = {
     "神域\tしんいき",
     "神境\tしんきょう",
     "神壇\tしんだん",
-    "神変\tしんぺん",
+    "神変\tしんぺん|じんべん|じんぺん",
     "神奈備\tかんなび|かむなび|かみなび",
     "神奈川\tかながわ",
     "神奈川大学\tかながわだいがく",
@@ -3100,7 +3102,6 @@ export const PIECE: WordsPiece = {
     "穆穆\tぼくぼく",
     "穉気\tちき",
     "積\tせき",
-    "積みおろし\tつみおろし",
     "積みおろす\tつみおろす",
     "積みすぎ\tつみすぎ",
     "積みすぎる\tつみすぎる",
@@ -3109,7 +3110,5 @@ export const PIECE: WordsPiece = {
     "積み上げ\tつみあげ",
     "積み上げる\tつみあげる",
     "積み上げ方式\tつみあげほうしき",
-    "積み下ろし\tつみおろし",
-    "積み下ろす\tつみおろす",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 48 of 70, from "瑠璃雀". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 48 of 70, from "瑠璃野". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "瑠璃野路子\tるりのじこ",
     "瑠璃雀鯛\tるりすずめだい",
     "瑠璃鳥\tるりちょう",
     "瑠璃鶇\tるりつぐみ",
@@ -315,6 +316,7 @@ export const PIECE: WordsPiece = {
     "甘える\tあまえる",
     "甘えん坊\tあまえんぼう",
     "甘え上手\tあまえじょうず",
+    "甘え声\tあまえごえ",
     "甘え掛かる\tあまえかかる",
     "甘かない\tあまかない",
     "甘く\tうまく",
@@ -3040,7 +3042,5 @@ export const PIECE: WordsPiece = {
     "疑似体験療法\tぎじたいけんりょうほう",
     "疑似命令\tぎじめいれい",
     "疑似家族\tぎじかぞく",
-    "疑似恋愛\tぎじれんあい",
-    "疑似症\tぎじしょう",
   ],
 };

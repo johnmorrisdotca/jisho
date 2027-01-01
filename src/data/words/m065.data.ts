@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 66 of 173, from "giving bl". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 66 of 173, from "gives s". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "gives signal\tスターター",
+    "gives statement\tぜ",
+    "giving\tきょうよ|だきょう|かんらく|ペコペコ|ぺこぺこ|こうさん|ていじょう|しんじょう|ていしょう|しょうらい|しゅっさん|ふせ|ようりつ|ぞうわい|ぼたい|とうき|じゅじゅ|だんねん|じゅしょうしき|やすうり",
+    "giving all\tにゅうこん",
+    "giving attention\tちゃくもく",
+    "giving award\tじゅしょう",
+    "giving back\tもどし|へんじょう|へんきゃく",
+    "giving batter\tけいえん",
+    "giving birth\tうみ|しゅっさん|ぼたい|せいいく|おさん",
     "giving blessing\tしゅくふく",
     "giving bribe\tぞうわい",
     "giving comfort\tいもん",
@@ -133,7 +142,7 @@ export const PIECE: WordsPiece = {
     "glaucum\tとうじんびえ|トウジンビエ",
     "glauerti\tホオスジオオトカゲ",
     "glaux\tうみみどり|ウミミドリ",
-    "glaze\tくすり|クスリ|うわぐすり|ゆうやく|ゆう|グラッシ|グラシ|グレーズ|ころも|くずまんじゅう|はいぐすり|ぽたぽたやき|どうゆう|みたらしだんご|えんゆう|なまりぐすり|なまりゆう|てつゆう|てつぐすり|かんにゅう",
+    "glaze\tくすり|クスリ|てり|うわぐすり|ゆうやく|ゆう|グラッシ|グラシ|グレーズ|ころも|くずまんじゅう|はいぐすり|ぽたぽたやき|どうゆう|みたらしだんご|えんゆう|なまりぐすり|なまりゆう|てつゆう|てつぐすり",
     "glaze batter\tころも",
     "glazed\tにじゅうまど|めがすわる|ガラスしょうじ|るりがわら",
     "glazier\tガラスや",
@@ -234,7 +243,7 @@ export const PIECE: WordsPiece = {
     "glory\tえいこう|はえ|こうえい|えいかん|えいが|えいめい|ほまれ|グローリー|えいこうあれ|あさがお|アサガオ|こっこう|さきほこる|なむみょうほうれんげきょう|きんじょう|やまぶどう|くにのほまれ|きんかいちじつ|きんかいっちょう|きんじょうはなをそえる",
     "glory ipomoea\tあさがお|アサガオ",
     "glorybower\tくさぎ|クサギ",
-    "gloss\tつや|ツヤ|ねり|ねる|ちゅうかい|つちあじ|グロス|ごまかす|つくろう|グロスオプティマイザ|グロス・オプティマイザ|リップグロス|リップ・グロス|グロスフィニッシュ|グロス・フィニッシュ|はんこうたくし|ろいろぬり",
+    "gloss\tつや|ツヤ|ねり|てり|ねる|ちゅうかい|つちあじ|グロス|ごまかす|つくろう|グロスオプティマイザ|グロス・オプティマイザ|リップグロス|リップ・グロス|グロスフィニッシュ|グロス・フィニッシュ|はんこうたくし|ろいろぬり",
     "gloss over\tごまかす|つくろう",
     "gloss silk\tねる",
     "glossanodon\tにぎす|ニギス",
@@ -531,8 +540,7 @@ export const PIECE: WordsPiece = {
     "godan\tごだん|ごだんどうし|ごだんかつよう|れたすことば",
     "godchild\tだいし|きょうし",
     "goddamn\tガッデム|ガッテム|バーロー|バーロ",
-    "goddess\tめがみ|ひめがみ|ひめかみ|しんにょ|じょしん|レア|レアー|レイアー|レイア|べんてん|きしもじん|きしぼじん|ヴィーナス|ビーナス|ミネルヴァ|ミネルバ|ミネルウァ|てんそ|だきに|あまてらすおおみかみ",
-    "goddess arts\tべんてん",
+    "goddess\tめがみ|ひめがみ|ひめかみ|しんにょ|じょしん|レア|レアー|レイアー|レイア|きしもじん|きしぼじん|ヴィーナス|ビーナス|ミネルヴァ|ミネルバ|ミネルウァ|てんそ|だきに|あまてらすおおみかみ|てんしょうこうだいじん",
     "goddess childbirth\tきしもじん|きしぼじん",
     "goddesses\tやおよろずのかみ|カリス",
     "godfather\tゴッドファーザー|きょうふ|だいふ|ゴットファーザー|ゴッドファザー|ゴットファザー",
@@ -798,14 +806,5 @@ export const PIECE: WordsPiece = {
     "goniometer\tゴニオメーター",
     "gonionemus\tかぎのてくらげ|カギノテクラゲ",
     "gonista\tしょうりょうばったもどき|ショウリョウバッタモドキ",
-    "goniurosaurus\tくろいわとかげもどき|クロイワトカゲモドキ",
-    "gonochorism\tしゆういたい",
-    "gonococcus\tりんきん",
-    "gonorrhea\tりんびょう|りんしつ",
-    "gonorrheal\tふうがん",
-    "gonorrhoea\tトリッペル|りんどく",
-    "gonorrhoeae\tりんきん",
-    "goo\tバブー|ばぶう|バブバブ|ばぶばぶ|ばぶー|ばぶぅ",
-    "good\tぜん|りょう|よい|ため|りょうこう|かいちょう|グー|グッド|ボン|よろしい|けいき|せいか|りえき|りやく|じつ|じょうしき|せわ|ひょうしょう|かつよう|だいじょうぶ",
   ],
 };

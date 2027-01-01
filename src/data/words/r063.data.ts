@@ -848,6 +848,7 @@ export const PIECE: WordsPiece = {
     "がべい\t画餅\t#po38\t¦something useless",
     "がべいにきす\t画餅に帰す\tg#1ope5\t¦to come to nothing¦to end in failure¦to fall through",
     "がべいにきする\t画餅に帰する\ts#1pk06\t¦to come to nothing¦to end in failure¦to fall through",
+    "ガベコレ\t\t#1plhj\tabbr,col,comp¦garbage collection",
     "ガベジ\t\t#maas\t¦garbage",
     "ガベジコレクション\t\t#1d4e8\tcomp¦garbage collection",
     "ガベッジ\t\t#maas\t¦garbage",
@@ -900,8 +901,6 @@ export const PIECE: WordsPiece = {
     "がみがみ\t\t#li4m\ton-mim¦nagging¦griping",
     "がみがみこえ\tがみがみ声\t#1n772\t¦growling voice¦snarling voice",
     "ガミガミこえ\tガミガミ声\t#1n772^1\t¦growling voice¦snarling voice",
-    "ガム\t\tC~g#maqm\tabbr¦chewing gum\t¦gum¦rubber",
-    "ガム\t瓜姆|瓦無\tU#mf80^22\tuk¦Guam",
   ],
   senseTags: [
     "74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 3cw 3 74,74 74 3cw 74 74 78,78,78 74,j5s 74 74 74 3cw 74 74 74 74 7c 74 74 74 ea ea 1 74 74 74 74 3cw 3cw 74,74 3cw 74 3cw 75 74,74 74 g 74 74 74 h 74 74 74 74 74 74 ei ei 74 3cw 74 74 3cw,74 74 74 74 74 74 74 74 74,74 3cw 74 74 o 3cw 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74,74 74 cxs,74 74 74 1 g 74 74 74,74 74,74 74,74 74 74 74 74 74 74 74 7c 74 ea ea 74 74,74,74 74 74 74 74",
@@ -910,6 +909,6 @@ export const PIECE: WordsPiece = {
     "74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 7c 7c 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 2,a 74 74 74 74 74 3cw 3cw 3cw 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 3cw 74 3cw 3cw 3cw 74 3cw 3cw 3cw g 3cw 3cw 75 3cw 3cw 3cw 3cw 74 74 74 74,74,74,74 74,74,74 w,sg 75,74 75,74 7c 7c 74 1 h h h h h h h h cxs cxs cnk d1e,d1e,d1e,e9 d1e,d1e,d1e,e9 cnk cnk ea ea ea,2 cqo 74 cn6 cn6 ea 74 74 ea,ea ea,ea ea ea",
     "3cw 74,74 74 74 74 74 1,1,sg 9 9 7c ea,e9,e9,eb ea,e9,e9,eb 7c 7c 7c ea ea a a cug 7c 75 75 75 9 3cw,3cw,7c ea,ea,e9,3cw ea,ea,e9,3cw 7c ea ea ea 74 cqo,cqo 3cw 7c ea ea ea ea 74 74 74 74 ea ea 74 cqw cqw 7c ea ea lc lc 7c 7c 7c 74,74 74 74 74 74 74 74 74 3cw 74 d1e,d1e d1e,d1e 74 75 74 74 74 3cw 74 74 75 74 74 74 74 74 74 74 1 74 74 74 74 74 3cw 74 74 74,74,78 74 74,74,78 d8i,d1e d8i,d1e 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74,74 74 74 3cw 74 74",
     "74 74 74 j5s j5s j5s 74 2 d1e d1e eq eq eq eq 3cw 74 74,74 cxs 75 74 74 74 j5s,j5s cxs,74,g cu8 g3k 74 74 74 74 74 74 74 74 3cw 74 cu8 74,74 d1e cn4 j28 j5s cu8 3cw 74 74 j9c,g3k 3cw ea 3cw g 74 cxs g 74 d1e,d1e,d1e d1e,d1e,d1e 74 74 cqo 74 ei,ei ei,ei 74 j5s o cxs 3cw,78 3cw,78 o g g o 74 2 74 3cw 74 74 74 74 j5s j5s ea 3cw j9c 74 74 74 74 3cw 3cw 74 74 j5s 74 ea ea ea j5s 74 3cw d1e,d1e d1e,d1e 74 74 lc,ea lc,ea cnk sg cxs 74,74,74 74 cnk cnk 74,74 74 74 74 74 74 74 74 74 74 74 3cw 74",
-    "3cw 74 74 74 1kw,1l4,1kw 1kw,1l4,1kw 3cw cn4 cn4 7d 3cw 74 1l0 7k 7c h 74 74 74,80 ea g g g e9,d1e,d1e e9,d1e,d1e ea ea 74 74 74 74 74 74 ea 74 74 3cw 3cw 74 74 78 74 74,74,74 74 ll ll 74 eo eo 74 74,74 78 3cw,74 74 74 ea,e9 ea,e9 ea ea j5s ea cn4 3cw cn4,fsw 74 ea ea 74 74 cnk cnk 74 3cw 74 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74 74 3cw,3cw 3cw 74 74 74 cn6,2 cn6,2 74 74 74 74 74 74 74 74 74 74 74 1 3cw 74 74 74 j9c,cxs j9c,cxs 74 74 g 1 1 7k 74 ea ea 74 74 74,74 74",
+    "3cw 74 74 74 1kw,1l4,1kw 1kw,1l4,1kw 3cw cn4 cn4 7d 3cw 74 1l0 7k 7c h 74 74 74,80 ea g g g e9,d1e,d1e e9,d1e,d1e ea ea 74 74 74 74 74 74 ea 74 74 3cw 3cw 74 74 78 74 74,74,74 74 ll ll 74 eo eo 74 74,74 78 3cw,74 74 74 ea,e9 ea,e9 ea ea j5s ea cn4 3cw cn4,fsw 74 ea ea 74 74 cnk cnk 3d4 74 3cw 74 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74 74 3cw,3cw 3cw 74 74 74 cn6,2 cn6,2 74 74 74 74 74 74 74 74 74 74 74 1 3cw 74 74 74 j9c,cxs j9c,cxs 74 74 g 1 1 7k 74 ea ea 74 74",
   ],
 };

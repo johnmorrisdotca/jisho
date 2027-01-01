@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 18 of 70, from "准男". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 18 of 70, from "准教授". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "准教授\tじゅんきょうじゅ",
     "准男爵\tじゅんだんしゃく",
     "准看\tじゅんかん",
     "准看護婦\tじゅんかんごふ",
@@ -3287,6 +3288,5 @@ export const PIECE: WordsPiece = {
     "剃上げ額\tすりあげびたい",
     "剃刀\tかみそり|かみすり",
     "剃刀気触れ\tかみそりかぶれ",
-    "剃刀研ぎ\tかみそりとぎ",
   ],
 };

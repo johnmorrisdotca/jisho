@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 19 of 220, from "0q1k". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 19 of 220, from "0q1ia". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0q1ia\t観念\tかんねん\tn¦¦idea¦notion¦concept¦conception\tn¦¦sense (e.g. of duty)\tn,vs,vt¦¦resignation (to one's fate)¦acceptance¦preparedness\tn¦Buddh¦observation and contemplation¦meditation",
+    "0q1ik\t観念主義\tかんねんしゅぎ\tn¦phil¦idealism",
+    "0q1iu\t観葉植物|観用植物~sK\tかんようしょくぶつ\tn¦¦ornamental (foliage) plant¦houseplant",
+    "0q1j4\t観覧\tかんらん\tn,vs,vt¦¦viewing",
+    "0q1je\t観覧車\tかんらんしゃ\tn¦¦Ferris wheel",
+    "0q1jo\t貫き通す|つらぬき通す\tつらぬきとおす|ぬきとおす~ok~貫き通す\tv5s,vt¦¦to go through¦to pierce¦to penetrate¦貫く・つらぬく・1\tv5s,vt¦¦to stick to (opinion, principles, etc.)¦to carry out¦to persist with¦to keep (e.g. faith)¦to maintain (e.g. independence)¦貫く・つらぬく・3",
+    "0q1jy\t貫く\tつらぬく\tv5k,vt¦¦to go through¦to pierce¦to penetrate\tv5k,vt¦¦to run through (e.g. a river through a city)¦to pass through\tv5k,vt¦¦to stick to (opinion, principles, etc.)¦to carry out¦to persist with¦to keep (e.g. faith)¦to maintain (e.g. independence)",
     "0q1k8\t貫通\tかんつう\tn,vs,vt,vi¦¦passing through (of a tunnel, bullet, etc.)¦going (right) through¦penetrating¦piercing\tn,vs,vt,vi¦arch¦being well versed (in)",
     "0q1ki\t貫徹\tかんてつ\tn,vs,vt¦¦accomplishment¦realization¦attainment¦fulfillment¦achievement\tn,vs,vt¦¦penetration¦pervasion¦non-standard usage",
     "0q1ks\t貫流\tかんりゅう\tn,vs,vi¦¦flowing through¦conduction",
@@ -563,7 +570,7 @@ export const PIECE: WordsPiece = {
     "0q630\t機構\tきこう\tn¦¦mechanism¦machinery\tn¦¦system¦structure¦organization¦framework",
     "0q63a\t機甲\tきこう\tn,adj-no¦¦armour (e.g. tank)¦armor",
     "0q63k\t機材\tきざい\tn¦¦machinery and materials¦equipment\tn¦¦materials for manufacturing machinery",
-    "0q63u\t機軸\tきじく\tn¦¦axis¦axle¦plan¦contrivance",
+    "0q63u\t機軸\tきじく\tn¦¦axis¦axle\tn¦¦plan¦contrivance\tn¦¦center of activity¦focal point",
     "0q644\t機種\tきしゅ\tn¦¦model (of machine, device)\tn¦¦model of aircraft¦type of aircraft",
     "0q64e\t機首\tきしゅ\tn¦¦nose (of plane)",
     "0q64o\t機序\tきじょ\tn¦¦mechanism",
@@ -636,7 +643,7 @@ export const PIECE: WordsPiece = {
     "0q6nk\t気にする\tきにする\texp,vs-i¦¦to mind (negative nuance)¦to care about¦to worry¦to pay undue (amount of) attention to (something)",
     "0q6nu\t気になる\tきになる\texp,v5r¦¦to weigh on one's mind¦to bother one¦to worry about¦to be concerned about¦to care about¦to feel uneasy¦to be anxious\texp,v5r¦¦to be interested (in)¦to be curious (about)¦to wonder (about)¦to catch one's eye\texp,v5r¦¦to feel like (doing)¦to feel inclined to¦to bring oneself to (do)¦usu. after a verb",
     "0q6o4\t気にかける|気に掛ける\tきにかける\texp,v1,vt¦¦to weigh on one's mind¦to trouble one's heart¦to be concerned about¦to worry about",
-    "0q6oo\t気に障る|気にさわる|気に触る~iK\tきにさわる\texp,v5r¦¦to hurt one's feelings¦to rub someone the wrong way",
+    "0q6oo\t気に障る|気に触る|気にさわる~sK\tきにさわる\texp,v5r¦¦to offend¦to annoy¦to rub someone the wrong way¦to hurt one's feelings",
     "0q6oy\t気に食わない|気にくわない|気に喰わない\tきにくわない\texp,adj-i¦¦unable to stomach¦sticking in one's throat¦displeased with",
     "0q6p8\t気に入る|気にいる\tきにいる\texp,v5r¦¦to like¦to be pleased with¦to be delighted with¦to take a liking to¦to suit one's fancy",
     "0q6pi\t気のせい|気の所為~rK\tきのせい\texp,n¦¦(just) one's imagination",
@@ -824,7 +831,7 @@ export const PIECE: WordsPiece = {
     "0q85b\t貴方|貴女|貴男\tあなた~gikun\tpn¦uk¦you¦trad. polite in ref. to someone of equal or lower status, now oft. regarded as rude or distant\tpn¦fam,uk¦dear¦honey¦貴方|貴男¦used by wives addressing their husbands",
     "0q85g\t貴様\tきさま\tpn¦arch,pol¦you¦2",
     "0q85q\t貴賤|貴賎\tきせん\tn¦¦high and low (social standing)",
-    "0q860\t起きる\tおきる\tv1,vi¦¦to get up¦to rise¦to blaze up (fire)\tv1,vi¦¦to wake up¦to be awake¦to stay awake\tv1,vi¦¦to occur (usu. of unfavourable incidents)¦to happen¦to take place",
+    "0q860\t起きる\tおきる\tv1,vi¦¦to get up¦to rise¦to blaze up\tv1,vi¦¦to wake up¦to be awake¦to stay awake\tv1,vi¦¦to occur (usu. of unfavourable incidents)¦to happen¦to take place",
     "0q86a\t起き上がる|起きあがる~sK|起き上る~sK|起上がる~sK|起上る~sK\tおきあがる\tv5r,vi¦¦to rise¦to get up¦to stand up¦to sit up",
     "0q86k\t起こす|起す\tおこす\tv5s,vt¦¦to raise¦to raise up¦to set up¦to pick up¦to stand (something) up\tv5s,vt¦¦to wake¦to wake up¦to waken¦to awaken\tv5s,vt¦¦to cause¦to bring about¦to lead to¦to trigger¦to give rise to¦to create¦to generate (e.g. heat, electricity)¦to produce¦熾す・おこす\tv5s,vt¦¦to start¦to begin¦to launch¦to establish¦to found¦to set up¦to open¦興す・おこす・2\tv5s,vt¦¦to plough¦to plow¦to till\tv5s,vt¦¦to feel (an emotion, desire, etc.)¦to be moved to¦to summon up¦to muster\tv5s,vt¦¦to fall ill with\tv5s,vt¦¦to transcribe¦to write down (what is spoken)\tv5s,vt¦¦to turn over (a card)",
     "0q86u\t起こりうる|起こり得る\tおこりうる\texp¦¦to be possible to occur",
@@ -996,15 +1003,5 @@ export const PIECE: WordsPiece = {
     "0q9ic\t擬製\tぎせい\tn,vs¦¦imitation¦forgery¦copy",
     "0q9im\t擬態語\tぎたいご\tn¦ling¦phenomime¦mimetic word¦word that mimics an action, condition, or manner that does not make a sound (e.g. \"damp\", \"calmly\")¦e.g., じめじめ、ゆったり",
     "0q9iw\t擬宝珠\tぎぼし|ぎぼうし|ぎぼうしゅ|ギボウシ~~~!|ギボシ~~~!\tn¦¦ornamental railing top¦bridge railing-post knob\tn¦¦Welsh onion flower¦leek flower\tn¦uk¦hosta¦plantain lily",
-    "0q9j6\t欺き惑わす\tあざむきまどわす\tv5s¦¦to deceive and lead astray",
-    "0q9jg\t欺く\tあざむく\tv5k,vt¦¦to deceive¦to delude¦to trick¦to fool\tv5k,vt¦¦to be as ... as ... (e.g. \"as bright as day\", \"as beautiful as a rose\")¦in form Ａを欺くＢ",
-    "0q9jq\t欺瞞|欺まん~sK\tぎまん\tn,vs,vt¦¦deception¦deceit",
-    "0q9k0\t欺騙\tきへん|ぎへん\tn,vs¦¦deception¦deceit¦cheating\tn,vs¦¦military deception¦esp. ぎへん",
-    "0q9ka\t犠牲\tぎせい\tn¦¦sacrifice\tn¦abbr¦victim (esp. someone killed)¦casualty¦犠牲者\tn¦¦sacrifice (to a deity)¦生け贄・1",
-    "0q9kk\t犠牲者\tぎせいしゃ\tn¦¦victim (esp. someone killed)¦casualty",
-    "0q9ku\t犠打\tぎだ\tn¦baseb¦sacrifice (bunt or fly)¦犠牲バント|犠牲フライ",
-    "0q9l4\t疑\tぎ\tn¦¦doubt¦distrust¦suspicion (of)",
-    "0q9le\t疑い\tうたがい\tn¦¦doubt¦question¦uncertainty¦skepticism¦scepticism¦suspicion¦distrust",
-    "0q9lo\t疑い深い\tうたがいぶかい\tadj-i¦¦doubting¦distrustful¦incredulous¦suspicious",
   ],
 };

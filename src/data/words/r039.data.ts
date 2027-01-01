@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 40 of 320, from "おじ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 40 of 320, from "おしんと". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "オシント\tＯＳＩＮＴ\t#1p6kg\t¦open-source intelligence¦OSINT",
     "おじ\t祖父\tC~ni09#txt4\t¦grandfather",
     "おじ\t叔父|伯父\tC~ni16#yg0u\t¦uncle",
     "おじ\t小父\tU#19vng\tuk,fam¦old man¦mister",
@@ -375,7 +376,7 @@ export const PIECE: WordsPiece = {
     "おだんごヘア\tお団子ヘア\t#1kyrs\t¦bun (hairstyle)",
     "おち\t落ち|落\tC~n12#x6uq^01\t¦slip¦omission\t¦upshot¦denouement¦outcome\tuk¦punch line (of a joke)",
     "オチ\t\tC~n12#x6uq\t¦slip¦omission\t¦upshot¦denouement¦outcome\tuk¦punch line (of a joke)",
-    "おちあう\t落ち合う|落合う\tgC~i#x6vk^01\t¦to meet up (as arranged)¦to rendezvous¦to get together\t¦to join (of roads, rivers, etc.)¦to flow together",
+    "おちあう\t落ち合う\tgC~i#x6vk\t¦to meet up (as arranged)¦to rendezvous¦to get together\t¦to join (of roads, rivers, etc.)¦to flow together",
     "おちあゆ\t落ち鮎|落鮎\t#12282^01\t¦sweetfish going downstream to spawn (in autumn)",
     "おちいりやすい\t陥りやすい|陥り易い\ta#1mpfm^01\t¦prone (to)¦liable (to)¦apt (to)",
     "おちいる\t陥る|落ち入る\tgC~mi36#q2d4^02\t¦to fall into (e.g. a hole)\t¦to fall into (chaos, depression, dilemma, illness, etc.)\t¦to fall into (a trap, etc.)\t¦to fall¦to surrender¦to capitulate",
@@ -746,11 +747,11 @@ export const PIECE: WordsPiece = {
     "おとこがた\t男方|男形\t#1p05k^01\t¦otokogata¦male role in kabuki¦kabuki actor who specializes in male roles\t¦male partner (in a relationship)",
   ],
   senseTags: [
-    "74 74 74 74 80,80 74,74 80 74 74,74 74,74 80 74 74 80 80 cxs 74 74 74 74 cqo cqo cqo cqo cnk 84 80,80 80,80 80,74,74 80,74,74 80,74,74 74 74 74 3cw 7c 7c 74 74 74 cxs g 74 cro,cqs,cn8 7c 7c cnk 74 74 74 74 80,74 74 74,74 74 74,74 74 75,75 cnk 74 cqo 74 74 74 74 74 74 74 74 75,75 75,75 iyo,iyo,iyo,iyo iyo,iyo,iyo,iyw 74 g,368 izo,izo,izo g 74 74 74 74 74 74 74 1 3cw 3cw 74 74 3cw 74 74 j5t j5t j5s 74 3cw 74 3cw 74 3cw 3cw 74 74 74 74 3cw 1 74 74 74 74 74 74 74 cxs,74 74 74 3cw 3cw 74 74 3cw 74,74,3cw 3cw 3cw 74 78",
-    "74 cxs,g 3cw 2 2 74 74 g 74,74 74,74 74 74 h g cnk 74 3cw 75,74 74 74 3cw 74,74,74 74 74 74 74 j5s g g cnk cnk j9c 74 74 74 74 74 74 74 7d 7d 74 74 1,1,1 74 74 74 j9c,j9c 74,74 3cw 7g 1,1,1 cqo cn4 iyo,iyo,iyo 74 74 g 74 75 g i cnk 76,2 2 78 3cw 75,74,75 74 1 80 74 74 cn4 74,74 cxs,74 74 80,74 74 74 74 75,75 g 8x 28 28 75,75 o 2 2 cqs 2 1,1 1 g h 74,74,74 28 g g g cqo,cqo,cqo,cqo 1,1 g cqo cnk 74 2 75 7c g iyo,iyo,iyo h cnk 7d 74,1 74 1,1 cnk 1 7d iyo cqo j9c 1,1,1 9,1,1 3cw 74",
-    "cqo cnk 1 74 74 74 3cw 3cw 74 74 7c 84 3cw 3cw g 74,74 d1e d1e o o 1 cnk 7c 74,74,74 77 75,g 2 80,80,80,80 7c 7c 74 3cw 74,74 74 74 74 7c 80,80 74 84 80,80 74,7c,7c 1 74,3cw cqo cqo 74,74 74 74 74 74,74 74 74 74 74 3cw 74,74 74 74,74 74,74,74 74,74,74 74 75 g 74 3cw 74 74 74 74 74 74 74 g g 7c 78 78 74 74,78 74,74 g 74 74,78 74,74 3cw 74 cxs 74 3cw 74 cqo 74 g iyo 7c,7c 74,74,74 74,74,74 3cw 1,1 74 74 74 3cw 3cw 74,74 74 74 74,74,74 74,74,74 cqo,cqo 74 1 cqo,cqo,cqo,cqo 74,74,74 74 74 ea ea cqo,cqo 78 74 cnk cqo 74 74,74,74,78 74 3d4",
-    "74 74,74 cqo,cqo 74,74 cqo,cqo,cqo,cqo 1,1,1 74,74 74 cqo cqo,cqo,cqo,cqo iyo 74 78 cqo 74 74 74 74 cqo 74 74 78 74 3cw g 74 3cw 3cw 74,cxs,74,cxs 74 74 74 74 74 74 74 74,74 74 74 74 75,74 74 iyw 7c cqo cnk cnk 74 74 74 cqo,cqo,cqo 74 74 iyo iyo 74 cnk 74 cnk 74 74 74 cqo,cqo,cqo,cqo cqo,cqo g sg 74,74,74,74 74,74,74,76 3cw iyw 74 9,5 2 cqo,cqo iyo 3dc 9 9 75 cqo 74,74 74 74 3cw 74 74 3cw j9s,74 j9s,74 j9s,74 j9s,74 j9s,74 74 j9s,74 j9s,74 o 74,74,74,74 75 cqo,cqo iyo cqo,cqo 74 74 74 izk,izk 1c 1c g,368 74 3cw 1,1,1 1,1,1 1,1,1 cu8 1,1,1 1,1,1 o cqo iyo cqo 74 74 74 cqw 74 74 75 75",
-    "cxs cxs 1 cqo,cqo 2 3cw 74 2,sg 74 74 g,g 74 7k 74 74 g 74,74 d1e 74,74 cnk 74 74 o o j9k,78 7c,74 7c,74 74 74 7c cnk cnk iyw iyo 1 cn4,cn4 iyw,iyw,iyw,iyw j5s 74 74 74 74 74 iyw 74,74,74 g 74 iyo o 74,1,1,o 74,1,1,o cqs 74 74,74,80 o,o,75 g,g g 74 74 74 74 81,78 74,74 74 74 74 3dc 74 74 74,74,74 74 74 7k 7k cnk cxs 74 74 74 74 78 7c 7c 74 74,74 74,74 7k 74,74 74 78 74 74 74 74 74,7c cnk,cnk 80 74,80,g 74 74 80 74 74 80 g cpc 74,3cw 74,74,3cw 74,j6o 74 74 g 74 74 74 74,74,78 74,80 74 74 1 2,g 80,74 80 88 74 74,74 7c 74",
-    "74,74 74,74 75 7c 74,74 80,74 74 74,74,3d4 74 74 74 3cw 74 74 74 74 80 74 74 3cw 74 74,74 74,74,74 78,78,4,4 3cw 74 74 74 74 80 80 80,80,74 74,74,74 74 74 74 74 74,74 74,74 78 74 74 80 74 74 74 74 74 74 74 74 74 78 74 80 3cw,74 3cw,74 3cw cnk,cnk g 74,74 74 7k 74 74 74 74 74 74 74 74 74 74 1,1 1,1 cu8 74 74 74 3cw 3d4 74,74,74,74 7c 74 7c 78 74 cxs 74 74 74 74,74,74 74 cnk 74,74",
+    "74 74 74 74 74 80,80 74,74 80 74 74,74 74,74 80 74 74 80 80 cxs 74 74 74 74 cqo cqo cqo cqo cnk 84 80,80 80,80 80,74,74 80,74,74 80,74,74 74 74 74 3cw 7c 7c 74 74 74 cxs g 74 cro,cqs,cn8 7c 7c cnk 74 74 74 74 80,74 74 74,74 74 74,74 74 75,75 cnk 74 cqo 74 74 74 74 74 74 74 74 75,75 75,75 iyo,iyo,iyo,iyo iyo,iyo,iyo,iyw 74 g,368 izo,izo,izo g 74 74 74 74 74 74 74 1 3cw 3cw 74 74 3cw 74 74 j5t j5t j5s 74 3cw 74 3cw 74 3cw 3cw 74 74 74 74 3cw 1 74 74 74 74 74 74 74 cxs,74 74 74 3cw 3cw 74 74 3cw 74,74,3cw 3cw 3cw 74",
+    "78 74 cxs,g 3cw 2 2 74 74 g 74,74 74,74 74 74 h g cnk 74 3cw 75,74 74 74 3cw 74,74,74 74 74 74 74 j5s g g cnk cnk j9c 74 74 74 74 74 74 74 7d 7d 74 74 1,1,1 74 74 74 j9c,j9c 74,74 3cw 7g 1,1,1 cqo cn4 iyo,iyo,iyo 74 74 g 74 75 g i cnk 76,2 2 78 3cw 75,74,75 74 1 80 74 74 cn4 74,74 cxs,74 74 80,74 74 74 74 75,75 g 8x 28 28 75,75 o 2 2 cqs 2 1,1 1 g h 74,74,74 28 g g g cqo,cqo,cqo,cqo 1,1 g cqo cnk 74 2 75 7c g iyo,iyo,iyo h cnk 7d 74,1 74 1,1 cnk 1 7d iyo cqo j9c 1,1,1 9,1,1 3cw",
+    "74 cqo cnk 1 74 74 74 3cw 3cw 74 74 7c 84 3cw 3cw g 74,74 d1e d1e o o 1 cnk 7c 74,74,74 77 75,g 2 80,80,80,80 7c 7c 74 3cw 74,74 74 74 74 7c 80,80 74 84 80,80 74,7c,7c 1 74,3cw cqo cqo 74,74 74 74 74 74,74 74 74 74 74 3cw 74,74 74 74,74 74,74,74 74,74,74 74 75 g 74 3cw 74 74 74 74 74 74 74 g g 7c 78 78 74 74,78 74,74 g 74 74,78 74,74 3cw 74 cxs 74 3cw 74 cqo 74 g iyo 7c,7c 74,74,74 74,74,74 3cw 1,1 74 74 74 3cw 3cw 74,74 74 74 74,74,74 74,74,74 cqo,cqo 74 1 cqo,cqo,cqo,cqo 74,74,74 74 74 ea ea cqo,cqo 78 74 cnk cqo 74 74,74,74,78 74",
+    "3d4 74 74,74 cqo,cqo 74,74 cqo,cqo,cqo,cqo 1,1,1 74,74 74 cqo cqo,cqo,cqo,cqo iyo 74 78 cqo 74 74 74 74 cqo 74 74 78 74 3cw g 74 3cw 3cw 74,cxs,74,cxs 74 74 74 74 74 74 74 74,74 74 74 74 75,74 74 iyw 7c cqo cnk cnk 74 74 74 cqo,cqo,cqo 74 74 iyo iyo 74 cnk 74 cnk 74 74 74 cqo,cqo,cqo,cqo cqo,cqo g sg 74,74,74,74 74,74,74,76 3cw iyw 74 9,5 2 cqo,cqo iyo 3dc 9 9 75 cqo 74,74 74 74 3cw 74 74 3cw j9s,74 j9s,74 j9s,74 j9s,74 j9s,74 74 j9s,74 j9s,74 o 74,74,74,74 75 cqo,cqo iyo cqo,cqo 74 74 74 izk,izk 1c 1c g,368 74 3cw 1,1,1 1,1,1 1,1,1 cu8 1,1,1 1,1,1 o cqo iyo cqo 74 74 74 cqw 74 74 75",
+    "75 cxs cxs 1 cqo,cqo 2 3cw 74 2,sg 74 74 g,g 74 7k 74 74 g 74,74 d1e 74,74 cnk 74 74 o o j9k,78 7c,74 7c,74 74 74 7c cnk cnk iyw iyo 1 cn4,cn4 iyw,iyw,iyw,iyw j5s 74 74 74 74 74 iyw 74,74,74 g 74 iyo o 74,1,1,o 74,1,1,o cqs 74 74,74,80 o,o,75 g,g g 74 74 74 74 81,78 74,74 74 74 74 3dc 74 74 74,74,74 74 74 7k 7k cnk cxs 74 74 74 74 78 7c 7c 74 74,74 74,74 7k 74,74 74 78 74 74 74 74 74,7c cnk,cnk 80 74,80,g 74 74 80 74 74 80 g cpc 74,3cw 74,74,3cw 74,j6o 74 74 g 74 74 74 74,74,78 74,80 74 74 1 2,g 80,74 80 88 74 74,74 7c",
+    "74 74,74 74,74 75 7c 74,74 80,74 74 74,74,3d4 74 74 74 3cw 74 74 74 74 80 74 74 3cw 74 74,74 74,74,74 78,78,4,4 3cw 74 74 74 74 80 80 80,80,74 74,74,74 74 74 74 74 74,74 74,74 78 74 74 80 74 74 74 74 74 74 74 74 74 78 74 80 3cw,74 3cw,74 3cw cnk,cnk g 74,74 74 7k 74 74 74 74 74 74 74 74 74 74 1,1 1,1 cu8 74 74 74 3cw 3d4 74,74,74,74 7c 74 7c 78 74 cxs 74 74 74 74,74,74 74 cnk 74,74",
   ],
 };

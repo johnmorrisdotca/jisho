@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 11 of 220, from "0o2t". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 11 of 220, from "0o2qi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0o2qi\t\tボーイング|ボウイング\tn¦music¦bowing (of a string instrument)¦運弓法",
+    "0o2qs\t\tボーカラー|ボー・カラー\tn¦¦bow collar",
+    "0o2r2\t\tボーカリスト|ヴォーカリスト\tn¦¦vocalist",
+    "0o2rc\t\tボーカル|ヴォーカル\tn¦¦vocal (performance)¦vocals¦singing\tn¦¦vocalist¦singer",
+    "0o2rm\t\tボーカルソロ|ボーカル・ソロ\tn¦¦vocal solo",
+    "0o2rw\t\tボーキサイト\tn¦¦bauxite",
+    "0o2s6\t\tボーク\tn¦baseb¦balk",
+    "0o2sg\t\tボーグ\tn¦¦vogue¦fre~",
+    "0o2sq\t\tボーゲン\tn¦ski¦snowplough turn¦wedge turn¦ger~Bogen\tn¦¦arc\tn¦music¦bow (for stringed instruments)",
     "0o2t0\t\tボースン|ボーシン\tn¦¦boatswain¦bosun\tn¦col¦boss¦chief¦親方・1",
     "0o2tk\t\tボウタイ|ボータイ|ボウ・タイ|ボー・タイ\tn¦¦bow tie",
     "0o2tu\t\tボーダー\tn¦¦border¦boundary\tn¦¦border¦edge¦rim\tn¦cloth¦horizontal stripes",
@@ -1217,17 +1226,5 @@ export const PIECE: WordsPiece = {
     "0odk8\t\tユニバーサルスペース|ユニバーサル・スペース\tn¦¦universal space",
     "0odki\t\tユニバーサルタイム|ユニバーサル・タイム\tn¦¦universal time",
     "0odks\t\tユニバーシアード\tn¦¦Universiade¦international multi-sport event for university athletes",
-    "0odl2\t\tユニバーシティー\tn¦¦university",
-    "0odlc\t\tユニバース\tn¦¦universe",
-    "0odlw\t\tユニファイ\tn¦¦unify",
-    "0odm6\t\tユニファイア\tn¦¦unifier",
-    "0odmg\t\tユニフィケーション\tn¦¦unification",
-    "0odmq\t\tユニフォーミティー\tn¦¦uniformity",
-    "0odna\t\tユニフォーム|ユニホーム\tn¦¦uniform",
-    "0odo4\t\tユマニスム\tn¦¦humanism¦fre~humanisme",
-    "0odoe\t\tユリア\tn¦chem¦urea¦carbamide¦尿素",
-    "0odoy\t\tヨガ|ヨーガ\tn¦¦yoga¦san~",
-    "0odp8\t\tヨーク\tn¦¦yoke",
-    "0odpi\t\tヨークシャーテリア|ヨークシャー・テリア\tn¦¦Yorkshire terrier (dog breed)",
   ],
 };

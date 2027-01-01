@@ -538,7 +538,7 @@ export const PIECE: WordsPiece = {
     "アニバ\t\t#1phfk\tabbr,col¦anniversary",
     "アニバーサリー\t\t#lt5a\t¦anniversary",
     "あにふうふ\t兄夫婦\t#1p4ht\t¦one's older brother and his wife",
-    "あにぶん\t兄分\t#1jztg\t¦sworn elder brother\t¦older male in an homosexual relationship",
+    "あにぶん\t兄分\t#1jztg\t¦sworn elder brother\t¦older male in a homosexual relationship",
     "アニマ\t\t#lt5k\t¦anima",
     "アニマチズム\t\t#1h426\t¦animatism",
     "アニマティズム\t\t#1h426\t¦animatism",

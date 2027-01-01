@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 115 of 320, from "さびび". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 115 of 320, from "さびざ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "サビざん\tサビ残\t#1o2eo\tabbr,col¦unpaid overtime",
+    "さびしい\t寂しい|淋しい\taC~mit33#xux4\t¦lonely (e.g. person, feeling)¦lonesome¦forlorn\t¦desolate¦deserted¦lonely (e.g. place)\t¦sad\t¦lacking¦wanting¦insufficient",
+    "さびしがりや\t寂しがり屋|寂しがりや|淋しがり屋\t#1bdbe^011\t¦person who gets lonely easily¦person who does not like to be alone¦person who craves company",
+    "さびしがる\t寂しがる|淋しがる\tg#sdz4^01\t¦to miss someone¦to miss something¦to feel lonely",
+    "さびしげ\t寂しげ|淋しげ|寂し気|淋し気\tn#1ongd^0111\t¦seeming lonely",
+    "さびしさ\t寂しさ\t#1fxyw\t¦desolation¦(feeling of) loneliness",
+    "さびしんぼう\t寂しん坊\t#1ahhu\t¦person who gets lonely easily¦person who does not like to be alone¦person who craves company",
+    "さびた\t\t#1ow30\t¦panicled hydrangea (Hydrangea paniculata)¦peegee hydrangea",
+    "サビタ\t\t#1ow30\t¦panicled hydrangea (Hydrangea paniculata)¦peegee hydrangea",
+    "さびつく\t錆び付く|錆びつく|錆付く\tg#rute^011\t¦to become rusted together¦to become rusted shut\t¦to rust¦to become (completely) rusty¦to be covered with rust\t¦to become rusty (of a skill or ability)¦to become less effective",
+    "サビつく\t錆び付く|錆びつく|錆付く\tg#rute^222\t¦to become rusted together¦to become rusted shut\t¦to rust¦to become (completely) rusty¦to be covered with rust\t¦to become rusty (of a skill or ability)¦to become less effective",
+    "さびどめ\t錆止め|さび止め\t#ruto^01\t¦rust-proofing¦anti-corrosive",
+    "サビぬき\tサビ抜き\t#1mmka\t¦wasabi-free¦(sushi) without wasabi",
+    "さびぬき\tさび抜き\t#1mmka^1\t¦wasabi-free¦(sushi) without wasabi",
+    "サビねこ\tサビ猫\t#1myas\t¦tortoiseshell cat",
+    "さびねこ\tさび猫|錆猫|錆び猫\t#1myas^111\t¦tortoiseshell cat",
+    "サビネコ\t\t#1myas\t¦tortoiseshell cat",
     "さびびょう\tさび病|銹病\t#1gcb0^01\t¦rust fungus¦(plant) rust",
     "さびょう\t詐病\t#1p1js\t¦feigned illness",
     "サビラン\t\t#1oonn\tcol¦eating lunch alone (esp. at the office)¦sad lunch",
@@ -848,38 +865,14 @@ export const PIECE: WordsPiece = {
     "さるものひびにうとし\t去る者日々に疎し\t#1fsx8\tproverb¦with time we forget those who have died¦out of sight, out of mind\tproverb¦friendships fade with distance",
     "さるやま\t猿山\t#1okpv\t¦artificial mountain in a monkey enclosure (at a zoo, etc.)",
     "さるわたり\t猿渡り|猿渡\t#1c7iw^01\tcol¦monkey bars¦horizontal ladder",
-    "サルーキ\t\t#1ozwp\t¦saluki (dog breed)",
-    "サルーン\t\tC~g#modq\t¦saloon",
-    "されき\t砂礫\t#roo0\t¦pebbles",
-    "されこうべ\t髑髏|曝首\tU#xr1o^02\tuk¦skull (esp. weatherbeaten, used as symbol of death)¦death's head¦cranium",
-    "サレコウベ\t髑髏|曝首\tU#xr1o^22\tuk¦skull (esp. weatherbeaten, used as symbol of death)¦death's head¦cranium",
-    "されたし\t\t#1ox9v\thon¦I would like you to ...¦I ask that you ...¦please ...",
-    "されつつある\t為れつつある\tgU#1fkuo^2\tuk¦to be in the process of being ...",
-    "サレづま\tサレ妻\t#1p3rp\tsl¦wife cheated on by her husband",
-    "されど\t然れど\tU#1arhk^2\tuk¦be that as it may¦even so¦though that be so",
-    "されども\t然れども\tU#1arha\tuk¦nevertheless¦even then¦however",
-    "されば\t然れば\tU#1a34c\tdated,uk¦therefore¦thus¦so\tdated,uk¦well, then ...\tdated,uk¦that's right¦indeed¦absolutely\tarch¦... on earth?",
-    "さればこそ\t然ればこそ\tU#1a34m\tuk¦for that very reason¦that is exactly why ...\tuk¦as expected¦just as one thought¦sure enough",
-    "される\t為れる\tiCU~s#1cnek^2\tuk¦to be done (to someone or something)\tuk,hon¦to do¦to be doing",
-    "される\t曝れる\ti#1pdrv\tdated¦to weather (e.g. by long exposure to sun or rain)¦to lose color¦to decay",
-    "されるがまま\t\t#1p11o\t¦resigning to another's will¦going along without resistance¦doing as another wants",
-    "サレンダ\t\t#1pdih\t¦surrender",
-    "サレンダー\t\t#1pdih\t¦surrender",
-    "さろう\t砂漏|沙漏\t#1ph3r^01\trare¦hourglass¦sandglass",
-    "サロゲート\t\t#1pe71\t¦surrogate",
-    "サロゲートペア\t\t#mogi\tcomp¦surrogate pair (of characters)",
-    "サロゲートマザー\t\t#mogs\trare¦surrogate mother",
-    "サロゲート・ペア\t\t#mogi\tcomp¦surrogate pair (of characters)",
-    "サロゲート・マザー\t\t#mogs\trare¦surrogate mother",
-    "サロス\t\t#1aoms\tabbr,astron¦saros period (approx. 18 years and 11 days between repetition of eclipses)¦saros cycle",
   ],
   senseTags: [
-    "74 74 7c cqo,cqo cqo,cqo 74 3dc 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74,sg 7k 7c 74 3cw,74 3cw,74 1,1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 7c 74 3cw 3cw 3cw 74 74 3cw 3cw 74 74 74 74 3cw 74 74 74 74 3cw 3cw 74 3cw 3cw 74 74 3cw 3cw g3k 74 3cw 74 74 74 74 74 3cw 74 3cw 74 7c 74 3cw 74 74 74 74 74 74 3cw 74 74 3cw 3cw 74 g00 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74,74 74 3cw 3cw",
-    "74 3cw 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 74,74 78,3cw 3cw 3cw,3cw csk,csk,csk,cn8 74 74 75 74 74 74 74 74 74 74 74 74 3cw 3cw 74 3cw 3cw 74,74 74,74 74 3cw,3cw 3cw 74 3cw 3cw 3cw 74 74 74 74,74 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 g00 3cw 74 74 74 74 74 3cw,74 3cw 3cw 74 74 74 j5s,j5s j5s 3cw 3cw 74 74 74 3cw 74 1 3cw 74 74 74 3cw 74 74 74 74,74 74 3cw 74 7k 74 2 74 74,74 74 74",
-    "3cw 3cw 74 3cw 74 iyo cu8,cu8 cu8,cu8 74 74 74 74 74 74 j2g j2g 74 74 74 74 7c 74 7c 74 3cw 74,74 74,74 j5s,j5s,mbk 3cw 3cw 74 3cw 74 3cw 3cw 3cw 74 3cw w,sg,74 74 sg sg cxs cqo sg 75 7c 7c iyo,iyo iyo,iyo,iyo,iyo 74 iyo 75 74 74 74 j5s 2 3cw cnk cnk 3cw,3cw,3cw 3cw cnk cqo 1,cqo 74 74 74 74 74 3cw 3cw 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1,1,1,1 74 74 74 74 74 78 74 74 74 74 74,74 74 7k 3cw 74 3cw 1,1 74 74 74 74",
-    "cn8 75 74 cqo 3cw 74 cqo 3cw 74 cqq,cqq 1 74 74 74,74 74 g g 74,74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 74 3dc 74 3cw,7c 74 74 3cw 74 3cw 74 74 3cw 3cw,3cw 74 74 74 csk,csk,csk,cn8 3cw 74 74 74 74 2 74 74 74 74 74 74 74 1 cqo,cqo,cqo cqo,cqo,cqo cqo 2,2 74 74 74 74 g g g 74 74 1 74 78 sg sg sg 74 j5s 3cw 3cw,3cw 74 74,74,3cw,74 74,74,3cw,74 74 74 6,6 74,74,74 74 74 74 74 1 74 ea 74 3cw,3cw 3cw 74 74 cn8 3cw 74 74 74 74 74 cnk 74 74,j5s,74,74 74 75 74 75 74 75 3cw cnk 74 7c 74 74 74 74 cxs 1,g,g 3cw 3cw",
-    "3cw 3cw 3cw 3cw 74 g g 74 74 3dc g 74,74 74 3cx,74,74,3cw 3cx,74,74,3cw 1 3cw 74 cnk 74 7a 74 74 g,cxs,1 g,cxs,1 3cw 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74 g g 74,74,74 74,74 sg,sg 75,sg,1 74 74 cu8 74 sg 74 76 76 76 iyo iyo iyo,iyo 3cw 74 74 74 74 74 74 74 74 iyo 74 74 74 iyo 74 74 74 74 74 74 74 ea,ea,ea,ea ea,ea,ea,ea 2 74,74,7c,3cw 74 3cw 74 3cw 74 3cw 74 74 74 74 74 74 74 74,74 iyo,iyo,iyo,iyw sg 74 74 74 74,74 74,74 74 3cw 3cw 3cw 74 74 74 3cw 74 74 74 3cw 3cw 3cw 3cw 74 74 3cw 74 74 3cw 3cw 74 ea,ea 74 3cw 74",
-    "74 1 2,2 g k g g 74 74 g,sg 74 74 74 3cw 74 74 74 74 74,74 74,74 74 74 74 74,74 74 74 3cw 74 74 ea,2,2 74 74 74 74 74 74 74 74 74 74 o 3cw 3cw 74 74 74 3cw cqo 75 79 1 a 74 74,74 3cw 3cw 74 74 74 74 74 sg 74 74 74 sg 78 74 74 cqo 74,74 3cw 74 74,74,74 74,74,74 74,78,78,78 cqo,cqo,cqo,iyo 1,1 74 74 74 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74 3cw,78 3cw 78 74 74 74 cnk 3cw 3cw 3cw 3cw 74,74 g 3cw 3cw 3cw 3cw,78 74,3cw 74 74 74 3cw 74 3cw 74 74 74,74 74 3cw 74,3cw 74,3cw 3cw 3cw 3cw 74",
-    "3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 74 74 74 74 7o 74 74 7k 7k 7o 74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74,74,74 74 74 74 74 cu8 74 74 74 3cw 74 74,74 74 74 78 78 cnk 74 74 74 74 74 7k,7k,7o g g g g,g g,g 74 7c 74 74 74 74 74 1c cnk 7c sg sg sg,sg,g,4 g,g cn4,co0 cqo g 74 74 74 75 3cw 74 3cw 74 3cw",
+    "7c 1,1,1,1 74 cqo 1 74 74 74 74 cqo,cqo,cqo cqo,cqo,cqo 74 75 75 74 74 74 74 74 7c cqo,cqo cqo,cqo 74 3dc 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74,sg 7k 7c 74 3cw,74 3cw,74 1,1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 7c 74 3cw 3cw 3cw 74 74 3cw 3cw 74 74 74 74 3cw 74 74 74 74 3cw 3cw 74 3cw 3cw 74 74 3cw 3cw g3k 74 3cw 74 74 74 74 74 3cw 74 3cw 74 7c 74 3cw 74 74 74 74 74 74 3cw 74",
+    "74 3cw 3cw 74 g00 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74,74 74 3cw 3cw 74 3cw 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 74,74 78,3cw 3cw 3cw,3cw csk,csk,csk,cn8 74 74 75 74 74 74 74 74 74 74 74 74 3cw 3cw 74 3cw 3cw 74,74 74,74 74 3cw,3cw 3cw 74 3cw 3cw 3cw 74 74 74 74,74 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 g00 3cw 74 74 74 74 74 3cw,74 3cw 3cw 74 74 74 j5s,j5s j5s 3cw 3cw 74 74 74 3cw 74 1 3cw 74",
+    "74 74 3cw 74 74 74 74,74 74 3cw 74 7k 74 2 74 74,74 74 74 3cw 3cw 74 3cw 74 iyo cu8,cu8 cu8,cu8 74 74 74 74 74 74 j2g j2g 74 74 74 74 7c 74 7c 74 3cw 74,74 74,74 j5s,j5s,mbk 3cw 3cw 74 3cw 74 3cw 3cw 3cw 74 3cw w,sg,74 74 sg sg cxs cqo sg 75 7c 7c iyo,iyo iyo,iyo,iyo,iyo 74 iyo 75 74 74 74 j5s 2 3cw cnk cnk 3cw,3cw,3cw 3cw cnk cqo 1,cqo 74 74 74 74 74 3cw 3cw 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1,1,1,1 74 74 74 74",
+    "74 78 74 74 74 74 74,74 74 7k 3cw 74 3cw 1,1 74 74 74 74 cn8 75 74 cqo 3cw 74 cqo 3cw 74 cqq,cqq 1 74 74 74,74 74 g g 74,74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 74 3dc 74 3cw,7c 74 74 3cw 74 3cw 74 74 3cw 3cw,3cw 74 74 74 csk,csk,csk,cn8 3cw 74 74 74 74 2 74 74 74 74 74 74 74 1 cqo,cqo,cqo cqo,cqo,cqo cqo 2,2 74 74 74 74 g g g 74 74 1 74 78 sg sg sg 74 j5s 3cw 3cw,3cw 74 74,74,3cw,74 74,74,3cw,74 74 74 6,6 74,74,74 74 74 74 74 1 74 ea 74 3cw,3cw 3cw 74 74 cn8 3cw 74 74 74 74 74 cnk 74 74,j5s,74,74 74",
+    "75 74 75 74 75 3cw cnk 74 7c 74 74 74 74 cxs 1,g,g 3cw 3cw 3cw 3cw 3cw 3cw 74 g g 74 74 3dc g 74,74 74 3cx,74,74,3cw 3cx,74,74,3cw 1 3cw 74 cnk 74 7a 74 74 g,cxs,1 g,cxs,1 3cw 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74 g g 74,74,74 74,74 sg,sg 75,sg,1 74 74 cu8 74 sg 74 76 76 76 iyo iyo iyo,iyo 3cw 74 74 74 74 74 74 74 74 iyo 74 74 74 iyo 74 74 74 74 74 74 74 ea,ea,ea,ea ea,ea,ea,ea 2 74,74,7c,3cw 74 3cw 74 3cw 74 3cw 74 74 74 74 74 74 74 74,74 iyo,iyo,iyo,iyw sg 74 74 74 74,74 74,74 74 3cw 3cw 3cw 74 74 74 3cw 74 74",
+    "74 3cw 3cw 3cw 3cw 74 74 3cw 74 74 3cw 3cw 74 ea,ea 74 3cw 74 74 1 2,2 g k g g 74 74 g,sg 74 74 74 3cw 74 74 74 74 74,74 74,74 74 74 74 74,74 74 74 3cw 74 74 ea,2,2 74 74 74 74 74 74 74 74 74 74 o 3cw 3cw 74 74 74 3cw cqo 75 79 1 a 74 74,74 3cw 3cw 74 74 74 74 74 sg 74 74 74 sg 78 74 74 cqo 74,74 3cw 74 74,74,74 74,74,74 74,78,78,78 cqo,cqo,cqo,iyo 1,1 74 74 74 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74 3cw,78 3cw 78 74 74 74 cnk 3cw 3cw 3cw 3cw 74,74 g 3cw 3cw 3cw 3cw,78 74,3cw",
+    "74 74 74 3cw 74 3cw 74 74 74,74 74 3cw 74,3cw 74,3cw 3cw 3cw 3cw 74 3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 74 74 74 74 7o 74 74 7k 7k 7o 74 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74,74,74 74 74 74 74 cu8 74 74 74 3cw 74 74,74 74 74 78 78 cnk 74 74 74 74 74 7k,7k,7o g g g g,g g,g 74 7c",
   ],
 };

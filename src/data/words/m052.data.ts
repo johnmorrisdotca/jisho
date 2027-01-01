@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 53 of 173, from "ergom". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 53 of 173, from "eret". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "eretmochelys\tたいまい|タイマイ",
+    "erg\tエルグ",
+    "ergative\tのうかくどうし|のうかく",
+    "ergo\tコギトエルゴスム|コギト・エルゴ・スム",
+    "ergo sum\tコギトエルゴスム|コギト・エルゴ・スム",
+    "ergocalciferol\tエルゴカルシフェロール",
+    "ergodic\tエルゴードてき|エルゴードかせつ|エルゴードりろん",
+    "ergoline\tエルゴリン",
     "ergometrine\tエルゴメトリン",
     "ergonomic\tにんげんこうがくてき|エルゴノミック|エルゴノミク|エルゴノミックキーボード|エルゴノミクスキーボード|エルゴノミック・キーボード|エルゴノミクス・キーボード|エルゴノミックスキーボード",
     "ergonomics\tにんげんこうがく|エルゴノミクス|エルゴノミックス|アーゴノミックス|アーゴノミクス",
@@ -495,6 +503,7 @@ export const PIECE: WordsPiece = {
     "esp skin\tびはく",
     "esp soccer\tイレブン|サポーター|サポータ|フットボール",
     "esp softball\tなんしき",
+    "esp sold\tくまで",
     "esp sole\tやごう",
     "esp son\tいっし",
     "esp sound\tうちけす",
@@ -685,7 +694,7 @@ export const PIECE: WordsPiece = {
     "estoppel\tきんはんげん|エストッペル|そうてんこう",
     "estradiol\tエストラジオール",
     "estrange\tへだてる|あいだをさく",
-    "estranged\tとおざかる|かれがれ",
+    "estranged\tとおざかる|かれがれ|へだたる",
     "estrangement\tりはん|そえん|へだて|かん|そがい|いきちがい|ゆきちがい|はいり|りかん|りはい|うきこぼれ",
     "estrilda\tかえでちょう|カエデチョウ",
     "estriol\tエストリオール",
@@ -902,13 +911,5 @@ export const PIECE: WordsPiece = {
     "eukaryotic\tしんかくさいぼう|しんかくびせいぶつ",
     "eulemur\tキツネザルぞく|かんむりきつねざる|カンムリキツネザル|ちゃいろきつねざる|チャイロキツネザル|くろきつねざる|クロキツネザル|マングースキツネザル|マングース・キツネザル|あかはらきつねざる|アカハラキツネザル|アカビタイキツネザル|サンフォードキツネザル",
     "euler's\tオイラーのていり|オイラーのとうしき|オイラーのこうしき|オイラーすう",
-    "eulipotyphla\tしんむもうちょうもく",
-    "eulogistic\tびしょう",
-    "eulogy\tさんじ|さんか|しょうし|しょうとく|るいし|るいぶん",
-    "eumenes\tとっくりばち|トックリバチ",
-    "eumeninae\tどろばち|ドロバチ",
-    "eumetazoa\tしんせいこうせいどうぶつ|しんせいこうせいどうぶつあかい",
-    "eumetopias\tとど|トド",
-    "eumycetes\tしんきんるい",
   ],
 };

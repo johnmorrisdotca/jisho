@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 17 of 70, from "公の". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 17 of 70, from "公々". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "公々然\tこうこうぜん",
+    "公にする\tおおやけにする",
     "公の場\tおおやけのば",
     "公の施設\tおおやけのしせつ",
     "公の秩序\tおおやけのちつじょ",
@@ -2986,6 +2988,5 @@ export const PIECE: WordsPiece = {
     "准拠\tじゅんきょ",
     "准提観音\tじゅんでいかんのん",
     "准教員\tじゅんきょういん",
-    "准教授\tじゅんきょうじゅ",
   ],
 };

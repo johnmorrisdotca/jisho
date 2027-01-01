@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 47 of 220, from "0w8dc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 47 of 220, from "0w86o". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0w86o\t分散処理\tぶんさんしょり\tn¦comp¦distributed processing¦decentralized processing",
+    "0w86y\t分散投資\tぶんさんとうし\tn¦¦diversified investment",
+    "0w878\t分餐\tぶんさん\tn,vs¦¦distribution (of bread and wine during Communion)",
+    "0w87i\t分子\tぶんし\tn¦chem¦molecule\tn¦math¦numerator\tn¦¦element (of a group)¦member\tn¦¦particle¦微分子",
+    "0w87s\t分子間力\tぶんしかんりょく\tn¦¦intermolecular forces",
+    "0w882\t分子説\tぶんしせつ\tn¦¦molecular theory",
+    "0w88c\t分子量\tぶんしりょう\tn¦chem¦molecular weight",
+    "0w88m\t分詞\tぶんし\tn¦gramm¦participle",
+    "0w88w\t分室\tぶんしつ\tn¦¦detached office¦annex",
+    "0w896\t分社\tぶんしゃ\tn,vs¦¦branch shrine\tn,vs¦¦corporate spin-off¦split-off business",
+    "0w89g\t分周\tぶんしゅう\tn¦¦division",
+    "0w89q\t分周回路\tぶんしゅうかいろ\tn¦comp¦clock division circuit",
+    "0w8a0\t分宿\tぶんしゅく\tn,vs,vi¦¦billeting",
+    "0w8aa\t分署\tぶんしょ\tn¦¦substation¦branch office",
+    "0w8ak\t分掌\tぶんしょう\tn,vs,vt¦¦division of duties¦taking charge of (one's allotted duty)¦handling one's share of (the work)¦sharing (duties)",
+    "0w8au\t分乗\tぶんじょう\tn,vs,vi¦¦riding separately",
+    "0w8b4\t分譲\tぶんじょう\tn,vs,vt¦¦selling (real-estate) lots",
+    "0w8be\t分譲地\tぶんじょうち\tn¦¦lots for sale",
+    "0w8bo\t分食|分蝕\tぶんしょく\tn¦astron¦partial eclipse",
+    "0w8by\t分身\tぶんしん|ふんじん~ok\tn¦¦other self¦alter ego¦part of oneself (in someone or something else)¦representation of oneself¦clone\tvs,vi¦¦to be split off (of a part of oneself)¦to clone oneself¦to divide (of an entity)¦esp. in fiction\tn¦Buddh¦incarnations of Buddha",
+    "0w8c8\t分進\tぶんしん\tn,vs¦¦dividing and advancing",
+    "0w8ci\t分針\tふんしん\tn¦¦minute hand",
+    "0w8cs\t分水界\tぶんすいかい\tn¦¦watershed¦divide",
+    "0w8d2\t分水山脈\tぶんすいさんみゃく\tn¦¦watershed¦divide",
     "0w8dc\t分水線\tぶんすいせん\tn¦¦watershed¦divide",
     "0w8dm\t分水嶺\tぶんすいれい\tn¦¦watershed¦divide\tn¦¦turning point¦watershed (moment)¦moment of truth",
     "0w8dw\t分数\tぶんすう\tn,adj-no¦math¦fraction",
@@ -205,7 +229,7 @@ export const PIECE: WordsPiece = {
     "0w9wc\t聞き出す|聞きだす|聞出す~sK|訊き出す~sK|訊きだす~sK|きき出す~sK|訊出す~sK\tききだす\tv5s,vt¦¦to get (information) out of someone¦to extract (information) from someone¦to find out (through questioning)\tv5s,vt¦¦to begin listening (to)",
     "0w9wm\t聞き尽くす\tききつくす\tv5s¦¦to hear all about",
     "0w9x6\t聞き伝える\tききつたえる\tv1,vt¦¦to hear (secondhand)",
-    "0w9xg\t聞き届ける|聞きとどける|聞届ける\tききとどける\tv1,vt¦¦to grant (a request)¦to accept¦to hear (a prayer)¦to comply with (a demand)",
+    "0w9xg\t聞き届ける|聞きとどける~sK|聞届ける~sK\tききとどける\tv1,vt¦¦to grant (a request)¦to accept¦to hear (a prayer)¦to comply with (a demand)",
     "0w9xq\t聞き入る|聴き入る|聞入る~sK|聴入る~sK|聞きいる~sK|聴きいる~sK\tききいる\tv5r,vi¦¦to listen attentively to¦to be absorbed in (listening to)",
     "0w9y0\t聞き入れる|聞入れる\tききいれる\tv1,vt¦¦to grant (a wish)¦to accede¦to comply with¦to heed",
     "0w9ya\t聞きつける|聞き付ける|聞付ける\tききつける\tv1,vt¦¦to hear¦to catch (the sound of something)\tv1,vt¦¦to hear about (rumour, etc.)¦to overhear¦to learn of (something)\tv1,vt¦¦to get used to hearing",
@@ -767,7 +791,7 @@ export const PIECE: WordsPiece = {
     "0weh2\t片田舎\tかたいなか\tn¦¦back country¦remote countryside",
     "0wehc\t片道\tかたみち\tn,adj-no¦¦one-way (trip)\tn¦abbr¦one-way ticket¦片道切符・かたみちきっぷ",
     "0wehm\t片付く|片づく\tかたづく\tv5k,vi¦¦to be put in order¦to be put to rights\tv5k,vi¦¦to be disposed of¦to be solved\tv5k,vi¦¦to be finished\tv5k,vi¦¦to be married (off)¦also written as 嫁く",
-    "0wehw\t片付け|片づけ\tかたづけ\tn¦¦tidying up¦finishing",
+    "0wehw\t片付け|片づけ\tかたづけ\tn,vs,vt¦¦tidying up¦cleaning up¦finishing",
     "0wei6\t片付ける|片づける|嫁ける~sK\tかたづける\tv1,vt¦¦to put in order¦to tidy up¦to clean up¦to put away¦to clear away\tv1,vt¦¦to settle (a matter)¦to solve¦to deal with¦to dispose of\tv1,vt¦¦to finish¦to get through¦to complete¦to get (something) done\tv1,vt¦¦to marry off (one's daughter)¦occ. written as 嫁ける\tv1,vt¦¦to do away with (someone)¦to bump off¦to kill¦to eliminate",
     "0weig\t片腹痛い\tかたはらいたい\tadj-i¦¦ridiculous¦absurd",
     "0weiq\t片方\tかたほう\tn¦¦one side¦one party¦the other side¦the other party¦両方\tn,adj-no¦¦one (of a pair)¦the other (one)¦the mate¦the fellow",
@@ -1040,26 +1064,5 @@ export const PIECE: WordsPiece = {
     "0wgmk\t補欠|補闕~rK\tほけつ\tn,adj-no¦¦filling a vacancy¦supplementation\tn¦¦substitute¦deputy¦alternate¦spare",
     "0wgmu\t補語\tほご\tn¦gramm¦complement",
     "0wgn4\t補修\tほしゅう\tn,vs,vt¦¦repair¦mending",
-    "0wgne\t補習教育\tほしゅうきょういく\tn¦¦further education¦supplementary education",
-    "0wgno\t補充\tほじゅう\tn,vs,vt¦¦replenishment¦supplementation¦supplement¦replacement¦refilling",
-    "0wgny\t補助|輔助~rK\tほじょ\tn,vs,vt¦¦assistance¦support¦help¦aid\tn,vs,vt¦¦subsidy¦supplement¦subvention¦grant-in-aid\tn,vs,vt¦¦spotting (in weight training)",
-    "0wgo8\t補助漢字\tほじょかんじ\tn¦comp¦supplementary kanji¦5,801 kanji coded in JIS X 0212 to supplement those in JIS X 0208",
-    "0wgoi\t補助艦艇\tほじょかんてい\tn¦¦auxiliary vessel",
-    "0wgos\t補助記憶装置\tほじょきおくそうち\tn¦comp¦auxiliary storage¦secondary storage",
-    "0wgp2\t補助金\tほじょきん\tn¦¦subsidy¦grant¦subvention",
-    "0wgpc\t補助動詞\tほじょどうし\tn¦gramm¦subsidiary verb (in Japanese)¦auxiliary verb",
-    "0wgpm\t補償\tほしょう\tn,vs,vt¦¦compensation¦reparation",
-    "0wgpw\t補償金\tほしょうきん\tn¦¦compensation payment¦reparation",
-    "0wgq6\t補数\tほすう\tn¦math¦complement (of a number)",
-    "0wgqg\t補正\tほせい\tn,vs,vt¦¦correction¦revision¦compensation (e.g. to a pendulum)",
-    "0wgqq\t補則\tほそく\tn¦¦supplementary rules",
-    "0wgr0\t補足\tほそく\tn,adj-no,vs,vt¦¦supplement¦complement",
-    "0wgra\t補題\tほだい\tn¦¦lemma¦lemmata",
-    "0wgrk\t補聴器\tほちょうき\tn¦¦hearing aid",
-    "0wgru\t補綴\tほてつ|ほてい\tn,vs,vt,adj-no¦¦mending¦revision¦supplementation\tn,vs,vt,adj-no¦¦(dental) prosthesis¦prosthetic¦ほてつ",
-    "0wgse\t補導|輔導~rK\tほどう\tn,vs,vt¦¦guidance¦direction¦leading\tn,vs,vt¦¦guidance of juveniles to prevent delinquency¦taking into custody (esp. of minors) for their protection",
-    "0wgso\t輔弼|補弼\tほひつ\tn,vs,vt¦¦giving the Emperor advice on affairs of state¦assistance¦counsel",
-    "0wgsy\t輔翼|補翼\tほよく\tn,vs¦¦aid¦assistance",
-    "0wgt8\t穂|穗~oK\tほ\tn¦¦ear (of a cereal plant)¦head¦spike\tn¦¦point (of a brush, spear, etc.)¦tip¦(pointed) head\tn¦¦crest (of a wave)\tn¦¦scion (in grafting)",
   ],
 };

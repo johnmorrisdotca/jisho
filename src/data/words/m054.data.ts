@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 55 of 173, from "exhaustion ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 55 of 173, from "exhaust f". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "exhaust fumes\tはいきガス",
+    "exhausted\tくたくた|クタクタ|バテる|ばてる|くたばる|ボロボロ|ぼろぼろ|なくなる|つきる|はてる|がっかり|ガッカリ|がっくり|ガックリ|くたびれる|ヘトヘト|へとへと|こかつ|よわりはてる|つかれはてる",
+    "exhausting\tげきむ",
+    "exhausting work\tげきむ",
+    "exhaustion\tひへい|しょうもう|しょうこう|ひろう|こんぱい|ひはい|ダウン|つくす|げきちん|ひろうこんぱい|いきだおれ|ゆきだおれ|ねつひはい|ねつばて|ひろうかいふく|ふろキャン|いきだおれる|なきつかれる",
     "exhaustion etc\tダウン",
     "exhaustive\tじゅうにぶん|てっていてき|しょうもうてき|しょうこうてき",
     "exhaustively\tろんじつくす|もうら",
@@ -619,11 +624,5 @@ export const PIECE: WordsPiece = {
     "eyrir\tエイリール|オイラル|アウラル",
     "ezaki\tプリッツ",
     "ezekiel\tエゼキエルしょ",
-    "ezo\tえみし|えぞ|エミシ|とうひ|トウヒ|きたきつね|キタキツネ|えぞぼら|エゾボラ|エゾアカガエル|えぞあかがえる",
-    "ezra\tエズラき",
-    "ezōshi\tえぞうし|えぞうしや|えぞうしうり",
-    "f\tエフ|ふっそ|ヘおんきごう|ヘたんちょう|ヘちょうちょう|えいヘちょうちょう|こまゆみ|コマユミ|しもむ|こせん|しょうせつ|しょうぜつ|きょうしょう|ちかいえか|チカイエカ|べにたで|おとめつばき|オトメツバキ|がくあじさい|ガクアジサイ",
-    "f1\tいちだいざっしゅ",
-    "fa\tファ|はっけい|りつせん|りっせん|ドレミファ|りゅうきゅうおんかい|りょせん|りょせんぽう|りつせんぽう|りっせんぽう|みやこぶしおんかい|ドレミファソラシド|ファぎょう",
   ],
 };

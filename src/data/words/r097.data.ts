@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 98 of 320, from "こうねつせ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 98 of 320, from "こうにんこ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,20 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "こうにんこうほ\t公認候補\t#rbdy\t¦official candidate",
+    "こうにんこうほしゃ\t公認候補者\t#rbe8\t¦official candidate",
+    "こうにんしゃ\t後任者\t#1pca0\t¦successor",
+    "こうにんしんりし\t公認心理師\t#1phi4\t¦licensed psychologist¦certified public psychologist",
+    "こうにんじょうがんじだい\t弘仁貞観時代\t#1b9rm\thist¦Kōnin-Jōgan period (of Japanese art history; approx. 794-894 CE)",
+    "こうにんじんじ\t後任人事\t#1mz9i\t¦appointment of successor",
+    "こうにんどくしゅ\t公認読手\t#1pfxi\tcards¦certified reader (comp. karuta)¦certified reciter",
+    "こうねい\t康寧\t#1476w\trare¦tranquility¦tranquillity¦peacefulness",
+    "こうねつ\t高熱\tC~ni20#rinc\t¦high fever\t¦intense heat",
+    "こうねつ\t光熱\t~m42#zhna\t¦light and heat",
+    "こうねつ\t黄熱\t#xsok\t¦yellow fever",
+    "こうねつきん\t好熱菌\t#1otej\t¦thermophilic bacteria¦thermophile",
+    "こうねつすい\t光熱水\t#187bs\t¦light, heating and water (utilities)",
+    "こうねつすいひ\t光熱水費\t#187c2\t¦light, heating and water utility costs",
     "こうねつせいさいきん\t好熱性細菌\t#1otek\t¦thermophile¦thermophilic bacteria",
     "こうねつひ\t光熱費\tC~mi32#rac6\t¦cost of fuel and lighting¦cost of heat and electricity¦energy bill",
     "こうねつびょう\t黄熱病\t#xsou\t¦yellow fever",
@@ -64,7 +78,7 @@ export const PIECE: WordsPiece = {
     "こうはいしゅ\t交配種\t#11qma\t¦crossbreed¦hybrid",
     "こうはいぜんかくり\t交配前隔離\t#1lmx8\t¦premating isolation",
     "こうはいち\t後背地\t#15toq\t¦hinterland",
-    "こうはく\t紅白\tC~ni12#rg9i\t¦red and white¦colours for festive or auspicious occasions (colors)\t¦two teams¦two groups\tabbr¦Kōhaku Uta Gassen",
+    "こうはく\t紅白\tC~ni12#rg9i\t¦red and white¦colors for festive or auspicious occasions\t¦two teams¦two groups\tabbr¦Kōhaku Uta Gassen",
     "こうはく\t黄白\t#pc8k\t¦yellow and white\t¦gold and silver\tform¦money¦cash",
     "こうはく\t侯伯\t#r9zy\t¦nobles¦feudal lords",
     "こうはく\t厚薄\t#rc8i\t¦thickness¦partiality",
@@ -636,7 +650,7 @@ export const PIECE: WordsPiece = {
     "こうゆうぶつ\t公有物\t#rbqg\t¦public property",
     "こうゆうりん\t公有林\t#rbqq\t¦public forest",
     "こうよ\t行余\t#1p0dx\tobs¦time or energy to spare",
-    "こうよう\t効用\tC~n14#rby8\t¦use¦utility¦effect",
+    "こうよう\t効用\tC~n14#rby8\t¦use¦utility¦effect\tecon¦utility (satisfaction derived from a good or service)",
     "こうよう\t公用\tC~n16#rbr0\t¦official business¦government business¦public business\t¦public use¦government use",
     "こうよう\t高揚|昂揚\tsC~n16#riqy^01\t¦elevation (of spirits)¦raising (of morale)¦uplift",
     "こうよう\t紅葉\tsC~ni16#xu70\t¦leaves turning red (in autumn)¦red leaves¦autumn colours",
@@ -825,29 +839,14 @@ export const PIECE: WordsPiece = {
     "こうりょうほう\t後療法\t#1okib\tmed¦aftercare¦after-treatment",
     "こうりょうぼうえき\t香料貿易\t#1or1p\t¦spice trade",
     "こうりょうゆうかい\t亢龍有悔|亢竜有悔\t#1p8xp^01\tyoji¦the arrogant dragon will have cause to repent¦he who reaches the top is bound to fail if he is not prudent",
-    "こうりょうらくばく\t荒涼落莫\tn#17tzi\tarch¦scene looking desolate and forlorn",
-    "こうりょく\t効力\tC~ni13#rbzm\t¦effect¦efficacy¦validity",
-    "こうりょく\t合力\tsC~n21#rjtu\t¦assistance¦help\t¦donation¦alms¦almsgiving",
-    "こうりょく\t光力\t#10v26\t¦the intensity or illuminating power of light",
-    "こうりょく\t抗力\t#1lofe\tphysics¦drag¦fluid resistance\tphysics¦(surface) reaction force (i.e. normal force and frictional force)",
-    "こうりょしぼうにん\t行旅死亡人\t#1p612\t¦unclaimed dead traveler",
-    "こうりょにいれる\t考慮に入れる|考慮にいれる\ti#1bfqc^01\t¦to take into consideration¦to bear in mind",
-    "こうりろん\t公理論\t#1ga62\t¦axiomatic theory",
-    "こうりん\t後輪\t~m31#zcqw\t¦rear wheel",
-    "こうりん\t降臨\ts#rhxs\t¦descent (to earth, esp. of a god)¦advent¦epiphany\thon¦arrival (of an important person)¦appearance",
-    "こうりん\t光輪\t#10v7q\t¦halo (esp. in Christian art)¦nimbus",
-    "こうりん\t光臨\t#1bipu\thon¦arrival¦visit¦call",
-    "こうりん\t硬鱗\t#1c87c\t¦ganoid scale",
-    "こうりんか\t紅輪花\tU#1nsks\tuk¦Senecio flammeus",
-    "コウリンカ\t\tU#1nsks\tuk¦Senecio flammeus",
   ],
   senseTags: [
-    "74 74 74 76 3cw 74 74 74 74 3cw 74 74 75 cxs 74 74 74 j5s cu8 74 74,74 j5s 74 74 74 3cw 75 g 74 74 3cw 74 74,75,74,75 74 74 cxs j5s 80,74 74,74 74 cu8 74 74,74 cxs 74 74 74 3cw 74 74 74 3cw 74 74 74 75,74,74 74,74,74 74 74 74 cxs 75 75 74 74,3cw 75 74,74 74 74 74 74 cxt g00 74 74 3cw 74 74 3cw 3cw 74 74 1 74 74 j5s 74 74 74 74 75 74 74 74 74 74 74 74 74 74 3cw 3cw 74 3cw 75 74 74 74 74 74 3cw 74 74 j5s,74 74 74,3cw,3cw j5s 74 74 74 3cw 3cw 74 3cw 74 3cw 75 3cw",
-    "3cw 3cw 3 3 74 7c 74 1 cxs 74 74 74,74,35t g3k,cxs 74 74 74,74,74 3cw 74 74 3cw 74 74 74 3cw 74 74 74 74 74 74 3cw 74 78 78 3cw 35t 74 74 74 3cw j5s 75 j5s 74 74 74 75 74 74 3 g cnk 1 74 74 75 74 75 74 74 74 74 74 74 74 3cw 74 74 j5s j5s 74 cu8 74 74 74 74 74 74 80 75 1 74 74 74 75 cxs,3cw 74,74 74 74 74 74 3cw 74 74 74 74 74 cnk 74 74 cnk 74 74 74 74 74 74 cxs 74 74 74,74 74 75 74 74 75 74 74 cnk 75 74 74 3cw 3cw,3cw 3cw,74 3cw 3cw 74,74",
-    "74 3cw 74 74 74 74 74 74 74 74 3cw 74 78 74 74,3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 1,74 74 74 75 74 74 74 74 3cw 75 3cw 74 74 74,74 74 cu8 75 74 2 74 74 74 1 74 74 74,74 74 74 74 3cw 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 cnk,cnk cnk,cnk cxs 74 74 74 74,74 mbk 74,j5s 75 74 74 74 74 74 74 74 3cw 74 74 74 74 3cw 74 cu8 74 74 75",
-    "74 74 3cw 74 1 74 74 3cw 74 3cw 74 74 75 74 74 74 74 74 74 74 74 cnk 74 74 3cw 74 74 74 74 j5s,j5s 74 74 74 74 74 74 74 74 74 74 74 3cw,74 74 74 74 74 74 g g g 74 74 74 74 74 74 74 74 74 74 74 74 cu8 74 74 74,74 74 75 3cw 3cw 3cw 74 3cw 3cw 3cw 74 3cw 74 3cw 74 74 75 75,74 74 74 74 g 74 74 74 74 3cw 3cw 3cw 74 74 75 74,74,3cw 75 74 74 3cw 74 74 74,74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
-    "3cw 74 76 74 74 iyo 74,74 75,74 74,74,3cw 75,80 74 74 cxs 75 74 74 74 74 75,78 74,74 74 3cw 74 3cw 78 7g 7k 74 74,74 74 3cw 3cw 3cw 3cw 1 74 3cw 74 74,74 74,74 74 74 74 74 74 74 g 74 3cw 74 74 74 74 74 74 3cw 74 3cw 3cw 3cw 3cw 74 74 3cw 3cw 75 7k g 74 74 74 74 78 74 74 3cw 74 74 j5t j5s 74,74 g00 3cw 74 74 sg 74 g 74 74 74 74 74,74 74 74 74 74 74 74 74 75 74,74 75,3cw cxs 74 1 74 74 74 74 74 74 74 74 78 74 74,75 j9c cxs cxs 74 74,74 74 74 78 74 1 74",
-    "78 cxs 74 74 74 74 cu8 74 3cw 74 75 74 74 74 74 74 74 74 74 74 74 75 74,74,74 3cw,78 80 76,78 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 cu8 74 74 74 74,74 74 cnk cnk 80 3cw,74 j5s 3cw j5s 74 78 74,3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 75 74 74 75 74 74 75 3cw 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 1 74 74 74 cnk 74 74 74 74 j5s,j5s,j5s,3cw j9c 3cw 74 74 cxs,3cw cxs j5s mbk 74,74 74 74 74 74 74 74 74",
-    "74 3cw 74 74 3cw 74 74 74 3cw 3cw,3cw 74 74 3cw 75 j5s cu8,cu8 74 74,74,74 74 74 74 j5s 3 74,74 74 75 j5s 74 78 74 74 74 74 3cw 74 cu8 74 74 74 74 74 3cw 74 74 74 3cw 74 g 7 74 cu8,cu8 74 3cw,3cw 74 cnk 74 74 cu8,cv4 74 80 74 74 74",
+    "74 74 74 74 3cw 74 3cw 74 74,74 75 74 74 74 74 74 74 74 76 3cw 74 74 74 74 3cw 74 74 75 cxs 74 74 74 j5s cu8 74 74,74 j5s 74 74 74 3cw 75 g 74 74 3cw 74 74,75,74,75 74 74 cxs j5s 80,74 74,74 74 cu8 74 74,74 cxs 74 74 74 3cw 74 74 74 3cw 74 74 74 75,74,74 74,74,74 74 74 74 cxs 75 75 74 74,3cw 75 74,74 74 74 74 74 cxt g00 74 74 3cw 74 74 3cw 3cw 74 74 1 74 74 j5s 74 74 74 74 75 74 74 74 74 74 74 74 74 74 3cw 3cw 74 3cw 75 74 74 74 74 74 3cw 74 74 j5s,74",
+    "74 74,3cw,3cw j5s 74 74 74 3cw 3cw 74 3cw 74 3cw 75 3cw 3cw 3cw 3 3 74 7c 74 1 cxs 74 74 74,74,35t g3k,cxs 74 74 74,74,74 3cw 74 74 3cw 74 74 74 3cw 74 74 74 74 74 74 3cw 74 78 78 3cw 35t 74 74 74 3cw j5s 75 j5s 74 74 74 75 74 74 3 g cnk 1 74 74 75 74 75 74 74 74 74 74 74 74 3cw 74 74 j5s j5s 74 cu8 74 74 74 74 74 74 80 75 1 74 74 74 75 cxs,3cw 74,74 74 74 74 74 3cw 74 74 74 74 74 cnk 74 74 cnk 74 74 74 74 74 74 cxs 74 74 74,74 74 75 74",
+    "74 75 74 74 cnk 75 74 74 3cw 3cw,3cw 3cw,74 3cw 3cw 74,74 74 3cw 74 74 74 74 74 74 74 74 3cw 74 78 74 74,3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 1,74 74 74 75 74 74 74 74 3cw 75 3cw 74 74 74,74 74 cu8 75 74 2 74 74 74 1 74 74 74,74 74 74 74 3cw 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 cnk,cnk cnk,cnk cxs 74 74 74 74,74 mbk 74,j5s 75 74 74 74 74",
+    "74 74 74 3cw 74 74 74 74 3cw 74 cu8 74 74 75 74 74 3cw 74 1 74 74 3cw 74 3cw 74 74 75 74 74 74 74 74 74 74 74 cnk 74 74 3cw 74 74 74 74 j5s,j5s 74 74 74 74 74 74 74 74 74 74 74 3cw,74 74 74 74 74 74 g g g 74 74 74 74 74 74 74 74 74 74 74 74 cu8 74 74 74,74 74 75 3cw 3cw 3cw 74 3cw 3cw 3cw 74 3cw 74 3cw 74 74 75 75,74 74 74 74 g 74 74 74 74 3cw 3cw 3cw 74 74 75 74,74,3cw 75 74 74 3cw 74 74 74,74 74 cu8 74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 76 74 74 iyo 74,74 75,74 74,74,3cw 75,80 74 74 cxs 75 74 74 74 74 75,78 74,74 74 3cw 74 3cw 78 7g 7k 74 74,74 74 3cw 3cw 3cw 3cw 1 74 3cw 74 74,74 74,74 74 74 74 74 74 74 g 74 3cw 74 74 74 74 74 74 3cw 74 3cw 3cw 3cw 3cw 74 74 3cw 3cw 75 7k g 74 74 74 74 78 74 74 3cw 74 74 j5t j5s 74,74 g00 3cw 74 74 sg 74 g 74 74 74 74 74,74 74 74 74 74 74 74 74 75 74,74 75,3cw cxs 74 1 74 74 74 74 74 74 74 74",
+    "78 74,3cw 74,75 j9c cxs cxs 74 74,74 74 74 78 74 1 74 78 cxs 74 74 74 74 cu8 74 3cw 74 75 74 74 74 74 74 74 74 74 74 74 75 74,74,74 3cw,78 80 76,78 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 cu8 74 74 74 74,74 74 cnk cnk 80 3cw,74 j5s 3cw j5s 74 78 74,3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 75 74 74 75 74 74 75 3cw 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 1 74 74 74 cnk 74 74 74 74 j5s,j5s,j5s,3cw j9c 3cw",
+    "74 74 cxs,3cw cxs j5s mbk 74,74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 3cw 3cw,3cw 74 74 3cw 75 j5s cu8,cu8 74 74,74,74 74 74 74 j5s 3 74,74 74 75 j5s 74 78 74 74 74 74 3cw 74 cu8 74 74 74 74 74 3cw 74 74 74 3cw 74 g",
   ],
 };

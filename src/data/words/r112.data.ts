@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 113 of 320, from "さきほどら". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 113 of 320, from "さきば". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,20 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "さきばしり\t先走り\ts#1pkhz\t¦jumping the gun¦premature action¦presuming to act ahead of others\t¦omen¦portent¦harbinger\tfood¦first produce of the season (vegetables, fish, etc.)\thist¦herald¦runner sent ahead to announce one's lord's arrival (Muromachi and Edo periods)",
+    "さきばしる\t先走る\tg~m39#tr0y\t¦to act first¦to act precipitously¦to be rash",
+    "さきばら\t先腹\t#1okmd\t¦child from an earlier wife\t¦preceding one's master into death by committing ritual suicide (seppuku)",
+    "さきばらい\t先払い\ts~m36#trea\t¦payment in advance¦advance payment¦prepayment\t¦payment on delivery (e.g. business-reply mail, collect phone calls)\t¦forerunner",
+    "さきひづけ\t先日付け|先日付\t#tr86^01\t¦dating forward¦post-dating",
+    "さきふりこみ\t先振込み|先振り込み\t#1oqgd^01\t¦payment in advance (by bank transfer)",
+    "さきぶと\t先太\tn#tr18\t¦thicker towards the end¦club-shaped",
+    "さきぶとり\t先太り\ts#1p4u9\t¦increasing over time¦prospering\t¦flaring¦growing thicker",
+    "さきぶり\t\t#1pdb3\tjoc¦short time no see¦hello again\tjoc¦a short time (since the last time)¦first in a short while",
+    "さきぶれ\t先触れ\t#tqxc\t¦preliminary announcement¦previous announcement¦portent",
+    "さきほこる\t咲き誇る|咲きほこる|咲誇る\tg~m46#13lpk^011\t¦to be in full bloom¦to blossom in full glory¦to be in fullness of bloom",
+    "さきほそく\t左記補足\t#1floo\t¦following supplements¦supplementary information below",
+    "さきほど\t先ほど|先程\tC~is#tr4a\t¦a short while ago¦a moment ago¦just now",
+    "さきほどから\t先ほどから|先程から\t#1ox0m^01\t¦since some time ago¦for some time¦for quite a while",
     "さきほどらい\t先ほど来|先程来|先ほどらい\t#1o2wq^011\t¦since a little while ago",
     "さきぼう\t先棒\t#trgs\t¦front palanquin bearer\t¦flunky¦cat's-paw¦tool",
     "さきぼそ\t先細\tn#tqr8\t¦tapering toward the end",
@@ -698,6 +712,7 @@ export const PIECE: WordsPiece = {
     "さしおさえひん\t差し押え品\t#ro8q\t¦seized property",
     "さしおさえめいれい\t差押命令|差し押さえ命令\t#1nxoo^01\t¦order of attachment¦attachment order¦seizure order",
     "さしおさえる\t差し押さえる|差し押える|差押さえる|差押える\ti~m40#ro8g^0111\t¦to seize¦to impound¦to garnish",
+    "サシオフ\t\ts#1plhr\tnet-sl¦in-person meeting between two online acquaintances¦one-on-one IRL meetup",
     "さしかえ\t差し替え|差替え|差し換え|差換え\t~m34#12cyq^0111\t¦replacement\tprint¦correcting",
     "さしかえひょうじ\t差し替え表示\t#1eits\tcomp¦obsoleting indication",
     "さしかえる\t差し替える|差し換える\ti~m40#zogk^01\t¦to change¦to replace",
@@ -716,7 +731,7 @@ export const PIECE: WordsPiece = {
     "サシガメ\t\tU#1bmyw\tuk¦assassin bug (any insect of family Reduviidae)",
     "さしき\t挿し木|さし木|挿木\ts#u03w^011\t¦cutting¦planting (a cutting)",
     "さしきかごうぶつ\t鎖式化合物\t#1g1zc\tchem¦open-chain compound¦acyclic compound",
-    "さしきず\t刺し傷|刺傷\t#s020^01\t¦stab wound¦puncture wound¦bite (e.g. from a insect)",
+    "さしきず\t刺し傷|刺傷\t#s020^01\t¦stab wound¦puncture wound¦bite (e.g. from an insect)",
     "さしくち\t差口\t#1iet8\t¦spigot",
     "さしくる\t差し繰る\tg#13njo\t¦to arrange¦to manage",
     "さしぐすり\t差し薬\t#12d04\t¦eye drops¦eye lotion",
@@ -772,32 +787,14 @@ export const PIECE: WordsPiece = {
     "さして\t指し手\t~m30#11pp8\tshogi¦move\tshogi¦(skilled) shogi player",
     "さして\t差し手\t~m35#12csw\tsumo¦slipping one's hand beneath the opponent's arm and latching on to the underside of his belt",
     "さして\t然して\tU#1c728\tuk¦(not) particularly¦(not) especially¦(not) very",
-    "さしてあらそい\t差し手争い\t#1fxyc\tsumo¦struggling to grab hold of one's opponent's belt with one's dominant hand",
-    "さしで\t差しで\t#149r4\t¦face to face¦between two persons",
-    "さしでがましい\t差し出がましい\ta#rob8\t¦forward¦officious¦impertinent",
-    "さしでぐち\t差し出口|差出口\t#12ctg^01\t¦uncalled-for remark¦impertinent remark",
-    "さしでる\t差し出る|差出る\ti#13nf8^01\t¦to be forward¦to stick one's nose into¦to meddle\t¦to jut out¦to protrude¦to overhang",
-    "さしとおす\t刺し通す|刺通す\tg#s02a^01\t¦to stab¦to pierce¦to run through (e.g. with a sword)",
-    "さしとめ\t差し止め|差止め|差止\tC~n09#roae^011\t¦prohibition¦ban¦suspension",
-    "さしとめせいきゅうけん\t差止請求権|差し止め請求権\t#1p4l1^01\tlaw¦right to injunction¦right to injunctive relief",
-    "さしとめる\t差し止める|差止める\ti#roao^01\t¦to stop¦to prohibit¦to forbid someone to do something",
-    "さしなおしきょく\t指し直し局\t#1oup6\t¦replayed game after a draw (in shogi)",
-    "さしなわ\t緡縄\t#1am5c\t¦slender rope that goes through the hole in a coin",
-    "さしなわ\t差し縄|指し縄|差縄|指縄\t#1nt4i^0111\tarch¦halter (for restraining a horse, etc.)",
-    "さしにない\t差し担い\t#12cvy\t¦carrying upon two persons' shoulders",
-    "さしぬい\t刺し縫い\t#123g8\t¦quilting",
-    "さしぬき\t指貫\t#11pu8\thist¦type of hakama worn in ancient times",
-    "さしね\t指し値|指値\t#11pto^01\t¦limit price (e.g. on a stock transaction)¦price limit",
-    "さしねちゅうもん\t指値注文|指し値注文\t#1bbra^01\tfinc¦limit order",
-    "さしのぞく\t差し覗く|差覗く\tg#1jjvk^01\tarch¦to look (into)¦to peek¦to peep\tarch¦to stop by¦to drop in¦to call at",
   ],
   senseTags: [
-    "2 74,74 75 cxt,cxt cn4 74 cxs 74 cqo 3cw 74 74 j5s,j5s 74 74 3cw 74 3cw 74 74 74 74 74 74 74 74 cu8,g00,g00,cu8 74 j5s,mbk,j5s cqo 74 g cnk cnk cnk cnk cnk cnk 74 74 3cw 74 cqo cqo cnk 3cw 74,7c 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 cxs 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 75 3d4 3cw 74 74 74 74 74 75 74 3cw 74 74 74 3cw 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 iyw 74,74,74 74,74 iyo,iyo,iyo,iyo cqo,cqs 74,78 sg 74 iys 3cw,74,3cw 3cw,3cw 74 3cw 74 74 3cw,74 74 cxs,3cw 74 1,1 74 3cw 1",
-    "3cw 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw cu8 3cw 3cw 3cw cxs 74 74 3cw 74 7c j9c 74 7c 74,74 74 74 76 74 76 74 cu8 74 j5s cxs 74 3cw 3cw 76 74,3cw 3cw d1e,d1e,d1e,d1i d1e,d1e,d1e,d1i 3 75 74 74 74 74 74 74 74 74 74 74 74 74 74 cxs j9c j9c 74 74 74 74 74 cnk 74 74 3cw 74 74 74 74 74 1 1 j5s,j5s 76 74 74 74 cu8 76 74 74 74 74 cu8 cu8,cu8 74 76 74 j5s 74 3cw 74 3cw 74 3cw cn4 74 iyo iyo j9c,mf4 3cw 3cw j5s j5s j9c 74 3cw 74 3cw 1 3cw 74 74 74 74 74,3cw 74 74 74 cxs 74 74 1",
-    "74 3cw 3 cxs 74 74 74 3cw 74 75 74 76 ea,2,2 ea,2,2 j5s j5s 74 j5s 74 74 74 j9c 76 cu8 j9c 74 j9c 74 74 j9c,j9c 74,74 74 76 76 74 76 3cw 74 3 76 74 74 74 74 3cw 74 74 3cw 74 74 74 cxs,cxs 74 74 74 cu8 3cw 74 3cw 74 3cw 3cw j5s 74,3cw 74 74 74 3cw,74 3cw 74 3cw 74 74 78 74 74 76 74 j9c 76 74 74,74,74,74 74,74,74,74 3cw 74 74 74 74 74 74 74 74 74 g 74,74 cnb cnk cnk 74 74 74 74,74 74,74 74 74 74 74 74,7c cnk,cnk 74 74 74 74 3cw 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw",
-    "3cw 3cw 74 74 74 3cw 74 74 cxs 75 74 74 74 ea,ea j5s 74 74 74 74 74 74 74 74 78 74 j5s iyo,iyo,iyo 74,74,3cw cu8 cxs cu8 3cw cnk cnk cnk 78,78 74 74 74 cn4 74 iyo iyo 74 cn4 cnk iyo,iyo,iyo 74 74,74 74,74 1kw cxs,cxs cu8 74 7c 74 74 74 74 74 78 1 74 74 74 h 1 74 74 74 75 3cw 3cw 74 74 h h 3cw 74,74 cnk cnk h g 7k 7k 7k 7k 74 g 74 74 1,74 1,74 cqo 78 74 74 cqo,cqo 74 74 74 74 7c cu8,cu8 1 74 cqo iyo,j28 74 cnk cnk cnk j5s 74,74,74,78 74 74 3cw 74 74 cn4 74 74 74 iyo 3cw 74 cu8 74",
-    "74 74 74 74 74 74 iyo,iyo,iyo,iyo iyo,iyo iyo,iyo 75 3cw 3cw cu8 3cw 74 cxs cu8,3cw 74 74 k k 74 3cw 3cw 3cw 3cw 74 74 3cw 3cw 74 74 74 74 74 74 3 6 sg 74 1 74 74 74 74 74 cn4 74 iyo,iyo 74 78 78 74 74 74,74 cqo,cqo cqo,cqo iyo,iyo,iyo 74 74 74 74 7k iyo 74 iyo,iyo,iyo 74 74 74 74 74 3cw ea j5s 74 74 74,74 74 74 74 74 74 74 74 74,74 74,74 74,74 cqo 74,74 74 74 1 74 74 78 cqo,cqo 74 74 74 74 sg,78 78 74,74 74 74 74,74 cqo,cqo 74 3cw sg 74 74 74 3cw g g 3dc 74,74 74 74 74 74 74 74,74 74 cqo,cqo 74,74 sg",
-    "sg,74 74,74 78 1 74 74 3cw 74 74 74 74 3cw 74 74 74 74 74,74,74 3cw 74 75 74,74,3cw,3cw 74,74,3cw,3cw 74 5 74 74 74,74 74 cu8 iyo,j0g,cow 74,74 2 2,78 cqo 74 3cw 74 74 j5s,j5s,j5s 74 iyo,iyo,iyo 3cw 74 74 iyo mbk 74 74 iyo 74,3cw 3cw iyo cqo,cqo,cqo 74 74,74 74 iyo iyo iyo 74 75 74,74,3cw,74 74 74 74 cu8 3cw 74 74 iyo 74 74 74 74 iyo cqo 74 74,74,74 3cw 74 74 iyo,cqo,cqo cqo iyo iyo 3d0 74,74 h cqo 74 iyo 74 74 j5s 74,3cw 2,2 cqo 74 74 iyo 1 74 74 74 iyo,iyo,iyo,iyo 3cw iyo,m4g cqo,cqo 74 k,k 74 1 g cqo iyo iyo 76 74 iyo 2,2 3cw,3cw 3cw 2 368 g 1 74 cqo,cqo",
-    "iyo 74 3cw iyo 74 74 78 74 74 3cw 74 3cw iys,cqs",
+    "cu8,74,3cw,3cw cqo 74,74 j5s,j5s,74 74 74 75 cxs,cxs g,75 74 cqo g 76 g 2 74,74 75 cxt,cxt cn4 74 cxs 74 cqo 3cw 74 74 j5s,j5s 74 74 3cw 74 3cw 74 74 74 74 74 74 74 74 cu8,g00,g00,cu8 74 j5s,mbk,j5s cqo 74 g cnk cnk cnk cnk cnk cnk 74 74 3cw 74 cqo cqo cnk 3cw 74,7c 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 cxs 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 75 3d4 3cw 74 74 74 74 74 75 74 3cw 74 74 74 3cw 74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 iyw 74,74,74 74,74 iyo,iyo,iyo,iyo cqo,cqs 74,78 sg 74 iys",
+    "3cw,74,3cw 3cw,3cw 74 3cw 74 74 3cw,74 74 cxs,3cw 74 1,1 74 3cw 1 3cw 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw cu8 3cw 3cw 3cw cxs 74 74 3cw 74 7c j9c 74 7c 74,74 74 74 76 74 76 74 cu8 74 j5s cxs 74 3cw 3cw 76 74,3cw 3cw d1e,d1e,d1e,d1i d1e,d1e,d1e,d1i 3 75 74 74 74 74 74 74 74 74 74 74 74 74 74 cxs j9c j9c 74 74 74 74 74 cnk 74 74 3cw 74 74 74 74 74 1 1 j5s,j5s 76 74 74 74 cu8 76 74 74 74 74 cu8 cu8,cu8 74 76 74 j5s 74 3cw 74 3cw 74 3cw cn4 74 iyo iyo j9c,mf4 3cw 3cw j5s j5s j9c 74 3cw 74 3cw",
+    "1 3cw 74 74 74 74 74,3cw 74 74 74 cxs 74 74 1 74 3cw 3 cxs 74 74 74 3cw 74 75 74 76 ea,2,2 ea,2,2 j5s j5s 74 j5s 74 74 74 j9c 76 cu8 j9c 74 j9c 74 74 j9c,j9c 74,74 74 76 76 74 76 3cw 74 3 76 74 74 74 74 3cw 74 74 3cw 74 74 74 cxs,cxs 74 74 74 cu8 3cw 74 3cw 74 3cw 3cw j5s 74,3cw 74 74 74 3cw,74 3cw 74 3cw 74 74 78 74 74 76 74 j9c 76 74 74,74,74,74 74,74,74,74 3cw 74 74 74 74 74 74 74 74 74 g 74,74 cnb cnk cnk 74 74 74 74,74 74,74 74 74 74 74 74,7c cnk,cnk 74 74 74 74 3cw",
+    "74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw 74 74 74 3cw 74 74 cxs 75 74 74 74 ea,ea j5s 74 74 74 74 74 74 74 74 78 74 j5s iyo,iyo,iyo 74,74,3cw cu8 cxs cu8 3cw cnk cnk cnk 78,78 74 74 74 cn4 74 iyo iyo 74 cn4 cnk iyo,iyo,iyo 74 74,74 74,74 1kw cxs,cxs cu8 74 7c 74 74 74 74 74 78 1 74 74 74 h 1 74 74 74 75 3cw 3cw 74 74 h h 3cw 74,74 cnk cnk h g 7k 7k 7k 7k 74 g 74 74 1,74 1,74 cqo 78 74 74 cqo,cqo 74 74 74 74 7c cu8,cu8 1 74 cqo iyo,j28 74 cnk cnk cnk j5s 74,74,74,78",
+    "74 74 3cw 74 74 cn4 74 74 74 iyo 3cw 74 cu8 74 74 74 74 74 74 74 iyo,iyo,iyo,iyo iyo,iyo iyo,iyo 75 3cw 3cw cu8 3cw 74 cxs cu8,3cw 74 74 k k 74 3cw 3cw 3cw 3cw 74 74 3cw 3cw 74 74 74 74 74 74 3 6 sg 74 1 74 74 74 74 74 cn4 74 iyo,iyo 74 78 78 74 74 74,74 cqo,cqo cqo,cqo iyo,iyo,iyo 74 74 74 74 7k iyo 74 iyo,iyo,iyo 74 74 74 74 74 3cw ea j5s 74 74 74,74 74 74 74 74 74 74 74 74,74 74,74 74,74 cqo 74,74 74 74 1 74 74 78 cqo,cqo 74 74 74 74 sg,78 78 74,74 74 74 74,74 cqo,cqo 74 3cw sg 74 74 74 3cw",
+    "g g 3dc 74,74 74 74 74 74 74 74,74 74 cqo,cqo 74,74 sg sg,74 74,74 78 1 74 74 3cw 74 74 74 74 3cw 74 74 74 74 74,74,74 3cw 74 75 74,74,3cw,3cw 74,74,3cw,3cw 74 5 74 74 74,74 74 cu8 iyo,j0g,cow 74,74 2 2,78 cqo 74 3cw 74 74 j5s,j5s,j5s 74 iyo,iyo,iyo 3cw 74 74 iyo mbk 74 74 iyo cy0 74,3cw 3cw iyo cqo,cqo,cqo 74 74,74 74 iyo iyo iyo 74 75 74,74,3cw,74 74 74 74 cu8 3cw 74 74 iyo 74 74 74 74 iyo cqo 74 74,74,74 3cw 74 74 iyo,cqo,cqo cqo iyo iyo 3d0 74,74 h cqo 74 iyo 74 74 j5s 74,3cw 2,2 cqo 74 74 iyo 1 74 74 74 iyo,iyo,iyo,iyo 3cw iyo,m4g cqo,cqo 74 k,k 74 1 g",
+    "cqo iyo iyo 76 74 iyo 2,2 3cw,3cw 3cw 2",
   ],
 };

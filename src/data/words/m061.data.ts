@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 62 of 173, from "free chat". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 62 of 173, from "free ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "free agent\tフリーエージェント|フリー・エージェント",
+    "free all\tこんせん|らんせん",
+    "free associations\tしゅつにゅう",
+    "free charge\tただ|タダ|むりょう|むしょう|フリー",
     "free chat\tいどばたかいぎ",
     "free dial\tフリーダイヤル|フリーダイアル|フリー・ダイヤル|フリー・ダイアル",
     "free economy\tじゆうけいざい",
@@ -405,7 +409,7 @@ export const PIECE: WordsPiece = {
     "fruitful year\tほうねん",
     "fruiting\tけっか|しじつたい",
     "fruition\tけつじつ|そうこう|なんざん|きぼう|たって",
-    "fruitless\tむなしい|ふもう|からぶり|からまわり|とろう|おだわらひょうじょう|かいていろうげつ",
+    "fruitless\tむなしい|ふもう|からぶり|からまわり|とろう|ほねおりぞん|おだわらひょうじょう|かいていろうげつ",
     "fruitless effort\tとろう|からぶり",
     "fruits\tせいか|しゅうかく|かじつ|けっしょう|ふくろ|トロピカルフルーツ|トロピカル・フルーツ|かさい|はつなり|かさいるい|あせのけっしょう|きまもり|きまぶり|ごか|くだもののおうさま|ないじょのこう|ほうていかじつ|てんねんかじつ|さじょう",
     "fruits labor\tけっしょう",
@@ -727,10 +731,5 @@ export const PIECE: WordsPiece = {
     "fungo hitting\tノック",
     "fungus\tきん|しんきん|きんるい|トリュフ|こうぼきん|れいし|レイシ|さるのこしかけ|サルノコシカケ|まんねんたけ|マンネンタケ|さいわいたけ|サイワイタケ|てんとうむしだまし|テントウムシダマシ|さびびょう|ふせいきん|かんぞうたけ|カンゾウタケ|クモノスカビ",
     "funhouse\tファンハウス|ファン・ハウス|ビックリハウス|びっくりハウス",
-    "funicle\tしゅへい",
-    "funiculus\tそくさく",
-    "funk\tファンク|バイレファンキ|バイレ・ファンキ|ファンキ",
-    "funky\tファンキー",
-    "funnel\tえんとつ|じょうご|ろうと|ロート|あさがお|アサガオ|ぶんえきろうと|ぶんえきロート|たなぐも|タナグモ|くさぐも|クサグモ|ろうときょう|ろときょう|ブフナーろうと|シドニージョウゴグモ|ろうとぐも",
   ],
 };

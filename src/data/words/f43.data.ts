@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 44 of 70, from "泣きす". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 44 of 70, from "泣きっ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,7 +9,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "泣きすがる\tなきすがる",
     "泣きっ面\tなきっつら",
     "泣きっ面に蜂\tなきっつらにはち",
     "泣きつかれる\tなきつかれる",
@@ -904,6 +903,7 @@ export const PIECE: WordsPiece = {
     "流し網\tながしあみ",
     "流し者\tながしもの",
     "流し見\tながしみ",
+    "流し見る\tながしみる",
     "流し読み\tながしよみ",
     "流し込む\tながしこむ",
     "流し釣り\tながしづり",
@@ -1918,7 +1918,7 @@ export const PIECE: WordsPiece = {
     "海賊放送\tかいぞくほうそう",
     "海賊旗\tかいぞくき",
     "海賊版\tかいぞくばん",
-    "海賊版ソフトウェア\tかいぞくはんソフトウェア",
+    "海賊版ソフトウェア\tかいぞくばんソフトウェア",
     "海賊王\tかいぞくおう",
     "海賊盤\tかいぞくばん",
     "海賊船\tかいぞくせん",
@@ -3027,6 +3027,7 @@ export const PIECE: WordsPiece = {
     "清濁併呑\tせいだくへいどん",
     "清爽\tせいそう|かわらか",
     "清白\tすずしろ",
+    "清真\tせいしん",
     "清真寺\tせいしんじ",
     "清真教\tせいしんきょう",
     "清祓\tきよはらい|きよはらえ",

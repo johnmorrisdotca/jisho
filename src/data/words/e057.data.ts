@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 58 of 220, from "0yfk". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 58 of 220, from "0yfec". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,24 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0yfec\t隆々|隆隆\tりゅうりゅう\tadj-t,adv-to¦¦prosperous¦flourishing¦thriving\tadj-t,adv-to¦¦muscular¦brawny",
+    "0yfem\t凌駕|陵駕~rK\tりょうが\tn,vs,vt¦¦excelling¦surpassing¦outdoing",
+    "0yfew\t了承|諒承~rK|領承~rK\tりょうしょう\tn,vs,vt¦¦acknowledgement¦acknowledgment¦understanding¦approval¦consent¦ご了承",
+    "0yff6\t両棲動物|両生動物\tりょうせいどうぶつ\tn¦¦amphibious animal",
+    "0yffg\t両刀使い|両刀遣い|両刀づかい~sK|両刀つかい~sK\tりょうとうづかい|りょうとうつかい\tn¦¦double-sword fencing¦two-sword fencer¦使い・4\tn¦¦being skilled in two fields¦(an) expert in two fields\tn¦¦liking both alcohol and sweets¦person who likes alcohol and sweets equally well\tn¦col¦bisexual (person)",
+    "0yfg0\t両々|両両\tりょうりょう\tn¦¦both¦two each",
+    "0yfga\t凛々しい|凜々しい|凛凛しい|凜凜しい|律々しい~rK|律律しい~rK\tりりしい\tadj-i¦¦gallant¦manly¦brave¦imposing¦awe-inspiring¦chivalrous¦dignified",
+    "0yfgk\t稟議|禀議~rK\tりんぎ|ひんぎ\tn,vs¦¦reaching a decision by using a circular letter¦reaching a decision via a document circulated to all employees",
+    "0yfgu\t凛々|凛凛|凜々|凜凜\tりんりん\tadj-t,adv-to¦¦severe¦intense¦awe-inspiring¦commanding\tadj-t,adv-to¦¦biting¦bitter (cold)¦piercing¦frigid",
+    "0yfh4\t凛冽|凛烈|凜烈~sK|凜冽~sK\tりんれつ\tadj-na,adj-t,adv-to¦form¦biting (cold)¦severe¦intense¦piercing",
+    "0yfhe\t類型|類形~sK\tるいけい\tn¦¦type¦pattern¦shape¦genre¦breed\tn¦¦similar type¦similar pattern",
+    "0yfho\t累々|累累\tるいるい\tadj-t,adv-to¦¦in heaps",
+    "0yfhy\t麗々しい|麗麗しい\tれいれいしい\tadj-i¦¦ostentatious¦gaudy¦showy",
+    "0yfi8\t暦年|歴年\tれきねん\tn¦¦calendar year¦civil year¦time¦year after year",
+    "0yfii\t歴々|歴歴\tれきれき\tn,adj-t,adv-to¦¦notables¦dignitaries¦illustrious families\tn,adj-t,adv-to¦¦clear¦plain¦obvious¦たる adjective",
+    "0yfj2\t冽々|冽冽\tれつれつ\tn¦¦extremely cold",
+    "0yfjm\t労働|労動~sK\tろうどう\tn,vs,vi¦¦labor¦labour¦work\tn¦abbr¦Labour Party¦労働党",
+    "0yfjw\t朗々|朗朗\tろうろう\tadj-t,adv-to¦¦clear¦sonorous¦full-sounding¦resonant¦bright",
     "0yfk6\t労々|労労\tろうろう\tadj-t,adv-to¦¦tired out",
     "0yfkg\t濾過器|ろ過器|瀘過器~iK\tろかき\tn¦¦strainer¦colander¦filter",
     "0yfkq\t露見|露顕\tろけん\tn,vs,vi¦¦discovery (of a plot, misdeed, etc.)¦detection¦exposure¦disclosure",
@@ -162,7 +180,7 @@ export const PIECE: WordsPiece = {
     "0ygt6\t新橋\tしんばし\tn¦¦Shinbashi (Tokyo)",
     "0ygtg\t府中\tふちゅう\tn¦¦provincial capital (under the ritsuryō system)¦provincial office\tn¦¦public place of imperial rule",
     "0ygtq\t平成|㍻~sK\tへいせい\tn¦¦Heisei era (1989.1.8-2019.4.30)",
-    "0ygu0\t弁天|辨天~oK|辯天~oK\tべんてん\tn¦¦Benten (goddess of arts and wisdom)",
+    "0ygu0\t弁天|辨天~oK|辯天~oK\tべんてん\tn¦abbr¦Benzaiten¦Saraswati¦goddess of music, eloquence, art, wealth and water¦弁財天\tn¦¦beautiful woman¦beauty",
     "0ygua\t難波|浪花|浪速|浪華\tなにわ\tn¦¦Naniwa (former name for Osaka region)",
     "0yguk\t食育\tしょくいく\tn¦¦dietary education¦nutrition education¦food education",
     "0yguu\t粗雑\tそざつ\tadj-na,n¦¦coarse¦rough¦crude",
@@ -826,32 +844,5 @@ export const PIECE: WordsPiece = {
     "0ymfy\t非科学的\tひかがくてき\tadj-na¦¦unscientific",
     "0ymg8\t卑湿\tひしつ\tadj-na,n¦¦low and damp (land)",
     "0ymgi\t一回り小さな\tひとまわりちいさな\tadj-pn¦¦a size smaller",
-    "0ymh2\t肥沃|肥よく~sK\tひよく\tadj-na,n¦¦fertile¦rich¦productive",
-    "0ymhc\tひ弱\tひよわ\tadj-na,n¦¦weak¦delicate¦sickly",
-    "0ymhm\t豊潤\tほうじゅん\tadj-na,n¦¦abundant¦rich¦ripe¦mellow",
-    "0ymhw\t芳醇|芳純~rK|芳潤~rK\tほうじゅん\tadj-na,n¦¦mellow (flavor or fragrance; esp. of alcohol)¦rich¦full-bodied¦superior",
-    "0ymi6\t豊麗\tほうれい\tadj-na,n¦¦rich (design)¦beautiful¦splendid",
-    "0ymig\t人畜無害\tじんちくむがい\tadj-na,adj-no,n¦yoji¦harmless to humans and animals\tadj-na,adj-no,n¦yoji¦having no influence¦unimportant¦insignificant¦harmless",
-    "0ymiq\t純\tじゅん\tadj-na,adj-t,adv-to¦¦innocent¦chaste¦naive\tpref¦¦pure¦unmixed¦genuine¦unalloyed",
-    "0ymj0\t淳良\tじゅんりょう\tadj-na,n¦¦simple and kind¦innocent",
-    "0ymja\t純良\tじゅんりょう\tadj-na,n¦¦pure and good¦unmixed and of high quality¦of a thing\tadj-na,n¦¦good-natured¦genuine¦wholesome¦of a person",
-    "0ymjk\t順良|循良\tじゅんりょう\tadj-na,n¦¦good and obedient¦gentle¦meek",
-    "0ymju\t順当\tじゅんとう\tadj-na,n¦¦proper¦right¦reasonable",
-    "0ymk4\t従的\tじゅうてき\tadj-na¦¦subordinate¦secondary",
-    "0ymke\t晦渋\tかいじゅう\tadj-na,n¦¦ambiguous¦obscure¦equivocal",
-    "0ymky\t寛闊\tかんかつ\tadj-na,n¦¦generous¦largehearted",
-    "0yml8\t簡明\tかんめい\tadj-na,n¦¦terse¦concise¦simple and clear",
-    "0ymmc\t堅気\tかたぎ|カタギ~~~!\tadj-na,n¦¦honest¦respectable¦decent\tn¦¦person in a respectable occupation¦3",
-    "0ymmm\t闊達|豁達~rK|濶達~sK\tかったつ\tadj-na¦¦broad-minded¦open-minded¦openhearted¦generous¦magnanimous",
-    "0ymmw\t警抜\tけいばつ\tadj-na,n¦¦scintillating¦extraordinarily excellent",
-    "0ymn6\t軽微\tけいび\tadj-na,n¦¦slight¦little¦insignificant",
-    "0ymng\t慧敏\tけいびん\tadj-na,n¦rare¦clever¦of quick intellect",
-    "0ymnq\t軽易\tけいい\tadj-na,n¦¦easy¦light¦simple",
-    "0ymoa\t生一本\tきいっぽん\tadj-na,n¦¦straight-forwardness¦honesty¦purity",
-    "0ymou\t謹厳\tきんげん\tadj-na,n¦¦stern¦grave¦solemn¦sobersided",
-    "0ympe\t緊切\tきんせつ\tadj-na,n¦¦urgent¦pressing",
-    "0ympy\t向米的\tこうべいてき\tadj-na¦¦pro-American",
-    "0ymq8\t広大無辺|宏大無辺~rK|洪大無辺~rK\tこうだいむへん\tadj-na,adj-no,n¦yoji¦boundless¦infinite¦vast",
-    "0ymqs\t洪大|鴻大\tこうだい\tadj-na,n¦¦great¦immense",
   ],
 };

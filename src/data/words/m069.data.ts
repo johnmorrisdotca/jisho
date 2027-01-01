@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 70 of 173, from "hanag". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 70 of 173, from "hamstr". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,19 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "hamstring\tハムストリング",
+    "hamtaro\tとっとこハムたろう",
+    "han\tはん|ハン|ファン|ひき|き|わおん|かんご|かんじん|さんかん|はいはんちけん|はんがく|はんこう|かんぞく|かんちょう|はいはん|しょっかん|しょくかん|ごかん|こうかん|とうかん",
+    "han chinese\tかんじん",
+    "han estate\tはん",
+    "han people\tかんご",
+    "han reading\tわおん",
+    "han size\tひき|き",
+    "han unit\tはん",
+    "hana\tはなあわせ|しらなみごにんおとこ|べんてんこぞう|はなよりだんご|はなび|はなセレブ|あおとぞうしはなのにしきえ|せかいにひとつだけのはな",
+    "hanae\tハナエモリ",
+    "hanaechizen\tハナエチゼン",
+    "hanafuda\tはなふだ|はなカルタ|はなガルタ|かはい|はなめくり|あめ|はなあわせ|はなをひく|ろうか|こいこい|ちほうふだ|こばな|はちはちばな|ガジ|がじ|ソッタ|はなふだや|かいちゅうばな|ばかっぱな",
     "hanagasa\tはながさ|はながさおんど",
     "hanakkori\tはなっこりー",
     "hanako\tはなこさん",
@@ -115,8 +128,9 @@ export const PIECE: WordsPiece = {
     "handle such\tふする",
     "handlebar\tハンドル|ハンドルバー|カイゼルひげ",
     "handlebars\tハンドル",
-    "handled\tていちょう|ほこ|とかり|ながえ|かたておけ|じょれん|つのだる|かたてなべ|はたほこ|はたぼこ|どう|ぶんかなべ|ほこだし",
+    "handled\tていちょう|ほこ|とかり|くまで|ながえ|かたておけ|じょれん|つのだる|かたてなべ|はたほこ|はたぼこ|どう|ぶんかなべ|ほこだし",
     "handled chinese\tほこ|とかり",
+    "handled grappling\tくまで",
     "handled great\tていちょう",
     "handled spear\tながえ",
     "handleless\tほうひん|ほうびん",
@@ -718,41 +732,5 @@ export const PIECE: WordsPiece = {
     "have loan\tかりうける",
     "have look\tみる",
     "have looked\tみせる",
-    "have made\tきめる|キメる|あつらえる",
-    "have mental\tやむ",
-    "have misgivings\tあやぶむ",
-    "have more\tかちこす",
-    "have much\tてこずる",
-    "have necessary\tそなわる",
-    "have never\tことがない",
-    "have no\tざるをえない|よくよく",
-    "have nothing\tきわめる",
-    "have occurred\tことがある",
-    "have own\tおしとおす",
-    "have person\tたずさえる",
-    "have pocket\tもらう",
-    "have poor\tもつれる",
-    "have premonition\tよかん",
-    "have problems\tかかえる",
-    "have protected\tかみかぜ|しんぷう|かむかぜ",
-    "have quality\tおびる",
-    "have quite\tよく",
-    "have ready\tまにあわせる|かまえる",
-    "have real\tじっかん",
-    "have reciprocal\tはねかえる",
-    "have refinement\tざれる",
-    "have repercussion\tはねかえる",
-    "have roots\tねざす",
-    "have rounded\tきちょうめん",
-    "have seat\tすわる",
-    "have send\tことづける",
-    "have sent\tとりよせる",
-    "have serious\tかかわる",
-    "have since\tそなえる",
-    "have staff\tかかえる",
-    "have stay\tとどめる",
-    "have stroke\tもうける",
-    "have tears\tなみだぐむ",
-    "have tendency\tやすい",
   ],
 };

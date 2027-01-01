@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 62 of 70, from "買い物籠". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 62 of 70, from "買い物帰". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "買い物帰り\tかいものがえり",
+    "買い物欲\tかいものよく",
     "買い物籠\tかいものかご",
     "買い物袋\tかいものぶくろ",
     "買い物難民\tかいものなんみん",
@@ -3036,7 +3038,7 @@ export const PIECE: WordsPiece = {
     "車内改札\tしゃないかいさつ",
     "車内放送\tしゃないほうそう",
     "車内灯\tしゃないとう",
-    "車冠オウム\tくるまさオウム",
+    "車冠オウム\tくるまさかオウム",
     "車冠鸚鵡\tくるまさかおうむ",
     "車列\tしゃれつ",
     "車券\tしゃけん",
@@ -3109,8 +3111,5 @@ export const PIECE: WordsPiece = {
     "車輪\tしゃりん",
     "車輪の再発明\tしゃりんのさいはつめい",
     "車輪梅\tしゃりんばい",
-    "車輪止\tしゃりんどめ",
-    "車輪止め\tしゃりんどめ",
-    "車輪石\tしゃりんせき",
   ],
 };

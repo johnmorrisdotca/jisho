@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 5 of 173, from "actual sp". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 5 of 173, from "actual o". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "actual opposed\tけんざい",
+    "actual place\tげんち",
+    "actual practice\tじっち",
+    "actual profit\tじつえき|じつり",
+    "actual results\tじっせき",
+    "actual scene\tじっきょう",
+    "actual site\tじっち",
+    "actual situation\tじょう",
+    "actual size\tじつぶつだい|げんすん",
     "actual spot\tげんば|げんじょう",
     "actual state\tじっきょう|じつじょう|じょうじつ",
     "actual work\tじつどう",
@@ -519,7 +528,8 @@ export const PIECE: WordsPiece = {
     "advertisements\tおくがいこうこく|おびこうこく|ぶつどり|ブツどり|スペースマン|スペース・マン",
     "advertiser\tこうこくぬし",
     "advertisers\tちんどんや",
-    "advertising\tこうこく|せんでん|アドバタイジング|がいせんしゃ|キャンペーン|コピー|スポット|リーチ|のうがき|アドバルーン|アド・バルーン|コマーシャルソング|コマーシャル・ソング|コンビナートキャンペーン|コンビナート・キャンペーン|マルチクライアント|ロングサーキットアピール|ロングサーキット・アピール|こうこくしゃ|こうこくだいりてん",
+    "advertising\tこうこく|せんでん|アドバタイジング|がいせんしゃ|オリエンテーション|キャンペーン|コピー|スポット|リーチ|のうがき|アドバルーン|アド・バルーン|コマーシャルソング|コマーシャル・ソング|コンビナートキャンペーン|コンビナート・キャンペーン|マルチクライアント|ロングサーキットアピール|ロングサーキット・アピール|こうこくしゃ",
+    "advertising agency\tオリエンテーション",
     "advertising balloon\tアドバルーン|アド・バルーン",
     "advertising campaign\tキャンペーン",
     "advertising excellence\tのうがき",
@@ -607,10 +617,5 @@ export const PIECE: WordsPiece = {
     "aeronautic\tおうしゅうこうくうぼうえいうちゅうかいしゃ",
     "aeronautical\tいえんけん|こうくうとうだい|こうくうこうがく|こうくうむせん|こうくうず",
     "aeronautics\tこうくうがく|ナサ|べいこうくううちゅうきょく|こうくうほう|アメリカこうくううちゅうきょく|こうくううちゅうきょく",
-    "aeronautique\tこくさいこうくうれんめい",
-    "aerophagia\tどんきしょう",
-    "aerophobia\tけんきしょう",
-    "aerophone\tきめいがっき",
-    "aeroplane\tひこうき|ジェットき|ミグ|しゅよく|たんぱつ|きじょう|いちにんのり|はっかん|せんようき|しゃばくじょう|きび|たはつき|あいき|ふくざき",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 48 of 320, from "かいにゅ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 48 of 320, from "かいにな". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "かいになる\t貝になる\tg#1pd2f\tid¦to keep one's mouth shut¦to clam up¦to be silent",
     "かいにゅう\t介入\tsC~n03#pogu\t¦intervention",
     "かいにゅうけんきゅう\t介入研究\t#1p7ak\tmed¦intervention study (epidemiology)",
     "かいにん\t解任\tsC~n07#ppbe\t¦dismissal (from a post)¦discharge¦removal",
@@ -526,6 +527,7 @@ export const PIECE: WordsPiece = {
     "かいわり\t貝割|貝割り|卵割り|卵割|穎割り|穎割\t#y2nq^011111\t¦radish sprout",
     "かいわりな\t貝割り菜|貝割菜\t#1j9ug^01\t¦rape seedlings\t¦(white) radish sprouts",
     "かいわりょく\t会話力\t#1lprq\t¦conversational ability¦speaking ability",
+    "かいわれ\t貝割れ|穎割れ\t#1plh7^01\t¦seedling with its two cotyledons spread apart\t¦radish sprouts",
     "かいわれだいこん\tかいわれ大根|貝割れ大根|カイワレ大根|穎割れ大根\t#18i9e^0112\t¦daikon sprouts¦(white) radish sprouts",
     "かいわれな\t貝割れ菜|貝割菜|かいわれ菜|穎割菜\t#1j9tw^0112\t¦white radish sprouts¦daikon sprouts",
     "かいわん\t怪腕\t#zsvg\t¦remarkable ability¦amazing ability",
@@ -809,15 +811,14 @@ export const PIECE: WordsPiece = {
     "カオマンガイ\t\t#1oqsf\t¦Hainanese chicken rice",
     "かおみしり\t顔見知り\tC~n22#ylnc\t¦acquaintance",
     "かおみせ\t顔見せ|顔見世\ts#11n3w^01\t¦making one's debut¦making one's first appearance\t¦showing up¦(just) showing one's face\t¦introductory kabuki performance (to introduce the actors)\t¦December kabuki performance at Kyoto's Minamiza Theater in which all famous actors perform",
-    "かおみせきょうげん\t顔見世狂言\t#1l2cy\t¦December kabuki performance at Kyoto's Minamiza Theater in which all famous actors perform",
   ],
   senseTags: [
-    "cxs 3cw j5s j9c 74 3cw 74,74 74 74 74 74 74 74 cu8 74 74 74 3cw 3cw 74 j5s 74 3cw 74 3cw j5s,j5s 3cw 74 3cw 3cw 74 74 74 3cw 74,74 74 74 3cw 3cw 74 74 3cw 74 74 74 1 3cw 74 74 74 74 3cw 74 3cw 74 74 74 j5s g00 j5s 3cw cu8 74 74 3cw 74,3cw,74 74 74 78 74 3cw 74 3cw 74,3cw 74 3cw 74 cu8 74 3cw 74 74 3cw 3cw cxs,g3k 74 j9c j5s 74 75 74 74 74 1 3cw 3cw 75 3cw 74 j9c 74 74 cxs 74 74 74 74 74 74 74 74 74 3cw 74 75 74 74 76 cu8 74 74 j5s 74 j5s,j5s,74 74 j9c,cxs g3k 3cw",
-    "75 3cw 74 3cw 74 74 74 3cw 3cw 3cw 74 75 1 3cw 74 3cw 74 3cw 3cw 74 74 74 74,74 74 74,74 75,74 74 74 74 j9c 74 j5s 74 74 3cw 74,74 74 3cw 74 74 74 74 74 j5s 75 j5s g00 74 74 3d0 3cw 74 74 7c 3cw 74 74 j5s,j5s j5s,mbk 74 74 j5s 74 74 j5s,j5w,78 74 74 3cw cuc 74 74 75 3cw 3cw 3cw 3cw 74 74 3cw 74 74 74 74 3cw 3cw 74 74 74 74 3cw 74 74 74 3cw 3cw 1,1 cnk cnk 74 3cw 3cw 74 j5s,j5s 74 j5s,j5s 74 74 j5s,j5w,78 74 74 3cw 74 74 74 j5s,j5s 74 3cw 74 74 74 iyw j9c,j9c 74 3cw 74 iyo cqo iyo",
-    "74 78 74 74 j9c cxs 75 74 74 74 74 74 74 75 sg j5s j9c cxs 3cw 74 74 74 cxs 1 74 75 75 75 75 74 75 74 74 74 74 75 74 74 74 74 75 74 74 3cw 2 74 3cw iyo 74 iyo cxs 7k 74 74 74 74 75 74 74 74 74 74 cxs cxs 74 74,74 j5s j5s 74 74 74 74 74 cxs cxs,cxs 74 74 74 74,74 74 74 3cw j5s j5w 78 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 1,74 74 74 3cw 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 3cw",
-    "74 74 74 74 3cw 3cw 74 g,g 74,74 74 74 74,74 74 74 74,74 74 74 3cw 74 74 75 74 3cw 74 3cw j5s 3cw cxs j9c,cxs 74 74 cxs g3k,j9c 74 74 74 74 75 74 74 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74 3cw 74 74 j5s cu8 74 74 74 j5s 75,75 74 74 74 74 74 74 74 74 cnk 74 74 3cw 74 3cw 74 74 74 3cw cxs 74 1 cu8 cu8,74 g3k,cxs 74 3cw,3cw,74 76 74 74 74 74 74 74 74 74 74 74,74 74 74 3cw 3cw 74 3cw 74 74 3cw 74 74 74 74 74 74 74 74 3cw cxs 74,3cw 3cw 74,7c 3cw 3cw 3cw 74 74 74",
-    "74 74 74 74,74 74 74 74 74 74 cnk cnk cnk cnk cnk cnk cnk 74 74 74 78 74 74 74 74 3cw 74,1,3cw 74 74 iyo,iyo,iyo,iyo iyo iyo cn4 74 74 74 74 74 74 74 74 74 74 3cw 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74,74,3cw 3cw 74,74,74,3cw 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 j5s,mbk,mbk,74 3cw 74 74 74 74 3cw 74,74,74 1kw 74 74 3cw 74 74 74 78 74 g 74,74,74,74 74 74 3cw 74 74 iyo,iyo,iyo,iyo iyo,m4g iyo 7k 2 74 74,74 74 74,74 2",
-    "cnk 74 74 74 74 74 74 74 74,74 74,74 74 74 74,74 74 78 7k 74 74,74,74,74 74 74 74,74 3cw 76,76 74 78,78,78 78,78,78 3cw 74,74 cqo g,g 74 74 74 3cw g3k cnk,cnk cqo 74 74 k 74 74 74,74,74 74 cnk 1 iyo,iyo,iyo iyo iyo,iyo,iyo 74 74 iyo,iyo cqo,cqo,fwg cqo,cqo,cn4 cqo 74 74 74 74,7c 74 74 78 74 74 g 74 74 o o g g 7k 7k 74 74 g 74 74 74 74 cxs 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74,74,74,74 74 cxs,cxs,g3k cqo,cqo,cqo 74,74 h cnk 74 74 3cw 74,74 3cw 74 cnk cnk cnk cnk 74 cnk g cnk h cu8 74 74 74 74 74 74 74 76 74 3cw",
-    "74 cxs,cxs,cxs 74 74 74 74 cxs,cxs 78,78 1 9 75 cnk cnk cnk cu8 cu8 74 7k 1 74 74 78 7c 74 74 7c 74,3cw 7c cxs 74 74 cxs,cxs,cxs,cxs 74",
+    "cnk cxs 3cw j5s j9c 74 3cw 74,74 74 74 74 74 74 74 cu8 74 74 74 3cw 3cw 74 j5s 74 3cw 74 3cw j5s,j5s 3cw 74 3cw 3cw 74 74 74 3cw 74,74 74 74 3cw 3cw 74 74 3cw 74 74 74 1 3cw 74 74 74 74 3cw 74 3cw 74 74 74 j5s g00 j5s 3cw cu8 74 74 3cw 74,3cw,74 74 74 78 74 3cw 74 3cw 74,3cw 74 3cw 74 cu8 74 3cw 74 74 3cw 3cw cxs,g3k 74 j9c j5s 74 75 74 74 74 1 3cw 3cw 75 3cw 74 j9c 74 74 cxs 74 74 74 74 74 74 74 74 74 3cw 74 75 74 74 76 cu8 74 74 j5s 74 j5s,j5s,74 74 j9c,cxs g3k",
+    "3cw 75 3cw 74 3cw 74 74 74 3cw 3cw 3cw 74 75 1 3cw 74 3cw 74 3cw 3cw 74 74 74 74,74 74 74,74 75,74 74 74 74 j9c 74 j5s 74 74 3cw 74,74 74 3cw 74 74 74 74 74 j5s 75 j5s g00 74 74 3d0 3cw 74 74 7c 3cw 74 74 j5s,j5s j5s,mbk 74 74 j5s 74 74 j5s,j5w,78 74 74 3cw cuc 74 74 75 3cw 3cw 3cw 3cw 74 74 3cw 74 74 74 74 3cw 3cw 74 74 74 74 3cw 74 74 74 3cw 3cw 1,1 cnk cnk 74 3cw 3cw 74 j5s,j5s 74 j5s,j5s 74 74 j5s,j5w,78 74 74 3cw 74 74 74 j5s,j5s 74 3cw 74 74 74 iyw j9c,j9c 74 3cw 74 iyo cqo",
+    "iyo 74 78 74 74 j9c cxs 75 74 74 74 74 74 74 75 sg j5s j9c cxs 3cw 74 74 74 cxs 1 74 75 75 75 75 74 75 74 74 74 74 75 74 74 74 74 75 74 74 3cw 2 74 3cw iyo 74 iyo cxs 7k 74 74 74 74 75 74 74 74 74 74 cxs cxs 74 74,74 j5s j5s 74 74 74 74 74 cxs cxs,cxs 74 74 74 74,74 74 74 3cw j5s j5w 78 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 1,74 74 74 3cw 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74",
+    "3cw 74 74 74 74 3cw 3cw 74 g,g 74,74 74 74 74,74 74 74 74,74 74 74 3cw 74 74 75 74 3cw 74 3cw j5s 3cw cxs j9c,cxs 74 74 cxs g3k,j9c 74 74 74 74 75 74 74 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74 3cw 74 74 j5s cu8 74 74 74 j5s 75,75 74 74 74 74 74 74 74 74 cnk 74 74 3cw 74 3cw 74 74 74 3cw cxs 74 1 cu8 cu8,74 g3k,cxs 74 3cw,3cw,74 76 74 74 74 74 74 74 74 74 74 74,74 74 74 3cw 3cw 74 3cw 74 74 3cw 74 74 74 74 74 74 74 74 3cw cxs 74,3cw 3cw 74,7c 3cw 3cw 3cw 74 74",
+    "74 74 74 74 74,74 74 74,74 74 74 74 74 cnk cnk cnk cnk cnk cnk cnk 74 74 74 78 74 74 74 74 3cw 74,1,3cw 74 74 iyo,iyo,iyo,iyo iyo iyo cn4 74 74 74 74 74 74 74 74 74 74 3cw 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74,74,3cw 3cw 74,74,74,3cw 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 j5s,mbk,mbk,74 3cw 74 74 74 74 3cw 74,74,74 1kw 74 74 3cw 74 74 74 78 74 g 74,74,74,74 74 74 3cw 74 74 iyo,iyo,iyo,iyo iyo,m4g iyo 7k 2 74 74,74 74",
+    "74,74 2 cnk 74 74 74 74 74 74 74 74,74 74,74 74 74 74,74 74 78 7k 74 74,74,74,74 74 74 74,74 3cw 76,76 74 78,78,78 78,78,78 3cw 74,74 cqo g,g 74 74 74 3cw g3k cnk,cnk cqo 74 74 k 74 74 74,74,74 74 cnk 1 iyo,iyo,iyo iyo iyo,iyo,iyo 74 74 iyo,iyo cqo,cqo,fwg cqo,cqo,cn4 cqo 74 74 74 74,7c 74 74 78 74 74 g 74 74 o o g g 7k 7k 74 74 g 74 74 74 74 cxs 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74,74,74,74 74 cxs,cxs,g3k cqo,cqo,cqo 74,74 h cnk 74 74 3cw 74,74 3cw 74 cnk cnk cnk cnk 74 cnk g cnk h cu8 74 74 74 74 74 74 74 76",
+    "74 3cw 74 cxs,cxs,cxs 74 74 74 74 cxs,cxs 78,78 1 9 75 cnk cnk cnk cu8 cu8 74 7k 1 74 74 78 7c 74 74 7c 74,3cw 7c cxs 74 74 cxs,cxs,cxs,cxs",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 25 of 173, from "canol". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 25 of 173, from "cannot p". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "cannot possibly\tどうして|しょせん|とうてい",
+    "cannot put\tかなわない",
+    "cannot recover\tうちのめす",
+    "cannot retracted\tいいがかり",
+    "cannot seen\tめかくし",
+    "cannot stand\tかなわない",
+    "cannot swim\tとっくり|とくり",
+    "cannot take\tいいがかり",
+    "cannula\tカニューレ",
+    "canoe\tカヌー|カナディアンカヌー|カナディアン・カヌー|ペーロン|りゅうしゅう|くりふね|くりぶね|まるきぶね|ピローグ|そらとぶカヌー",
+    "canoeing\tカヌーきょうぎ|カヌーイング|カヌイング|ジェーストローク|シーストローク|ひきストローク|ワイルドウォーター|ワイルドウオーター|シー・ストローク|ワイルド・ウォーター",
+    "canoeist\tカヌーイスト|カヌイスト",
     "canola\tキャノーラ|カノーラ|キャノーラゆ|キャノーラあぶら",
     "canon\tカノン|キャノン|ついふくきょく|せいてん|キヤノン|たいてん|がいてん|げてん|きょうかいほう|だいぞうきょう|カノンほう|チベットだいぞうきょう|げでん",
     "canonical\tせいじゅん|きじゅんけいしき|せいじゅんけいしき|せいじゅんりょうしか|せいじゅんこうかんかんけい",
@@ -594,7 +606,7 @@ export const PIECE: WordsPiece = {
     "carriage return\tふっき",
     "carriages\tりょう|げんしゃ|たてば",
     "carriages e\tりょう",
-    "carriageway\tしゃどう|ほんせん|くがせん",
+    "carriageway\tしゃどう|ほんせん|くかくせん",
     "carriageway expressway\tほんせん",
     "carried\tくりあがる|しょしゅう|ながれる|てってい|マニュアル|たいがい|かわながれ|ないしょく|ひがさ|とうすい|くりこし|じがい|わるのり|きょうやく|しゃくじょう|ちょうしにのる|けんあん|つりこまれる|ずにのる|セカンドバッグ",
     "carried away\tたいがい|かわながれ|とうすい",
@@ -660,14 +672,5 @@ export const PIECE: WordsPiece = {
     "cars despatching\tはいしゃ",
     "carson\tちんもくのはる",
     "cart\tやたい|カート|にぐるま|あとおし|ゴーカート|ショッピングカート|ショッピング・カート|ほんまつてんとう|ばりき|よこぐるま|プッシュカート|プッシュ・カート|リリーフカー|リリーフ・カー|ばしゃうま|ながえ|ゴルフカート|ゴルフ・カート|こぐるま|ろしゃ",
-    "cart before\tほんまつてんとう",
-    "cart esp\tやたい",
-    "cart etc\tあとおし",
-    "cart side\tよこぐるま",
-    "carta\tだいけんしょう|マグナカルタ|マグナ・カルタ",
-    "cartage\tうんそうりょう",
-    "carte\tアラカルト|ア・ラ・カルト|いっぴんりょうり|はくしいにん",
-    "cartel\tカルテル|きぎょうれんごう|やみカルテル|かかくカルテル|こくさいカルテル|まやくそしき|ふきょうカルテル|まやくカルテル",
-    "cartesian\tちょっこうざひょう|デカルトざひょう|カルテジアンげきじょう",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 43 of 70, from "気に食". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 43 of 70, from "気のう". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,8 +9,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "気に食わない\tきにくわない",
-    "気のいい\tきのいい",
     "気のう\tきのう",
     "気のきいた\tきのきいた",
     "気のきく\tきのきく",
@@ -1169,6 +1167,7 @@ export const PIECE: WordsPiece = {
     "水車小屋\tすいしゃごや",
     "水軍\tすいぐん",
     "水辺\tみずべ|すいへん",
+    "水通し\tみずとおし",
     "水遁\tすいとん",
     "水遁の術\tすいとんのじゅつ",
     "水遊び\tみずあそび",
@@ -1538,7 +1537,7 @@ export const PIECE: WordsPiece = {
     "求愛行動\tきゅうあいこうどう",
     "求愛誇示\tきゅうあいこじ",
     "求愛鳴き\tきゅうあいなき",
-    "求核剤\tきゅうがくざい",
+    "求核剤\tきゅうかくざい",
     "求法者\tぐほうしゃ",
     "求知心\tきゅうちしん",
     "求積\tきゅうせき",
@@ -3155,5 +3154,6 @@ export const PIECE: WordsPiece = {
     "泣き\tなき",
     "泣きしきる\tなきしきる",
     "泣きじゃくる\tなきじゃくる",
+    "泣きすがる\tなきすがる",
   ],
 };

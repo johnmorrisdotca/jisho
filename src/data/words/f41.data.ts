@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 42 of 70, from "櫛の歯が欠". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 42 of 70, from "櫛匣". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,8 +9,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "櫛の歯が欠けたよう\tくしのはがかけたよう",
-    "櫛切り\tくしぎり",
     "櫛匣\tくしばこ",
     "櫛型\tくしがた",
     "櫛形\tくしがた",
@@ -3218,7 +3216,6 @@ export const PIECE: WordsPiece = {
     "気にかかる\tきにかかる",
     "気にかける\tきにかける",
     "気にくわない\tきにくわない",
-    "気にさわる\tきにさわる",
     "気にしない\tきにしない",
     "気にしないで\tきにしないで",
     "気にする\tきにする",
@@ -3243,6 +3240,9 @@ export const PIECE: WordsPiece = {
     "気に染む\tきにそむ",
     "気に留める\tきにとめる",
     "気に病む\tきにやむ",
+    "気に触る\tきにさわる",
     "気に障る\tきにさわる",
+    "気に食わない\tきにくわない",
+    "気のいい\tきのいい",
   ],
 };

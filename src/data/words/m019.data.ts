@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 20 of 173, from "bodhi ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 20 of 173, from "boco". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "bocourti\tバサ",
+    "boddhisatva\tしゃり|さり",
+    "bode's\tボーデのほうそく",
+    "bodhi\tぼだい|どうじょう|ぼだいじゅ|ボダイジュ|ぼだいどうじょう|じょうどうえ",
     "bodhi tree\tぼだいじゅ|ボダイジュ|どうじょう",
     "bodhidharma\tだるま|ダルマ|ぼだいだるま|だるまき|そしせいらい|そしぜん|めんぺきくねん|だるまさんがころんだ",
     "bodhisattva\tぼさつ|ぼだいさった|ぼさち|ふげん|にっこう|かんのん|こうみょう|こうめい|だいし|じぞう|ごんげ|みろく|じげん|じがん|かんのんさま|かんじざい|かんぜおん|こくうぞう|こんごうさった|ごほんぞん",
@@ -450,7 +454,7 @@ export const PIECE: WordsPiece = {
     "borazine\tボラジン",
     "bordeaux\tボルドー|ボルドーえき",
     "borden\tレディボーデン",
-    "border\tこっきょう|くにざかい|さかい|きょう|ボーダー|わく|きょうかい|せっする|かきね|みずぎわ|こくさいてき|えっきょう|へんきょう|ボーダーライン|ボーダー・ライン|いちもんじ|そとわく|じざかい|ちきょう|ふちどる",
+    "border\tこっきょう|くにざかい|さかい|きょう|ボーダー|わく|きょうかい|せっする|かきね|みずぎわ|こくさいてき|えっきょう|へんきょう|ボーダーライン|ボーダー・ライン|いちもんじ|じざかい|ちきょう|ふちどる|こっきょうせん",
     "border between\tこっきょう|くにざかい",
     "border curtain\tいちもんじ",
     "border district\tへんきょう",
@@ -692,7 +696,5 @@ export const PIECE: WordsPiece = {
     "boundary fence\tしょうへき",
     "boundary scope\tいがい",
     "bounded\tゆうかい|スンニトライアングル|スンニ・トライアングル|きょうかいないオブジェクトしゅうごう",
-    "bounding\tスキップ|きょうかいりろん",
-    "boundless\tかぎりない|きりがない|キリがない|ゆうゆう|きわまりない|はてしない|そこぬけ|むへん|こうだいむへん|びょうびょう|ゆうきどうどう|ひょうびょう|びょう",
   ],
 };

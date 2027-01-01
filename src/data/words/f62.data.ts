@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 63 of 70, from "車輪窓". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 63 of 70, from "車輪止". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "車輪止\tしゃりんどめ",
+    "車輪止め\tしゃりんどめ",
+    "車輪石\tしゃりんせき",
     "車輪窓\tしゃりんまど",
     "車轄\tしゃかつ",
     "車速\tしゃそく",
@@ -3215,9 +3218,5 @@ export const PIECE: WordsPiece = {
     "通気性\tつうきせい",
     "通気管\tつうきかん",
     "通水\tつうすい",
-    "通流\tつうりゅう",
-    "通牒\tつうちょう",
-    "通物\tとおりもの",
-    "通特\tつうとく",
   ],
 };

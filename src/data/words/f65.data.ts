@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 66 of 70, from "銀塩". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 66 of 70, from "銀古". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "銀古美\tぎんふるび",
+    "銀合歓\tぎんねむ",
+    "銀名\tギニア",
+    "銀器\tぎんき",
+    "銀地\tぎんじ",
+    "銀坑\tぎんこう",
+    "銀塊\tぎんかい",
     "銀塩\tぎんえん",
     "銀塩カメラ\tぎんえんカメラ",
     "銀塩写真\tぎんえんしゃしん",
@@ -3219,9 +3226,5 @@ export const PIECE: WordsPiece = {
     "限界\tげんかい",
     "限界ゲージ\tげんかいゲージ",
     "限界分析\tげんかいぶんせき",
-    "限界利潤\tげんかいりじゅん",
-    "限界利益\tげんかいりえき",
-    "限界効用\tげんかいこうよう",
-    "限界効用均等の法則\tげんかいこうようきんとうのほうそく",
   ],
 };

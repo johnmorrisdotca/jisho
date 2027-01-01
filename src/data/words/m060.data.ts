@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 61 of 173, from "forei". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 61 of 173, from "foregroundi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "foregrounding\tぜんけいか",
+    "forehand\tフォアハンド|フォア",
+    "forehead\tひたい|おでこ|ぜんがく|ぜんがくぶ|まっこう|カチューシャ|ひいでる|たんこぶ|タンコブ|すりあげびたい|はげあがる|ひたいつき|ぬかずく|ぬかづく|むこうきず|こうとう|でこピン|でこぴん|デコピン|さかやき",
+    "forehead eyebrows\tひいでる",
     "foreign\tかいがい|がいらい|たいがい|ようしき|なんばん|がいこくさん|フォーリン|フォリン|がいこく|がいこくじん|がいしょう|がいむしょう|ぼうえき|こうえん|かわせ|がいむ|ないがい|がいか|たこく|ちゅうにち",
     "foreign affairs\tがいむ|がいむしょう",
     "foreign ambassador\tちゅうにち",
@@ -220,7 +224,7 @@ export const PIECE: WordsPiece = {
     "formalism\tけいしきしゅぎ|フォルマリズム|こうしきしゅぎ|けいしきろん|フォーマリズム|フォルマリスム|ロシアフォルマリズム|ロシア・フォルマリズム",
     "formalisms\tたんいつかにもとづくけいしきか",
     "formalities\tふむ|きょれい|かくしきばる|じょくれい|えっそ|おっそ|てつづきをへる|しゅっこくてつづき|かたいことはいいっこなし",
-    "formality\tかくしき|きゃくしき|けいしき|ぎれい|ていしき|じょうしき|きりこうじょう|こっきふくれい",
+    "formality\tかくしき|きゃくしき|けいしき|ぎれい|けいしきてき|ていしき|じょうしき|きりこうじょう|こっきふくれい",
     "formalization\tけいしきか",
     "formalize\tぎしきばる",
     "formally\tあらためて|あらためる|よれい|ほんれい",
@@ -229,7 +233,7 @@ export const PIECE: WordsPiece = {
     "format e\tかきかた|ていさい|たいさい",
     "format esp\tぶんこ",
     "format etc\tサポート",
-    "formation\tせいりつ|けっせい|けいせい|フォーメーション|へんたい|そしき|へんせい|こうせい|たんじょう|せいせい|ばんて|そかく|けっとう|ちそう|そなえ|ふじん|みっしゅう|じんよう|じん|さお",
+    "formation\tせいりつ|けっせい|けいせい|フォーメーション|へんたい|へんせい|こうせい|たんじょう|せいせい|ぐんけい|ばんて|そかく|けっとう|ちそう|そなえ|ふじん|みっしゅう|じんよう|じん|さお",
     "formation cabinet\tそかく",
     "formation dew\tけつろ",
     "formation e\tへんたい",
@@ -664,9 +668,5 @@ export const PIECE: WordsPiece = {
     "freckled\tイレズミニザ",
     "freddie\tフレディ・マック|フレディマック",
     "free\tむりょう|フリー|じゆうじざい|むしょう|ただ|タダ|かんさん|フリーダム|あく|ずいい|ゆうりょう|こんせん|ほうし|あき|ひま|ヒマ|こうどく|じゆうけいざい|ぬけだす|しゅつにゅう",
-    "free agent\tフリーエージェント|フリー・エージェント",
-    "free all\tこんせん|らんせん",
-    "free associations\tしゅつにゅう",
-    "free charge\tただ|タダ|むりょう|むしょう|フリー",
   ],
 };

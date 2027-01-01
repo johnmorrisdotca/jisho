@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 32 of 220, from "0syey". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 32 of 220, from "0syai". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0syai\t焦点\tしょうてん\tn¦¦focus¦focal point\tn¦¦focus (of attention, a discussion, etc.)¦point at issue¦central point\tn¦geom¦focus",
+    "0syas\t焦熱地獄\tしょうねつじごく\tn¦yoji¦burning hell¦inferno",
+    "0syb2\t焦慮\tしょうりょ\tn,vs,vi¦¦impatience¦worry",
+    "0sybc\t照らす\tてらす\tv5s,vt¦¦to shine on¦to illuminate\tv5s,vt¦¦to compare (with)¦to refer to",
+    "0sybm\t照り返す\tてりかえす\tv5s,vi¦¦to reflect¦to throw back light",
+    "0sybw\t照る\tてる\tv5r,vi¦¦to shine\tv5r,vi¦¦to look slightly upward (of a noh mask; indicating joy, etc.)¦曇る・くもる・4¦from 面照る",
+    "0syc6\tてるてる坊主|照る照る坊主|照照坊主~sK|照々坊主~sK\tてるてるぼうず\tn¦¦paper doll to which children pray for fine weather (usu. white, and shaped like a Buddhist priest)",
+    "0sycg\t照れる\tてれる\tv1,vi¦¦to be shy¦to be bashful¦to feel awkward¦to feel embarrassed",
+    "0sycq\t照れ屋|テレ屋\tてれや\tn,adj-na¦¦very shy person¦bashful person",
+    "0syd0\t照れくさい|照れ臭い\tてれくさい\tadj-i¦¦embarrassing¦awkward",
+    "0syda\t照会\tしょうかい\tn,vs,vt¦¦inquiry¦query¦enquiry¦referral (e.g. to a doctor or court)\tn,vs,vt¦comp¦query (of a database)¦クエリ",
+    "0sydk\t照合\tしょうごう\tn,vs,vt¦¦check (against)¦collation (with)¦comparison¦verification",
+    "0sydu\t照射\tしょうしゃ\tn,vs,vt,vi¦¦irradiation¦radiation¦beaming\tn,vs,vt,vi¦¦exposure (to light)¦illumination",
+    "0sye4\t照射処理\tしょうしゃしょり\tn¦¦lighting",
+    "0syee\t照射法\tしょうしゃほう\tn¦¦irradiation",
+    "0syeo\t照準\tしょうじゅん\tn¦¦sight (e.g. of a gun)¦aim¦alignment",
     "0syey\t照度\tしょうど\tn¦¦(intensity of) illumination¦illuminance",
     "0syf8\t照りつける|照り付ける|照付ける~sK\tてりつける\tv1,vi¦¦to blaze down on¦to beat down on¦to shine down upon",
     "0syfi\t照明\tしょうめい\tn,vs,vt¦¦illumination¦lighting",
@@ -653,7 +669,7 @@ export const PIECE: WordsPiece = {
     "0t3k8\t色鉛筆|色えんぴつ~sK\tいろえんぴつ\tn¦¦colored pencil¦coloured pencil",
     "0t3ki\t色眼鏡\tいろめがね\tn¦¦coloured glasses¦tinted glasses¦sunglasses\tn¦¦biased view¦preconceived view¦色眼鏡で見る",
     "0t3ks\t色眼鏡で見る|色めがねで見る\tいろめがねでみる\texp,v1¦id¦to look at from a biased viewpoint¦to look at with a prejudiced eye",
-    "0t3l2\t色気\tいろけ\tn¦¦colouring¦coloring¦shade of colour (color)¦色合い・1\tn¦¦charm¦elegance¦romance¦graciousness¦4\tn¦¦feminine presence¦5\tn¦¦desire¦interest¦ambition¦inclination¦6",
+    "0t3l2\t色気\tいろけ\tn¦¦coloring¦shade of color¦色合い・1\tn¦¦charm¦elegance¦romance¦graciousness¦4\tn¦¦feminine presence¦5\tn¦¦desire¦interest¦ambition¦inclination¦6",
     "0t3lm\t色よい|色好い|色良い\tいろよい\tadj-i¦¦favorable¦favourable¦friendly¦encouraging¦usu. used prenominally\tadj-i¦¦vividly colored¦vividly coloured",
     "0t3lw\t色香\tいろか\tn¦¦loveliness¦charm¦allure¦beauty\tn¦¦colour and scent¦color and scent",
     "0t3m6\t色合い|色合\tいろあい|いろあわい~ok\tn¦¦colouring¦coloring¦shade (of colour)¦hue¦tone¦tinge¦tint\tn¦¦flavour¦nuance¦feel¦sense¦look",
@@ -897,26 +913,5 @@ export const PIECE: WordsPiece = {
     "0t5i8\t寝食\tしんしょく\tn,vs¦¦bed and food¦eating and sleeping",
     "0t5ii\t寝食い\tねぐい\tn¦¦living in idleness",
     "0t5is\t寝静まる\tねしずまる\tv5r,vi¦¦to fall asleep",
-    "0t5j2\t寝息\tねいき\tn¦¦breathing of a sleeping person",
-    "0t5jc\t寝損なう|寝損う~io\tねそこなう\tv5u¦¦to miss a chance to sleep¦to be wakeful",
-    "0t5jm\t寝袋\tねぶくろ\tn¦¦sleeping bag",
-    "0t5jw\t寝台券\tしんだいけん\tn¦¦ticket (sleeping car)",
-    "0t5k6\t寝台車\tしんだいしゃ\tn¦¦sleeping car¦sleeper",
-    "0t5kg\t寝台虫\tしんだいむし\tn¦¦bedbug",
-    "0t5kq\t寝直す|寝なおす\tねなおす\tv5s¦¦to go back to bed",
-    "0t5l0\t寝道具\tねどうぐ\tn¦¦bedding",
-    "0t5la\t寝不足\tねぶそく\tadj-na,n¦¦lack of sleep¦insufficient sleep",
-    "0t5lk\t寝付く|寝つく~sK\tねつく\tv5k,vi¦¦to go to bed¦to go to sleep¦to fall asleep\tv5k,vi¦¦to be laid up (with a cold)¦to be ill in bed",
-    "0t5m4\t寝物語\tねものがたり\tn¦¦pillow talk¦conversation in bed\tn¦¦bedtime story",
-    "0t5me\t寝返る\tねがえる\tv5r,vi¦¦to change sides¦to double-cross¦to betray\tv5r,vi¦¦to roll over (in bed)¦to turn over",
-    "0t5mo\t寝坊|寐坊~sK\tねぼう\tn,vs,vi,adj-na,adj-no¦¦sleeping in late¦oversleeping\tn¦¦late riser¦sleepyhead",
-    "0t5my\t寝様\tねざま\tn¦¦sleeping posture",
-    "0t5n8\t寝乱れ髪\tねみだれがみ\tn¦¦hair messed up in sleep",
-    "0t5ni\t寝淋しい\tねさびしい\texp¦¦missing a sleeping companion",
-    "0t5ns\t審議\tしんぎ\tn,vs,vt¦¦deliberation¦discussion¦consideration",
-    "0t5o2\t審議会\tしんぎかい\tn¦¦council (deliberative, consultative)¦commission of inquiry (enquiry)",
-    "0t5oc\t審査\tしんさ\tn,vs,vt¦¦judging¦inspection¦examination¦investigation¦review",
-    "0t5om\t審査員\tしんさいん\tn¦¦examiner¦judge",
-    "0t5ow\t審査官\tしんさかん\tn¦¦examiner (e.g. patent examiner)",
   ],
 };

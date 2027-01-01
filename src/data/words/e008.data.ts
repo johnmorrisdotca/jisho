@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 9 of 220, from "0ni". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 9 of 220, from "0nhx". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0nhxc\t\tハレーション\tn¦¦halation (i.e. in photography, a halo-effect when additional light leaks out around the subject)",
+    "0nhxw\t\tハレルヤ|アレルヤ\tint¦Christn¦hallelujah",
+    "0nhy6\t\tハロー\tint¦¦hello",
+    "0nhyg\t\tハロウィン|ハロウィーン|ハローウィン~sk|ハローウィーン~sk\tn¦¦Halloween",
+    "0nhyq\t\tハロゲン\tn,adj-no¦¦halogen",
+    "0nhza\t\tハロン\tn¦¦halon",
+    "0nhzk\t布哇~ateji,rK\tハワイ\tn¦uk¦Hawaii¦Hawai'i",
+    "0nhzu\t\tハワイアンギター|ハワイアン・ギター\tn¦¦Hawaiian guitar¦steel guitar¦スチールギター",
     "0ni04\t\tハンカチ|ハンケチ~sk\tn¦abbr¦handkerchief¦ハンカチーフ",
     "0ni09\t\tハンカチーフ|ハンケチーフ~sk\tn¦¦handkerchief¦ハンカチ",
     "0ni0e\t\tハンガー\tn¦¦(coat) hanger",
@@ -617,7 +625,7 @@ export const PIECE: WordsPiece = {
     "0nn54\t\tパワフル\tadj-na,n¦¦powerful",
     "0nn5e\t\tパン\tn¦¦bread¦(sweet) pastry¦originally written 麺麭 or 麪包¦por~pão\tn¦¦staff of life¦one's bread",
     "0nn5o\t\tパンアメリカニズム\tn¦¦Pan-Americanism",
-    "0nn5y\t\tパンク\tn,vs,vi¦¦puncture¦flat tyre (tire)¦blowout\tn,vs,vi¦¦bursting¦overflowing¦being jammed (e.g. phone lines)¦reaching breaking point¦collapse¦breakdown¦going bankrupt",
+    "0nn5y\t\tパンク\tn,vs,vi¦¦puncture¦flat tire¦blowout\tn,vs,vi¦¦bursting¦overflowing¦being jammed (e.g. phone lines)¦reaching breaking point¦collapse¦breakdown¦going bankrupt",
     "0nn68\t\tパンクチュアル\tadj-na¦¦punctual",
     "0nn6i\t\tパンクチュエーション\tn¦¦punctuation",
     "0nn6s\t\tパンクロック|パンク・ロック\tn¦¦punk rock",
@@ -794,7 +802,7 @@ export const PIECE: WordsPiece = {
     "0noo4\t\tビジュアルランゲージ|ビジュアル・ランゲージ\tn¦¦visual language",
     "0nooe\t\tビジョン|ヴィジョン\tn¦¦vision (of the future)¦foresight¦prospect\tn¦¦large display screen\tn¦¦imagination¦insight\tn¦¦(sense of) sight¦eyesight¦vision\tn¦¦phantom¦vision¦illusion",
     "0nooo\t\tビス\tn¦¦screw¦fre~vis",
-    "0nooy\t\tビスク\tn¦¦bisque¦fre~",
+    "0nooy\t\tビスク\tn¦food¦bisque¦fre~\tn¦¦bisque (pottery)",
     "0nop8\t\tビスケット\tn¦¦cookie¦biscuit",
     "0nopi\t\tビスコース\tn¦¦viscose",
     "0nops\t\tビスタカー|ビスタ・カー\tn¦tradem¦vista car¦double-decker observation car operated by Kintetsu Railway",
@@ -1208,15 +1216,5 @@ export const PIECE: WordsPiece = {
     "0ns86\t\tフェアリーテール\tn¦¦fairy-tale",
     "0ns8g\t\tフェアリーランド\tn¦¦fairyland",
     "0ns8q\t\tフェイク|フェーク\tn,vs¦¦fake\tn¦music¦improvisation (in jazz music, singing, etc.)¦ad-lib¦vocal run¦vocal riff\tn¦sports¦feint (in American football)",
-    "0ns90\t\tフェイシャル\tn¦¦facial",
-    "0ns9a\t\tフェイス|フェース\tn¦¦face",
-    "0nsa4\t\tフェイダー\tn¦¦fader",
-    "0nsae\t\tフェイリュア\tn¦¦failure",
-    "0nsao\t\tフェイル|フェール\tn¦¦failure¦eng~fail",
-    "0nsay\t\tフェイルセーフ|フェールセーフ\tn¦¦fail-safe¦failsafe",
-    "0nsb8\t\tフェイント\tn¦¦feint",
-    "0nsbi\t\tフェザー|フェザ~ik\tn¦¦feather",
-    "0nsbs\t\tフェザーカット\tn¦¦feathercut",
-    "0nsc2\t\tフェザープレーン|フェザー・プレーン\tn¦¦ultralight model plane for indoor use¦engw~feather plane",
   ],
 };

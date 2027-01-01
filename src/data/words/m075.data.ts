@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 76 of 173, from "icec". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 76 of 173, from "ice l". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ice lolly\tアイス",
+    "ice partially\tゆるむ",
+    "ice pick\tピック",
+    "ice pillar\tひょうちゅう",
+    "ice pond\tはる",
+    "ice pop\tアイス",
+    "ice rink\tスケートリンク|スケート・リンク",
+    "ice room\tひむろ|ひょうしつ",
+    "ice skating\tスケートリンク|スケート・リンク",
+    "ice surface\tぎんばん",
+    "ice usually\tこおり|かきごおり|こおりみず|こおりすい",
+    "ice water\tこおりみず",
+    "iceberg\tひょうざん|アイスバーグ|ひょうざんのいっかく|たまレタス",
+    "iceblink\tひょうえい",
+    "icebox\tアイスボックス|アイスバックス|こおりばこ",
+    "icebreaker\tさいひょうせん|アイスブレーカー|アイスブレイカー|さいひょうかん|アイスブレイク|アイスブレーク|アイスブレーキング|アイスブレイキング|アイス・ブレイク|アイス・ブレーク",
     "icecream\tレディボーデン|スジャータ",
     "iced\tアイス|アイスコーヒー|アイス・コーヒー|アイスティ|アイスティー|アイス・ティ|アイス・ティー|アイコ|ホットコーヒー|ホット・コーヒー|れいコー|フラペチーノ|アイスウォーター|アイス・ウォーター|コールコーヒー|コール・コーヒー|ひやしコーヒー",
     "iced coffee\tアイスコーヒー|アイス・コーヒー|アイス",
@@ -631,21 +647,5 @@ export const PIECE: WordsPiece = {
     "imperial reign\tきみがよ",
     "imperial residence\tこうきょ|みかど|ごもん|ごしょ",
     "imperial rule\tおうせい|おうせいふっこ",
-    "imperial shinto\tじんぐう",
-    "imperial throne\tこうい",
-    "imperial tomb\tりょうぼ|みやま",
-    "imperial university\tだいがく",
-    "imperial villa\tりきゅう|ごようてい",
-    "imperial visit\tぎょうき|みゆき|ごうき|ごこう",
-    "imperialis\tアマシイラ|あましいら",
-    "imperialisation\tこうみんかせいさく",
-    "imperialism\tていこくしゅぎ|ていせい|インペリアリズム|はんていこくしゅぎ|はんてい|ぶんかていこくしゅぎ|にってい|じゆうぼうえきていこくしゅぎ",
-    "imperialist\tていこくしゅぎしゃ|こうみんとう|はんていこくしゅぎしゃ|ごしうんどう",
-    "imperialist party\tこうみんとう",
-    "imperialistic\tていこくしゅぎてき",
-    "imperialists\tそんのうとう",
-    "imperialization\tこうみんかせいさく",
-    "imperially\tちょくせんしゅう",
-    "imperious\tはないきがあらい|はないきのあらい",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 46 of 220, from "0w0m". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 46 of 220, from "0w0g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,28 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0w0g2\t不宣\tふせん\texp¦¦I'll write again soon¦more anon¦sincerely yours¦yours truly¦不尽¦closure for a letter, etc.",
+    "0w0gc\t不戦\tふせん\tn,adj-no¦¦war renunciation¦anti-war\tn,adj-no¦sumo¦bout cancelled due to absence of one of the wrestlers",
+    "0w0gm\t不戦勝\tふせんしょう\tn¦¦win by default¦walkover",
+    "0w0gw\t不鮮明\tふせんめい\tn¦¦blur\tadj-na¦¦blurred¦indistinct",
+    "0w0h6\t不善\tふぜん\tn¦¦evil¦sin¦vice¦mischief",
+    "0w0hg\t不善感\tふぜんかん\tn¦¦negative reaction¦unsuccessful vaccination",
+    "0w0hq\t不全\tふぜん\tadj-na,adj-no,n¦¦partial¦incomplete¦imperfect",
+    "0w0i0\t不相応\tふそうおう\tadj-na,n¦¦unsuited¦inappropriate¦improper¦undeserved",
+    "0w0ia\t不側不離\tふそくふり\tn¦¦close relationship",
+    "0w0ik\t不即不離\tふそくふり\tn¦yoji¦neutral¦noncommittal",
+    "0w0iu\t不束\tふつつか\tadj-na¦uk¦inexperienced¦incompetent¦inept¦incapable¦careless",
+    "0w0j4\t不束者|ふつつか者\tふつつかもの\tn¦hum¦inexperienced person¦incompetent person¦ignoramus",
+    "0w0je\t不測\tふそく\tn,adj-no¦¦unexpected¦unforeseen¦accidental",
+    "0w0jo\t不足\tふそく\tn,vs,vi,adj-na¦¦insufficiency¦deficiency¦shortage¦lack¦scarcity¦deficit\tn,adj-na¦¦dissatisfaction¦discontent¦complaint",
+    "0w0jy\t不足勝\tふそくがち\tn¦¦needy circumstances",
+    "0w0k8\t不足前\tたらずまえ\tn¦¦deficit¦shortage",
+    "0w0ki\t不遜\tふそん\tadj-na,n¦¦haughty¦arrogant¦insolent¦presumptuous",
+    "0w0ks\t不体裁\tふていさい\tadj-na,n¦¦bad form or manners¦indecency¦impropriety",
+    "0w0l2\t不退\tふたい\tn¦¦determination",
+    "0w0lc\t不退転\tふたいてん\tn¦¦determination¦conviction",
+    "0w0lm\t不達\tふたつ\tn¦¦nondelivery",
+    "0w0lw\t不断\tふだん\tadj-no,adj-na,n¦¦constant¦persistent¦unremitting¦ceaseless\tn,adj-na¦¦indecisiveness\tadj-no,n,adv¦¦usual¦normal¦everyday¦habitual¦ordinary¦普段・1¦now written as 普段",
     "0w0m6\t不知|不智\tふち\tn¦¦being unknown¦not knowing¦不知\tn¦¦ignorance¦foolishness",
     "0w0mg\t不着\tふちゃく\tn¦¦nonarrival¦nondelivery",
     "0w0mq\t不仲\tふなか\tn,adj-no,adj-na¦¦discord¦(on) bad terms (with)",
@@ -954,29 +976,5 @@ export const PIECE: WordsPiece = {
     "0w85u\t分冊\tぶんさつ\tn,vs,vt¦¦separate volume¦fascicle¦fascicule",
     "0w864\t分散\tぶんさん\tn,vs,vt,vi¦¦dispersion¦breakup¦scattering¦decentralization¦decentralisation¦distribution\tn,vs,vt,vi¦stat¦variance\tn,vs,vt,vi¦chem,physics¦dispersion",
     "0w86e\t分散型\tぶんさんがた\tn,adj-no¦¦distribution¦dispersion",
-    "0w86o\t分散処理\tぶんさんしょり\tn¦comp¦distributed processing¦decentralized processing",
-    "0w86y\t分散投資\tぶんさんとうし\tn¦¦diversified investment",
-    "0w878\t分餐\tぶんさん\tn,vs¦¦distribution (of bread and wine during Communion)",
-    "0w87i\t分子\tぶんし\tn¦chem¦molecule\tn¦math¦numerator\tn¦¦element (of a group)¦member\tn¦¦particle¦微分子",
-    "0w87s\t分子間力\tぶんしかんりょく\tn¦¦intermolecular forces",
-    "0w882\t分子説\tぶんしせつ\tn¦¦molecular theory",
-    "0w88c\t分子量\tぶんしりょう\tn¦chem¦molecular weight",
-    "0w88m\t分詞\tぶんし\tn¦gramm¦participle",
-    "0w88w\t分室\tぶんしつ\tn¦¦detached office¦annex",
-    "0w896\t分社\tぶんしゃ\tn,vs¦¦branch shrine\tn,vs¦¦corporate spin-off¦split-off business",
-    "0w89g\t分周\tぶんしゅう\tn¦¦division",
-    "0w89q\t分周回路\tぶんしゅうかいろ\tn¦comp¦clock division circuit",
-    "0w8a0\t分宿\tぶんしゅく\tn,vs,vi¦¦billeting",
-    "0w8aa\t分署\tぶんしょ\tn¦¦substation¦branch office",
-    "0w8ak\t分掌\tぶんしょう\tn,vs,vt¦¦division of duties¦taking charge of (one's allotted duty)¦handling one's share of (the work)¦sharing (duties)",
-    "0w8au\t分乗\tぶんじょう\tn,vs,vi¦¦riding separately",
-    "0w8b4\t分譲\tぶんじょう\tn,vs,vt¦¦selling (real-estate) lots",
-    "0w8be\t分譲地\tぶんじょうち\tn¦¦lots for sale",
-    "0w8bo\t分食|分蝕\tぶんしょく\tn¦astron¦partial eclipse",
-    "0w8by\t分身\tぶんしん|ふんじん~ok\tn¦¦other self¦alter ego¦part of oneself (in someone or something else)¦representation of oneself¦clone\tvs,vi¦¦to be split off (of a part of oneself)¦to clone oneself¦to divide (of an entity)¦esp. in fiction\tn¦Buddh¦incarnations of Buddha",
-    "0w8c8\t分進\tぶんしん\tn,vs¦¦dividing and advancing",
-    "0w8ci\t分針\tふんしん\tn¦¦minute hand",
-    "0w8cs\t分水界\tぶんすいかい\tn¦¦watershed¦divide",
-    "0w8d2\t分水山脈\tぶんすいさんみゃく\tn¦¦watershed¦divide",
   ],
 };

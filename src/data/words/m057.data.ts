@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 58 of 173, from "feudal ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 58 of 173, from "fetl". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "fetlock\tきゅうせつ",
+    "fetter\tしばる|ほだす",
+    "fetterbush\tいわなんてん|イワナンテン",
+    "fetters\tきずな|きづな|そくばく|あしかせ|きそく|きはん|こくしつ|あしがせ",
+    "fettuccine\tフェットチーネ|フェトチーネ|フェットゥッチーネ|フェットゥチーネ|エッグパスタ|エッグ・パスタ",
+    "fetus\tたいじ|たいどう|みずこ|みずご|おろす|たいい|とうい|したい",
+    "fetuses\tみずこじぞう",
+    "feu\tポトフ|ポトフー",
+    "feud\tあらそい|こうそう|そうどう|あんとう|こつにくそうしょく|ちでちをあらう|こつにくあいはむ",
+    "feudal\tほうけんてき|かんさい|はん|だいみょう|とのさま|はんしゅ|キリシタン|かんとう|かちゅう|あんど|じんや|りょうしゅ|おうこう|きょじょう|かくはん|きゅうはん|きゅうはんしゅ|きゅうばく|みつぎ|しょこう",
     "feudal domain\tはん|かちゅう",
     "feudal era\tかんさい|かんとう",
     "feudal japan\tキリシタン",
@@ -715,11 +725,5 @@ export const PIECE: WordsPiece = {
     "fireside\tろばた|ろへん|いろりばた|ろへんだんわ|ねこいた",
     "firestorm\tかさいせんぷう|かじせんぷう",
     "firewall\tファイアウォール|ファイヤーウォール|ファイアーウォール|ぼうかへき|ファイヤウォール|ファイアウオール|ファイアーウオール|ファイヤーウオール|ファイヤウオール|ウェブアプリケーションファイアウォール|ウェブ・アプリケーション・ファイアウォール|ワフ",
-    "fireweed\tだんどぼろぎく|ダンドボロギク",
-    "firewire\tファイアワイヤ",
-    "firewood\tしば|たきぎ|たきもの|まき|わりき|おきび|しばかり|たきぎひろい|しんすいきゅうよれい|さいしん|きちん|まきざっぽう|まきざっぽ|まきざっぱ",
-    "firewood esp\tまき|たきぎ",
-    "firework\tうちあげはなび|ねずみはなび|ネズミはなび|すみだがわはなびたいかい",
-    "fireworks\tはなび|うちあげ|はなびたいかい|しかけはなび|せんこうはなび|はなびせんこう|たーまや|たーまやー|たまやー|たまや|かーぎや|かーぎやー|かぎやー|かぎや|バチバチ|ばちばち|はなびびより|てづつはなび|わりやく|てもちはなび",
   ],
 };

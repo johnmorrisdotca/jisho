@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 38 of 70, from "日本国籍". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 38 of 70, from "日本国語". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,7 +9,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "日本国籍\tにほんこくせき",
     "日本国語大辞典\tにほんこくごだいじてん",
     "日本国際問題研究所\tにっぽんこくさいもんだいけんきゅうじょ",
     "日本国際地図学会\tにっぽんこくさいちずがっかい",
@@ -2505,5 +2504,6 @@ export const PIECE: WordsPiece = {
     "時間の問題\tじかんのもんだい",
     "時間の歪み\tじかんのひずみ",
     "時間の無駄\tじかんのむだ",
+    "時間の許す限り\tじかんのゆるすかぎり",
   ],
 };

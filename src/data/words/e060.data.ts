@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 61 of 220, from "0z48i". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 61 of 220, from "0z3z". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,35 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0z3z2\t捕囚\tほしゅう\tn¦¦captivity",
+    "0z3zc\t回し者|まわし者\tまわしもの\tn¦¦spy¦secret agent¦間諜\tn¦¦shill¦stealth advertiser",
+    "0z3zm\t綿花|棉花\tめんか\tn¦¦raw cotton¦cotton wool",
+    "0z3zw\t疚しい|疾しい~rK\tやましい\tadj-i¦uk¦feeling guilty¦having a guilty conscience¦having qualms about",
+    "0z406\t連綿|聯綿~rK\tれんめん\tadj-t,adv-to¦¦unbroken¦uninterrupted¦continuous",
+    "0z40g\t高電圧\tこうでんあつ\tn¦¦high voltage¦high tension",
+    "0z40q\t星間物質\tせいかんぶっしつ\tn¦¦interstellar matter",
+    "0z410\t三脚椅子|三脚イス~sK\tさんきゃくいす\tn¦¦three-legged stool",
+    "0z41a\t座標\tざひょう\tn,adj-no¦¦coordinate¦coordinates",
+    "0z41k\t球座標\tきゅうざひょう\tn¦¦spherical coordinates",
+    "0z424\t三頭筋\tさんとうきん\tn¦¦triceps",
+    "0z42e\t面取り\tめんとり\tn¦¦chamfering¦beveling¦bevelling\tn¦¦rounding the edges (of a vegetable)¦trimming the corners",
+    "0z42o\t一結び|ひと結び\tひとむすび\tn,vs¦¦knotting",
+    "0z438\t溶きがらし\tときがらし\tn¦¦mustard paste",
+    "0z43i\t\tくつくつ\tadv,adv-to¦on-mim¦stifled (laughter)\tadv,adv-to¦on-mim¦simmering",
+    "0z43s\t土中\tどちゅう\tn¦¦in the earth¦in the ground¦underground",
+    "0z442\t黄金虫|こがね虫|金亀子\tこがねむし|コガネムシ~~~!\tn¦uk¦scarabaeid beetle\tn¦¦Mimela splendens (metallic-green scarabaeid beetle)",
+    "0z44c\t根切虫|根切り虫\tねきりむし\tn¦¦cutworm",
+    "0z44w\t筏|桴~rK\tいかだ|イカダ~~~!\tn¦uk¦raft\tn¦¦forearm guard (made of thin metal plates)\tn¦food¦skewered baby-eel kabayaki¦蒲焼",
+    "0z456\t四重唱\tしじゅうしょう\tn¦¦vocal quartet¦four-part chorus",
+    "0z45g\t五重唱\tごじゅうしょう\tn¦¦vocal quintet¦five-part chorus",
+    "0z45q\t五重奏\tごじゅうそう\tn¦music¦instrumental quintet",
+    "0z46a\t子を見ること親に如かず|子を見る事親に如かず\tこをみることおやにしかず\texp¦proverb¦the parent is the best judge of the child",
+    "0z46u\t用心するに如くはない\tようじんするにしくはない\texp,adj-i¦proverb¦caution is the best policy",
+    "0z474\t便利帳\tべんりちょう\tn¦¦(convenience) guide",
+    "0z47e\t深海魚\tしんかいぎょ\tn¦¦deep-sea fish",
+    "0z47o\t和合\tわごう\tn,vs,vi¦¦harmony¦concord¦agreement¦unity¦union",
+    "0z47y\t無私\tむし\tadj-no,adj-na,n¦¦unselfish¦selfless¦disinterested",
+    "0z488\t滅私\tめっし\tn¦¦selflessness¦being unselfish",
     "0z48i\t滅私奉公\tめっしほうこう|めっしぼうこう~ik\tn¦yoji¦selfless devotion",
     "0z48s\t濫りがましい|猥りがましい|妄りがましい\tみだりがましい\tadj-i¦uk,rare¦morally corrupt",
     "0z49c\t主神\tしゅしん\tn¦¦chief god",
@@ -895,7 +924,7 @@ export const PIECE: WordsPiece = {
     "0zbrc\t\tにゃんにゃん|ニャンニャン|にゃにゃ|ニャニャ\tint¦on-mim¦meow¦miaow\tn¦chn¦cat",
     "0zbrm\t\tぺちゃくちゃ|ペチャクチャ\tadv,vs¦on-mim¦chattering¦chit-chat¦(ladies) prattle",
     "0zbrw\t\tぴゅぴゅ\tn¦¦whistling of wind",
-    "0zbs6\t\tりんりん\tadv¦on-mim¦bell ringing (chiming)",
+    "0zbs6\t\tりんりん\tadv¦on-mim¦(bell) ringing¦chiming¦jingling¦tinkling\tadv,adv-to¦on-mim¦chirping (e.g. of bell crickets)",
     "0zbsg\t\tそらそら\tint¦¦look, look!¦there, there!¦そら・1",
     "0zbsq\t選り取り|選取り|より取り~sK\tよりどり|えりどり\tn¦uk¦picking and choosing",
     "0zbta\t\tブレス\tn,vs,vi¦¦breath¦breathing",
@@ -1045,26 +1074,5 @@ export const PIECE: WordsPiece = {
     "0zd48\t尺寸\tしゃくすん|せきすん\tn¦¦(something) tiny¦trifle",
     "0zd4i\t小才\tしょうさい|こさい\tn¦¦cleverness",
     "0zd4s\t小用\tこよう|しょうよう\tn¦¦trifling matter¦usu. こよう\tn¦¦urination¦urine",
-    "0zd52\t小路\tこうじ|しょうじ\tn¦¦lane¦alley¦大路・1",
-    "0zd5c\t国風|国振り|国ぶり\tこくふう~~国風|くにぶり\tn¦¦national customs and manners\tn¦¦provincial song or ballad\tn¦¦waka (classical Japanese poetry, as opposed to Chinese poetry)",
-    "0zd5m\t遠山\tえんざん|とおやま\tn¦¦distant mountain",
-    "0zd5w\t腹帯\tはらおび|ふくたい\tn¦¦bellyband¦腹巻き・1\tn¦¦maternity belt¦usu. ふくたい\tn¦¦(saddle) girth¦はらおび",
-    "0zd66\t腹腔\tふくくう|ふっくう|ふっこう|ふくこう\tn¦anat¦abdominal cavity",
-    "0zd6g\t名聞\tめいぶん|みょうもん\tn¦¦reputation",
-    "0zd6q\t帯鋸|帯のこ\tおびのこ\tn¦abbr¦band saw¦bandsaw¦帯鋸・おびのこぎり",
-    "0zd70\t残滓\tざんし|ざんさい\tn,adj-no¦¦remains¦dregs¦vestiges¦remnant¦residue",
-    "0zd7a\t砂袋|砂嚢\tすなぶくろ\tn¦¦sandbag\tn¦¦gizzard¦砂嚢・さのう・1",
-    "0zd7u\t山風\tさんぷう|やまかぜ\tn¦¦mountain wind",
-    "0zd84\t山家\tやまが|さんか\tn¦¦mountain villa¦chalet¦mountain cottage¦mountain retreat¦house in the mountains",
-    "0zd8e\t安息日\tあんそくび|あんそくにち|あんそくじつ\tn¦¦(Judeo-Christian) Sabbath",
-    "0zd8o\t干支\tえと~gikun|かんし\tn¦¦sexagenary cycle¦60-term cycle of 12 zodiac animals combined with 5 elements in the traditional Chinese calendar; currently used in Japan for years, historically also for days\tn¦¦12-year Chinese zodiac¦えと",
-    "0zd98\t隣村\tりんそん|となりむら\tn¦¦neighboring village¦neighbouring village",
-    "0zd9i\t利札\tりさつ|りふだ\tn¦¦(interest) coupon",
-    "0zd9s\t女気|女ケ~sK\tおんなけ\tn¦¦female presence¦女っ気・おんなっけ",
-    "0zdam\t神酒|御酒\tしんしゅ~~神酒|みき|みわ~ok\tn¦¦sacred wine¦sacred sake¦sake offered to the gods¦御神酒・1",
-    "0zdaw\t神通力\tじんつうりき|じんずうりき|じんづうりき\tn¦¦supernatural power¦divine power¦magical power",
-    "0zdb6\t神器\tじんぎ|しんき|しんぎ~ok\tn¦¦sacred treasure¦the three sacred treasures (sword, jewel, mirror)¦三種の神器・1\tn¦¦implement used in religious ceremonies",
-    "0zdbg\t４０|四十|四〇|四拾|卌\tよんじゅう|しじゅう|よそ~ok\tnum¦¦forty¦40",
-    "0zdbq\t四拍子|４拍子\tよんびょうし|しびょうし\tn¦music¦quadruple time¦four-four time¦common time\tn¦music¦the four instruments in the accompanying orchestra in noh, etc. (flute, floor drum, small hand drum, large hand drum)¦囃子・はやし|笛・ふえ・1|大鼓・おおつづみ|小鼓・こつづみ|太鼓・たいこ・1",
   ],
 };

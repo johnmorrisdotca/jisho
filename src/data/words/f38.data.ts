@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 39 of 70, from "時間の許". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 39 of 70, from "時間の遅". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,7 +9,6 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
-    "時間の許す限り\tじかんのゆるすかぎり",
     "時間の遅れ\tじかんのおくれ",
     "時間をかける\tじかんをかける",
     "時間をさく\tじかんをさく",
@@ -1274,7 +1273,6 @@ export const PIECE: WordsPiece = {
     "書き起こし\tかきおこし",
     "書き起こす\tかきおこす",
     "書き起し\tかきおこし",
-    "書き起す\tかきおこす",
     "書き足す\tかきたす",
     "書き込み\tかきこみ",
     "書き込み保護スイッチ\tかきこみほごスイッチ",
@@ -3079,5 +3077,8 @@ export const PIECE: WordsPiece = {
     "木材パルプ\tもくざいパルプ",
     "木材流送\tもくざいりゅうそう",
     "木材腐朽菌\tもくざいふきゅうきん",
+    "木村蜘蛛\tきむらぐも",
+    "木杯\tもくはい",
+    "木板\tもくはん|きいた",
   ],
 };

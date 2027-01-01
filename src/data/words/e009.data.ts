@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 10 of 220, from "0nscc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 10 of 220, from "0ns9". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ns90\t\tフェイシャル\tn¦¦facial",
+    "0ns9a\t\tフェイス|フェース\tn¦¦face",
+    "0nsa4\t\tフェイダー\tn¦¦fader",
+    "0nsae\t\tフェイリュア\tn¦¦failure",
+    "0nsao\t\tフェイル|フェール\tn¦¦failure¦eng~fail",
+    "0nsay\t\tフェイルセーフ|フェールセーフ\tn¦¦fail-safe¦failsafe",
+    "0nsb8\t\tフェイント\tn¦¦feint",
+    "0nsbi\t\tフェザー|フェザ~ik\tn¦¦feather",
+    "0nsbs\t\tフェザーカット\tn¦¦feathercut",
+    "0nsc2\t\tフェザープレーン|フェザー・プレーン\tn¦¦ultralight model plane for indoor use¦engw~feather plane",
     "0nscc\t\tフェスティバル|フェスティヴァル\tn¦¦festival (esp. music, film, etc.)",
     "0nscw\t\tフェッチ\tn,vs¦comp¦fetch (of an instruction from memory)",
     "0nsd6\t\tフェティシズム|フェチズム~ik|フェチシズム\tn¦¦fetishism",
@@ -109,7 +119,7 @@ export const PIECE: WordsPiece = {
     "0nt62\t\tフォント\tn¦¦font",
     "0nt76\t\tフッカー\tn¦sports¦hooker (rugby)",
     "0nt7g\t\tフック\tn¦¦hook\tn¦boxing¦hook\tn,vs,vi¦golf¦hook¦スライス・2",
-    "0nt7q\t\tフックボール|フック・ボール\tn¦¦hook bowl",
+    "0nt7q\t\tフックボール|フック・ボール\tn¦¦hook ball",
     "0nt80\t\tフックライン|フック・ライン\tn¦golf¦right-to-left-breaking putt¦engw~hook line",
     "0nt8a\t\tフットボール\tn¦¦football (soccer, rugby, American football, etc.; esp. soccer)",
     "0nt8k\t\tフットライト\tn¦¦footlights¦limelight",
@@ -1211,14 +1221,5 @@ export const PIECE: WordsPiece = {
     "0o2po\t\tボーイッシュ\tadj-na¦¦boyish¦tomboyish",
     "0o2py\t\tボーイハント|ボーイ・ハント\tn¦¦boy hunt¦ガールハント",
     "0o2q8\t\tボーイフレンド\tn¦¦boyfriend¦male friend",
-    "0o2qi\t\tボーイング|ボウイング\tn¦music¦bowing (of a string instrument)¦運弓法",
-    "0o2qs\t\tボーカラー|ボー・カラー\tn¦¦bow collar",
-    "0o2r2\t\tボーカリスト|ヴォーカリスト\tn¦¦vocalist",
-    "0o2rc\t\tボーカル|ヴォーカル\tn¦¦vocal (performance)¦vocals¦singing\tn¦¦vocalist¦singer",
-    "0o2rm\t\tボーカルソロ|ボーカル・ソロ\tn¦¦vocal solo",
-    "0o2rw\t\tボーキサイト\tn¦¦bauxite",
-    "0o2s6\t\tボーク\tn¦baseb¦balk",
-    "0o2sg\t\tボーグ\tn¦¦vogue¦fre~",
-    "0o2sq\t\tボーゲン\tn¦ski¦snowplough turn¦wedge turn¦ger~Bogen\tn¦¦arc\tn¦music¦bow (for stringed instruments)",
   ],
 };

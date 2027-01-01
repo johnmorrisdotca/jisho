@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 30 of 173, from "cing". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 30 of 173, from "cinereo". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "cinereoargenteus\tはいいろぎつね|ハイイロギツネ",
+    "cinereous\tくろはげわし|クロハゲワシ",
+    "cinereum\tほしくさ|ホシクサ",
+    "cinereus\tはも|はむ|ハモ|けり|ケリ|そりはししぎ|ソリハシシギ|ふくろぐま|フクログマ|バルカンみみずとかげ|バルカンミミズトカゲ|こもりぐま|コモリグマ",
     "cingulate\tぜんたいじょうかい|ぜんたいじょうかいひしつ|ぜんたいじょうひしつ|たいじょうかい",
     "cingulum\tおび",
     "cinnabar\tあけ|たんしゃ|たんしゅ|しんしゃ|しんさ|シナバー|シナ・バー|たん|に|れんたん|しぜんすいぎん|タカサゴヒメジ",
@@ -473,10 +477,10 @@ export const PIECE: WordsPiece = {
     "cleaned plate\tピカピカ|ぴかぴか|ピッカピカ|ぴっかぴか|ビカビカ|びかびか",
     "cleaner\tクリーナー|せいそういん|ふき|ぶき|そうじや|そうじき|エアクリーナー|エア・クリーナー|バキュームクリーナー|バキューム・クリーナー|しんくうそうじき|せいそうふ|ひっせん|ふであらい|でんきそうじき|しゅうじんぶくろ|そうじうお|ばんのうよごれおとし|ソメワケベラ|そうじロボット",
     "cleanhanded\tせいれん",
-    "cleaning\tせいそう|そうじ|クリーニング|せんじょう|ふきそうじ|せんざい|あとしまつ|そうじき|そうとう|せんじょうざい|あとかたづけ|びか|おおそうじ|ドライクリーニング|ドライ・クリーニング|いどがえ|いどさらえ|かんそうせんたく|しゅくとう|そうじふ",
+    "cleaning\tせいそう|そうじ|クリーニング|せんじょう|ふきそうじ|せんざい|あとしまつ|そうじき|そうとう|せんじょうざい|あとかたづけ|びか|おおそうじ|かたづけ|ドライクリーニング|ドライ・クリーニング|いどがえ|いどさらえ|かんそうせんたく|しゅくとう",
     "cleaning agent\tせんざい|せんじょうざい",
     "cleaning device\tそうじき",
-    "cleaning up\tそうとう|あとかたづけ|びか|あとしまつ",
+    "cleaning up\tそうとう|あとかたづけ|びか|かたづけ|あとしまつ",
     "cleanliness\tえいせい|クリンリネス|けっぺき|けっぺきしょう|きれいずき|せいじょうど",
     "cleanly\tすっきり|スッキリ|すっぽり|ずっぽり|ずっぽし|すっぱ|さえる|さくり",
     "cleanly execute\tさえる",
@@ -603,7 +607,8 @@ export const PIECE: WordsPiece = {
     "clicking hyperlink\tジャンプ",
     "clicking tongue\tしたうち",
     "clicks\tおととぎれ|ブリックアンドクリック|ブリック・アンド・クリック",
-    "client\tとくいさき|クライアント|いらいしゃ|きゃく|かく|こきゃく|こかく|おきゃくさま|とりひきさき|せしゅ|とくい|しょうがい|ヒアリング|ヒヤリング|たいする|べんごいらいにん|いらいにん|おいらんどうちゅう|クラサバ|クライアントアクセスポイント",
+    "client\tとくいさき|クライアント|いらいしゃ|きゃく|かく|こきゃく|こかく|おきゃくさま|とりひきさき|せしゅ|とくい|しょうがい|オリエンテーション|ヒアリング|ヒヤリング|たいする|べんごいらいにん|いらいにん|おいらんどうちゅう|クラサバ",
+    "client briefing\tオリエンテーション",
     "client builder\tせしゅ",
     "client company\tとりひきさき",
     "client etc\tヒアリング|ヒヤリング|たいする",
@@ -660,7 +665,5 @@ export const PIECE: WordsPiece = {
     "clinginess babies\tあとおい",
     "clinging\tベタベタ|べたべた|ふちゃく|こしつ|こしゅう|こしゅ|ぺったり|ペッタリ|きゅうとうぼくしゅ|かぎのてくらげ|カギノテクラゲ|ぴっとり|ピットリ|りいか",
     "clinging e\tベタベタ|べたべた",
-    "clingingly\tべたっと|ベタッと|ベタっと",
-    "clinic\tクリニック|しんりょうじょ|しんりょうしょ|びょういん|いいん|がいらい|エステティックサロン|エステティック・サロン|ペインクリニック|ペイン・クリニック|エステサロン|しょしん|きゅうしん|いいんちょう|いりょうしゃ|きゅうしんび|しかいいん|じゅんかいしんりょうじょ|はんい|せっこついん",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 75 of 173, from "humans ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 75 of 173, from "humanity ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,15 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "humanity justice\tじんぎ",
+    "humanity's\tしたん",
+    "humanization\tヒューマニゼーション|にんげんか",
+    "humanlike\tヒューマンライク",
+    "humanly\tじんじ|じんじをつくす",
+    "humanly possible\tじんじ",
+    "humanoid\tヒューマノイド|にんげんがた|ひとがたロボット|ぶきみのたに|オーク",
+    "humanoids\tちていじん",
+    "humans\tしんじん|どうぶつ|ばいばい|すむ|ひとじらみ|ヒトジラミ|せっし|じんちくむがい|じっていほう|じんちくきょうつうかんせんしょう|ズーノーシス|じんじゅうきょうつうかんせんしょう|どうぶつゆらいかんせんしょう|しんじんるい|きゅうきょう|こうかん|ゲルトナーきん|アフリカたんいつきげんせつ|ヒトあか|ヒトじょうか",
     "humans arms\tばいばい",
     "humans cro\tしんじん",
     "humans esp\tどうぶつ",
@@ -142,7 +151,7 @@ export const PIECE: WordsPiece = {
     "hurry up\tいそいで|せかす",
     "hurrying\tきゅうこう|こうそう|おそうしもよど、はやうしもよど|はやうしもよど、おそうしもよど",
     "hurrying somewhere\tきゅうこう",
-    "hurt\tいためる|いたむ|こしょう|そこなう|そこねる|ヒリつく|ひりつく|けがをした|ケガをした|きずつける|きずつく|きにさわる|かんじょうをがいする|はりをふくむ|こしをいわす",
+    "hurt\tいためる|いたむ|こしょう|そこなう|そこねる|ヒリつく|ひりつく|けがをした|ケガをした|きずつける|きずつく|かんじょうをがいする|はりをふくむ|こしをいわす",
     "hurt feelings\tきずつける|きずつく",
     "hurt pocket\tいためる",
     "hurtful\tこころにささる|むねにささる|ドクターハラスメント|ドクター・ハラスメント|ドクハラ",
@@ -692,21 +701,5 @@ export const PIECE: WordsPiece = {
     "ice gobies\tおどり",
     "ice hockey\tアイスホッケー|アイス・ホッケー",
     "ice house\tひむろ|ひょうしつ",
-    "ice lolly\tアイス",
-    "ice partially\tゆるむ",
-    "ice pick\tピック",
-    "ice pillar\tひょうちゅう",
-    "ice pond\tはる",
-    "ice pop\tアイス",
-    "ice rink\tスケートリンク|スケート・リンク",
-    "ice room\tひむろ|ひょうしつ",
-    "ice skating\tスケートリンク|スケート・リンク",
-    "ice surface\tぎんばん",
-    "ice usually\tこおり|かきごおり|こおりみず|こおりすい",
-    "ice water\tこおりみず",
-    "iceberg\tひょうざん|アイスバーグ|ひょうざんのいっかく|たまレタス",
-    "iceblink\tひょうえい",
-    "icebox\tアイスボックス|アイスバックス|こおりばこ",
-    "icebreaker\tさいひょうせん|アイスブレーカー|アイスブレイカー|さいひょうかん|アイスブレイク|アイスブレーク|アイスブレーキング|アイスブレイキング|アイス・ブレイク|アイス・ブレーク",
   ],
 };

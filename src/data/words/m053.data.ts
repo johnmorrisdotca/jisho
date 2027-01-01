@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 54 of 173, from "eun". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 54 of 173, from "euli". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,14 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "eulipotyphla\tしんむもうちょうもく",
+    "eulogistic\tびしょう",
+    "eulogy\tさんじ|さんか|しょうし|しょうとく|るいし|るいぶん",
+    "eumenes\tとっくりばち|トックリバチ",
+    "eumeninae\tどろばち|ドロバチ",
+    "eumetazoa\tしんせいこうせいどうぶつ|しんせいこうせいどうぶつあかい",
+    "eumetopias\tとど|トド",
+    "eumycetes\tしんきんるい",
     "eun\tにっとうはっけ",
     "eunectes\tアナコンダ|おおアナコンダ|オオアナコンダ",
     "eunicid\tいそめ|イソメ|いわむし|イワムシ|いわいそめ|イワイソメ|クロムシ|くろむし",
@@ -181,7 +189,7 @@ export const PIECE: WordsPiece = {
     "evening tea\tよばなし",
     "evening usu\tゆうがた",
     "evenki\tエベンキ|ツングース|ツングースご",
-    "evenly\tむらなく|ムラなく|ごかく|せんごく|せっぱん|ピッチ|はくちゅう|わりきる|わりかん|ワリカン|わりまえかんじょう|せいりょくはくちゅう|へいたいかんじょう|じつりょくはくちゅう|せんりょくきっこう|とうおうらん|ダッチアカウント|ダッチ・アカウント|せんぼんごうし|まわしかける",
+    "evenly\tムラなく|むらなく|ごかく|せんごく|せっぱん|ピッチ|はくちゅう|わりきる|わりかん|ワリカン|わりまえかんじょう|せいりょくはくちゅう|へいたいかんじょう|じつりょくはくちゅう|せんりょくきっこう|とうおうらん|ダッチアカウント|ダッチ・アカウント|せんぼんごうし|まわしかける",
     "evenly matched\tごかく|せんごく|はくちゅう",
     "evenly spaced\tピッチ",
     "evenness\tびょうどう",
@@ -670,10 +678,5 @@ export const PIECE: WordsPiece = {
     "exhaled\tこき",
     "exhaust\tはいき|つくす|つかいきる|エキゾースト|エグゾースト|マフラー|はいきガス|きわめる|はいきかん|はいきべん|エキパイ|エキマニ|はいガス|はいきおん|かたなおれやつきる|エキゾーストパイプ|エキゾースト・パイプ|じんこうはいねつ|ことばをつくす|はいしゅつべん",
     "exhaust completely\tきわめる",
-    "exhaust fumes\tはいきガス",
-    "exhausted\tくたくた|クタクタ|バテる|ばてる|くたばる|ボロボロ|ぼろぼろ|なくなる|つきる|はてる|がっかり|ガッカリ|がっくり|ガックリ|くたびれる|ヘトヘト|へとへと|こかつ|よわりはてる|つかれはてる",
-    "exhausting\tげきむ",
-    "exhausting work\tげきむ",
-    "exhaustion\tひへい|しょうもう|しょうこう|ひろう|こんぱい|ひはい|ダウン|つくす|げきちん|ひろうこんぱい|いきだおれ|ゆきだおれ|ねつひはい|ねつばて|ひろうかいふく|ふろキャン|いきだおれる|なきつかれる",
   ],
 };

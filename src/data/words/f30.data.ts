@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 31 of 70, from "年盛". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 31 of 70, from "年益". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "年益\tねんえき",
     "年盛り\tとしざかり",
     "年相応\tとしそうおう",
     "年確\tねんかく",
@@ -3035,7 +3036,6 @@ export const PIECE: WordsPiece = {
     "弾薬\tだんやく",
     "弾薬庫\tだんやくこ",
     "弾薬筒\tだんやくとう",
-    "弾語り\tひきがたり",
     "弾車\tはずみぐるま",
     "弾込め\tたまごめ",
     "弾速\tだんそく",

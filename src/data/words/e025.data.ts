@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 26 of 220, from "0rmvu". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 26 of 220, from "0rmss". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0rmss\t今宵\tこよい\tn,adv¦poet¦this evening¦tonight",
+    "0rmt2\t今少し\tいますこし\tadv¦¦a little more",
+    "0rmtc\t今なお|今尚|今猶~rK\tいまなお\tadv¦¦still¦even now¦今もなお",
+    "0rmtm\t今上\tきんじょう\tn¦abbr¦His Majesty the Emperor¦the present emperor¦the reigning emperor¦今上天皇・きんじょうてんのう|今上陛下・きんじょうへいか",
+    "0rmtw\t今上陛下\tきんじょうへいか\tn¦¦His Majesty the Emperor¦the present emperor¦the reigning emperor¦今上天皇・きんじょうてんのう",
+    "0rmu6\t今人\tこんじん\tn¦¦present-day people¦people of this world",
+    "0rmug\t今世界\tこんせかい\tn¦¦this world",
+    "0rmuq\t今世紀\tこんせいき\tn¦¦this century",
+    "0rmv0\t今生\tこんじょう\tn¦¦this life¦this world¦後生・ごしょう・1|前生・ぜんしょう",
+    "0rmva\t今朝方|今朝がた|けさ方~sK\tけさがた\tn,adv¦¦this morning",
+    "0rmvk\t今ほど|今程\tいまほど\texp¦¦as (much as) it is now¦as much as the present¦usu. with negative sentence\texp¦¦just now¦a moment ago",
     "0rmvu\t今度\tこんど\tn,adv¦¦this time¦now\tn,adv¦¦next time¦another time¦shortly¦soon\tn,adv¦¦recently¦lately¦the other day",
     "0rmw4\t今冬\tこんとう\tn,adv¦¦this winter¦next winter¦last winter",
     "0rmwe\t今道心\tいまどうしん\tn¦¦neophyte¦novice",
@@ -1016,15 +1027,5 @@ export const PIECE: WordsPiece = {
     "0ruxk\t三つ組\tみつぐみ\tn¦¦set of three",
     "0ruxu\t三つ揃い|三つぞろい\tみつぞろい\tn¦¦three-piece suit",
     "0ruy4\t三つ巴|三つどもえ\tみつどもえ\tn¦¦(emblem of) three comma-shaped figures arranged to form a circle\tn¦¦three-way fight¦three-sided struggle",
-    "0ruye\t三つ半\tみつばん\tn¦¦three-stroke alarm",
-    "0ruyo\t三つ又|三つ叉|三つまた|三つ股~rK|三叉~sK|三又~sK\tみつまた\tadj-no¦¦three-pronged¦three-way (e.g. outlet, intersection)¦trifurcated\tn¦¦three-pronged fork¦trident",
-    "0ruyy\t三つ紋\tみつもん\tn¦¦triple family crest",
-    "0ruz8\t三位一体\tさんみいったい\tn¦yoji,Christn¦the Trinity\tn¦yoji¦three parts¦three components¦three factors¦three aspects",
-    "0ruzs\t三尉|３尉\tさんい\tn¦abbr,mil¦second lieutenant (JGSDF)¦三等陸尉",
-    "0rv02\t三育\tさんいく\tn¦¦education of the head and hand and heart",
-    "0rv0c\t三羽烏|三羽ガラス|三羽がらす\tさんばがらす~~三羽烏,三羽がらす|さんばガラス~~三羽ガラス\tn¦¦trio¦triumvirate¦three famous retainers",
-    "0rv0w\t三夏\tさんか\tn¦¦three summer months",
-    "0rv16\t三が日|三ヶ日|三ケ日|三箇日|三賀日~sK\tさんがにち\tn¦¦first three days of the New Year (January 1-3)",
-    "0rv1g\t三回|３回\tさんかい\tn¦¦three times",
   ],
 };

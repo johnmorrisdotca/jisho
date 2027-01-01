@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 42 of 220, from "0v45u". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 42 of 220, from "0v3z". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0v3z6\t動物園\tどうぶつえん\tn¦¦zoo¦zoological gardens",
+    "0v3zg\t動物化\tどうぶつか\tn,vs¦¦animalization¦animalisation",
+    "0v3zq\t動物界\tどうぶつかい\tn¦¦Animalia¦animal kingdom",
+    "0v400\t動物学\tどうぶつがく\tn¦¦zoology",
+    "0v40a\t動物誌\tどうぶつし\tn¦¦fauna",
+    "0v40k\t動物質\tどうぶつしつ\tn¦¦animal matter",
+    "0v40u\t動物崇拝\tどうぶつすうはい\tn¦¦zoolatry",
+    "0v414\t動物相\tどうぶつそう\tn¦¦fauna",
+    "0v41e\t動物油脂\tどうぶつゆし\tn¦¦animal fat",
+    "0v41o\t動脈\tどうみゃく\tn¦anat¦artery\tn¦¦arterial road¦major route",
+    "0v41y\t動脈血\tどうみゃくけつ|どうみゃっけつ\tn¦¦arterial blood¦静脈血",
+    "0v428\t動脈硬化\tどうみゃくこうか\tn¦abbr,med¦arteriosclerosis¦hardening of the arteries¦動脈硬化症\tn¦¦loss of flexibility (in thinking, systems, etc.)¦inflexibility¦institutional rigidity",
+    "0v42i\t動脈硬化症\tどうみゃくこうかしょう\tn¦med¦arteriosclerosis¦hardening of the arteries",
+    "0v42s\t動名詞\tどうめいし\tn¦gramm¦gerund",
+    "0v432\t動揺\tどうよう\tn,vs,vi¦¦shaking¦trembling¦pitching¦rolling¦oscillation\tn,vs,vi¦¦disturbance¦unrest¦agitation¦excitement¦commotion¦turmoil¦discomposure¦feeling shaken",
+    "0v43c\t動乱\tどうらん\tn¦¦disturbance¦upheaval¦unrest¦war¦riot",
+    "0v43m\t動量\tどうりょう\tn¦¦momentum",
+    "0v43w\t動力\tどうりょく\tn¦¦power¦motive power\tn¦engr¦three-phase electricity¦三相交流",
+    "0v446\t動力学\tどうりきがく\tn¦¦dynamics",
+    "0v44g\t動力源\tどうりょくげん\tn¦¦source of power",
+    "0v44q\t動力降下\tどうりょくこうか\tn¦aviat¦power dive",
+    "0v450\t動力資源\tどうりょくしげん\tn¦¦energy resource¦source of energy",
+    "0v45a\t動力炉\tどうりょくろ\tn¦¦nuclear power reactor",
+    "0v45k\t動輪\tどうりん\tn¦¦driving wheel",
     "0v45u\t同\tどう\tpref¦¦the same¦the said\tunc¦¦likewise",
     "0v464\t同い年|同い歳~sK|おない年~sK|おない歳~sK\tおないどし\tn,adj-no¦¦the same age",
     "0v46e\t同じ\tおなじ|おんなじ|おんなし~sk\tadj-f,adj-na¦¦same¦identical¦equal¦alike¦equivalent\tadv¦¦anyway¦in any case¦if one must ...¦if one has to ...¦as long as ...¦as 同じ...なら",
@@ -421,7 +445,7 @@ export const PIECE: WordsPiece = {
     "0v7fc\t独奏\tどくそう\tn,vs,vt¦¦(instrumental) solo¦recital",
     "0v7fm\t独奏者\tどくそうしゃ\tn¦¦soloist",
     "0v7fw\t独走\tどくそう\tn,vs,vi¦¦running alone¦running solo\tn,vs,vi¦¦having a large lead (over the others)¦being far ahead (of everyone else)\tn,vs,vi¦¦having one's own way¦ignoring others' opinions and acting as one wishes¦arbitrary action",
-    "0v7g6\t独断\tどくだん\tn,vs,adj-no¦¦one's own judgement (judgment)¦decision made without consulting others¦arbitrary decision\tn¦¦dogmatism",
+    "0v7g6\t独断\tどくだん\tn,vs,adj-no¦¦one's own judgment¦decision made without consulting others¦arbitrary decision\tn¦¦dogmatism",
     "0v7gq\t独特|独得\tどくとく\tn,adj-no,adj-na¦¦peculiarity¦uniqueness¦characteristic\tn,adj-no,adj-na¦¦understood only by oneself¦独得",
     "0v7h0\t独房\tどくぼう\tn¦abbr¦single-person cell¦isolation cell¦solitary cell¦solitary confinement cell¦独居監房",
     "0v7ha\t独枕\tひとりまくら\tn¦¦lonely in bed",
@@ -986,24 +1010,5 @@ export const PIECE: WordsPiece = {
     "0vc0m\t二次的\tにじてき\tadj-na¦¦secondary",
     "0vc0w\t二次方程式|２次方程式~sK\tにじほうていしき\tn¦math¦quadratic equation",
     "0vc16\t二者\tにしゃ\tn,adj-no¦¦two things¦two persons",
-    "0vc1g\t二者選一\tにしゃせんいつ\tn¦yoji¦choosing between two things¦two choices¦二者択一",
-    "0vc20\t二者択一\tにしゃたくいつ\tn,adj-no¦yoji¦choosing between two things¦two choices",
-    "0vc2a\t二手|ふた手\tふたて\tn,adj-no¦¦two groups¦two bands",
-    "0vc2k\t二種\tにしゅ\tn¦¦two kinds\tn¦¦second-class (e.g. mail)",
-    "0vc2u\t二週間|２週間\tにしゅうかん\tn¦¦two weeks¦fortnight",
-    "0vc34\t２０|二十|廿|弐拾|二〇|卄\tにじゅう|はた~ok~二十\tnum¦¦twenty¦20",
-    "0vc3e\t二十四時間制\tにじゅうよじかんせい\tn¦¦around-the-clock system",
-    "0vc3o\t二十四節気|２４節気~sK\tにじゅうしせっき\tn¦¦24 solar stems (terms used to denote the changing of the seasons)¦24 divisions of the Chinese solar year",
-    "0vc3y\t二十重\tはたえ\tn¦¦many-fold",
-    "0vc48\t二十世紀|２０世紀\tにじっせいき|にじゅっせいき\tn¦¦twentieth century\tn¦¦Nijisseiki pear (variety of nashi)¦Nijusseiki pear¦梨",
-    "0vc4i\t２０代|二十代\tにじゅうだい\tn¦¦(one's) 20s¦twenties",
-    "0vc4s\t二十日鼠|廿日鼠~oK\tはつかねずみ|ハツカネズミ~~~!\tn¦uk¦house mouse (Mus musculus)",
-    "0vc52\t二十日大根|廿日大根\tはつかだいこん|ハツカダイコン~~~!\tn¦uk¦radish (Raphanus sativus var. sativus)",
-    "0vc5c\t二重|２重\tにじゅう|ふたえ\tn,adj-no¦¦double¦two-fold¦two layers¦duplex\tpref¦¦diplo-¦dipl-\tn¦abbr¦double-edged eyelid¦double eyelid¦creased eyelid¦ふたえ¦二重まぶた・ふたえまぶた",
-    "0vc5w\t二重外交\tにじゅうがいこう\tn¦¦dual diplomacy",
-    "0vc66\t二重顎|二重あご\tにじゅうあご|ふたえあご\tn¦¦double chin",
-    "0vc6g\t二重釜\tにじゅうがま\tn¦¦jacketed kettle¦double boiler",
-    "0vc70\t二重結婚\tにじゅうけっこん\tn¦¦bigamy",
-    "0vc7a\t二重国籍\tにじゅうこくせき\tn¦¦dual nationality¦dual citizenship",
   ],
 };

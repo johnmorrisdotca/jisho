@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 100 of 173, from "motio". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 100 of 173, from "moth". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,37 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "moth\tが|ガ|むしくい|ムシクイ|いもむし|イモムシ|めいが|メイガ|どくが|いが|イガ|きいろすずめ|ひとりが|ヒトリガ|こちょうらん|コチョウラン|ファレノプシス|おおしもふりえだしゃく|えだしゃくとり|しゃくが",
+    "moth eaten\tむしくい|ムシクイ",
+    "mother\tはは|ははおや|おかあさん|かあさん|おふくろ|ママさん|おかあさま|おんなおや|ははうえ|ぼどう|おや|ふぼ|ちちはは|こくご|ぼし|ははこ|おやこ|しゅうとめ|しゅうと|しうとめ",
+    "mother animal\tはは",
+    "mother child\tぼし|ははこ|おやこ|スキンシップ",
+    "mother father\tおや",
+    "mother goose\tマザーグース|マザー・グース",
+    "mother her\tたいきょう",
+    "mother holy\tせいぼ",
+    "mother law\tしゅうとめ|しゅうと|しうとめ|ぎぼ|はは",
+    "mother nature\tだいしぜん",
+    "mother ship\tほんせん|ぼかん|ぼせん",
+    "mother tongue\tこくご|ぼこくご",
+    "mother's\tぼたい|ぼにゅう|ははのひ|ははかた|マザーズデー|マザーズ・デー|ぼしねんきん|がいせい|いりょのぼう|いもんのぼう|おかあさんっこ|おかあさんこ|ははがわ",
+    "mother's body\tぼたい",
+    "mother's day\tははのひ",
+    "mother's milk\tぼにゅう",
+    "mother's side\tははかた",
+    "motherboard\tマザーボード|マザー・ボード|マザボ",
+    "motherhood\tぼせい|マタニティ|マタニティー",
+    "mothering\tマザリング|マザーリング|ははおやぎょう",
+    "motherland\tそこく|マザーランド",
+    "motherly\tははおやらしい|ぼせいてき",
+    "mothers\tマザーズ|にんさんぷ|ぼしりょう",
+    "mothproof\tぼうちゅうかこう",
+    "mothra\tモスラ",
+    "moths\tむしくい|ムシクイ|ちょうもく",
+    "moths etc\tむしくい|ムシクイ",
+    "motif\tモチーフ|モティーフ|どうき|しゅだい|がだい|がいん|とうてつもん|とうてつ|せかいじゅ|つるかめ|おにのねんぶつ|ロカイユ",
+    "motifs\tけまん|きりかね|さいきん",
+    "motility\tうんどうせい|さいぼううんどう",
     "motion\tどう|どうぎ|モーション|うんどう|うごき|ていげん|どうさ|うんこう|はつあん|けんぎ|えいが|さつえい|げんあん|かけつ|ふせいりつ|よい|うごかす|やくどう|スロー|トーキー",
     "motion bill\tかけつ",
     "motion i\tどうぎ",
@@ -684,28 +715,5 @@ export const PIECE: WordsPiece = {
     "murinus\tじゃこうねずみ|ジャコウネズミ|アナコンダ|おおアナコンダ|オオアナコンダ",
     "murkiness\tにごり",
     "murky\tふとうめい|どろどろ|ドロドロ|くらい",
-    "murmur\tつぶやく|ささやく|つぶやき|しんざつおん",
-    "murmuring\tさらさら|サラサラ|そうそう",
-    "murmuringly\tせんせん",
-    "muroadsi\tむろあじ|ムロアジ",
-    "muromachi\tくにうど|くにゅうど|ちゅうせい|むろまち|しゅご|なんばん|かんごうぼうえき|こわたり|こはんぽん|こはんぼん|あしかがじだい|なんばんせん|しょうもの|しょうもつ|ごけにん|せつようしゅう|にょうぼうことば|たんだい|とくせいいっき|ぶけてんそう",
-    "muromachi edo\tなんばん",
-    "muromachi period\tむろまち|くにうど|くにゅうど|しゅご",
-    "muromachi periods\tちゅうせい",
-    "muroran\tむろらんこうぎょうだいがく|むろらんちほうきしょうだい",
-    "murphy's\tマーフィーのほうそく|マーフィのロマンス",
-    "murray\tマーレーコッド|マーレー・コッド",
-    "murraya\tゲッキツ|げっきつ",
-    "murre\tうみがらす|ウミガラス|はしぶとうみがらす|ハシブトウミガラス",
-    "murrelet\tうみすずめ|ウミスズメ|かんむりうみすずめ|カンムリウミスズメ",
-    "mus\tだいいちがくしょう|はつかねずみ|ハツカネズミ|こまねずみ|まいねずみ",
-    "musa\tモンキーバナナ|モンキー・バナナ|ばしょう|バショウ|マニラあさ|アバカ",
-    "musashi\tむさし|かんはっしゅう|かんとうはっしゅう|ごりんのしょ|むさしこうぎょうだいがく|むさしじょしたんだい|むさしだいがく",
-    "musashino\tむさしのえいようせんもんがっこう|むさしのおんがくだいがく|むさしのじょしだい|むさしのじょしだいがく|むさしのせん|むさしのたんきだいがく|むさしのびじゅつだいがく|むさしのびじゅつたんきだいがく|むさしのがくいんだいがく|むさしのだいがく",
-    "musca\tはえざ|いえばえ|イエバエ",
-    "muscadelle\tミュスカデル",
-    "muscardine\tこうかびょう",
-    "muscardinus\tヨーロッパヤマネ",
-    "muscari\tムスカリ|やぶらん|ヤブラン",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 45 of 220, from "0vs9c". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 45 of 220, from "0vs4m". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0vs4m\t卑称\tひしょう\tn¦¦disparaging form of address¦derogatory name¦deprecatory word¦deprecating language",
+    "0vs4w\t卑賤|鄙賤~rK|卑賎~sK|鄙賎~sK\tひせん\tadj-no,adj-na,n¦¦low class¦lowly (position)¦humble (condition)",
+    "0vs56\t卑俗|鄙俗\tひぞく\tadj-na,n¦¦vulgar¦coarse¦low",
+    "0vs5g\t卑劣|鄙劣~rK\tひれつ\tadj-na,n¦¦mean¦contemptible¦despicable¦dirty¦foul¦cowardly¦base",
+    "0vs60\t卑猥|卑わい|鄙猥~rK\tひわい\tadj-na,n¦¦indecent¦obscene",
+    "0vs6a\t卑陋|鄙陋\tひろう\tadj-na,n¦¦low rank¦wickedness¦vulgarity",
+    "0vs6k\t否\tひ\tn¦¦disapproval¦disagreement\tn¦¦no¦the noes¦in voting\tpref,suf¦¦not ...¦dis-¦un-",
+    "0vs74\t否か応か\tひかおうか\texp¦¦yes or no",
+    "0vs7e\t否でも応でも|嫌でも応でも~iK|いやでも応でも~sK\tいやでもおうでも\texp¦¦whether one likes it or not¦whether willing or not¦willy-nilly¦否が応でも",
+    "0vs7o\t嫌というほど|嫌と言う程|嫌と言うほど~sK|イヤと言うほど~sK|いやと言うほど~sK|嫌という程~sK|イヤという程~sK|いやという程~sK|イヤと言う程~sK|いやと言う程~sK|厭というほど~sK|厭と言うほど~sK|否というほど~sK|否と言うほど~sK\tいやというほど|イヤというほど~sk\texp,n,adv¦¦(more than) enough¦too much\texp,adv¦¦bitterly¦extremely¦keenly",
+    "0vs7y\t否む|辞む~rK\tいなむ\tv5m,vt¦¦to refuse¦to decline\tv5m,vt¦¦to deny¦否めない¦usu. in the negative",
+    "0vs88\t否む\tいやむ\tv5m,vt¦¦to detest¦to dislike",
+    "0vs8i\t否めない|否めん~sK|否めぬ~sK|否め無い~sK\tいなめない\texp,adj-i¦¦undeniable¦impossible to deny¦incontrovertible",
+    "0vs8s\t否や\tいなや\texp¦¦as soon as¦no sooner than¦one way or another\tn¦¦objection",
+    "0vs92\t否運|非運\tひうん\tn¦¦bad fortune¦misfortune",
     "0vs9c\t否応|いや応~sK\tいやおう\tn¦¦yes or no answer¦agreement or disagreement¦consent or refusal¦否応なく",
     "0vs9m\t否応なしに|否応無しに|いや応なしに\tいやおうなしに\texp,adv¦¦whether one likes it or not¦inevitably¦unavoidably¦compulsorily¦by force",
     "0vs9w\t否決\tひけつ\tn,vs,vt¦¦rejection¦negation¦voting down",
@@ -1034,27 +1049,5 @@ export const PIECE: WordsPiece = {
     "0w0f8\t不斉|不整\tふせい\tn,adj-no¦¦irregularity¦unevenness¦asymmetry¦lack of uniformity",
     "0w0fi\t不摂生\tふせっせい\tn,adj-na¦¦neglect of one's health¦unhealthy living¦intemperance¦摂生",
     "0w0fs\t不節制\tふせっせい\tn¦¦intemperance¦excesses",
-    "0w0g2\t不宣\tふせん\texp¦¦I'll write again soon¦more anon¦sincerely yours¦yours truly¦不尽¦closure for a letter, etc.",
-    "0w0gc\t不戦\tふせん\tn,adj-no¦¦war renunciation¦anti-war\tn,adj-no¦sumo¦bout cancelled due to absence of one of the wrestlers",
-    "0w0gm\t不戦勝\tふせんしょう\tn¦¦win by default¦walkover",
-    "0w0gw\t不鮮明\tふせんめい\tn¦¦blur\tadj-na¦¦blurred¦indistinct",
-    "0w0h6\t不善\tふぜん\tn¦¦evil¦sin¦vice¦mischief",
-    "0w0hg\t不善感\tふぜんかん\tn¦¦negative reaction¦unsuccessful vaccination",
-    "0w0hq\t不全\tふぜん\tadj-na,adj-no,n¦¦partial¦incomplete¦imperfect",
-    "0w0i0\t不相応\tふそうおう\tadj-na,n¦¦unsuited¦inappropriate¦improper¦undeserved",
-    "0w0ia\t不側不離\tふそくふり\tn¦¦close relationship",
-    "0w0ik\t不即不離\tふそくふり\tn¦yoji¦neutral¦noncommittal",
-    "0w0iu\t不束\tふつつか\tadj-na¦uk¦inexperienced¦incompetent¦inept¦incapable¦careless",
-    "0w0j4\t不束者|ふつつか者\tふつつかもの\tn¦hum¦inexperienced person¦incompetent person¦ignoramus",
-    "0w0je\t不測\tふそく\tn,adj-no¦¦unexpected¦unforeseen¦accidental",
-    "0w0jo\t不足\tふそく\tn,vs,vi,adj-na¦¦insufficiency¦deficiency¦shortage¦lack¦scarcity¦deficit\tn,adj-na¦¦dissatisfaction¦discontent¦complaint",
-    "0w0jy\t不足勝\tふそくがち\tn¦¦needy circumstances",
-    "0w0k8\t不足前\tたらずまえ\tn¦¦deficit¦shortage",
-    "0w0ki\t不遜\tふそん\tadj-na,n¦¦haughty¦arrogant¦insolent¦presumptuous",
-    "0w0ks\t不体裁\tふていさい\tadj-na,n¦¦bad form or manners¦indecency¦impropriety",
-    "0w0l2\t不退\tふたい\tn¦¦determination",
-    "0w0lc\t不退転\tふたいてん\tn¦¦determination¦conviction",
-    "0w0lm\t不達\tふたつ\tn¦¦nondelivery",
-    "0w0lw\t不断\tふだん\tadj-no,adj-na,n¦¦constant¦persistent¦unremitting¦ceaseless\tn,adj-na¦¦indecisiveness\tadj-no,n,adv¦¦usual¦normal¦everyday¦habitual¦ordinary¦普段・1¦now written as 普段",
   ],
 };

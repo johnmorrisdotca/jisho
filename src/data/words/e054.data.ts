@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 55 of 220, from "0xze". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 55 of 220, from "0xz8j". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0xz8j\t六つ|６つ\tむっつ|むつ\tnum¦¦six\tn¦¦six years of age\tn¦¦six o'clock (old time system)",
+    "0xz8o\t肋骨|あばら骨~sK|ろっ骨~sK\tあばらぼね|ろっこつ\tn¦¦rib\tn¦¦frame (of a ship)¦ろっこつ",
+    "0xz8y\t大和|倭\tやまと\tn¦hist¦(ancient) Japan¦Yamato kingdom¦state of Yamato\tn¦hist¦Yamato (former province located in present-day Nara Prefecture)\tn¦hist¦Yamato (battleship)¦大和",
+    "0xz98\t和太鼓\tわだいこ|わたいこ\tn¦¦Japanese drum",
+    "0xz9i\t和名|倭名~rK\tわめい~~和名|わみょう\tn¦¦Japanese name (esp. for a plant or animal)",
+    "0xz9s\t歪む\tゆがむ|いがむ\tv5m,vi¦¦to warp¦to bend¦to contort\tv5m,vi¦¦to be perverted¦to be warped (of a view, mind, etc.)¦to be distorted¦to be cross-grained",
+    "0xza2\t歪める\tゆがめる|いがめる~ok\tv1,vt¦¦to bend¦to curve¦to warp¦to distort¦to disfigure\tv1,vt¦¦to bend (the truth)¦to falsify¦to twist\tv1,vt¦¦to corrupt¦to sully",
+    "0xzam\t佚\tいつ\tn¦¦being comfortable¦relaxing",
+    "0xzb6\t儘~rK|侭~rK\tまま|まんま|ママ~~~!\tn,adv¦uk¦as (it is)¦remaining (in a state)¦keeping (the same)¦leaving (unchanged)\tn,adv¦uk¦with (e.g. one's eyes closed, the light on)¦while (e.g. standing, alive)¦as¦after a past-tense verb describing a state\tn¦uk¦as (one pleases, one is told, etc.)¦according to¦as 〜に\tn¦¦sic¦ママ¦原文のママ¦indicating that the quoted matter has been transcribed exactly as found in the source text",
+    "0xzbg\t虜|擒|俘虜\tとりこ\tn¦¦captive¦prisoner\tn¦¦victim (of love, etc.)¦slave (to one's lust, etc.)",
+    "0xzc0\t倅|伜|悴~rK|忰~rK\tせがれ\tn¦uk,hum¦son\tn¦uk¦punk¦brat",
+    "0xzca\t倩々~rK|熟々~rK|倩~rK|熟~rK\tつらつら\tadv,adv-to¦on-mim,uk¦carefully¦closely¦attentively¦profoundly¦deeply¦at length",
+    "0xzck\t偖~rK|扨~rK|扠~rK\tさて\tconj,int¦uk¦well¦now¦then",
+    "0xzd4\t傀儡\tかいらい|くぐつ~gikun\tn¦¦puppet¦marionette\tn¦¦puppet (person, organization, government, etc.)¦figurehead¦stooge¦dummy",
+    "0xzdo\t佝僂|痀瘻\tくる\tn¦uk¦rickets¦くる病\tn¦uk¦person with rickets¦hunchback",
     "0xzes\t儺\tな\tn¦arch¦(ceremony of) driving out evil spirits¦追儺",
     "0xzfm\t抉る|刳る|剔る\tえぐる|くる~~刳る\tv5r,vt¦uk¦to gouge¦to hollow out¦to bore¦to excavate¦to scoop out\tv5r,vt¦uk¦to greatly perturb¦to cause emotional pain¦えぐる\tv5r,vt¦uk¦to get to the bottom of things¦to relentlessly bring the truth to light¦えぐる",
     "0xzfw\t刹|檫\tさつ|せつ\tn,suf¦¦temple (Buddhist)¦刹\tn¦¦central pillar of a pagoda¦心柱・しんばしら・1\tn¦Buddh¦kshetra (realm, country)¦ksetra¦刹",
@@ -678,24 +693,5 @@ export const PIECE: WordsPiece = {
     "0y4rk\t黒猩々|黒猩猩\tくろしょうじょう\tn¦¦chimpanzee",
     "0y4ru\t黒円|黒丸\tくろまる\tn¦¦black spot¦black dot¦bull's-eye\tn¦¦middle dot¦interpunct¦なかぐろ",
     "0y4s4\t具合|工合~rK|具合い~sK|工合い~sK\tぐあい|ぐわい\tn¦¦condition¦state\tn¦¦health¦state (of health)\tn¦¦way¦manner\tn¦¦circumstance¦luck\tn¦¦face¦dignity¦decency¦propriety",
-    "0y4se\t群衆\tぐんしゅう|ぐんしゅ|ぐんじゅ\tn¦¦group (of people)¦crowd¦horde¦throng¦mob¦multitude¦群集",
-    "0y4sj\t群集|群聚~rK\tぐんしゅう\tn,vs,vi¦¦crowd¦community¦group¦herd¦gathering¦assembly¦群衆",
-    "0y4so\t蛍火|螢火~oK\tほたるび|けいか\tn¦¦glow of a firefly\tn¦¦nearly extinguished fire¦embers",
-    "0y4sy\t蛍光|螢光|けい光\tけいこう\tn,adj-no¦¦fluorescence",
-    "0y4t8\t蛍光灯|蛍光燈~sK|螢光灯~sK|螢光燈~sK|けい光灯~sK|けいこう灯~sK\tけいこうとう\tn¦¦fluorescent lamp¦fluorescent light\tn¦dated¦person who is slow to react¦someone slow on the uptake",
-    "0y4ts\t計算機|計算器\tけいさんき\tn¦¦calculator\tn¦abbr¦computer¦電子計算機",
-    "0y4u2\tケイ素|珪素|硅素~rK\tけいそ\tn¦¦silicon (Si)",
-    "0y4uc\t頸部|頚部|けい部~sK\tけいぶ\tn¦anat¦neck",
-    "0y4um\t芥子|罌粟~rK\tケシ~~~!|けし\tn¦uk¦opium poppy (Papaver somniferum)",
-    "0y4uw\t消印|消し印~io\tけしいん\tn¦¦postmark¦(postal) cancellation mark",
-    "0y4v6\t気だるい|気怠い|気懈い~rK\tけだるい\tadj-i¦uk¦languid¦listless",
-    "0y4vg\t決起|蹶起~rK\tけっき\tn,vs,vi¦¦rising to action¦standing up against¦jumping to one's feet",
-    "0y4vq\t決着|結着~rK\tけっちゃく\tn,vs,vi¦¦conclusion¦decision¦end¦settlement",
-    "0y4w0\t蹴り込む|けり込む~sK|蹴りこむ~sK\tけりこむ\tv5m,vt¦¦to kick into (e.g. a ball into a goal)",
-    "0y4wa\t蹴り殺す|けり殺す\tけりころす\tv5s,vt¦¦to kick to death",
-    "0y4wu\t建言|献言\tけんげん\tn,vs,vt¦¦offering an opinion (to a superior, the government, etc.)¦proposal¦suggestion¦advice",
-    "0y4x4\t健康法|健康方~sK\tけんこうほう\tn¦¦how to keep fit¦how to stay healthy¦health management method",
-    "0y4xe\t検算|験算~rK\tけんざん\tn,vs,vt¦¦verification of a calculation¦checking (the result of) a calculation¦going over one's figures",
-    "0y4xo\t検死|検屍\tけんし\tn,vs,vt¦¦autopsy¦post-mortem (examination)¦(coroner's) inquest\tn,vs,vt¦¦examination of a body to determine if a crime has been committed¦検視・1",
   ],
 };

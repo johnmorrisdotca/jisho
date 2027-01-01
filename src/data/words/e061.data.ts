@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 62 of 220, from "0zdc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 62 of 220, from "0zd5". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0zd52\t小路\tこうじ|しょうじ\tn¦¦lane¦alley¦大路・1",
+    "0zd5c\t国風|国振り|国ぶり\tこくふう~~国風|くにぶり\tn¦¦national customs and manners\tn¦¦provincial song or ballad\tn¦¦waka (classical Japanese poetry, as opposed to Chinese poetry)",
+    "0zd5m\t遠山\tえんざん|とおやま\tn¦¦distant mountain",
+    "0zd5w\t腹帯\tはらおび|ふくたい\tn¦¦bellyband¦腹巻き・1\tn¦¦maternity belt¦usu. ふくたい\tn¦¦(saddle) girth¦はらおび",
+    "0zd66\t腹腔\tふくくう|ふっくう|ふっこう|ふくこう\tn¦anat¦abdominal cavity",
+    "0zd6g\t名聞\tめいぶん|みょうもん\tn¦¦reputation",
+    "0zd6q\t帯鋸|帯のこ\tおびのこ\tn¦abbr¦band saw¦bandsaw¦帯鋸・おびのこぎり",
+    "0zd70\t残滓\tざんし|ざんさい\tn,adj-no¦¦remains¦dregs¦vestiges¦remnant¦residue",
+    "0zd7a\t砂袋|砂嚢\tすなぶくろ\tn¦¦sandbag\tn¦¦gizzard¦砂嚢・さのう・1",
+    "0zd7u\t山風\tさんぷう|やまかぜ\tn¦¦mountain wind",
+    "0zd84\t山家\tやまが|さんか\tn¦¦mountain villa¦chalet¦mountain cottage¦mountain retreat¦house in the mountains",
+    "0zd8e\t安息日\tあんそくび|あんそくにち|あんそくじつ\tn¦¦(Judeo-Christian) Sabbath",
+    "0zd8o\t干支\tえと~gikun|かんし\tn¦¦sexagenary cycle¦60-term cycle of 12 zodiac animals combined with 5 elements in the traditional Chinese calendar; currently used in Japan for years, historically also for days\tn¦¦12-year Chinese zodiac¦えと",
+    "0zd98\t隣村\tりんそん|となりむら\tn¦¦neighboring village¦neighbouring village",
+    "0zd9i\t利札\tりさつ|りふだ\tn¦¦(interest) coupon",
+    "0zd9s\t女気|女ケ~sK\tおんなけ\tn¦¦female presence¦女っ気・おんなっけ",
+    "0zdam\t神酒|御酒\tしんしゅ~~神酒|みき|みわ~ok\tn¦¦sacred wine¦sacred sake¦sake offered to the gods¦御神酒・1",
+    "0zdaw\t神通力\tじんつうりき|じんずうりき|じんづうりき\tn¦¦supernatural power¦divine power¦magical power",
+    "0zdb6\t神器\tじんぎ|しんき|しんぎ~ok\tn¦¦sacred treasure¦the three sacred treasures (sword, jewel, mirror)¦三種の神器・1\tn¦¦implement used in religious ceremonies",
+    "0zdbg\t４０|四十|四〇|四拾|卌\tよんじゅう|しじゅう|よそ~ok\tnum¦¦forty¦40",
+    "0zdbq\t四拍子|４拍子\tよんびょうし|しびょうし\tn¦music¦quadruple time¦four-four time¦common time\tn¦music¦the four instruments in the accompanying orchestra in noh, etc. (flute, floor drum, small hand drum, large hand drum)¦囃子・はやし|笛・ふえ・1|大鼓・おおつづみ|小鼓・こつづみ|太鼓・たいこ・1",
     "0zdc0\t細字\tさいじ|ほそじ\tn¦¦small type or handwriting",
     "0zdck\t皮衣|裘\tかわごろも|かわぎぬ~~皮衣\tn¦¦fur coat",
     "0zdcu\t字面|字づら~sK\tじづら|じめん\tn¦¦appearance of written words¦impression given by written letters, characters, etc.\tn¦¦literal meaning (of a piece of writing)¦superficial meaning\tn¦print¦face (of a piece of type)",
@@ -112,7 +133,7 @@ export const PIECE: WordsPiece = {
     "0ze7e\t湾口\tわんこう\tn¦¦entrance to a bay¦mouth of a bay",
     "0ze7y\t運動靴\tうんどうぐつ\tn¦¦sports shoes¦sneakers",
     "0ze88\t君側\tくんそく\tn¦¦proximity of a monarch or lord",
-    "0ze8i\t骨折り損\tほねおりぞん\tn¦¦waste of labor or energy¦waste of labour¦vain effort",
+    "0ze8i\t骨折り損\tほねおりぞん\tn¦¦fruitless labor¦waste of energy¦vain effort",
     "0ze8s\t滑り止め|すべり止め|スベリ止め\tすべりどめ\tn,adj-no¦¦non-slip device (material, tread, etc.)¦non-skid¦anti-slip¦anti-skid\tn¦¦back-up option (esp. with regard to university admissions)¦back-up choice¦insurance choice¦contingency option",
     "0ze92\t鬼瓦\tおにがわら\tn¦¦decorative ridge-end tile (traditionally bearing the face of a demon and resembling a gargoyle)\tn¦rare¦hideous face",
     "0ze9c\t鬼婆|鬼ばば|鬼ばばあ\tおにばば~~鬼婆,鬼ばば|おにばばあ~~鬼婆,鬼ばばあ\tn¦¦hag¦witch¦bitch¦penurious or spiteful old woman¦termagant¦virago",
@@ -1084,36 +1105,5 @@ export const PIECE: WordsPiece = {
     "0zmfs\t惑乱\tわくらん\tn,vs,vt,vi¦¦bewilderment¦confusion",
     "0zmg2\t綿繰り\tわたくり\tn¦¦cotton ginning",
     "0zmgc\t薬効|薬效~sK\tやっこう\tn¦¦medical efficacy¦effect of a medicine",
-    "0zmgm\t約分\tやくぶん\tn,vs,vt¦math¦reduction (of a fraction to its lowest terms)",
-    "0zmgw\t薬舗|薬鋪~rK\tやくほ\tn¦¦drugstore¦pharmacy¦chemist",
-    "0zmh6\t薬籠\tやくろう\tn¦¦medicine chest (container)",
-    "0zmhg\t山場|ヤマ場\tやまば\tn¦¦climax¦peak¦critical moment¦most important stage¦turning point",
-    "0zmhq\t山里\tやまざと\tn¦¦mountain hamlet¦mountain village",
-    "0zmi0\t柔肌\tやわはだ\tn¦¦soft skin (esp. of a woman)",
-    "0zmia\t養分\tようぶん\tn¦¦nutrient¦nourishment",
-    "0zmik\t要談\tようだん\tn¦¦important talk",
-    "0zmiu\t陽電気\tようでんき\tn¦elec¦positive charge¦positive electricity",
-    "0zmj4\t要害\tようがい\tn¦¦stronghold¦fortress\tn,adj-no¦¦strategic position¦key position",
-    "0zmje\t洋傘\tようがさ|ようさん\tn¦¦(Western-style) umbrella¦parasol¦和傘",
-    "0zmjo\t要撃\tようげき\tn,vs¦¦ambush\tn,vs¦¦interception¦counter-attack¦邀撃",
-    "0zmjy\t葉柄\tようへい\tn¦bot¦leaf stalk¦petiole",
-    "0zmk8\t洋品\tようひん\tn¦¦Western-style apparel and accessories¦haberdashery",
-    "0zmki\t宵の明星\tよいのみょうじょう\texp,n¦¦evening star¦Vesper¦Hesperus¦Venus in the evening sky¦明けの明星",
-    "0zmks\t洋上\tようじょう\tn,adj-no¦¦on the sea¦on the ocean¦offshore",
-    "0zml2\t洋行\tようこう\tn,vs,vi¦¦overseas travel (to Western countries)¦going abroad (to study or travel)\tn¦¦store operated by a foreigner (in pre-communist China)",
-    "0zmlc\t葉脈\tようみゃく\tn¦bot¦leaf venation¦leaf nervature¦leaf vein¦leaf nerve",
-    "0zmlm\t揺籃\tようらん\tn¦¦cradle",
-    "0zmlw\t要覧\tようらん\tn¦¦outline¦summary¦survey¦handbook",
-    "0zmm6\t陽暦\tようれき\tn¦¦solar calendar",
-    "0zmmg\t要路\tようろ\tn¦¦main or important road\tn¦¦influential or important position¦the authorities",
-    "0zmmq\t寄る辺|寄る方~rK|寄るべ~sK\tよるべ\tn¦¦place to go¦person to turn to¦person to depend on",
-    "0zmn0\t要略\tようりゃく\tn,vs,vt¦¦epitome¦summary¦outline",
-    "0zmna\t揚力\tようりょく\tn¦¦dynamic lift¦lifting power",
-    "0zmnk\t要衝\tようしょう\tn¦¦important point¦strategic position¦key point",
-    "0zmnu\t羊水\tようすい\tn¦physiol¦amniotic fluid",
-    "0zmo4\t四つ切り|４切|四切|４切り|四切り\tよつぎり\tn¦¦cutting into four¦quarter\tn¦¦photograph size 254mm x 305 mm",
-    "0zmoe\t四つ目垣\tよつめがき\tn¦¦square-patterned bamboo fence¦lattice fence",
-    "0zmoo\t弱火\tよわび\tn¦¦low flame (cooking)¦low heat¦simmering¦強火",
-    "0zmoy\t弱り果てる|弱りはてる~sK\tよわりはてる\tv1,vi¦¦to be completely weakened¦to be utterly exhausted¦to be worn out\tv1,vi¦¦to be completely at a loss¦to be at one's wits' end¦to be greatly annoyed (by)¦to be fed up (with)",
   ],
 };

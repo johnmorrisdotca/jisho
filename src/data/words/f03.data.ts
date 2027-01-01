@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 4 of 70, from "はげ山". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 4 of 70, from "はげ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "はげ上がる\tはげあがる",
+    "はげ具合\tはげぐあい",
     "はげ山\tはげやま",
     "はげ落ちる\tはげおちる",
     "はげ頭\tはげあたま",
@@ -2537,6 +2539,5 @@ export const PIECE: WordsPiece = {
     "アングル括弧\tアングルかっこ",
     "アンケート用紙\tアンケートようし",
     "アンケート結果\tアンケートけっか",
-    "アンケート調査\tアンケートちょうさ",
   ],
 };

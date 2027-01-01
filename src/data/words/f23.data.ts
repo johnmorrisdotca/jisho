@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 24 of 70, from "国家語". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 24 of 70, from "国家試". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "国家試験\tこっかしけん",
     "国家語\tこっかご",
     "国家財政\tこっかざいせい",
     "国家資本主義\tこっかしほんしゅぎ",
@@ -2628,6 +2629,5 @@ export const PIECE: WordsPiece = {
     "基本計画\tきほんけいかく",
     "基本記号\tきほんきごう",
     "基本設計\tきほんせっけい",
-    "基本語\tきほんご",
   ],
 };

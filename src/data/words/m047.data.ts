@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 48 of 173, from "dried ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 48 of 173, from "drie". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "dried\tひらき|ヒラキ|てんじん|ドライフラワー|ドライ・フラワー|パサパサ|ぱさぱさ|ポプリ|うめぼし|かんぶつ|ひぼし|こうやどうふ|にぼし|きりぼし|ドライソーセージ|ドライ・ソーセージ|ミンスミート|いりこ|ほしのり|からぼし",
     "dried daikon\tきりぼし",
     "dried flower\tドライフラワー|ドライ・フラワー",
     "dried flowers\tドライフラワー|ドライ・フラワー",
@@ -22,8 +23,9 @@ export const PIECE: WordsPiece = {
     "dried tofu\tこうやどうふ",
     "dried ume\tうめぼし",
     "drier\tドライヤー|ほいろ",
-    "drift\tただよう|ふきだまり|ちょうりゅう|ろんちょう|むね|ひょうりゅう|うろうろ|ウロウロ|ながれる|へんりゅう|はなれる|じりゅう|りゅうひょう|ながしあみ|ろんし|にゅうこう|ながれつく|かいりゅうびん|たいりくいどうせつ|ひょうさ",
+    "drift\tただよう|ふきだまり|ちょうりゅう|ろんちょう|むね|ひょうりゅう|うろうろ|ウロウロ|ながれる|へんりゅう|はなれる|じりゅう|りゅうひょう|ながしあみ|ろんし|へだたる|にゅうこう|ながれつく|かいりゅうびん|たいりくいどうせつ",
     "drift affairs\tじりゅう",
+    "drift apart\tへだたる",
     "drift argument\tろんし",
     "drift away\tはなれる",
     "drift ice\tりゅうひょう",
@@ -221,12 +223,14 @@ export const PIECE: WordsPiece = {
     "drowsy\tねむたい|ねぶたい|ねむい|とろん",
     "drubbing\tたいは",
     "drudgery\tいのちのせんたく",
-    "drug\tやくぶつ|ドラッグ|まやく|くすり|クスリ|やくひん|やくざい|いやく|ドラック|げき|せいやく|しんやく|やっか|やくか|とっこうやく|やくがい|たいせい|アッパー|ジャンキー|トリップ",
+    "drug\tやくぶつ|ドラッグ|まやく|くすり|クスリ|やくひん|やくざい|いやく|ドラック|げき|せいやく|しんやく|やっか|やくか|とっこうやく|やくがい|たいせい|アッパー|コネクション|ジャンキー",
     "drug addict\tジャンキー",
+    "drug connection\tコネクション",
     "drug lower\tこうあつざい",
     "drug manufacture\tせいやく",
     "drug pain\tたいせい",
     "drug price\tやっか|やくか",
+    "drug trafficking\tコネクション",
     "drug trip\tトリップ",
     "druggist\tばいやくしょう",
     "druggist's\tやげん",
@@ -395,7 +399,7 @@ export const PIECE: WordsPiece = {
     "dugout\tごう|ダグアウト|ダッグアウト|くりふね|くりぶね|まるきぶね|ピローグ|ごうあと|ほりあと",
     "dui\tだ|だいたく",
     "duiker\tダイカー",
-    "duke\tこうしゃく|デューク|こうこうはくしだん|デュークだいがく",
+    "duke\tこうしゃく|デューク|たいこう|こうこうはくしだん|デュークだいがく",
     "dukedom\tこうこく",
     "dulce\tドゥルセデレチェ|ドルセデレチェ|ドゥルセ・デ・レチェ|ドルセ・デ・レチェ",
     "dulcificum\tミラクルフルーツ|ミラクル・フルーツ",
@@ -688,9 +692,5 @@ export const PIECE: WordsPiece = {
     "dzu\tダぎょう",
     "décolleté\tデコルテ",
     "décolletée\tローブデコルテ|ローブ・デコルテ",
-    "découpage\tデコパージュ|デクパージュ",
-    "dégustation\tデギュスタシオン",
-    "déjà\tきしかん|デジャヴ|デジャブ|デジャヴュ|デジャビュ|きちかん|デジャ・ヴ|デジャブー|デジャ・ブ|デジャヴー|デジャ・ヴュ|デジャビュー|デジャ・ビュ|デジャウ|デジャ・ヴー|ディジャヴ|デジャヴュー|ディジャブ",
-    "díli\tディリ|ジリ",
   ],
 };

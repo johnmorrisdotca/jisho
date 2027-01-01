@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 56 of 70, from "背中ス". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 56 of 70, from "背中を追". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "背中を追う\tせなかをおう",
     "背中スイッチ\tせなかスイッチ",
     "背中合わせ\tせなかあわせ",
     "背丸箱亀\tせまるはこがめ",
@@ -859,6 +860,7 @@ export const PIECE: WordsPiece = {
     "脚立\tきゃたつ",
     "脚細\tあしぼそ",
     "脚絆\tきゃはん",
+    "脚線\tきゃくせん",
     "脚線美\tきゃくせんび",
     "脚色\tきゃくしょく",
     "脚色者\tきゃくしょくしゃ",
@@ -3075,7 +3077,5 @@ export const PIECE: WordsPiece = {
     "自然砒\tしぜんひ",
     "自然破壊\tしぜんはかい",
     "自然神学\tしぜんしんがく",
-    "自然神教\tしぜんしんきょう",
-    "自然科学\tしぜんかがく",
   ],
 };

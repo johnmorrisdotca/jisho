@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 59 of 70, from "血涙". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 59 of 70, from "血浴". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "血浴\tけつよく",
     "血涙\tけつるい",
     "血液\tけつえき",
     "血液がん\tけつえきがん",
@@ -3056,6 +3057,5 @@ export const PIECE: WordsPiece = {
     "見咎める\tみとがめる",
     "見回す\tみまわす",
     "見回り\tみまわり",
-    "見回る\tみまわる",
   ],
 };

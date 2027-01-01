@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 89 of 173, from "life et". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 89 of 173, from "lies". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,32 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "lies\tうそっぱっぴゃく|うそはっぴゃく|かんぱ|えほうまいり|せきにんもんだい|てきはほんのうじにあり|いたごいちまいしたはじごく|ひもげいとう|ヒモゲイトウ|えんこうげいとう|エンコウゲイトウ|せんにんこく|センニンコク|さきがおもいやられる|ようがんよく",
+    "liesegang\tリーゼガングげんしょう",
+    "lieu\tはんこ|ハンコ|じりき|じりょく",
+    "lieu signature\tはんこ|ハンコ",
+    "lieutenant\tたいい|だいい|いちい|くうさ|くうしょう|くうい|ふくちじ|しょうさ|ちゅうじょう|ちゅうい|ちゅうさ|しょうい|にさ|さんい|にい|りくぐんちゅうじょう|ふくしょうぐん|あいざわじけん|さんとうかいさ|さんとうりくい",
+    "lieutenant colonel\tちゅうさ|にさ",
+    "lieutenant commander\tしょうさ",
+    "lieutenant general\tちゅうじょう",
+    "lieutenant governor\tふくちじ",
+    "lieutenant junior\tちゅうい",
+    "lieutenant navy\tたいい|だいい",
+    "lieutenant raf\tたいい|だいい",
+    "lieutenant senior\tいちい",
+    "life\tせいかつ|じんせい|せいめい|いのち|しょうがい|じんめい|ライフ|せいき|めいみゃく|げんざい|かこ|はる|せき|セキ|せいこう|さいせい|いきる|くらし|しや|せわ",
+    "life after\tいんきょ",
+    "life again\tさいせい",
+    "life anew\tこうせい|かどで|しゅと",
+    "life bachelor\tさよなら|サヨナラ",
+    "life battery\tじゅみょう",
+    "life behavior\tせけんなみ",
+    "life behind\tよにげ",
+    "life belt\tうき|ウキ",
+    "life career\tすうき|さっき",
+    "life circumstances\tくらしむき",
+    "life death\tせいし|しょうじ|しょうし|しかつ|そんぼう|しせい|ししょう|ぞんぴ|そんぴ|しとう|せいめいせん|ちまた|しせん|せいさつよだつ",
+    "life esp\tせいかつく",
     "life etc\tあゆみ|むかえる",
     "life extension\tえんめい",
     "life force\tせいめい|いのち|せいめいりょく",
@@ -378,6 +404,7 @@ export const PIECE: WordsPiece = {
     "line segment\tえんちょう",
     "line sight\tしせん|めせん",
     "line spacing\tぎょうかん",
+    "line stitches\tぬい",
     "line system\tながれさぎょう",
     "line taken\tろせん",
     "line tanka\tほっく",
@@ -687,31 +714,5 @@ export const PIECE: WordsPiece = {
     "lithobiomorpha\tいしむかで|イシムカデ",
     "lithocarpus\tシリブカガシ|しりぶかがし|マテバシイ|まてばしい",
     "lithograph\tリトグラフ|リス|せきばんが|せきばん",
-    "lithography\tろこうそうち|リソグラフィー|リソグラフィ|リトグラフィー|リトグラフィ|せきばんずり|せきばんいんさつ",
-    "lithological\tがんせきそう",
-    "lithomarge\tせきずい",
-    "lithophaga\tいしまてがい|イシマテガイ",
-    "lithophile\tしんせきげんそ",
-    "lithospermum\tむらさき|ムラサキ|しこん|ホタルカズラ|ほたるかずら",
-    "lithospermum erythrorhizon\tむらさき|ムラサキ",
-    "lithosphere\tがんせきけん|リソスフェア|がんけん",
-    "lithotripsy\tさいせきじゅつ",
-    "lithuania\tリトアニア|ビリニュス|ヴィリニュス|ビルニュス|リトアニアきょうわこく",
-    "lithuanian\tリトアニアご|ポーランド・リトアニアきょうわこく",
-    "litigant\tそしょうにん|そしょうとうじしゃ",
-    "litigation\tしょうむ|ぎょうせいそしょう|しょうむぶ|じんじそしょうじけん|じんじそしょう|フォーラムショッピング|フォーラム・ショッピング|そしょうこうい|ぎょうせいじけんそしょうほう",
-    "litigation action\tぎょうせいそしょう",
-    "litmus\tリトマス|しきんせき|リトマスしけんし|しけんし|リトマスし",
-    "litmus test\tしきんせき",
-    "litocranius\tジェレヌク|きりんれいよう|キリンレイヨウ",
-    "litopenaeus\tバナメイえび|バナメイエビ",
-    "litoria\tいえあまがえる|イエアメガエル",
-    "litotes\tかんじょほう",
-    "litre\tリットル|リッター|マグナム|とます|いっとます|いっとかん",
-    "litre wine\tマグナム",
-    "litres\tいっしょう|いっしょうびん|いっと|ほんじょうぞうしゅ",
-    "litsea\tあおもじ|かごのき|カゴノキ",
-    "litter\tたんか|タンカ|みこし|しんよ|どうふくし|ねわら|ひとはら|おちば|らくよう|ねこすな|ねこずな|さんしすう",
-    "litterbox\tねこようトイレ|ねこトイレ|ネコトイレ",
   ],
 };

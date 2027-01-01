@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 65 of 173, from "generation ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 65 of 173, from "generates". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "generates\tさかむし|さけむし|しゅちゅう|そうしょう|そうじょう|そうせい",
+    "generating\tぼせん|ぼかんすう|せきりつぼかんすう|スチーマー|そうしょう|そうじょう|そうせい",
+    "generation\tせだい|いっせい|いちだい|ジェネレーション|ゼネレーション|はっせい|ねんだい|そうしゅつ|せいせい|げんぱつ|はつでん|しょだい|せいしょうねん|だいだい|にせい|じゅうだい|だんかい|さんだい|せんだい|こうしん",
     "generation 1947\tだんかい",
     "generation after\tだいだい",
     "generation electricity\tはつでん",
@@ -445,6 +448,7 @@ export const PIECE: WordsPiece = {
     "getting shape\tシェイプアップ|シェイプ・アップ",
     "getting shock\tドキッと|ドキっと|どきっと",
     "getting shot\tげきちん",
+    "getting sides\tみぎひだり",
     "getting skunked\tぼうず|ぼんず",
     "getting somehow\tやりくり",
     "getting stuck\tたちおうじょう|ぞうちょう",
@@ -740,14 +744,5 @@ export const PIECE: WordsPiece = {
     "gives feedback\tモニター|モニタ",
     "gives off\tきこえ",
     "gives one\tバリア|バリアー|バリヤ|バリヤー",
-    "gives signal\tスターター",
-    "gives statement\tぜ",
-    "giving\tきょうよ|だきょう|かんらく|ペコペコ|ぺこぺこ|こうさん|ていじょう|しんじょう|ていしょう|しょうらい|しゅっさん|ふせ|ようりつ|ぞうわい|ぼたい|とうき|じゅじゅ|だんねん|じゅしょうしき|やすうり",
-    "giving all\tにゅうこん",
-    "giving attention\tちゃくもく",
-    "giving award\tじゅしょう",
-    "giving back\tもどし|へんじょう|へんきゃく",
-    "giving batter\tけいえん",
-    "giving birth\tうみ|しゅっさん|ぼたい|せいいく|おさん",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 34 of 220, from "0tdq". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 34 of 220, from "0tdn". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,17 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0tdn0\t吹き飛ぶ|吹飛ぶ~sK|吹きとぶ~sK\tふきとぶ\tv5b,vi¦¦to be blown off¦to blow off¦to blow away\tv5b,vi¦¦to vanish¦to disappear¦to be dispelled",
+    "0tdna\t吹き頻る|吹きしきる\tふきしきる\tv5r¦¦to blow violently¦to blow incessantly¦to blow hard (e.g. the wind)",
+    "0tdnk\t吹き払う\tふきはらう\tv5u,vt¦¦to blow off",
+    "0tdnu\t吹き返す\tふきかえす\tv5s,vt¦¦to blow in the opposite direction¦to revive",
+    "0tdo4\t吹き募る\tふきつのる\tv5r,vi¦¦to blow harder and harder",
+    "0tdoe\t吹き落とす\tふきおとす\tv5s¦¦to blow down (fruit)",
+    "0tdoo\t吹く\tふく\tv5k,vi¦¦to blow (of the wind)\tv5k,vt¦¦to blow (one's breath)¦to breathe out¦to blow on (hot tea, candles, etc.)¦to puff\tv5k,vt¦¦to play (a wind instrument)¦to blow (a whistle, trumpet, etc.)¦to whistle (a tune)\tv5k,vt,vi¦¦to emit (smoke, fire, etc.)¦to spout¦to spew¦to puff out¦噴く\tv5k,vt,vi¦¦to sprout¦to put forth (buds)\tv5k,vt,vi¦¦to appear (on the surface)¦to form¦to be coated with (powder, rust, etc.)\tv5k,vi¦sl¦to burst out laughing¦to burst into laughter¦吹き出す・3\tv5k,vt¦¦to brag¦to talk big\tv5k,vt¦¦to smelt¦to mint",
+    "0tdoy\t吹っ飛ぶ|ふっ飛ぶ|吹っとぶ~sK\tふっとぶ\tv5b,vi¦¦to be blown off¦to be blown away¦to go flying\tv5b,vi¦¦to disappear¦to vanish\tv5b,vi¦¦to rush¦to hurry",
+    "0tdp8\t吹雪|乱吹~rK\tふぶき\tn¦¦snow storm¦blizzard",
+    "0tdpi\t吹奏\tすいそう\tn,vs,vt¦¦playing (a wind instrument)¦blowing",
+    "0tdps\t吹奏楽\tすいそうがく\tn¦¦wind music¦wind instrument music",
     "0tdq2\t吹奏楽団\tすいそうがくだん\tn¦¦wind instrument orchestra¦wind band¦brass band",
     "0tdqc\t吹き替え版|吹替版|吹替え版\tふきかえばん\tn¦¦dubbed version (of a film, etc.)",
     "0tdqm\t垂らし込む\tたらしこむ\tv5m,vt¦¦to drop into, drop-by-drop",
@@ -972,27 +983,5 @@ export const PIECE: WordsPiece = {
     "0tli2\t西瓜|水瓜~rK\tすいか|スイカ~~~!\tn¦uk¦watermelon (Citrullus lanatus)",
     "0tlic\t西欧\tせいおう\tn¦¦Western Europe¦東欧\tn¦¦the West¦the Occident¦Europe",
     "0tlim\t西海岸\tにしかいがん\tn¦¦west coast",
-    "0tliw\t西岸\tせいがん\tn¦¦west coast¦west bank",
-    "0tlj6\t西寄り\tにしより\tn,adj-no¦¦westerly¦東寄り",
-    "0tljg\t西経\tせいけい\tn¦¦west longitude",
-    "0tljq\t西口\tにしぐち\tn¦¦west entrance¦west exit",
-    "0tlk0\t西向き\tにしむき\tn¦¦facing west",
-    "0tlkk\t西側\tにしがわ\tn,adj-no¦¦west side¦west bank",
-    "0tlku\t西南\tせいなん|にしみなみ\tn¦¦south-west",
-    "0tll4\t西南西\tせいなんせい\tn¦¦west-southwest",
-    "0tlle\t西日|西陽\tにしび\tn¦¦westering sun¦setting sun¦afternoon sun",
-    "0tllo\t西半球\tにしはんきゅう\tn¦¦western hemisphere¦the Occident¦東半球",
-    "0tlm8\t西部\tせいぶ\tn¦¦western part¦the west (of a region)\tn¦¦the West (United States)",
-    "0tlmi\t西部劇\tせいぶげき\tn¦¦Western (film genre)",
-    "0tlms\t西風\tにしかぜ|せいふう\tn,adj-no¦¦west wind",
-    "0tln2\t西北\tせいほく|にしきた\tn¦¦north-west",
-    "0tlnc\t西北西\tせいほくせい\tn¦¦west-northwest",
-    "0tlnw\t西洋\tせいよう\tn¦¦the West¦the Occident¦Western countries¦東洋・1",
-    "0tlo6\t西洋松露\tせいようしょうろ\tn¦¦(European) truffle",
-    "0tlog\t西洋人\tせいようじん\tn¦¦Western person¦Westerner¦東洋人",
-    "0tloq\t西洋ネギ|西洋ねぎ|西洋葱\tせいようねぎ\tn¦¦leek (Allium porrum)\tn¦¦chive (Allium schoenoprasum)",
-    "0tlp0\t西暦\tせいれき\tn¦¦Common Era¦CE¦Christian Era¦anno domini¦AD\tn¦¦Western (Gregorian) calendar",
-    "0tlpk\t誠に|真に|寔に~rK|実に~rK|洵に~rK\tまことに\tadv¦¦really¦truly¦very¦extremely¦exceedingly¦sincerely",
-    "0tlpu\t誠意\tせいい\tn¦¦sincerity¦good faith",
   ],
 };

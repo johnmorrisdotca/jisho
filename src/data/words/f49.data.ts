@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 50 of 70, from "直接アドレスフ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 50 of 70, from "直接アド". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "直接アドレス\tちょくせつアドレス",
     "直接アドレスファイル\tちょくせつアドレスファイル",
     "直接フリーキック\tちょくせつフリーキック",
     "直接メモリアクセス\tちょくせつメモリアクセス",
@@ -3143,7 +3144,5 @@ export const PIECE: WordsPiece = {
     "硝酸塩\tしょうさんえん",
     "硝酸系\tしょうさんけい",
     "硝酸繊維素\tしょうさんせんいそ",
-    "硝酸菌\tしょうさんきん",
-    "硝酸銀\tしょうさんぎん",
   ],
 };

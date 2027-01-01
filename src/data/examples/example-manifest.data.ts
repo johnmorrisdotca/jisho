@@ -1,7 +1,7 @@
 import type { EntryManifest } from "../../words.types.ts";
 
 /**
- * Where the pieces of the example sentences are: the first number of each, and how to fetch it. 193 pieces. Written by `scripts/build-examples.ts`, never edited by hand.
+ * Where the pieces of the example sentences are: the first number of each, and how to fetch it. 180 pieces. Written by `scripts/build-examples.ts`, never edited by hand.
  *
  * The sentences are from the Tatoeba project (https://tatoeba.org), under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR,
  * https://creativecommons.org/licenses/by/2.0/fr/), each with its author's name. The links from a sense of a word to the sentences that show it are
@@ -10,9 +10,9 @@ import type { EntryManifest } from "../../words.types.ts";
  */
 export const EXAMPLE_MANIFEST: EntryManifest = {
   source: "JMdict_e_examp and Tatoeba",
-  release: "2026-12-24",
+  release: "2027-01-01",
   entries: {
-    starts: ["", "0lhvq", "0lja", "0lks", "0lm5w", "0lnq", "0lpou", "0lwh", "0m6t", "0mddm", "0mkl", "0mt5", "0n0o", "0n4su", "0nfh", "0nlw", "0ntdk", "0o0oc", "0o8o", "0ohh", "0ooc", "0oray", "0ouj", "0oy6", "0p14k", "0p49", "0p80m", "0pb9", "0pg4u", "0pjym", "0pnno", "0pqj", "0pt4", "0pvpo", "0pyl", "0q19", "0q43w", "0q6pi", "0q9q", "0qcb", "0qg8a", "0qj5", "0qmo", "0qpy", "0qu6", "0qw6q", "0qz8", "0r1a", "0r45", "0r7q", "0rb4", "0rek", "0rh1", "0rk6", "0rnc", "0rqbq", "0rt1", "0rxs", "0s07", "0s2ua", "0s5dy", "0s8l", "0sb8", "0se0i", "0sga", "0siju", "0slm", "0som", "0srz", "0suq", "0sxue", "0szl", "0t33u", "0t5pq", "0t7uy", "0tai", "0te5w", "0th7", "0tju", "0tmiq", "0tpco", "0tsf", "0tv9", "0tyi", "0u1w", "0u4c", "0u74e", "0u9p", "0ucf", "0uf7i", "0uhnu", "0uld", "0unz", "0upu", "0usl", "0uw6", "0uz4g", "0v24", "0v4ak", "0v7ny", "0vbda", "0vf9u", "0vi4m", "0vkn", "0vntw", "0vqzs", "0vtr", "0vxf", "0w0yo", "0w3tq", "0w79w", "0wal", "0wem", "0wh5q", "0wjvs", "0wngy", "0wr7o", "0wtr", "0wwf", "0wz7", "0x3", "0x5v", "0x8hm", "0xany", "0xdw", "0xhfu", "0xmq", "0xs1", "0xuk", "0xwxc", "0xzs", "0y1wi", "0y38", "0y58", "0y7l", "0y9f", "0yay", "0ycju", "0yebq", "0ygqy", "0yj7", "0yktc", "0ysn", "0yza", "0z4o", "0zb7w", "0zk5k", "0zx7", "10ds", "10sl", "119", "11np", "124d", "12k", "130y", "13fy", "13qo", "14au", "14vt", "15dy", "15kpe", "15tr", "16ge", "16tf", "170dy", "172t", "175n", "17foi", "17ia", "1837", "18fi", "18lvy", "18qby", "190yq", "19aj", "19lja", "19the", "1a4a", "1atp", "1bag", "1bht", "1bvt", "1cc6", "1clh", "1fe6", "1fiom", "1i3m", "1k5v", "1n7z", "1olz", "1ovq", "1p3pg", "1peia"],
+    starts: ["", "0lhwu", "0ljn", "0ll9y", "0lmti", "0lp8q", "0luw", "0m5", "0mcp", "0mjy", "0msm", "0n0hk", "0n4l", "0nfh", "0nm1", "0ntp", "0o1nm", "0o9h", "0oie", "0oou", "0osbw", "0ovu", "0ozbu", "0p2as", "0p6cm", "0pal", "0peug", "0pjga", "0pnb", "0pqls", "0ptis", "0pvt", "0pzm", "0q2bg", "0q5mw", "0q86u", "0qbps", "0qfe", "0qiy", "0qmos", "0qq8", "0qun", "0qwzm", "0qzwc", "0r2x", "0r5l", "0r8y", "0rdgo", "0rghk", "0rjb", "0rn3", "0rqh", "0rtoa", "0ryf", "0s17y", "0s3vs", "0s7a", "0sad", "0sdc", "0sfxy", "0sigi", "0sm0a", "0sp8o", "0sshw", "0sw2s", "0syq", "0t1m", "0t4no", "0t7ay", "0ta", "0tdv", "0tguu", "0tju", "0tml", "0tpp", "0tta", "0twuy", "0u0e", "0u3es", "0u6n", "0u94", "0uc8", "0ufcs", "0ui7", "0um1m", "0up8", "0ur8", "0uva", "0uyg", "0v1wq", "0v3z", "0v7ny", "0vbmq", "0vfs", "0vit", "0vlgw", "0vou", "0vst", "0vw5m", "0vzy", "0w3fu", "0w6rk", "0wap", "0werw", "0whow", "0wkhg", "0wofo", "0ws9", "0wuvm", "0wxo", "0x1qu", "0x52k", "0x7xm", "0xae", "0xdu", "0xhiw", "0xnig", "0xshc", "0xvb", "0xxx", "0y0o", "0y2jk", "0y4de", "0y76", "0y94s", "0yayw", "0ycwc", "0yeu", "0yi1", "0yjy", "0ypt", "0yy", "0z1j", "0z8u", "0zj3", "0ztp", "10ah", "10pr", "116t", "11mb", "122a", "12j2", "12z", "13f", "13qa", "1492", "14uo", "15e", "15kt", "15u", "16gw", "16ty", "170q", "173i", "175y", "17g2e", "17nw", "188i", "18jl", "18n7", "18sbm", "1947", "19h9e", "19qg", "19ym", "1ah", "1b63e", "1bek", "1bnnm", "1ca", "1cgq", "1fbw", "1fhrk", "1g3l", "1j9ro", "1mm", "1ok", "1oug", "1p28", "1pcoi"],
     load: [
       () => import("./s000.data.ts").then((one) => one.PIECE),
       () => import("./s001.data.ts").then((one) => one.PIECE),
@@ -194,19 +194,6 @@ export const EXAMPLE_MANIFEST: EntryManifest = {
       () => import("./s177.data.ts").then((one) => one.PIECE),
       () => import("./s178.data.ts").then((one) => one.PIECE),
       () => import("./s179.data.ts").then((one) => one.PIECE),
-      () => import("./s180.data.ts").then((one) => one.PIECE),
-      () => import("./s181.data.ts").then((one) => one.PIECE),
-      () => import("./s182.data.ts").then((one) => one.PIECE),
-      () => import("./s183.data.ts").then((one) => one.PIECE),
-      () => import("./s184.data.ts").then((one) => one.PIECE),
-      () => import("./s185.data.ts").then((one) => one.PIECE),
-      () => import("./s186.data.ts").then((one) => one.PIECE),
-      () => import("./s187.data.ts").then((one) => one.PIECE),
-      () => import("./s188.data.ts").then((one) => one.PIECE),
-      () => import("./s189.data.ts").then((one) => one.PIECE),
-      () => import("./s190.data.ts").then((one) => one.PIECE),
-      () => import("./s191.data.ts").then((one) => one.PIECE),
-      () => import("./s192.data.ts").then((one) => one.PIECE),
     ],
   },
 };

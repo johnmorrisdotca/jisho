@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 105 of 173, from "notes ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 105 of 173, from "notch ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,34 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "notch e\tきりくち",
+    "notchback\tノッチバック",
+    "notched\tギザギザ|ぎざぎざ|ささらこ|ささらのこ|クシメごて|ノッチドラペル|ノッチド・ラペル",
+    "notches\tギザギザ|ぎざぎざ",
+    "note\tしゅき|メモ|びこう|てびかえ|しらべ|おと|てがみ|しょかん|ふみ|しへい|ろくじゅうしぶおんぷ|しるす|きす|てがた|おぼえがき|ちゅう|ひかえ|みどころ|いしょ|せつめいしょ",
+    "note abolished\tこがわせ",
+    "note assurance\tねんしょ",
+    "note down\tしるす|きす",
+    "note left\tいしょ",
+    "note notes\tこうじょうしょ|こうじょうがき",
+    "note reference\tびこう",
+    "note symbol\tおんぷ",
+    "note will\tかきのこす",
+    "note written\tうらがき",
+    "notebook\tてちょう|ノート|メモちょう|そうし|サブノート|サブ・ノート|ざっきちょう|ちょうめん|びぼうろく|ひっきちょう|ひかえちょう|ぼしけんこうてちょう|おしきりちょう|ぼしてちょう|ノートブック|ノートピーシー|ノートブックがたパーソナルコンピュータ|ノートがた|ノートがたコンピュータ|ノートがたパソコン",
+    "notebook computer\tノート",
+    "notebook practicing\tそうし",
+    "notebooks\tあいばん",
+    "noted\tちょめい|なだかい|なる|めいしょ|こうえんかい|めいさん|めいく|めいい|めいそう",
+    "noted doctor\tめいい",
+    "noted haiku\tめいく",
+    "noted place\tめいしょ",
+    "noted product\tめいさん",
+    "noted speaker\tこうえんかい",
+    "notehead\tふとう",
+    "notepad\tノートパッド|ノートパット|いっぴつせん",
+    "notepaper\tびんせん",
+    "notes\tそうこう|ちゅうしゃく|ひっき|かきいれ|ちゅうそ|ちゅういがき|びこうらん|コンメンタール|そちゅう|ノーツ|ひかえる|つう|かきとる|したみ|そっきろく|こうじょうしょ|こうじょうがき|ライナーノーツ|ライナー・ノーツ|とらかん",
     "notes documents\tつう",
     "notes e\tかきとる",
     "notes verbale\tこうじょうしょ|こうじょうがき",
@@ -208,7 +236,7 @@ export const PIECE: WordsPiece = {
     "nucleolus\tじん|かくじん|かくしょうたい",
     "nucleon\tかくし|かくしこうぞう",
     "nucleonics\tげんしかくこうがく|りんかいじっけん",
-    "nucleophile\tきゅうがくざい",
+    "nucleophile\tきゅうかくざい",
     "nucleoplasm\tかくしつ",
     "nucleoprotein\tかくたんぱくしつ",
     "nucleoside\tヌクレオシド",
@@ -626,28 +654,5 @@ export const PIECE: WordsPiece = {
     "obsessive\tこだわる|マニアック|おっかけ|きょうはくせいしょうがい|きょうはくしょう",
     "obsessive about\tこだわる",
     "obsessive fan\tおっかけ",
-    "obsessively\tおもいこむ",
-    "obsidian\tこくようせき|こくようがん|ばていせき",
-    "obsolescence\tちんぷか|けいかくてきちんぷか|ソニータイマー|ソニー・タイマー",
-    "obsolescent\tはいしよてい|はいしよていじこう",
-    "obsolete\tしご|こご|はいようそ|はいご|こしゅけん|いちもんべつそうあたり|しきない|とりえい|ぎょこう|どうたいほぞん|ベルスタ|ヴェルスタ",
-    "obsolete word\tしご|こご",
-    "obsoleting\tさしかえひょうじ",
-    "obstacle\tしょうがい|ししょう|かべ|へき|こしょう|しょうへき|じゃま|なんかん|かんもん|ハードル|のりこえる|ふくへい|アスレチック|アスレティック|スタイミー|バリア|バリアー|バリヤ|バリヤー|ラスボス",
-    "obstacle course\tアスレチック|アスレティック",
-    "obstacle e\tスタイミー",
-    "obstacle etc\tのりこえる",
-    "obstacle race\tしょうがい",
-    "obstacles\tむげ|ひゃくなん|ばんなん|そとぼりをうめる|そとぼりがうまる|かかいじゅ",
-    "obstetric\tむつうぶんべん|さんかいりょう|さんかろうこう",
-    "obstetrical\tさんか",
-    "obstetrical department\tさんか",
-    "obstetrician\tさんかい|さんかいし|さんふじんかい",
-    "obstetrics\tさんか|さんかがく|さんふじんか|さんふじんかがく|にほんさんかふじんかがっかい",
-    "obstetrics gynaecology\tさんふじんか",
-    "obstinacy\tいじ|よこぐるま|ごうふく|いじずく|いじづく|が|おいのいってつ|たてひく",
-    "obstinate\tかたくな|いってつ|ごうじょう|いっこく|がんこ|しつこい|しつっこい|しつよう|しつおう|いこじ|いしあたま|いいはる|わからずや|きょうべん|えこじ|いじっぱり|がんぐ|じょうをはる|けんかい|がんめいころう",
-    "obstinate insistence\tきょうべん",
-    "obstinate person\tいしあたま|わからずや",
   ],
 };

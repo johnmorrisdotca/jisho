@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 131 of 320, from "しょうかいり". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 131 of 320, from "しょうかい". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "しょうかい\t紹介\tsC~ni05#syrq\t¦introduction¦presentation¦referral",
+    "しょうかい\t照会\tsC~ni19#syda\t¦inquiry¦query¦enquiry\tcomp¦query (of a database)",
+    "しょうかい\t商会\tC~n23#sv2o\t¦firm¦company",
+    "しょうかい\t哨戒\ts~m26#11cuq\t¦patrol (with ships or aircraft)¦patrolling",
+    "しょうかい\t詳解\ts#sz0m\t¦detailed explanation",
+    "しょうかい\t裳階|裳層\t#1cok8^01\t¦pent roof (below the true roof of a pagoda, etc.)",
+    "しょうかい\t小塊\t#1kqw6\t¦small lump¦knob¦nut",
+    "しょうかい\t性海\t#1m0qg\tBuddh¦world of tathata",
+    "しょうかい\t焼塊\t#1pay6\trare¦(cement) clinker",
+    "しょうかいかんてい\t哨戒艦艇\t#18zni\t¦military patrol boat",
+    "しょうかいき\t哨戒機\t#11cva\t¦patrol plane",
+    "しょうかいきじ\t紹介記事\t#1krji\t¦introductory article¦advertisement",
+    "しょうかいきょう\t昇開橋\t#1p8gh\t¦lift bridge",
+    "しょうかいげんご\t照会言語\t#1eoz6\tcomp¦query language",
+    "しょうかいさき\t照会先\t#15jsc\t¦reference (e.g. for a job)",
+    "しょうかいしゃ\t紹介者\tC~s#sys0\t¦person who introduces someone¦introducer",
+    "しょうかいじょ\t紹介所\t#1p14i\t¦agency",
+    "しょうかいじょう\t紹介状\t~m34#zl18\t¦letter of introduction",
+    "しょうかいじょう\t照会状\t#1fjza\t¦letter of inquiry¦letter of enquiry",
+    "しょうかいてい\t哨戒艇\t#11cv0\t¦patrol boat",
+    "しょうかいは\t小会派\t#11ddw\t¦minor political faction",
+    "しょうかいひ\t小開扉|小開ひ\t#1ce6c^01\trare¦opening a door for a moment (esp. on the train, when someone's foot is stuck, etc.)",
+    "しょうかいぶん\t紹介文\tC~s#15sc4\t¦introductory text¦introductory essay",
+    "しょうかいようたんまつ\t照会用端末\t#1eozg\t¦inquiry terminal (e.g. for verifying a credit card)",
     "しょうかいりょう\t紹介料\t#1okpy\t¦referral fee¦introduction fee",
     "しょうかえき\t消化液\t#11cy2\t¦digestive fluids",
     "しょうかかつどう\t消火活動\t#1ipco\t¦fire fighting",
@@ -777,30 +801,14 @@ export const PIECE: WordsPiece = {
     "しょうじょうぶっきょう\t小乗仏教\t#11dpk\t¦Hinayana Buddhism",
     "しょうじょうみゃく\t掌状脈\t#1pfp1\tbot¦palmate venation (of a leaf)¦palmate vein",
     "しょうじょうむく\t清浄無垢\t#11ism\tyoji¦purity¦spotlessness",
-    "しょうじょうるてん\t生々流転|生生流転\ts#17jki^01\tyoji¦all things being in flux through the endless circle of birth, death, and rebirth¦the circle of transmigration",
-    "しょうじょしゅみ\t少女趣味\t#1ot5g\t¦(school) girlish taste (for things that are sweet, cute, romantic, etc.)\t¦interest in young girls (rather than adult women)",
-    "しょうじょしょうせつ\t少女小説\t#15joq\t¦novel for young girls",
-    "しょうじょたい\t小所帯\t#1ky8m\t¦small scale\t¦small family",
-    "しょうジョッキ\t小ジョッキ\t#1fd06\t¦small beer mug",
-    "しょうじりんね\t生死輪廻\t#17jlc\t¦all things being in flux through the endless circle of birth, death, and rebirth¦the circle of transmigration",
-    "しょうじる\t生じる\tiC~mi34#tjru\t¦to produce¦to yield¦to cause\t¦to result from¦to arise¦to be generated",
-    "しょうじる\t請じる|招じる\ti#1j938^01\t¦to invite¦to show (someone) in",
-    "しょうじるてん\t生死流転\ts#17jl2\tyoji¦all things being in flux through the endless circle of birth, death, and rebirth¦the circle of transmigration",
-    "しょうじん\t精進\tsC~mt25#tkug\t¦concentration¦diligence¦devotion\tBuddh¦asceticism¦zeal in one's quest for enlightenment\t¦adherence to a vegetarian diet",
-    "しょうじん\t小人\t#1path\t¦person of little importance¦insignificant person\t¦narrow-minded person\t¦child\t¦dwarf",
-    "しょうじん\t匠人\t#1pdgh\trare¦craftsman¦artisan¦workman",
-    "しょうじん\t生身\t#1pgdf\tBuddh¦physical body of Buddha or a bodhisattva\t¦body one is born with",
-    "しょうじん\t焼尽\ts#1pi3n\t¦completely burning¦burning down",
-    "しょうじん\t昇進|陞進\ts#sxhw^22\t¦promotion¦advancement¦rising in rank",
-    "しょうじんあげ\t精進揚げ\t#11jcc\t¦vegetable tempura",
   ],
   senseTags: [
-    "74 74 74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 74 74 cxs 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 cu8 74 74 74,78 74 74 7c 74 74,78 3cw 74 74 3cw,74 3cw 74 74 j5s 74 mbk,j5s j5s 3cw 74 cxs 74,8w 74 3cw 3cw,3cw 74 78 3cw,74 3cw j5s 74 74 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74 74 3cw 74 cxs,78 cnk j5s,74,3cw,74 74,76 j5s 74 cu8 74 h,h 74 3cw 3cw 74 74 74 3cw 1 3cw 3cw 74 74 3cw 74 3cw 74 74 74 74 3cw 74 74 78 74 74 74 3cw 74 3cw 3cw 3cw 74 3cw 3cw 74 74 74 74 74 74 74 74 3cw",
-    "74 cnk 74 74,3cw,74 74 74 75,75 3cw 74 74,74 74 74 74 74 74 74 3cw 3cw 74 74 74 3cw,74 74 3cw 3cw 74 74,74 74 74 74,74 74 74 cxs 74 h,h,h,h 74 74 h,h j5s 75 74 74 74,3cw 74 74 74 j5s 74 74 cu8 3cw 74 74 74 74 74 78 74 74 74 cn4 h 74 75 74 74 3cw 74 74 j5t,j5t,j5t j5s 74,74 j5s,j5s 78 74 74 74 cxs cxs 74 74 74 3cw 74 cxs 3cw 7k j5s,mbk,mbk 74 74 74 74 74 74 3cw 3cw 3cw 74 74 3cw 1,mbk,78 74 74 1 74 74 3cw 74,74 74,74 cnk,cnk 74 74 74,74,74 74 3cw 74 74,74 74 74 74 74 cnk 74 j5s 74 3cw,74 74 74",
-    "74 3cw 74,74 74 74 74 75 3cw 74 74 cu8 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 75 74 74 74 74 74 74 74 74 74 74 74 74 74 75 1 3cw cnk 74 74 74,74 78 3cw 74,3cw 74 74 j5s j9c 74 j5s 74 75,74 cxs 74 74 74 74,1 74 3cw 74 74 74 74 cxs cnk 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,75 74 74 74 74 74 1 3dc 74 74 j5s j5s cu8 3cw 74 74 78 74 74 74 74 74 74,j5s 74 74 74 74 74 74",
-    "74 3cw 74 74 74,74 j9c cxs cxs 74 74 cxs,g3k,g3k 74 74 3cw,3cw 78 8w cxs,8w 74 74 74 3cw 3cw 74 75 74 74 74 3cw 75 74 3cw 74 3cw 74 74 74 3cw 74 3cw 74 74 74 1 3cw 3cw 3cw 3cw 3cw 7c,7c 3cw 74 74,74 74 74 7 74 74 74 74 3cw iyo 3cw 3cw cu8,74 3cw 74 74 74 74 74 h i cnk cnk 74 74 74 74 cxs,cxs 74 3cw 1 74 76 74 74 74 74 j5s 74 3cw,3cw 3cw 74 3cw 3cw 3cw 74 j5s 74 3cw 74 cu8 74,74 cu8 74,1,74 74 74 74 3cw 3cw 74 3cw 3cw 3cw 74 74 74 cnk 3cw 74 74 7 74 j5s 74 cu8 cu8 j5s",
-    "j5s 74 75 j9d 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 3cw 74 74 74 74 3cw 3cw,74 cxs 74,3cw,74 75 74 74 74 74 74 74 3cw 74 74,74 74 74,78,78,8w 74 74 74,8w 74 3cw 74,8w 74 74 74 74 74 75 74 3cw 3cw 3cw cxs j9c 74 cnk 3cw 74 74 74 74 74 j9c,j9c 3 74 8w,74,74 74 74 74,74 74 j5t 78 cxs,cxs 74 74 368 74 3cw 74 74 j5s j5s cu8 74 3cw 3cw 74 74 74 74 74 74 74 74 j5s 74 g3k 74 74 74 74 3cw 78,3cw 74,74,3cw,3cw 76,76 3cw 3 3 7,7,7 74 74 74 3 3,3 3cw 74 3cw 3cw 74 74,8w 74 3cw 78 cxs",
-    "75,75 cxt cxs cu8 cxs 74 g00,cu8 1 cu8 75 75 cxs 74 75 74 74 3 7k 74 74,3cw,74 74 74 74 76 cu8 74 74 74 74 77 78 cu8 74,74 74 cxs,g3k,cxs iyo 74 74 74 75,2 74 75 g 75 75 i cnk g g 74 cnk 74 3cw 74 74 74 g 74 74 g cqo 74 74 74 74 368 3cw cu8 74 3cw 74 74 j5s cu8 74 75 74 74 3cw 3cw 3cw cnk 74,78 j9c 78 cu8 78,3cw 74 74 74 j5s 75 74 74 74 74,74 3cw 3 3cw,3cw 3cw 74 74 74 74 74 74 3cw 3cw 3cw 76 76 74 74 74 1 74 74 cno 74 74 74 74 74 74 3cw 74 3cw 74",
-    "cu8 74,74 74 75,75 74 74 iyo,cqo iyo cu8 cxs,g3k,cxs 74,74,74,74 74 3cw,74 cxs cxs 74",
+    "j5s j5s,mbk 74 j9c j5s 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 74 74 cxs 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 cu8 74 74 74,78 74 74 7c 74 74,78 3cw 74 74 3cw,74 3cw 74 74 j5s 74 mbk,j5s j5s 3cw 74 cxs 74,8w 74 3cw 3cw,3cw 74 78 3cw,74 3cw j5s 74 74 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74 74 3cw 74 cxs,78 cnk j5s,74,3cw,74 74,76 j5s 74 cu8 74 h,h 74 3cw 3cw 74 74 74 3cw 1 3cw 3cw 74 74 3cw 74 3cw 74 74 74 74",
+    "3cw 74 74 78 74 74 74 3cw 74 3cw 3cw 3cw 74 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 cnk 74 74,3cw,74 74 74 75,75 3cw 74 74,74 74 74 74 74 74 74 3cw 3cw 74 74 74 3cw,74 74 3cw 3cw 74 74,74 74 74 74,74 74 74 cxs 74 h,h,h,h 74 74 h,h j5s 75 74 74 74,3cw 74 74 74 j5s 74 74 cu8 3cw 74 74 74 74 74 78 74 74 74 cn4 h 74 75 74 74 3cw 74 74 j5t,j5t,j5t j5s 74,74 j5s,j5s 78 74 74 74 cxs cxs 74 74 74 3cw 74 cxs 3cw 7k j5s,mbk,mbk 74 74 74 74 74 74 3cw 3cw 3cw 74 74 3cw 1,mbk,78 74 74 1",
+    "74 74 3cw 74,74 74,74 cnk,cnk 74 74 74,74,74 74 3cw 74 74,74 74 74 74 74 cnk 74 j5s 74 3cw,74 74 74 74 3cw 74,74 74 74 74 75 3cw 74 74 cu8 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 75 74 74 74 74 74 74 74 74 74 74 74 74 74 75 1 3cw cnk 74 74 74,74 78 3cw 74,3cw 74 74 j5s j9c 74 j5s 74 75,74 cxs 74 74 74 74,1 74 3cw 74 74 74 74 cxs cnk 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,75 74 74 74 74",
+    "74 1 3dc 74 74 j5s j5s cu8 3cw 74 74 78 74 74 74 74 74 74,j5s 74 74 74 74 74 74 74 3cw 74 74 74,74 j9c cxs cxs 74 74 cxs,g3k,g3k 74 74 3cw,3cw 78 8w cxs,8w 74 74 74 3cw 3cw 74 75 74 74 74 3cw 75 74 3cw 74 3cw 74 74 74 3cw 74 3cw 74 74 74 1 3cw 3cw 3cw 3cw 3cw 7c,7c 3cw 74 74,74 74 74 7 74 74 74 74 3cw iyo 3cw 3cw cu8,74 3cw 74 74 74 74 74 h i cnk cnk 74 74 74 74 cxs,cxs 74 3cw 1 74 76 74 74 74 74 j5s 74 3cw,3cw 3cw 74 3cw 3cw 3cw 74 j5s 74 3cw 74 cu8 74,74 cu8",
+    "74,1,74 74 74 74 3cw 3cw 74 3cw 3cw 3cw 74 74 74 cnk 3cw 74 74 7 74 j5s 74 cu8 cu8 j5s j5s 74 75 j9d 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 3cw 74 74 74 74 3cw 3cw,74 cxs 74,3cw,74 75 74 74 74 74 74 74 3cw 74 74,74 74 74,78,78,8w 74 74 74,8w 74 3cw 74,8w 74 74 74 74 74 75 74 3cw 3cw 3cw cxs j9c 74 cnk 3cw 74 74 74 74 74 j9c,j9c 3 74 8w,74,74 74 74 74,74 74 j5t 78 cxs,cxs 74 74 368 74 3cw 74 74 j5s j5s cu8 74 3cw 3cw 74 74 74 74 74 74 74 74 j5s 74 g3k 74 74 74",
+    "74 3cw 78,3cw 74,74,3cw,3cw 76,76 3cw 3 3 7,7,7 74 74 74 3 3,3 3cw 74 3cw 3cw 74 74,8w 74 3cw 78 cxs 75,75 cxt cxs cu8 cxs 74 g00,cu8 1 cu8 75 75 cxs 74 75 74 74 3 7k 74 74,3cw,74 74 74 74 76 cu8 74 74 74 74 77 78 cu8 74,74 74 cxs,g3k,cxs iyo 74 74 74 75,2 74 75 g 75 75 i cnk g g 74 cnk 74 3cw 74 74 74 g 74 74 g cqo 74 74 74 74 368 3cw cu8 74 3cw 74 74 j5s cu8 74 75 74 74 3cw 3cw 3cw cnk 74,78 j9c 78 cu8 78,3cw 74 74 74 j5s 75 74 74 74 74,74 3cw 3 3cw,3cw 3cw 74 74 74 74",
+    "74 74 3cw 3cw 3cw 76 76 74 74 74 1 74 74 cno 74 74 74 74 74 74 3cw 74 3cw 74",
   ],
 };

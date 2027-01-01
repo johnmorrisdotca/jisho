@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 37 of 220, from "0u1h". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 37 of 220, from "0u1cc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0u1cc\t窓口\tまどぐち\tn¦¦counter¦window¦teller window¦ticket window\tn¦¦contact person¦point of contact",
+    "0u1cm\t窓際|窓ぎわ~sK\tまどぎわ\tn,adj-no¦¦at the window¦by the window¦next to the window",
+    "0u1cw\t窓際の席\tまどぎわのせき\texp,n¦¦window-side seat",
+    "0u1d6\t窓辺|窓べ~sK\tまどべ\tn¦¦by the window",
+    "0u1dg\t窓枠\tまどわく\tn¦¦window frame¦sash",
+    "0u1dq\t総\tそう\tpref¦¦whole¦total¦gross¦entire¦overall¦general (election, manager, etc.)",
+    "0u1e0\t総意\tそうい\tn¦¦consensus¦collective will¦collective opinion",
+    "0u1ea\t総会\tそうかい\tn¦¦general meeting",
+    "0u1ek\t総会屋\tそうかいや\tn¦¦extortionist that threatens to disrupt stock-holder meetings¦sokaiya",
+    "0u1eu\t総額\tそうがく\tn¦¦total amount (of money)¦total sum¦sum total",
+    "0u1f4\t総括|綜括~rK\tそうかつ\tn,vs,vt¦¦summarization¦summary¦generalization\tn,vs,vt¦¦review (by labour or political movements of past activities, results, etc.)",
+    "0u1fe\t総監\tそうかん\tn¦¦inspector general¦commissioner",
+    "0u1fo\t総計\tそうけい\tn,vs,vt¦¦total¦sum total¦total amount",
+    "0u1fy\t総決算\tそうけっさん\tn,vs,vt¦¦complete financial statement\tn,vs,vt¦¦summing up¦concluding",
+    "0u1g8\t総攻撃\tそうこうげき\tn,vs,vt¦¦all-out attack¦general offensive",
+    "0u1gi\t総合的\tそうごうてき\tadj-na¦¦comprehensive¦composite¦all-round¦all-embracing¦general¦overall¦combined¦synthetic (e.g. language)",
+    "0u1gs\t総裁\tそうさい\tn¦¦president (of an organization)¦director general¦governor (of a central bank)¦party leader (esp. LDP)",
     "0u1h2\t総資産\tそうしさん\tn¦¦total assets",
     "0u1hc\t総辞職\tそうじしょく\tn,vs,vi¦¦mass resignation (of officeholders)¦collective resignation",
     "0u1hm\t総収入\tそうしゅうにゅう\tn¦¦total income",
@@ -868,7 +885,7 @@ export const PIECE: WordsPiece = {
     "0u8c0\t待ち遠しい|待ちどうしい|待遠しい\tまちどおしい~~待ち遠しい,待遠しい|まちどうしい~ik\tadj-i¦¦longed-for¦anxiously awaited",
     "0u8ca\t待ちかねる|待ち兼ねる\tまちかねる\tv1,vt¦¦to wait impatiently for",
     "0u8ck\t待ち構える|待ちかまえる~sK|待構える~sK\tまちかまえる\tv1,vt¦¦to lie in wait (for)¦to be on the watch (for)¦to wait (for)¦to watch (for)",
-    "0u8cu\t待ち合わせ|待ち合せ|待合せ~sK|待ちあわせ~sK|待合わせ~sK\tまちあわせ\tn¦¦appointment",
+    "0u8cu\t待ち合わせ|待ち合せ|待合せ~sK|待ちあわせ~sK|待合わせ~sK\tまちあわせ\tn¦¦meeting up at an agreed time and place¦rendezvous¦appointment",
     "0u8d4\t待ち合わせる|待ち合せる~sK|待ちあわせる~sK\tまちあわせる\tv1,vt,vi¦¦to rendezvous¦to meet at a prearranged place and time¦to arrange to meet",
     "0u8de\t待ちぼうけ|待ち惚け|待ちぼけ\tまちぼうけ~~待ちぼうけ,待ち惚け|まちぼけ~~待ち惚け,待ちぼけ\tn¦¦waiting in vain",
     "0u8do\t待ち受ける|待受ける\tまちうける\tv1,vt¦¦to await¦to wait for¦to expect",
@@ -964,22 +981,5 @@ export const PIECE: WordsPiece = {
     "0u94m\t逮捕状\tたいほじょう\tn¦¦arrest warrant",
     "0u94w\t隊員\tたいいん\tn¦¦troops¦group members¦team members¦SDF officials",
     "0u956\t隊長\tたいちょう\tn¦¦captain¦commander¦commanding officer¦leader",
-    "0u95g\t黛青\tたいせい\tn¦¦blackish blue",
-    "0u95q\t鯛\tタイ~~~!|たい\tn¦uk¦sea bream (esp. Pagrus major)¦porgy",
-    "0u960\t代\tしろ\tn¦¦substitution\tn¦¦material\tn¦¦price\tn¦¦margin (e.g. for stapling, etc.)¦area required for something\tn¦arch¦shiro (unit of land area equal to one-fiftieth of a tan; approx. 19.83 m.sq.)¦反・たん・2",
-    "0u96a\t代わり映え|変わり映え|変わりばえ|かわり映え~sK|変り映え~sK|変わり栄え~sK|代わりばえ~sK|代り映え~sK|代わり栄え~sK|代り栄え~sK\tかわりばえ\tn,vs,vi¦¦change for the better¦improvement¦looking better (than before)¦usu. with neg. sentence",
-    "0u96u\t代わり代わり|代り代り\tかわりがわり\tadv¦¦alternately¦in turn¦one after the other",
-    "0u974\t代り役\tかわりやく\tn¦¦substitute actor¦stand-in¦double",
-    "0u97e\t代案\tだいあん\tn¦¦alternative plan",
-    "0u97o\t代位\tだいい\tn,vs¦¦subrogation¦substitution",
-    "0u97y\t代印\tだいいん\tn,vs¦¦signing by proxy",
-    "0u988\t代員\tだいいん\tn¦¦proxy",
-    "0u98i\t代演\tだいえん\tn,vs¦¦performing as a substitute¦standing in (for)",
-    "0u98s\t代価\tだいか\tn¦¦price¦cost¦charge¦consideration (in a contract)\tn¦¦price (of achieving something)¦cost¦sacrifice",
-    "0u992\t代官\tだいかん\tn¦hist¦local governor (Edo period)¦local magistrate¦bailiff\tn¦hist¦deputy official (Middle Ages)¦acting administrator",
-    "0u99c\t代艦\tだいかん\tn¦¦replacement warship",
-    "0u99m\t代願\tだいがん\tn,vs,vi¦¦praying by proxy¦applying by proxy",
-    "0u99w\t代願人\tだいがんにん\tn¦¦one who offers prayer in place of another",
-    "0u9a6\t代議\tだいぎ\tn,vs,vt¦¦representing others in a conference",
   ],
 };

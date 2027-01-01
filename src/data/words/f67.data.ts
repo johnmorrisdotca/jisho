@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 68 of 70, from "需給関". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 68 of 70, from "需". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "需品\tじゅひん",
+    "需品科\tじゅひんか",
+    "需用\tじゅよう",
+    "需用家\tじゅようか",
+    "需用費\tじゅようひ",
+    "需給\tじゅきゅう",
+    "需給逼迫\tじゅきゅうひっぱく",
     "需給関係\tじゅきゅうかんけい",
     "需要\tじゅよう",
     "需要と供給\tじゅようときょうきゅう",
@@ -3009,13 +3016,5 @@ export const PIECE: WordsPiece = {
     "顕揚\tけんよう",
     "顕教\tけんぎょう|けんきょう",
     "顕正\tけんしょう|けんせい",
-    "顕正会\tけんしょうかい",
-    "顕然\tけんぜん",
-    "顕熱\tけんねつ",
-    "顕現\tけんげん",
-    "顕生代\tけんせいだい",
-    "顕界\tげんかい",
-    "顕示\tけんじ",
-    "顕示性\tけんじせい",
   ],
 };

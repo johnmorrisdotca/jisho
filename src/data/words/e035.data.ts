@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 36 of 220, from "0ttam". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 36 of 220, from "0tt6q". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,20 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0tt6q\t浅瀬\tあさせ\tn,adj-no¦¦shoal¦shallows¦sand bar¦ford",
+    "0tt70\t浅薄\tせんぱく\tadj-na,n¦¦shallow¦superficial",
+    "0tt7a\t洗い出す|洗いだす\tあらいだす\tv5s,vt¦¦to reveal by washing the surface¦to expose by washing away dirt, earth, etc.\tv5s,vt¦¦to discover (by investigation)¦to bring to light¦to find out¦to dig up¦to examine closely¦to clarify\tv5s,vt¦¦to start washing",
+    "0tt7k\t洗い清める\tあらいきよめる\tv1¦¦to wash clean¦to cleanse",
+    "0tt7u\t洗い分ける\tあらいわける\tv1¦¦to separate by washing",
+    "0tt84\t洗い落とす|洗い落す~sK|洗いおとす~sK\tあらいおとす\tv5s,vt¦¦to wash off¦to wash out",
+    "0tt8e\t洗い立てる\tあらいたてる\tv1,vt¦¦to examine closely¦to check up on¦to ferret out\tv1,vt¦¦to wash carefully",
+    "0tt8o\t洗い流す\tあらいながす\tv5s,vt¦¦to wash away¦to rinse off",
+    "0tt8y\t洗う\tあらう\tv5u,vt¦¦to wash¦to cleanse¦to rinse\tv5u,vt¦¦to inquire into¦to investigate\tv5u,vt¦¦to purify (one's heart)\tv5u,vt¦¦to lave (e.g. shore)¦to wash over (e.g. deck)¦to sweep",
+    "0tt98\t洗顔\tせんがん\tn,vs,vi¦¦face-washing",
+    "0tt9i\t洗剤\tせんざい\tn¦¦detergent¦cleanser¦cleaning agent¦washing material",
+    "0tt9s\t洗車\tせんしゃ\tn,vs,vi¦¦car washing",
+    "0tta2\t洗浄\tせんじょう\tn,vs,vt¦¦washing¦cleansing¦cleaning¦laundering\tn,vs,vt¦Buddh¦cleansing (one's mind and body)",
+    "0ttac\t洗濯|洗たく~sK\tせんたく|せんだく~ok\tn,vs,vt¦¦washing¦laundry\tn¦¦relaxation¦rejuvenation¦melting away (of worries, fatigue, etc.)¦命の洗濯",
     "0ttam\t洗濯機|洗たく機~sK\tせんたくき|せんたっき\tn¦¦washing machine¦(clothes) washer",
     "0ttaw\t洗濯バサミ|洗濯ばさみ|洗濯挟み\tせんたくバサミ~~洗濯バサミ|せんたくばさみ~~洗濯ばさみ,洗濯挟み\tn¦¦clothespin¦clothes peg",
     "0ttb6\t洗濯糊|洗濯のり\tせんたくのり\tn¦¦laundry starch",
@@ -37,7 +51,7 @@ export const PIECE: WordsPiece = {
     "0tthk\t潜む|潛む~oK|濳む~oK\tひそむ\tv5m,vi¦¦to lurk¦to be hidden¦to be concealed¦to lie dormant¦to be latent",
     "0tthu\t潜める|濳める\tひそめる\tv1,vt¦¦to hide¦to conceal\tv1,vt¦¦to lower volume (of a sound or one's voice) so as not to be heard\tv1,vt¦¦to become quiet and inconspicuous",
     "0tti4\t潜り\tもぐり\tn¦¦diving¦diver\tadj-no,n¦uk¦unlicensed (doctor, driver, etc.)¦unregistered¦unqualified\tn¦uk¦outsider¦stranger",
-    "0ttie\t潜り戸|くぐり戸\tくぐりど\tn¦¦side door¦side gate",
+    "0ttie\t潜り戸|くぐり戸\tくぐりど\tn¦¦side door¦wicket door¦side gate",
     "0ttio\t潜り込む|もぐり込む~sK|潜りこむ~sK\tもぐりこむ\tv5m,vi¦¦to slip into¦to crawl into (under)¦to conceal oneself (under)\tv5m,vi¦¦to sneak into¦to infiltrate",
     "0ttj8\t潜航\tせんこう\tn,vs,vi¦¦submarine voyage¦underwater navigation",
     "0ttji\t潜在\tせんざい\tn,vs,vi¦¦potentiality¦dormancy¦latency¦顕在",
@@ -650,7 +664,7 @@ export const PIECE: WordsPiece = {
     "0tye8\t組閣\tそかく\tn,vs,vt,vi¦¦formation of a cabinet",
     "0tyei\t組曲\tくみきょく\tn¦music¦suite",
     "0tyes\t組合|組み合い\tくみあい\tn¦¦association¦union¦guild\tn¦abbr¦labor union¦labour union¦trade union¦労働組合",
-    "0tyf2\t組織|組職~sK\tそしき|そしょく~ok\tn,vs,vt,vi¦¦organization¦organisation¦formation\tn,vs,vt,vi¦¦structure¦construction¦setup¦constitution\tn¦¦system (e.g. railroad, transport, party, etc.)\tn¦biol¦tissue\tn¦geol¦texture (of a rock)¦石理\tn,vs,vt,vi¦¦weave (of a fabric)",
+    "0tyf2\t組織|組職~sK\tそしき|そしょく~ok\tn,vs,vt,vi¦¦(an) organization¦(an) organisation¦organized group¦organised group¦formation\tn,vs,vt,vi¦¦structure¦construction¦setup¦constitution\tn¦¦system (e.g. railroad, transport, party, etc.)\tn¦biol¦tissue\tn¦geol¦texture (of a rock)¦石理\tn,vs,vt,vi¦¦weave (of a fabric)",
     "0tyfc\t組織化\tそしきか\tn,vs¦¦organization¦organisation¦systematization¦systematisation",
     "0tyfm\t組織再編\tそしきさいへん\tn¦¦reorganization¦reorganisation¦restructuring",
     "0tyfw\t組織的\tそしきてき\tadj-na¦¦systematic¦organized¦organizational",
@@ -1013,22 +1027,5 @@ export const PIECE: WordsPiece = {
     "0u1bi\t相容れない|相入れない~iK|相いれない~sK\tあいいれない\texp,adj-i¦¦in conflict¦incompatible¦out of harmony¦running counter¦mutually exclusive¦clashing with",
     "0u1bs\t窓|窗~rK|牖~rK|牕~rK\tまど\tn¦¦window",
     "0u1c2\t窓越し|窓ごし\tまどごし\tn¦¦viewing through a window¦passing through a window¦going through a window¦doing through a window¦usu. as 窓越しに",
-    "0u1cc\t窓口\tまどぐち\tn¦¦counter¦window¦teller window¦ticket window\tn¦¦contact person¦point of contact",
-    "0u1cm\t窓際|窓ぎわ~sK\tまどぎわ\tn,adj-no¦¦at the window¦by the window¦next to the window",
-    "0u1cw\t窓際の席\tまどぎわのせき\texp,n¦¦window-side seat",
-    "0u1d6\t窓辺|窓べ~sK\tまどべ\tn¦¦by the window",
-    "0u1dg\t窓枠\tまどわく\tn¦¦window frame¦sash",
-    "0u1dq\t総\tそう\tpref¦¦whole¦total¦gross¦entire¦overall¦general (election, manager, etc.)",
-    "0u1e0\t総意\tそうい\tn¦¦consensus¦collective will¦collective opinion",
-    "0u1ea\t総会\tそうかい\tn¦¦general meeting",
-    "0u1ek\t総会屋\tそうかいや\tn¦¦extortionist that threatens to disrupt stock-holder meetings¦sokaiya",
-    "0u1eu\t総額\tそうがく\tn¦¦total amount (of money)¦total sum¦sum total",
-    "0u1f4\t総括|綜括~rK\tそうかつ\tn,vs,vt¦¦summarization¦summary¦generalization\tn,vs,vt¦¦review (by labour or political movements of past activities, results, etc.)",
-    "0u1fe\t総監\tそうかん\tn¦¦inspector general¦commissioner",
-    "0u1fo\t総計\tそうけい\tn,vs,vt¦¦total¦sum total¦total amount",
-    "0u1fy\t総決算\tそうけっさん\tn,vs,vt¦¦complete financial statement\tn,vs,vt¦¦summing up¦concluding",
-    "0u1g8\t総攻撃\tそうこうげき\tn,vs,vt¦¦all-out attack¦general offensive",
-    "0u1gi\t総合的\tそうごうてき\tadj-na¦¦comprehensive¦composite¦all-round¦all-embracing¦general¦overall¦combined¦synthetic (e.g. language)",
-    "0u1gs\t総裁\tそうさい\tn¦¦president (of an organization)¦director general¦governor (of a central bank)¦party leader (esp. LDP)",
   ],
 };

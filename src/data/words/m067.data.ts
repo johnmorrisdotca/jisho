@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 68 of 173, from "gray ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 68 of 173, from "gravl". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "gravlax\tグラブラックス|グラブラクス|グラヴラクス",
+    "gravure\tグラビア|グラビュール|グラビール|グラビアページ|グラビア・ページ",
+    "gravy\tグレービー|グレイビー|かけじる|グレービーソース|グレイビーソース|グレービー・ソース|グレイビー・ソース|グレイビーボート|グレービーボート|グレイビー・ボート|グレービー・ボート",
+    "gray\tはいいろ|グレー|グレイ|あおい|かいはく|しもをおいた|みめい|しらが|はくはつ|グレーゾーン|グレー・ゾーン|しも|れいめい|ネズミ|ねずみ|グレーカラー|シルバーグレー|シルバーグレイ|シルバー・グレー|シルバー・グレイ",
     "gray area\tグレーゾーン|グレー・ゾーン",
     "gray hair\tしらが|はくはつ|しも",
     "gray morning\tみめい|れいめい",
@@ -158,7 +162,7 @@ export const PIECE: WordsPiece = {
     "greek language\tこき",
     "greek orthodox\tせいきょう",
     "greeking\tグリーキング",
-    "green\tみどり|みどりいろ|りょくしょく|グリーン|あお|みじゅく|なま|あおい|わかい|ちちくさい|せいざん|あおやま|あおき|アオキ|おちゃ|りょくち|あおやぎ|あおやなぎ|がくや|しんりょく",
+    "green\tみどり|みどりいろ|りょくしょく|グリーン|あお|みじゅく|なま|あおい|わかい|へきしょく|せいざん|あおやま|あおき|アオキ|おちゃ|りょくち|あおやぎ|あおやなぎ|がくや|しんりょく",
     "green ball\tオン",
     "green bamboo\tあおだけ",
     "green barley\tおちゃ",
@@ -377,7 +381,7 @@ export const PIECE: WordsPiece = {
     "groom during\tいろなおし",
     "groom's\tよめいりこん",
     "groomer\tグルーマー|トリマー|トリマ",
-    "grooming\tけづくろい|グルーミング|びいしき",
+    "grooming\tけづくろい|グルーミング|びいしき|ハーブパック|ハーブ・パック",
     "grooming consciousness\tびいしき",
     "groove\tみぞ|グルーヴ|グルーブ|かいさき|レコードのみぞ|おさえみぞ|ゆがけ|いとみち|にげみぞ|いとづめ|さねはぎ",
     "grooved\tみぞレール",
@@ -447,7 +451,7 @@ export const PIECE: WordsPiece = {
     "groundskeeping\tしっすい",
     "groundwater\tちかすい|ひあつちかすい",
     "groundwork\tしたじ|レール|あしがため|グラウンドワーク|どだいづくり|きそがため|ねまわし",
-    "group\tだんたい|しゅうだん|ぐん|むれ|ぐんしゅう|ぐんしゅ|ぐんじゅ|グループ|は|はん|ぶもん|そと|なかま|ひょうげん|ながれ|ろせん|そつぎょう|たんい|こんきょ|ざいだん",
+    "group\tだんたい|しゅうだん|ぐん|むれ|ぐんしゅう|ぐんしゅ|ぐんじゅ|グループ|は|はん|そしき|ぶもん|そと|なかま|ひょうげん|ながれ|ろせん|そつぎょう|たんい|こんきょ",
     "group bulletin\tあんか",
     "group common\tサークル",
     "group companies\tそうすい",
@@ -712,14 +716,5 @@ export const PIECE: WordsPiece = {
     "guidance supervision\tもと",
     "guide\tガイド|みちびく|ししん|にゅうもん|めあて|てびきしょ|てびき|しどうしゃ|めじるし|せんだつ|もうどうけん|コンパニオン|ハウツー|ハウ・ツー|そえる|せんだち|みちあんない|さいけん|あんないしょ|しようしょ",
     "guide convention\tコンパニオン",
-    "guide dog\tもうどうけん",
-    "guide fishing\tガイド",
-    "guide ring\tガイド",
-    "guide translator\tそえる",
-    "guide yoshiwara\tさいけん",
-    "guidebook\tガイドブック|あんないしょ|てびき|ガイド|とくほん|どくほん|あんないき|あんないしょてい",
-    "guided\tミサイルくちくかん|せいみつゆうどうミサイル|ゆうどうだん|せいとうカリフじだい|おいてはこにしたがえ|ゆうどうミサイル|ガイドツアー|ガイド・ツアー|ガイドつきツアー|フリープラン|フリー・プラン|ギャラリートーク|ギャラリー・トーク|ゆうどうばくだん|むじんはんそうしゃ",
-    "guideline\tししん|ガイドライン|じしゅししん|ぼうしししん|したがき",
-    "guidelines\tこころえ|しどうようりょう|しどうほうしん|がくしゅうしどうようりょう|じゅんきょ|しんせいだいがく|しんせいこうこう|しんせいちゅうがく|がいさんようきゅうきじゅん|ちゅうかんとりまとめ|ブッシュドクトリン|ブッシュ・ドクトリン|こうどうししん|おねがいベース",
   ],
 };

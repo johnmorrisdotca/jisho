@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 18 of 220, from "0ptpg". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 18 of 220, from "0ptm". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ptm4\t垣|牆~rK|籬~rK\tかき\tn¦¦fence¦hedge¦railing\tn¦¦barrier¦wall",
+    "0ptme\t垣間見る|かいま見る\tかいまみる\tv1,vt¦¦to take a peep at¦to catch a glimpse of",
+    "0ptmo\t垣根\tかきね\tn¦¦hedge¦fence\tn¦¦border¦limit",
+    "0ptmy\t柿|柹~rK\tかき|カキ~~~!\tn¦¦kaki¦Japanese persimmon (Diospyros kaki)",
+    "0ptn8\t鈎虫\tこうちゅう\tn¦¦hookworm",
+    "0pto2\t画時代的|劃時代的\tかくじだいてき\tadj-na¦rare¦epoch-making¦画期的",
+    "0ptoc\t各\tかく\tpref¦¦each¦every¦all",
+    "0ptom\t各位\tかくい\tn¦¦everyone¦each and every one (of you)¦ladies and gentlemen",
+    "0ptow\t各員\tかくいん\tn,adv¦¦each one",
+    "0ptp6\t各駅\tかくえき\tn¦¦every station\tn¦col,abbr¦local train¦train that stops at every station¦各駅停車",
     "0ptpg\t各駅停車\tかくえきていしゃ\tn,adj-no¦¦train that stops at every station¦local train",
     "0ptpq\t各界\tかっかい|かくかい\tn¦¦each field¦various circles",
     "0ptq0\t各階\tかくかい\tn,adj-no¦¦each floor",
@@ -150,7 +160,7 @@ export const PIECE: WordsPiece = {
     "0pusm\t閣僚\tかくりょう\tn¦¦cabinet ministers",
     "0pusw\t閣僚レベル\tかくりょうレベル\tn¦¦cabinet-level",
     "0put6\t隔たり|隔り~sK\tへだたり\tn¦¦distance¦difference¦gap¦disparity¦gulf¦chasm¦estrangement",
-    "0putg\t隔たる|距たる\tへだたる\tv5r,vi¦¦to be distant\tv5r,vi¦¦to differ widely¦to be far apart (in views, ability, etc.)",
+    "0putg\t隔たる|距たる~rK\tへだたる\tv5r,vi¦¦to be distant (in space or time)¦to be apart (from)\tv5r,vi¦¦to differ widely¦to be far apart (in views, ability, etc.)\tv5r,vi¦¦to become estranged¦to drift apart (e.g. in a relationship)",
     "0putq\t隔て\tへだて\tn¦¦partition¦division¦barrier¦separation\tn¦¦discrimination¦partiality¦distinction (in treatment)\tn¦¦reserve¦distance (in a relationship)¦estrangement",
     "0puu0\t隔てる|距てる~rK\tへだてる\tv1,vt¦¦to separate (by distance, time, etc.)¦to isolate¦to partition¦to divide\tv1,vt¦¦to interpose¦to have between\tv1,vt¦¦to alienate¦to estrange",
     "0puua\t隔靴掻痒|隔靴搔痒~sK\tかっかそうよう|かくかそうよう\tn¦yoji¦being frustrated because something is not quite as hoped (just as one cannot scratch an itch from outside a shoe)¦having an itch that one cannot scratch",
@@ -415,7 +425,7 @@ export const PIECE: WordsPiece = {
     "0pww6\t兜|冑|甲|胄~iK\tかぶと\tn¦¦helmet (of a warrior)¦headpiece",
     "0pwwg\t蒲公英~rK\tたんぽぽ~gikun|タンポポ~~~!|ほこうえい~rk\tn¦uk¦dandelion (esp. species Taraxacum platycarpum)",
     "0pwwq\t蒲焼|蒲焼き|かば焼き~sK|かば焼~sK\tかばやき\tn¦food¦kabayaki¦loach or eel dipped and broiled in soy-based sauce",
-    "0pwx0\t蒲鉾\tかまぼこ|カマボコ~sk\tn¦uk,food¦kamaboko¦steamed seasoned fish paste, usu. in a semicylindrical shape on a strip of wood and sliced to go in soup, etc.",
+    "0pwx0\t蒲鉾\tかまぼこ|カマボコ~sk\tn¦uk,food¦kamaboko¦steamed seasoned fish paste, usu. in a semicylindrical shape on a strip of wood and sliced to go in soup, etc.\tn¦¦plain rounded ring (without gemstone)",
     "0pwxa\t蒲柳\tほりゅう\tn¦¦purple willow\tn¦¦infirmity¦delicate constitution",
     "0pwxk\t釜\tかま\tn¦¦iron pot¦kettle",
     "0pwxu\tかまを掘る|カマを掘る|釜を掘る\tかまをほる\texp,v5r¦col¦to crash a car into the back of another¦to rear-end¦おかまを掘る・2¦2",
@@ -975,12 +985,5 @@ export const PIECE: WordsPiece = {
     "0q1hg\t観測\tかんそく\tn,vs,vt¦¦observation¦survey¦measurement\tn,vs,vt¦¦opinion¦prediction¦thinking",
     "0q1hq\t観測ヘリコプター\tかんそくヘリコプター\tn¦¦observation helicopter",
     "0q1i0\t観点\tかんてん\tn¦¦point of view¦viewpoint¦standpoint¦perspective¦angle",
-    "0q1ia\t観念\tかんねん\tn¦¦idea¦notion¦concept¦conception\tn¦¦sense (e.g. of duty)\tn,vs,vt¦¦resignation (to one's fate)¦acceptance¦preparedness\tn¦Buddh¦observation and contemplation¦meditation",
-    "0q1ik\t観念主義\tかんねんしゅぎ\tn¦phil¦idealism",
-    "0q1iu\t観葉植物|観用植物~sK\tかんようしょくぶつ\tn¦¦ornamental (foliage) plant¦houseplant",
-    "0q1j4\t観覧\tかんらん\tn,vs,vt¦¦viewing",
-    "0q1je\t観覧車\tかんらんしゃ\tn¦¦Ferris wheel",
-    "0q1jo\t貫き通す|つらぬき通す\tつらぬきとおす|ぬきとおす~ok~貫き通す\tv5s,vt¦¦to go through¦to pierce¦to penetrate¦貫く・つらぬく・1\tv5s,vt¦¦to stick to (opinion, principles, etc.)¦to carry out¦to persist with¦to keep (e.g. faith)¦to maintain (e.g. independence)¦貫く・つらぬく・3",
-    "0q1jy\t貫く\tつらぬく\tv5k,vt¦¦to go through¦to pierce¦to penetrate\tv5k,vt¦¦to run through (e.g. a river through a city)¦to pass through\tv5k,vt¦¦to stick to (opinion, principles, etc.)¦to carry out¦to persist with¦to keep (e.g. faith)¦to maintain (e.g. independence)",
   ],
 };

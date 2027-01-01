@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 7 of 220, from "0mwkq". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 7 of 220, from "0mwj". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0mwj2\t\tスクリーンミュージック|スクリーン・ミュージック\tn¦¦screen music",
+    "0mwjc\t\tスクリーンモード|スクリーン・モード\tn¦¦screen mode",
+    "0mwjm\t\tスクリプター\tn¦¦script supervisor¦continuity supervisor¦engw~scripter",
+    "0mwjw\t\tスクリプチャー\tn¦¦Scripture",
+    "0mwk6\t\tスクリプト|スプリクト~sk\tn¦¦script (for a TV show, film, etc.)¦台本\tn¦¦script (printed type imitating handwriting)\tn¦comp¦script",
+    "0mwkg\t\tスクリプトガール|スクリプト・ガール\tn¦¦script girl¦(female) script supervisor",
     "0mwkq\t\tスクリメージ\tn¦sports¦scrimmage (American football)",
     "0mwl0\t\tスクリュー|スクリユー~sk\tn¦¦screw¦ねじ・1\tn¦¦screw propeller¦screw",
     "0mwla\t\tスクリュードライバー|スクリュー・ドライバー\tn¦¦screwdriver¦ドライバー・2\tn¦¦screwdriver (cocktail)¦vodka and orange",
@@ -81,8 +87,8 @@ export const PIECE: WordsPiece = {
     "0mx5u\t\tスタープレイヤー|スタープレーヤー|スター・プレイヤー|スター・プレーヤー\tn¦sports¦star player",
     "0mx64\t\tスターライト\tn¦¦starlight",
     "0mx6e\t\tスターリニズム\tn¦¦Stalinism",
-    "0mx6o\t\tスターリングエンジン|スターリング・エンジン\tn¦¦Sterling engine",
-    "0mx6y\t\tスターリングブロック|スターリング・ブロック\tn¦¦Sterling block",
+    "0mx6o\t\tスターリングエンジン|スターリング・エンジン\tn¦¦Stirling engine",
+    "0mx6y\t\tスターリングブロック|スターリング・ブロック\tn¦¦sterling bloc",
     "0mx78\t\tスターレット\tn¦¦starlet",
     "0mx7i\t\tスタイミー\tn¦golf¦situation in which there is an obstacle (e.g. a tree) between the ball and the green¦eng~stymie",
     "0mx7s\t\tスタイラス\tn¦¦stylus",
@@ -382,7 +388,7 @@ export const PIECE: WordsPiece = {
     "0mzp8\t\tスプリングキャンプ|スプリング・キャンプ\tn¦¦spring camp",
     "0mzpi\t\tスプリングコート|スプリング・コート\tn¦¦light overcoat (worn in spring and autumn)¦topcoat¦engw~spring coat",
     "0mzps\t\tスプリングボード\tn¦¦springboard",
-    "0mzq2\t\tスプリンター\tn¦¦sprinter",
+    "0mzq2\t\tスプリンター\tn¦¦sprinter\tn¦horse¦racehorse specializing in sprints",
     "0mzqc\t\tスプリント\tn¦¦sprint",
     "0mzqm\t\tスプレー\tn,vs,vi,vt¦¦spray\tn¦¦sprayer¦atomizer\tn¦¦sprinkles (confectionery)¦hundreds and thousands",
     "0mzqw\t\tスプレーガン|スプレー・ガン\tn¦¦spray gun",
@@ -1213,14 +1219,5 @@ export const PIECE: WordsPiece = {
     "0n78m\t\tディレクトリ|ディレクトリー|ディレクトリィ~sk\tn¦comp¦directory¦folder",
     "0n796\t\tディレッタンティズム\tn¦¦dilettantism",
     "0n79g\t\tディレッタント|ジレッタント\tn¦¦dilettante",
-    "0n79q\t\tディンギー\tn¦¦dinghy",
-    "0n7a0\t\tディンプル\tn¦¦dimple",
-    "0n7ak\t\tデイパック|デーパック|デイ・パック|デー・パック\tn¦¦day pack",
-    "0n7au\t\tデイベッド|デーベッド|デイ・ベッド|デー・ベッド|デイベット~sk\tn¦¦day bed",
-    "0n7be\t\tデインデート\tn¦¦day 'n' date (on a wristwatch)¦day and date",
-    "0n7bo\t\tデウス\tn¦¦God¦early Japanese Christian term¦lat~Deus",
-    "0n7by\t\tデオキシリボ|デオキシルボ~sk\tn¦¦deoxyribo (nucleic acid)",
-    "0n7c8\t\tデオドラント\tn¦¦deodorant",
-    "0n7cs\t\tデカダン\tadj-na¦¦decadent¦fre~décadent",
   ],
 };

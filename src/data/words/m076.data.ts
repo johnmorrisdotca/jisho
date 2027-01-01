@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 77 of 173, from "imperm". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 77 of 173, from "imperial s". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "imperial shinto\tじんぐう",
+    "imperial throne\tこうい",
+    "imperial tomb\tりょうぼ|みやま",
+    "imperial university\tだいがく",
+    "imperial villa\tりきゅう|ごようてい",
+    "imperial visit\tぎょうき|みゆき|ごうき|ごこう",
+    "imperialis\tアマシイラ|あましいら",
+    "imperialisation\tこうみんかせいさく",
+    "imperialism\tていこくしゅぎ|ていせい|インペリアリズム|はんていこくしゅぎ|はんてい|ぶんかていこくしゅぎ|にってい|じゆうぼうえきていこくしゅぎ",
+    "imperialist\tていこくしゅぎしゃ|こうみんとう|はんていこくしゅぎしゃ|ごしうんどう",
+    "imperialist party\tこうみんとう",
+    "imperialistic\tていこくしゅぎてき",
+    "imperialists\tそんのうとう",
+    "imperialization\tこうみんかせいさく",
+    "imperially\tちょくせんしゅう",
+    "imperious\tはないきがあらい|はないきのあらい",
     "impermanence\tむじょう|むじょうのかぜ",
     "impermanent\tかたくむじょう",
     "impersonal\tじむてき|ぼつこせいてき",
@@ -612,14 +628,5 @@ export const PIECE: WordsPiece = {
     "india germany\tしゅう",
     "india ink\tすみ|すいぼくが|ぼくしょ",
     "india's\tハリジャン|シュードラ|シュダラ|スダラ|スードラ|ししゅせい|ふかしょくせんみん|クシャトリヤ|バイシャ|ヴァイシャ|せっていり",
-    "indiaca\tインディアカ",
-    "indian\tインディアン|インデアン|インドじん|はす|ハス|マヤ|りょう|インディアンサマー|インディアン・サマー|インディアンジュエリー|インディアン・ジュエリー|ギムネマ|ごたいよう|こはるびより|たんじゅうれつ|ほくべいどじん|うどんげ|いんめん|びゃくだん|ビャクダン",
-    "indian lotus\tはす|ハス",
-    "indian philosophy\tりょう",
-    "indian tribe\tマヤ",
-    "indiana\tインディアナ|インディ・ジョーンズ|インディアナ・ジョーンズ|インディジョーンズ|インディアナジョーンズ",
-    "indianapolis\tインディアナポリス|インジレース",
-    "indians\tインディアンス",
-    "indic\tインドごは|インドアーリアごは",
   ],
 };

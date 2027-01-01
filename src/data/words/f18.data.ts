@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 19 of 70, from "剃刀砥". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 19 of 70, from "剃刀研". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "剃刀研ぎ\tかみそりとぎ",
     "剃刀砥\tかみそりど",
     "剃刀菜\tこうぞりな",
     "剃刀負け\tかみそりまけ",
@@ -3154,6 +3155,5 @@ export const PIECE: WordsPiece = {
     "北欧学派\tほくおうがくは",
     "北欧理事会\tほくおうりじかい",
     "北欧神話\tほくおうしんわ",
-    "北欧諸国\tほくおうしょこく",
   ],
 };

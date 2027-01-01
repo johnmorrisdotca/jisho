@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 31 of 220, from "0sqj". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 31 of 220, from "0sqe". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,24 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0sqe2\t出来事|出来ごと~sK|でき事~sK\tできごと\tn¦¦occurrence¦happening¦incident¦event",
+    "0sqec\tでき次第|出来次第\tできしだい\texp¦¦as soon as ... is completed¦as soon as ... is done¦as soon as one is able to ...¦as soon as one has (free time)",
+    "0sqem\t出来秋\tできあき\tn¦¦autumn at harvest time¦fall at harvest time",
+    "0sqew\t出来上がり|でき上がり~sK|出来上り~sK\tできあがり\tn¦¦completion¦finish\tn¦¦workmanship¦result¦outcome",
+    "0sqf6\t出来上がる|でき上がる~sK|出来あがる~sK|出来上る~sK\tできあがる\tv5r,vi¦¦to be completed¦to be finished¦to be ready (e.g. to serve or eat)\tv5r,vi¦col¦to be very drunk¦to get plastered",
+    "0sqfg\t出来心\tできごころ\tn¦¦sudden impulse¦passing fancy",
+    "0sqfq\t出来星\tできぼし\tn¦¦upstart¦mushroom millionaire",
+    "0sqg0\t出来損なう\tできそこなう\tv5u¦rare¦to be badly made¦to fail",
+    "0sqga\t出来値\tできね\tn¦¦selling price",
+    "0sqgk\t出来立て|出来たて\tできたて\tadj-no¦uk¦just made¦fresh (e.g. from the oven)¦newly built (e.g. house)¦brand-new",
+    "0sqgu\t出藍\tしゅつらん\tn¦¦pupil excelling his master¦青は藍より出でて藍より青し",
+    "0sqh4\t出立\tしゅったつ\tn,vs,vi¦¦departure",
+    "0sqhe\t出猟\tしゅつりょう\tn,vs,vi¦¦going hunting",
+    "0sqho\t出力\tしゅつりょく\tn,vs,vt¦¦output (electrical, signal, etc.)",
+    "0sqhy\t出力線\tしゅつりょくせん\tn¦¦output-line",
+    "0sqi8\t出力装置\tしゅつりょくそうち\tn¦¦output unit¦output device",
+    "0sqii\t出塁\tしゅつるい\tn,vs,vi¦baseb¦getting on base¦reaching first base\tn¦baseb¦times on base¦TOB",
+    "0sqis\t出廬\tしゅつろ\tn,vs,vi¦¦coming out of retirement",
     "0sqj2\t出捐\tしゅつえん\tn,vs,vt¦¦contribution¦subscription",
     "0sqjc\t出がらし|出涸らし|出涸し~io\tでがらし\tadj-no,n¦¦used up (tea leaves, coffee grounds)¦insipid (tea, coffee made from such leaves or grounds)¦watery",
     "0sqjm\t出べそ|出臍\tでべそ\tn¦uk¦protruding navel¦outie",
@@ -688,7 +706,7 @@ export const PIECE: WordsPiece = {
     "0svyw\t少尉\tしょうい\tn¦mil¦second lieutenant¦sublieutenant¦ensign",
     "0svz6\t小雨\tこさめ|しょうう|こあめ\tn¦¦light rain¦drizzle",
     "0svzg\t小液胞\tしょうえきほう\tn¦¦vesicle",
-    "0svzq\t小屋\tこや|しょうおく\tn¦¦hut¦cabin¦shed¦(animal) pen\tn¦¦small theatre (theater)¦temporary playhouse¦circus tent¦booth¦こや\tn¦hum,col¦one's own house¦esp. しょうおく",
+    "0svzq\t小屋\tこや|しょうおく\tn¦¦hut¦cabin¦shed¦(animal) pen\tn¦¦small theater¦temporary playhouse¦circus tent¦booth¦こや\tn¦hum,col¦one's own house¦esp. しょうおく",
     "0sw00\t小火器\tしょうかき\tn¦¦small arms¦firearm",
     "0sw0a\t小学\tしょうがく\tn¦abbr¦elementary school¦primary school¦grade school¦小学校\tn¦hist¦school for children over eight years old in ancient China\tn¦¦traditional Chinese philology",
     "0sw0u\t小学校\tしょうがっこう\tn¦¦primary school¦elementary school¦grade school",
@@ -967,21 +985,5 @@ export const PIECE: WordsPiece = {
     "0sy9o\t焦る\tあせる\tv5r,vi¦¦to be in a hurry¦to be impatient¦to be anxious (to do)¦to fret\tv5r,vi¦col¦to get a fright¦to panic¦to get flustered¦to be startled",
     "0sy9y\t焦れる|懊れる~rK\tじれる\tv1,vi¦¦to get impatient¦to become irritated¦to fret¦to chafe",
     "0sya8\t焦燥|焦躁~rK\tしょうそう\tn,vs,vi¦¦impatience¦irritation¦frustration¦fretfulness",
-    "0syai\t焦点\tしょうてん\tn¦¦focus¦focal point\tn¦¦focus (of attention, a discussion, etc.)¦point at issue¦central point\tn¦geom¦focus",
-    "0syas\t焦熱地獄\tしょうねつじごく\tn¦yoji¦burning hell¦inferno",
-    "0syb2\t焦慮\tしょうりょ\tn,vs,vi¦¦impatience¦worry",
-    "0sybc\t照らす\tてらす\tv5s,vt¦¦to shine on¦to illuminate\tv5s,vt¦¦to compare (with)¦to refer to",
-    "0sybm\t照り返す\tてりかえす\tv5s,vi¦¦to reflect¦to throw back light",
-    "0sybw\t照る\tてる\tv5r,vi¦¦to shine\tv5r,vi¦¦to look slightly upward (of a noh mask; indicating joy, etc.)¦曇る・くもる・4¦from 面照る",
-    "0syc6\tてるてる坊主|照る照る坊主|照照坊主~sK|照々坊主~sK\tてるてるぼうず\tn¦¦paper doll to which children pray for fine weather (usu. white, and shaped like a Buddhist priest)",
-    "0sycg\t照れる\tてれる\tv1,vi¦¦to be shy¦to be bashful¦to feel awkward¦to feel embarrassed",
-    "0sycq\t照れ屋|テレ屋\tてれや\tn,adj-na¦¦very shy person¦bashful person",
-    "0syd0\t照れくさい|照れ臭い\tてれくさい\tadj-i¦¦embarrassing¦awkward",
-    "0syda\t照会\tしょうかい\tn,vs,vt¦¦inquiry¦query¦enquiry¦referral (e.g. to a doctor or court)\tn,vs,vt¦comp¦query (of a database)¦クエリ",
-    "0sydk\t照合\tしょうごう\tn,vs,vt¦¦check (against)¦collation (with)¦comparison¦verification",
-    "0sydu\t照射\tしょうしゃ\tn,vs,vt,vi¦¦irradiation¦radiation¦beaming\tn,vs,vt,vi¦¦exposure (to light)¦illumination",
-    "0sye4\t照射処理\tしょうしゃしょり\tn¦¦lighting",
-    "0syee\t照射法\tしょうしゃほう\tn¦¦irradiation",
-    "0syeo\t照準\tしょうじゅん\tn¦¦sight (e.g. of a gun)¦aim¦alignment",
   ],
 };

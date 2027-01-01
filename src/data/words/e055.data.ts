@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 56 of 220, from "0y4xy". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 56 of 220, from "0y4se". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0y4se\t群衆\tぐんしゅう|ぐんしゅ|ぐんじゅ\tn¦¦group (of people)¦crowd¦horde¦throng¦mob¦multitude¦群集",
+    "0y4sj\t群集|群聚~rK\tぐんしゅう\tn,vs,vi¦¦crowd¦community¦group¦herd¦gathering¦assembly¦群衆",
+    "0y4so\t蛍火|螢火~oK\tほたるび|けいか\tn¦¦glow of a firefly\tn¦¦nearly extinguished fire¦embers",
+    "0y4sy\t蛍光|螢光|けい光\tけいこう\tn,adj-no¦¦fluorescence",
+    "0y4t8\t蛍光灯|蛍光燈~sK|螢光灯~sK|螢光燈~sK|けい光灯~sK|けいこう灯~sK\tけいこうとう\tn¦¦fluorescent lamp¦fluorescent light\tn¦dated¦person who is slow to react¦someone slow on the uptake",
+    "0y4ts\t計算機|計算器\tけいさんき\tn¦¦calculator\tn¦abbr¦computer¦電子計算機",
+    "0y4u2\tケイ素|珪素|硅素~rK\tけいそ\tn¦¦silicon (Si)",
+    "0y4uc\t頸部|頚部|けい部~sK\tけいぶ\tn¦anat¦neck",
+    "0y4um\t芥子|罌粟~rK\tケシ~~~!|けし\tn¦uk¦opium poppy (Papaver somniferum)",
+    "0y4uw\t消印|消し印~io\tけしいん\tn¦¦postmark¦(postal) cancellation mark",
+    "0y4v6\t気だるい|気怠い|気懈い~rK\tけだるい\tadj-i¦uk¦languid¦listless",
+    "0y4vg\t決起|蹶起~rK\tけっき\tn,vs,vi¦¦rising to action¦standing up against¦jumping to one's feet",
+    "0y4vq\t決着|結着~rK\tけっちゃく\tn,vs,vi¦¦conclusion¦decision¦end¦settlement",
+    "0y4w0\t蹴り込む|けり込む~sK|蹴りこむ~sK\tけりこむ\tv5m,vt¦¦to kick into (e.g. a ball into a goal)",
+    "0y4wa\t蹴り殺す|けり殺す\tけりころす\tv5s,vt¦¦to kick to death",
+    "0y4wu\t建言|献言\tけんげん\tn,vs,vt¦¦offering an opinion (to a superior, the government, etc.)¦proposal¦suggestion¦advice",
+    "0y4x4\t健康法|健康方~sK\tけんこうほう\tn¦¦how to keep fit¦how to stay healthy¦health management method",
+    "0y4xe\t検算|験算~rK\tけんざん\tn,vs,vt¦¦verification of a calculation¦checking (the result of) a calculation¦going over one's figures",
+    "0y4xo\t検死|検屍\tけんし\tn,vs,vt¦¦autopsy¦post-mortem (examination)¦(coroner's) inquest\tn,vs,vt¦¦examination of a body to determine if a crime has been committed¦検視・1",
     "0y4xy\t絹糸|繭糸\tきぬいと|けんし\tn¦¦silk thread¦silk yarn\tn¦agric¦corn silk¦けんし",
     "0y4y8\t堅実|健実\tけんじつ\tadj-na¦¦steady¦sound¦stable¦safe (e.g. business)¦reliable¦trustworthy¦solid",
     "0y4yi\t研磨|研摩~rK\tけんま\tn,vs,vt¦¦grinding¦polishing\tn,vs,vt¦¦refining (a skill, knowledge, etc.)¦applying oneself (to study)¦disciplining oneself",
@@ -462,7 +481,7 @@ export const PIECE: WordsPiece = {
     "0y8hg\t短編|短篇\tたんぺん\tn¦¦short story¦short film¦short poem¦長編",
     "0y8hq\t代替品|代替え品\tだいたいひん~~代替品|だいがえひん\tn¦¦substitute article¦back-up",
     "0y8i0\t抱き寄せる|抱きよせる~sK\tだきよせる\tv1,vt¦¦to draw (someone) close to one's breast¦to pull close to one¦to take into one's arms¦to embrace",
-    "0y8ia\t駄々っ子|駄駄っ子|だだっ子|駄々っ児~rK|駄駄っ児~rK|ダダっ子~sK\tだだっこ\tn¦¦unmanageable child¦spoiled child (spoilt)¦spoiled brat",
+    "0y8ia\t駄々っ子|駄駄っ子|だだっ子|駄々っ児~rK|駄駄っ児~rK|ダダっ子~sK\tだだっこ\tn¦¦unmanageable child¦spoiled child¦spoiled brat",
     "0y8ik\t駝鳥|鴕鳥~iK\tだちょう|ダチョウ~~~!\tn¦uk¦ostrich (Struthio camelus)",
     "0y8iu\t段々|段段\tだんだん\tadv,adv-to¦uk¦gradually¦by degrees¦little by little¦more and more¦increasingly\tn¦¦steps¦stairs¦staircase¦terrace",
     "0y8j4\t段々畑|だんだん畑|段段畑|段々畠|段段畠\tだんだんばたけ\tn¦¦terraced fields¦terraced farm",
@@ -555,7 +574,7 @@ export const PIECE: WordsPiece = {
     "0y97u\t定形|定型\tていけい\tn,adj-no¦¦fixed form¦regular shape\tn¦abbr¦standard-size mail¦定形郵便物",
     "0y984\t帝闕\tていけつ\tn¦¦imperial palace gate¦imperial palace",
     "0y98e\t鼎坐|鼎座\tていざ\tn,vs,vi¦¦three people sitting in a triangle",
-    "0y98o\t帝政|帝制\tていせい\tn,adj-no¦¦imperial government¦imperialism¦monarchical rule",
+    "0y98o\t帝政|帝制~rK\tていせい\tn,adj-no¦¦imperial government¦imperialism¦monarchical rule",
     "0y98y\t手落ち|手おち~sK\tておち\tn¦¦oversight¦omission",
     "0y998\t手がかり|手掛かり|手懸かり~rK|手掛り~sK|手懸り~sK\tてがかり\tn¦¦clue¦lead¦key¦trail¦scent¦track\tn¦¦handhold¦hold",
     "0y99i\t梃子|梃\tてこ|テコ~~~!\tn¦uk¦lever\tn¦uk¦agent (causing something to happen)¦instrument¦force\tn¦uk¦assistant¦helper",
@@ -676,17 +695,5 @@ export const PIECE: WordsPiece = {
     "0ya60\t情けない|情け無い~rK|情無い~sK|情ない~sK\tなさけない|なっさけない~sk\tadj-i¦¦miserable¦pitiable¦shameful¦deplorable¦pathetic",
     "0ya6a\t情け深い|情深い\tなさけぶかい\tadj-i¦¦tender-hearted¦compassionate¦charitable¦good-hearted",
     "0ya6k\t謎々|謎謎\tなぞなぞ\tn¦uk¦riddle¦puzzle¦enigma",
-    "0ya6u\tなだれ込む|雪崩れ込む|雪崩込む|傾れ込む~rK\tなだれこむ\tv5m,vi¦¦to rush into¦to surge into¦to crowd into",
-    "0ya74\t夏祭り|夏まつり|夏祭\tなつまつり\tn¦¦summer festival¦summer matsuri",
-    "0ya7e\t夏向|夏向き\tなつむき\tn¦¦for summer",
-    "0ya7o\t夏やせ|夏痩せ|夏痩\tなつやせ\tn,vs,vi¦¦losing weight over the summer",
-    "0ya7y\tなで斬り|なで切り|撫で斬り|撫で切り|撫斬り~sK|撫切り~sK\tなでぎり\tn¦¦slashing (with the blade pressed against the object)\tn¦¦mowing down (the enemy)¦cutting down (one after the other)\tn¦¦clean sweep¦sweeping conquest",
-    "0ya88\t何くれとなく|何呉と無く|何呉となく\tなにくれとなく\tadv¦¦in various ways",
-    "0ya8i\t何気ない|何気無い|何げない~sK\tなにげない\tadj-i¦¦casual¦unconcerned¦nonchalant¦indifferent¦offhand\tadj-i¦col¦ordinary¦normal¦regular¦everyday¦unremarkable",
-    "0ya8s\t何々|何何\tなになに\tpn¦¦what¦used when asking about or referring to multiple unspecified things\tpn¦¦so-and-so¦such and such¦something (or other)¦used when listing things that are unknown or do not need to be specified\tint¦¦what?¦wait¦hang on¦used when asking for confirmation upon hearing something surprising\tint¦¦well, well¦let's see¦used when about to read a letter or document\tint¦¦no¦oh (not at all)¦please¦there, there¦used to dismiss someone's words or concerns",
-    "0ya92\t何もかも|何も彼も~rK\tなにもかも\texp,n,adv¦¦anything and everything¦just about everything",
-    "0ya9m\t生々しい|生生しい\tなまなましい\tadj-i¦¦vivid (memory, description, etc.)¦fresh¦graphic¦raw¦true-to-life¦first-hand (experience)\tadj-i¦¦fresh (blood, scar, etc.)¦still new¦recent¦just occurred",
-    "0ya9w\t並|並み\tなみ\tadj-no,n¦¦average¦medium¦common¦ordinary\tn,adj-no¦¦mid-grade (item)¦regular grade\tn-suf¦¦same level as¦equal to¦equivalent to¦on par with\tn-suf¦¦each (e.g. month)¦every\tn-suf¦¦row of (teeth, houses, etc.)¦line of",
-    "0yaa6\t並み足|並足|並み歩\tなみあし\tn¦¦walking pace¦slow march",
   ],
 };

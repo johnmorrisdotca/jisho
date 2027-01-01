@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 2 of 173, from "1936". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 2 of 173, from "1935". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "1935\tきのとい|いつがい|おつがい|あいざわじけん",
     "1936\tちょうせい|スペインないせん|せいあんじけん|ひのえね|へいし|ににろくじけん|ぼうきょうきょうてい|じかい|かぜとともにさりぬ|じゅくごほんいえいわちゅうじてん|おにしょうぐん|ぜんにほんろうどうそうどうめい|ぜんろう|ぜんこくろうどうくみあいどうめい|にちどくぼうきょうきょうてい",
     "1937\tかほう|ほくしじへん|にっちゅうせんそう|だいにじシャンハイじへん|ちゅうにちせんそう|にっかせんそう|ろこうきょうじけん|ひのとのうし|ていちゅう|こっきょうないせん|つうしゅうじけん|にっしじへん|アイルランドじゆうこく|こうにちせんそう|ゆきぐに|ホビットのぼうけん|しこうはげんじつかする|だいげんかい|はつかねずみとにんげん",
     "1938\tりっしょうこうせいかい|すいしょうのよる|ミュンヘンかいだん|ミュンヘンきょうてい|つちのえとら|ぼいん|クリスタルナハト|クリスタル・ナハト|そしてだれもいなくなった|アンシュルス|つやまじけん",
@@ -157,8 +158,8 @@ export const PIECE: WordsPiece = {
     "2023\tみずのとう|きぼう|ウッドショック|ウッド・ショック",
     "2024\tきのえたつ|こうしん|とうきょうこうぎょうだいがく",
     "2025\tきのとみ|いっし|おっし|にせんにじゅうごねんのがけ",
-    "2026\tひのえうま|へいご|ちゅうどうかいかくれんごう|しんぼうさいきしょうじょうほう|ジェイエムディクト",
-    "2027\tひのとひつじ|ていび",
+    "2026\tひのえうま|へいご|ちゅうどうかいかくれんごう|しんぼうさいきしょうじょうほう",
+    "2027\tひのとひつじ|ていび|ジェイエムディクト",
     "2028\tつちのえさる|ぼしん",
     "2029\tつちのととり|きゆう",
     "2030\tかのえいぬ|こうじゅつ",
@@ -495,6 +496,5 @@ export const PIECE: WordsPiece = {
     "50 home\tぐん|こおり",
     "50 homes\tり",
     "50 standard\tへんさち",
-    "500\tごひゃく|いお|しゃっきん|せいれいしていとし|ワンコイン|ごこ|ごひゃくえんだま|りょ|ワンコインタクシー|ワンコイン・タクシー|ワンコインべんとう|ロングかん|インジレース",
   ],
 };

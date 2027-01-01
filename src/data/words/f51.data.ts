@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 52 of 70, from "積み出". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 52 of 70, from "積み下". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "積み下ろし\tつみおろし",
+    "積み下ろす\tつみおろす",
     "積み出し\tつみだし",
     "積み出し人\tつみだしにん",
     "積み出す\tつみだす",
@@ -54,7 +56,6 @@ export const PIECE: WordsPiece = {
     "積り書き\tつもりがき",
     "積る\tつもる",
     "積ん読\tつんどく",
-    "積下ろし\tつみおろし",
     "積不善の家には必ず余殃あり\tせきふぜんのいえにはかならずよおうあり",
     "積不善の家には必ず余殃有り\tせきふぜんのいえにはかならずよおうあり",
     "積乱雲\tせきらんうん",
@@ -64,8 +65,6 @@ export const PIECE: WordsPiece = {
     "積分定数\tせきぶんていすう",
     "積分方程式\tせきぶんほうていしき",
     "積分法\tせきぶんほう",
-    "積卸\tつみおろし",
-    "積卸し\tつみおろし",
     "積善\tせきぜん|しゃくぜん",
     "積善の家には必ず余慶あり\tせきぜんのいえにはかならずよけいあり",
     "積善の家には必ず余慶有り\tせきぜんのいえにはかならずよけいあり",
@@ -128,7 +127,6 @@ export const PIECE: WordsPiece = {
     "積重なる\tつみかさなる",
     "積重ねる\tつみかさねる",
     "積金\tつみきん",
-    "積降ろし\tつみおろし",
     "積集合\tせきしゅうごう",
     "積雪\tせきせつ",
     "積雪量\tせきせつりょう",
@@ -136,6 +134,7 @@ export const PIECE: WordsPiece = {
     "穎\tえい",
     "穎割\tかいわり",
     "穎割り\tかいわり",
+    "穎割れ\tかいわれ",
     "穎割れ大根\tかいわれだいこん",
     "穎割菜\tかいわれな",
     "穎悟\tえいご",
@@ -623,7 +622,8 @@ export const PIECE: WordsPiece = {
     "空腹感\tくうふくかん",
     "空腹時\tくうふくじ",
     "空自\tくうじ",
-    "空舟\tうつろぶね",
+    "空舟\tうつろぶね|からぶね|からふね",
+    "空船\tからぶね|からふね|くうせん",
     "空色\tそらいろ",
     "空色朝顔\tそらいろあさがお",
     "空芯菜\tくうしんさい",
@@ -756,6 +756,7 @@ export const PIECE: WordsPiece = {
     "突\tとっ",
     "突き\tつき|つつき",
     "突きかかる\tつきかかる",
+    "突きかける\tつきかける",
     "突きぎり\tつきぎり",
     "突きくだく\tつきくだく",
     "突きこむ\tつきこむ",
@@ -799,6 +800,7 @@ export const PIECE: WordsPiece = {
     "突き押し\tつきおし",
     "突き指\tつきゆび",
     "突き掛かる\tつきかかる",
+    "突き掛ける\tつきかける",
     "突き放す\tつきはなす",
     "突き板\tつきいた",
     "突き棒\tつきぼう",
@@ -3144,10 +3146,5 @@ export const PIECE: WordsPiece = {
     "箭\tや|さ",
     "箭竹\tやだけ",
     "箱\tはこ",
-    "箱ずし\tはこずし",
-    "箱のり\tはこのり",
-    "箱の底\tはこのそこ",
-    "箱ひげ図\tはこひげず",
-    "箱ブランコ\tはこブランコ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 28 of 173, from "character go". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 28 of 173, from "charac". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "characidae\tカラシンか",
+    "characins\tカラシンか",
+    "character\tせいかく|ひんせい|キャラクター|じ|とうじょうじんぶつ|きふう|にんげん|にんき|じんぶつ|もじ|すうじ|かた|もんじ|しつ|たいしつ|やく|しゅじんこう|ほんたい|かど|はだ",
+    "character anime\tコスプレ",
+    "character background\tかわりだね",
+    "character carved\tいんじ",
+    "character conduct\tせいこう",
+    "character costume\tぬいぐるみ|ヌイグルミ",
+    "character dai\tだいもんじ",
+    "character e\tじたい",
+    "character esp\tじ",
+    "character essence\tへんしつ",
+    "character etc\tかた|とうとい",
+    "character form\tじけい",
+    "character genji\tげんじ",
     "character good\tぜんだま",
     "character group\tたいしつ",
     "character idol\tもえる",
@@ -374,7 +389,7 @@ export const PIECE: WordsPiece = {
     "cheonan\tてんあんちんぼつじけん|チョンアンちんぼつじけん",
     "cheondoism\tてんどうきょう",
     "cheongsam\tチャイナドレス|チャイナ・ドレス|ちょうさん|チョンサン|チョーサン|チャンサン",
-    "cheque\tこぎって|ふわたり|トラベラーズチェック|トラベラーチェック|トラベラーズ・チェック|トラベラー・チェック|うらがき|そうきんこぎって|ぎこぎって|けんめんがく|こぎってをきる",
+    "cheque\tこぎって|ふわたり|トラベラーズチェック|トラベラーチェック|トラベラーズ・チェック|トラベラー・チェック|うらがき|そうきんこぎって|ぎこぎって|けんめんがく",
     "cheque bill\tうらがき",
     "cheque check\tふわたり",
     "chequebook\tげんぴょう",
@@ -608,8 +623,7 @@ export const PIECE: WordsPiece = {
     "children's room\tナーサリー",
     "children's song\tどうよう",
     "children's story\tどうわ",
-    "chile\tチリ|とうがらし|とんがらし|トウガラシ|ラーユ|ちにち|チリしょうせき|ゆずこしょう|ゆずごしょう|サンティアゴ|サンチアゴ|チリきょうわこく",
-    "chile chilli\tとうがらし|とんがらし|トウガラシ",
+    "chile\tチリ|ラーユ|ちにち|チリしょうせき|ゆずこしょう|ゆずごしょう|サンティアゴ|サンチアゴ|チリきょうわこく",
     "chilean\tチリじん|チリーフラミンゴ|チリー・フラミンゴ|はらじろいるか|ハラジロイルカ",
     "chilensis\tチリーフラミンゴ|チリー・フラミンゴ",
     "chili\tなんばん|とうがらし|とんがらし|トウガラシ|マーボー|マーボ|チリソース|チリ・ソース|トーバンジャン|コチュジャン|コチジャン|もみじおろし|モミジオロシ|ゆずこしょう|ゆずごしょう|なんばんがらし|チリペッパー|チリ・ペッパー|チリパウダー|チリ・パウダー",
@@ -621,7 +635,7 @@ export const PIECE: WordsPiece = {
     "chilled\tひや|チルド|ひやし|ねびえ|ひえきる|ひえこむ|ひえあがる|ひえいる|ひやむぎ|れいか|ひやしちゅうか|もりそば|チルドキャスチング|チルド・キャスチング|チルドビーフ|チルド・ビーフ|チルドロール|チルド・ロール|れいぞうほぞん|ひやしあめ",
     "chilled bone\tひえこむ",
     "chilled while\tねびえ",
-    "chilli\tとうがらし|とんがらし|トウガラシ|メルゲーズ",
+    "chilli\tメルゲーズ",
     "chillily\tひやり|ヒヤリ",
     "chilliness\tひえ|かんれい",
     "chilling\tれいごう|チル|きこくしゅうしゅう|いしゅくこうか",
@@ -656,20 +670,5 @@ export const PIECE: WordsPiece = {
     "chin tuft\tひげ|ヒゲ",
     "chin up\tけんすい",
     "china\tちゅうごく|ちゅうか|チャイナ|せともの|とう|じき|かんど|もろこし|とうど|しんたん|しゅう|ペキン|のうか|にっちゅう|ほうちゅう|しょうがく|たいりく|ふ|ちゅうにち|しょう",
-    "china 1644\tしんちょう",
-    "china 1912\tちゅうかみんこく",
-    "china 1934\tちょうせい",
-    "china 420\tなんぼくちょう",
-    "china 618\tとう",
-    "china 9\tしん",
-    "china approx\tしょう",
-    "china country\tちゅうかみんこく",
-    "china e\tとくべつく",
-    "china i\tこくふ",
-    "china japan\tちゅうにち|かんわ",
-    "china spoon\tれんげ|レンゲ",
-    "china taiwan\tけん",
-    "china vietnam\tちゅうえつ",
-    "china's\tぶんかだいかくめい|ぶんかく|しょしひゃっか|だいてん|しょうてん|ちゅうしょ|ちゅうぶん|りっこく|ろっこく|りくこく|しき|かいきん|きゅうだんせん",
   ],
 };

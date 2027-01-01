@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 101 of 173, from "muscaria". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 101 of 173, from "murm". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,29 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "murmur\tつぶやく|ささやく|つぶやき|しんざつおん",
+    "murmuring\tさらさら|サラサラ|そうそう",
+    "murmuringly\tせんせん",
+    "muroadsi\tむろあじ|ムロアジ",
+    "muromachi\tくにうど|くにゅうど|ちゅうせい|むろまち|しゅご|なんばん|かんごうぼうえき|こわたり|こはんぽん|こはんぼん|あしかがじだい|なんばんせん|しょうもの|しょうもつ|ごけにん|せつようしゅう|にょうぼうことば|たんだい|とくせいいっき|ぶけてんそう",
+    "muromachi edo\tなんばん",
+    "muromachi period\tむろまち|くにうど|くにゅうど|しゅご",
+    "muromachi periods\tちゅうせい",
+    "muroran\tむろらんこうぎょうだいがく|むろらんちほうきしょうだい",
+    "murphy's\tマーフィーのほうそく|マーフィのロマンス",
+    "murray\tマーレーコッド|マーレー・コッド",
+    "murraya\tゲッキツ|げっきつ",
+    "murre\tうみがらす|ウミガラス|はしぶとうみがらす|ハシブトウミガラス",
+    "murrelet\tうみすずめ|ウミスズメ|かんむりうみすずめ|カンムリウミスズメ",
+    "mus\tだいいちがくしょう|はつかねずみ|ハツカネズミ|こまねずみ|まいねずみ",
+    "musa\tモンキーバナナ|モンキー・バナナ|ばしょう|バショウ|マニラあさ|アバカ",
+    "musashi\tむさし|かんはっしゅう|かんとうはっしゅう|ごりんのしょ|むさしこうぎょうだいがく|むさしじょしたんだい|むさしだいがく",
+    "musashino\tむさしのえいようせんもんがっこう|むさしのおんがくだいがく|むさしのじょしだい|むさしのじょしだいがく|むさしのせん|むさしのたんきだいがく|むさしのびじゅつだいがく|むさしのびじゅつたんきだいがく|むさしのがくいんだいがく|むさしのだいがく",
+    "musca\tはえざ|いえばえ|イエバエ",
+    "muscadelle\tミュスカデル",
+    "muscardine\tこうかびょう",
+    "muscardinus\tヨーロッパヤマネ",
+    "muscari\tムスカリ|やぶらん|ヤブラン",
     "muscaria\tべにてんぐたけ|ベニテングタケ",
     "muscarine\tムスカリン",
     "muscat\tマスカット|かいじ|シャインマスカット|シャイン・マスカット",
@@ -739,9 +762,10 @@ export const PIECE: WordsPiece = {
     "narrower strips\tスリット",
     "narrowest\tさいきょう",
     "narrowing\tしやきょうさく",
-    "narrowly\tあやうく|かろうじて|すれすれ|スレスレ|やっと|ようやく|かんいっぱつ|にげきる|きゅうし|とりとめる|いのちをひろう",
+    "narrowly\tあやうく|かろうじて|すれすれ|スレスレ|やっと|ようやく|かんいっぱつ|にげきる|きゅうし|ふんし|とりとめる|いのちをひろう",
     "narrowly averting\tきゅうし",
     "narrowly escape\tとりとめる",
+    "narrowly put\tふんし",
     "narrowmindedness\tしょうりょう",
     "narrowness\tせ|ろう",
     "narrows\tと",
@@ -757,30 +781,5 @@ export const PIECE: WordsPiece = {
     "narwhal monodon\tイッカク",
     "narō\tナーロッパ|しょうせつかになろう",
     "nasal\tはなにかかった|はないき|びそく|はなみず|びえん|びおん|はなづまり|はなこきゅう|びこきゅう|びこつ|びだくおん|はなげ|はなぐすり|はつおん|はなかがみ|びきょう|びこう|びくう|はなごえ|びせい",
-    "nasal breathing\tはないき|びそく",
-    "nasal inflammation\tびえん",
-    "nasal mucus\tはなみず",
-    "nasalis\tてんぐざる|テングザル",
-    "nasalization\tびおんか",
-    "nasally\tてんび",
-    "nascent\tしんせい",
-    "nasda\tうちゅうかいはつじぎょうだん",
-    "nasdaq\tナスダックジャパン|ナスダック・ジャパン",
-    "nash\tナッシュきんこう",
-    "nashi\tなし|ナシ|にじっせいき|にじゅっせいき|かしょうびょう|こうすい|しんすい",
-    "nashi esp\tなし|ナシ",
-    "nashiji\tなしじ",
-    "nasi\tナシゴレン|ナシ・ゴレン",
-    "nasional\tインドネシアこくみんとう",
-    "naso\tテングハギぞく|テングハギ|ミヤコテングハギ|ツマリテングハギ|エレガンスユニコーンフィッシュ|エレガントユニコーンフィッシュ|エレガンス・ユニコーンフィッシュ|エレガント・ユニコーンフィッシュ|オニテングハギ|キビレボウズハギ|グレーユニコーンフィッシュ|グレー・ユニコーンフィッシュ|ゴマテングハギモドキ|サザナミトサカハギ|スクエアユニコーンフィッシュ|テングハギモドキ|トサカハギ|ナガテングハギモドキ|バルブノーズユニコーンフィッシュ|バルブノーズ・ユニコーンフィッシュ",
-    "nasogastric\tけいびいかん",
-    "nasolabial\tほうれいせん|びしんこう",
-    "nasolacrimal\tびるいかん",
-    "nasolamia\tトガリザメぞく|トガリザメ",
-    "nasopharynx\tびいんとう",
-    "nassau\tナッソー",
-    "nastic\tけいせい",
-    "nasturtium\tのうぜんはれん|ノウゼンハレン|ナスタチウム|ナスターチウム|きんれんか|キンレンカ|クレソン|おらんだがらし|オランダガラシ",
-    "nasty\tさいてい|いや|や|イヤ|いやらしい|やらしい|いけすかない|けいせい|せいかくがわるい|せいかくわるい|にくまれぐちをたたく",
   ],
 };

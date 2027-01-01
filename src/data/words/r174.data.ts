@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 175 of 320, from "たたきだいく". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 175 of 320, from "たたきあげ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "たたきあげ\t叩き上げ|たたき上げ\t#13ddk^01\t¦working one's way up\t¦self-made person¦veteran",
+    "たたきあげる\t叩き上げる|たたき上げる|叩きあげる\ti#13p1k^011\t¦to work one's way up",
+    "たたきうり\t叩き売り|たたき売り\t#13de4^01\t¦sacrifice sale¦bargain sale¦discount sale\t¦energetically touting goods while reducing price bit by bit",
+    "たたきうる\t叩き売る|たたき売る\tg#1p34y^01\t¦to sell at a loss\t¦to sell cheaply\t¦to sell off¦to dispose (of)",
+    "たたきおこす\t叩き起こす|たたき起こす\tg#ucnk^01\t¦to wake (someone) up (roughly)¦to rouse out of bed\t¦to awaken (someone) by knocking at the door",
+    "たたきおとす\t叩き落とす|叩き落す\tg#ucps^01\t¦to knock down¦to knock off",
+    "たたきかえす\t叩き返す\tg#1oqpe\t¦to knock back¦to strike back\t¦to beat in revenge",
+    "たたききる\t叩き切る|叩き斬る\tg#ucoo^01\t¦to hack¦to chop (firewood, meat, etc.)¦to chop off (e.g. a head)",
+    "たたきけす\t叩き消す\tg#ucoe\t¦to beat out (a fire)",
+    "たたきこむ\t叩き込む|たたき込む|叩きこむ\tg#ucnu^011\t¦to drive into (e.g. a nail into a board)¦to hit into (e.g. a home run into the stands)\t¦to throw into (e.g. jail)\t¦to drum into (someone) (an idea, skill, etc.)¦to hammer into¦to drill into",
+    "たたきころす\t叩き殺す\tg#13p2e\t¦to beat to death",
+    "たたきこわす\t叩き壊す|たたき壊す\tg#13p2o^01\t¦to tear down¦to shatter",
+    "たたきごぼう\tたたき牛蒡|叩き牛蒡\tU#z3bg^01\tuk,food¦simmered burdock root seasoned with sesame and vinegar",
+    "たたきそめ\tたたき染め|叩き染め\t#1p7en^01\tcloth,art¦tatakizome¦flower pounding\tcloth¦tatakizome",
+    "たたきぞめ\tたたき染め|叩き染め\t#1p7en^01\tcloth,art¦tatakizome¦flower pounding\tcloth¦tatakizome",
+    "たたきだい\tたたき台|叩き台|敲き台\t#13ddu^011\t¦chopping block\tbus¦springboard for discussion¦draft proposal¦tentative plan",
     "たたきだいく\t叩き大工|たたき大工\t#13dda^01\t¦clumsy carpenter",
     "たたきだす\t叩き出す|たたき出す\tg#uco4^01\t¦to begin to strike\t¦to kick out¦to forcefully expel¦to fire (someone)\t¦to hammer (pattern, etc.) into metal\tbaseb¦to bat in (a run)",
     "たたきつける\t叩きつける|叩き付ける|たたき付ける\ti#ucp8^011\t¦to throw violently against¦to slam against¦to strike\t¦to thrust at someone (e.g. a letter)",
@@ -684,34 +700,13 @@ export const PIECE: WordsPiece = {
     "たてひざ\t立て膝|立膝|立てひざ\ts#13ei4^011\t¦sitting with one knee drawn up",
     "たてびき\t縦挽き|縦びき\t#19lko^01\tabbr¦ripsaw",
     "たてびきのこ\t縦挽き鋸|縦挽鋸\t#19lke^01\t¦ripsaw",
-    "たてふだ\t立て札|立札\tC~mi47#yiui\t¦sign on a post (usu. wooden and with a small roof, containing information about a sight, warning, congratulations, etc.)¦public notice¦bulletin board",
-    "たてぶえ\t縦笛|たて笛|竪笛\t#10n1u^012\t¦end-blown flute (esp. the recorder)",
-    "たてほうこう\t縦方向\t#1l0to\t¦longitudinal direction¦vertical direction¦portrait orientation",
-    "たてぼう\t縦棒\t#1iuhy\t¦vertical line¦vertical bar¦upright",
-    "たてぼり\t竪堀|縦堀\t#1l32s^01\t¦ascending trench or pathway cut into a naturally-occurring slope",
-    "たてまえ\t建前|建て前|立前|立て前\tC~ni10#y8c6^0011\t¦face¦official stance¦public position or attitude (as opposed to private thoughts)\t¦ceremony for the erection of the framework of a house",
-    "たてまえ\t点前|立て前|立前\t#1oxg0^011\t¦tea ceremony procedure¦tea ceremony etiquette",
-    "たてまえしゅぎ\t建前主義\t#198sy\t¦tokenism¦appearance for appearance's sake",
-    "たてまき\t縦巻き\t#1ow34\t¦longitudinal winding¦curling (e.g. hair)",
-    "たてまきロール\t縦巻きロール\t#1ow1u\t¦ringlets¦ringlet curls¦sausage curls",
-    "たてまし\t建増し|建て増し\ts#10qrg^01\t¦building addition or extension¦an annex",
-    "たてます\t建て増す\tg#qy6e\t¦to extend (building)¦to build on",
-    "たてまつる\t奉る\tg#xy9y\thum¦to offer¦to present\t¦to set someone up in a high position¦to revere at a distance\thum¦to do respectfully",
-    "たてまわす\t建て回す\tg#qy64\t¦to build around",
-    "たてむき\t縦向き\t#1nac4\t¦portrait orientation¦vertical orientation",
-    "たてむすび\t縦結び\t#10n2o\t¦granny knot",
-    "たてめ\t縦目|タテ目\t#1ozl0^01\t¦long grain (paper)",
-    "たてもの\t建物\tC~ni03#qybo\t¦building",
-    "たてもの\t立者|立て物\t#13e9s^01\t¦leading actor\t¦leading figure¦leader",
-    "たてもの\t竪物\t#1njxo\t¦vertical scroll",
-    "たてものめんせき\t建物面積\t#1p4ir\tarchit¦total floor area",
   ],
   senseTags: [
-    "74 iyo,iyo,iyo,m4g iyo,iyo iyo,iyo iyo,iyo iyo 74 iyo 78 iyo iyo,iyo,iyo,iyo g g cqs 74 74,78 cqo,cqo,cqo eo sg iyo g g,g cqo 74 74 3cw 74 iyo cxs 74,74 3cw,74 3cw 3cw 74 3cw iyo,iyo,iyo 74 1 74 74 74 74 74 74 74,74 74,74 cnk 74 7k 74 74 74 74 74,74 74 74 74 74 74 iyo,iyo,iyo 74,74 74,74 74 cnk 74 3cw 74 cqo,cqo 74 75 74 74,74 74,74 74 74 74 75,75,75,2 75,75,75,2 7b 75 7m g,76,2,2 g 74 cu8 cu8 74 74 78 74 74 78 74 2 74 74 74 sg 1,1 7k o 74 2 1 1 g g g g iyo iyo,iyo iyo iyo 74 2 2,2 2 cnk cnk g,g g,g g g j5s j5s 74,74 1,1 1",
-    "2 g 7k cxs cxs 74 77 74 78 7c 7c 7c 7c 74 74 74 cqo,cqo,cqo,cqo h iyo iyo 74 7k 74 cqo,cqo 1 74 74 74,74,74,74 sg 74,3cw 74 74,74 74,74 7c 74 78 74,74 74,3cw,3cw 74 3cw 74 74 3cw cqo cqo 74 74 74,3cw 74 3cw cqo,cqo,cqo,fwg 74 iyo,m4g cqo 74 74 74 cqo 74 cqo 74,74 74 cxs g,75 7k 74 74 cqo,cqo,cqo 74 74 cxs,cxs 74 cnk j5s 74 74 74 74 cxs,cxs,cxs 74 cqo 74 74,74 cxs cqo cn4 74 74,74 74 74 74 cqo h h cxt 3cw cqo h 74 cn4 74,3cw iyo,iyo,iyo 74,74 cqo,cqo j5s 74 cxs j5s 74 74 74 74 cqo,cqo,cqo cxs,cxs cqo cqo 75 74 74 cqo cqo 74 74 74 cxs cu8 74 74",
-    "74,74 cqo 74 74 g 3cw 74 cn4 7c g cqo 74 cqo 74 74,3cw cqo 3cw,3cw,3cw g 2 cqo 3cw,3cw,3cw 74 cqo,cqo cqo,cqo cu8 cn4 7c h cn4 74 74 cqo,cqo cqo j5s 74 h h cqo cqo,cqo 74 74,74 h 74 74 74 cxs 74 74 74 74 cnk cnk 74 74 cqo 74 74,74 cn4 74 74 74 cn4 cqo 2,2 74 cqo 74,74,74,74 74 cqo,cqo,cqo,cqo cu8 74 74 74 cqo,cqo,cqo 74,3cw cqo 74 74 3cw 3cw 3cw cqo 3cw 3cw j5s 74 74 cqo,cqo 74 3cw iyo,iyo h 74,74,74,74 74,74,74,74 78 3cw j5s,j5s 3cw 74 1,1,1,1 74 74 3cw 74 74 74,74 74 74 74 74 74 3cw 74 74,74 1 3cw 74 74 74 74 74 74,74 1 74 74 74 cxs,g3k,3cw,3cw 74",
-    "74 74 3cw 74,74,3cw,74 3cw,74 3cw cnk 3cw,74 3cw 74 74 74 74 74 1,1,1,1 74 74 74 74 1,1,74 cn4 cqo,iyo,iyo j5s 1 74 74 3cw 74 74 74 3 2 h 7k cxs,cxs,74,g3k cxs 3cw g00,cu8 3cw 74 3cw 74 3cw cu8 3cw g3k,g3k 74 74 7k 74 3cw 3cw 74 74 3cw 74 3cw 3cw,3cw 3cw 74 1 74 74 74 3cw g00,cu8 3cw 74 3cw cu8 3cw 74 74 74 74 3cw 74 1kw,1kw 3 g 78 1,1 7k g 7k 5,5 iyo,iyo iyo,iyo 3cw 3cw,7c 3cw,7c 74 3cw 74,74 74 74 75,75 74 3cw 3cw 3cw 74,j5s,74,74 g3k 74 74 74 74 eb,d1e,ea g3k 74 74 74,74 74,78,78,78 cqo iyo,iyo,iyo cqo,cqo,cqo,cqo iyo cqo cqo 78,78 cqo 75 74 74 74 3cw,74 74 74,74",
-    "74 h 3cw 74 74 g 74 74 74 74 74 74 74 74 7o 7k 74 74 74 74 74 3cw 74 78 74 74 74 3cw,74 74,74 74 cnk cnk 74,74,74,75 74,74,74,75 74,74 74 sg,sg,74 74 74,74 74 74 74 74 74,74,74 74 7k 3cw 74 74 j5s 74 74 75 74,74 74 j5s j5s 75 74 iyo iyo 74 iyo 74 74 74 74 75 74 74 74 74 78 74 74 74 74 74 iyo 3cw 3cw 74 74 3cw 74 74 74 3cw cqo,cqo cqo iyo 74,74 cqo,cqo 74 74 74 78 74 74 cqo,cqo 3cw 3cw 3cw 74 3cw 74 3cw 74,74,74 74 74 74 74 74 75 74 3cw 74 74 74 74,74 74 j5s 74 cqo 75,74 74 74 74",
-    "2 iyo 7k,7k 7k,7k 74 74 74 iyo,iyo,iyo iyo cqo 75 3cw cnk,cnk 74 74 74 g 74 74 g 74 74 74 g 3cw,74 3cw 74 g 74 g00 74 cn4 cu8 74 74 74 74 75 74 74 74,74 74 74 74 74 j5s iyo j0g,iyo,cow cn4 74 74 74 74 74,74 74 3cw",
+    "74,75 j28 74,74 iyo,iyo,iyo iyo,iyo iyo iyo,iyo iyo cn4 iyo,iyo,iyo iyo cn4 3cw 3cw,3cw 3cw,3cw 74,3cw 74 iyo,iyo,iyo,m4g iyo,iyo iyo,iyo iyo,iyo iyo 74 iyo 78 iyo iyo,iyo,iyo,iyo g g cqs 74 74,78 cqo,cqo,cqo eo sg iyo g g,g cqo 74 74 3cw 74 iyo cxs 74,74 3cw,74 3cw 3cw 74 3cw iyo,iyo,iyo 74 1 74 74 74 74 74 74 74,74 74,74 cnk 74 7k 74 74 74 74 74,74 74 74 74 74 74 iyo,iyo,iyo 74,74 74,74 74 cnk 74 3cw 74 cqo,cqo 74 75 74 74,74 74,74 74 74 74 75,75,75,2 75,75,75,2 7b 75 7m g,76,2,2 g 74 cu8 cu8 74 74 78 74 74 78 74 2 74 74 74 sg 1,1 7k o 74 2 1 1 g g g g iyo iyo,iyo iyo",
+    "iyo 74 2 2,2 2 cnk cnk g,g g,g g g j5s j5s 74,74 1,1 1 2 g 7k cxs cxs 74 77 74 78 7c 7c 7c 7c 74 74 74 cqo,cqo,cqo,cqo h iyo iyo 74 7k 74 cqo,cqo 1 74 74 74,74,74,74 sg 74,3cw 74 74,74 74,74 7c 74 78 74,74 74,3cw,3cw 74 3cw 74 74 3cw cqo cqo 74 74 74,3cw 74 3cw cqo,cqo,cqo,fwg 74 iyo,m4g cqo 74 74 74 cqo 74 cqo 74,74 74 cxs g,75 7k 74 74 cqo,cqo,cqo 74 74 cxs,cxs 74 cnk j5s 74 74 74 74 cxs,cxs,cxs 74 cqo 74 74,74 cxs cqo cn4 74 74,74 74 74 74 cqo h h cxt 3cw cqo h 74 cn4 74,3cw iyo,iyo,iyo 74,74 cqo,cqo j5s 74 cxs j5s 74 74 74 74",
+    "cqo,cqo,cqo cxs,cxs cqo cqo 75 74 74 cqo cqo 74 74 74 cxs cu8 74 74 74,74 cqo 74 74 g 3cw 74 cn4 7c g cqo 74 cqo 74 74,3cw cqo 3cw,3cw,3cw g 2 cqo 3cw,3cw,3cw 74 cqo,cqo cqo,cqo cu8 cn4 7c h cn4 74 74 cqo,cqo cqo j5s 74 h h cqo cqo,cqo 74 74,74 h 74 74 74 cxs 74 74 74 74 cnk cnk 74 74 cqo 74 74,74 cn4 74 74 74 cn4 cqo 2,2 74 cqo 74,74,74,74 74 cqo,cqo,cqo,cqo cu8 74 74 74 cqo,cqo,cqo 74,3cw cqo 74 74 3cw 3cw 3cw cqo 3cw 3cw j5s 74 74 cqo,cqo 74 3cw iyo,iyo h 74,74,74,74 74,74,74,74 78 3cw j5s,j5s 3cw 74 1,1,1,1 74 74 3cw 74 74 74,74 74 74 74 74 74 3cw",
+    "74 74,74 1 3cw 74 74 74 74 74 74,74 1 74 74 74 cxs,g3k,3cw,3cw 74 74 74 3cw 74,74,3cw,74 3cw,74 3cw cnk 3cw,74 3cw 74 74 74 74 74 1,1,1,1 74 74 74 74 1,1,74 cn4 cqo,iyo,iyo j5s 1 74 74 3cw 74 74 74 3 2 h 7k cxs,cxs,74,g3k cxs 3cw g00,cu8 3cw 74 3cw 74 3cw cu8 3cw g3k,g3k 74 74 7k 74 3cw 3cw 74 74 3cw 74 3cw 3cw,3cw 3cw 74 1 74 74 74 3cw g00,cu8 3cw 74 3cw cu8 3cw 74 74 74 74 3cw 74 1kw,1kw 3 g 78 1,1 7k g 7k 5,5 iyo,iyo iyo,iyo 3cw 3cw,7c 3cw,7c 74 3cw 74,74 74 74 75,75 74 3cw 3cw 3cw 74,j5s,74,74 g3k 74 74 74 74 eb,d1e,ea g3k 74 74 74,74",
+    "74,78,78,78 cqo iyo,iyo,iyo cqo,cqo,cqo,cqo iyo cqo cqo 78,78 cqo 75 74 74 74 3cw,74 74 74,74 74 h 3cw 74 74 g 74 74 74 74 74 74 74 74 7o 7k 74 74 74 74 74 3cw 74 78 74 74 74 3cw,74 74,74 74 cnk cnk 74,74,74,75 74,74,74,75 74,74 74 sg,sg,74 74 74,74 74 74 74 74 74,74,74 74 7k 3cw 74 74 j5s 74 74 75 74,74 74 j5s j5s 75 74 iyo iyo 74 iyo 74 74 74 74 75 74 74 74 74 78 74 74 74 74 74 iyo 3cw 3cw 74 74 3cw 74 74 74 3cw cqo,cqo cqo iyo 74,74 cqo,cqo 74 74 74 78 74 74 cqo,cqo 3cw 3cw 3cw 74 3cw 74 3cw 74,74,74 74 74 74 74",
+    "74 75 74 3cw 74 74 74 74,74 74 j5s 74 cqo 75,74 74 74 74 2 iyo 7k,7k 7k,7k 74 74 74 iyo,iyo,iyo iyo cqo 75 3cw cnk,cnk 74 74 74 g 74 74 g 74 74 74 g 3cw,74 3cw 74 g 74 g00 74 cn4 cu8 74 74",
   ],
 };

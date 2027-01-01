@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 110 of 320, from "ごむわ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 110 of 320, from "ごむてぶ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ゴムてぶくろ\tゴム手袋\t#1pcli\t¦rubber gloves",
+    "ゴムテープ\t\t#15afy\t¦rubber tape¦insulating tape",
+    "ゴムとび\tゴム跳び|ゴム飛び\t#1njne^01\t¦(Chinese) jump rope",
+    "ゴムなが\tゴム長\t#163ly\t¦rubber boots",
+    "ゴムのき\tゴムの木\t#mlpw\t¦rubber tree",
+    "ごむのき\tごむの木|護謨の木\t#mlpw^11\t¦rubber tree",
+    "ゴムノキ\t\t#mlpw\t¦rubber tree",
+    "ゴムのり\tゴム糊\t#163le\t¦mucilage",
+    "ゴムバンド\t\t#16xku\t¦rubber band¦elastic band",
+    "ゴムパッキン\t\t#1fqpi\t¦rubber seal",
+    "ゴムひも\tゴム紐\tU#1grce\tuk¦elastic¦elastic cord¦elastic band",
+    "ゴムびき\tゴム引き\t#yqcs\t¦rubber-coated",
+    "ゴムふうせん\tゴム風船\t#163m8\t¦rubber balloon",
+    "ゴムブッシュ\t\t#1pjmr\t¦rubber bushing (in cars)¦rubber bush",
+    "ゴムブッシング\t\t#1pjmr\t¦rubber bushing (in cars)¦rubber bush",
+    "ゴムべら\tゴム箆\tU#1kkyk\tuk¦rubber spatula",
+    "ゴムベラ\t\tU#1kkyk\tuk¦rubber spatula",
+    "ゴムホース\t\t#1ke0k\t¦rubber hose",
+    "ゴムボート\t\t#1o6iq\t¦rubber raft¦inflatable boat",
+    "ゴムボール\t\t#1osi3\t¦rubber ball",
+    "ゴムマスク\t\t#1ktcs\t¦rubber mask",
+    "ゴムまり\tゴム鞠|ゴム毬\tU#163n2^01\tuk¦rubber ball",
+    "ゴムライニング\t\t#15ag8\t¦rubber lining",
+    "ごむりごもっとも\tご無理ごもっとも|御無理御尤も\tn#10bm6^01\t¦giving in against one's better judgment¦letting someone have their way no matter how unreasonable¦grudging compliance",
     "ゴムわ\tゴム輪\t#163ms\t¦rubber tire (tyre)",
     "ゴム・テープ\t\t#15afy\t¦rubber tape¦insulating tape",
     "ゴム・バンド\t\t#16xku\t¦rubber band¦elastic band",
@@ -810,34 +834,14 @@ export const PIECE: WordsPiece = {
     "さいけんとう\t再検討\tsC~n11#rpee\t¦re-examination¦review¦reconsideration",
     "さいけんはっこう\t債券発行\t#16q4i\t¦debt issuance¦bond issuance",
     "さいけんほう\t債権法\t#1omlh\t¦the law of obligations",
-    "さいけんほうき\t債権放棄\t#16q52\t¦debt forgiveness¦debt waiver",
-    "さいけんほぜん\t債権保全\t#1itie\t¦credit protection (by seizing assets in anticipation of a default)¦preventive attachment¦claim securing",
-    "さいけんま\t再研磨\ts#1p5mv\t¦repolishing¦resharpening",
-    "さいけんりまわり\t債権利回り\t#16q5c\t¦bond yield",
-    "さいげい\t才芸\t#rquc\t¦talent and accomplishments¦wisdom and works",
-    "さいげき\t細隙\t#1npcy\t¦slit¦interstice¦narrow aperture",
-    "さいげつ\t歳月\tC~ni13#rr6u\t¦time¦years",
-    "さいげつながるるごとし\t歳月流るる如し\t#1ftdm\tproverb¦time flies like an arrow",
-    "さいげつひとをまたず\t歳月人を待たず\t#1a1rg\tproverb¦time waits for no man¦time and tide stay for no man",
-    "さいげん\t再現\tsC~n12#rpeo\t¦reappearance¦reemergence¦return\t¦reproduction¦reenactment¦recreation",
-    "さいげん\t際限\tC~ni23#rs9g\t¦limits¦end¦bounds",
-    "サイげんしょう\tサイ現象\t#1osx8\t¦psi phenomena",
-    "さいげんせい\t再現性\t#1mfbq\t¦reproducibility¦repeatability¦duplicability",
-    "さいげんドラマ\t再現ドラマ\t#1otws\t¦dramatic reenactment",
-    "さいげんなく\t際限なく\t#17a48\t¦ad infinitum¦endlessly",
-    "さいげんなくつづく\t際限なく続く\tg#17a4i\t¦to continue without end¦to go on to eternity",
-    "さいげんりつ\t再現率\t#1bcyw\t¦recall¦recall factor¦recall ratio",
-    "さいこ\t最古\tC~n12#rqaw\t¦the oldest¦the earliest",
-    "サイコ\t\t#mmjw\t¦psycho",
-    "さいこ\t柴胡\t#1owtu\t¦Bupleurum root¦Radix Bupleuri",
   ],
   senseTags: [
-    "74 74 74 74 74 74 74 74 74 g g 75 g g,g,80,80 g,g,80,80 g g,g g cnk,cnk,cnk 74 75 o g g o cnk,cnk,cnk 74 74,74,74 74 74 74 74 74 74 3cw 74 74,74,74 g,75 74,80 80 3cw 78,74 74,74 74 j5s 74 d1e 80,80,74,74 j5s 74 74 74 74 74,74,74 74 74 74 74,74 74,74 74,74 74,74 74 80 8g 74 75 74 74 74 74 3cw 74 74 74 74 74 cv4 cu8 74 74 74 74 74 74 74 g,g,80 1c izk,izk cok 1c,g,co0 co0 cpc cog,co0 1c i 74,74,74,74 74,74,74,74 74 74 74 j60 74 ea,d1e,ea,d1f ea,d1e,ea,d1f 1 75 80,80 74 74 74 cu8 3cw 3cw 80,74,74 74 74 74 j6o g 80 74 74,74 74 74,74 74 74 74 74",
-    "74 74 74 74 74 74 g,g 74 3cw 74 74 74 74 74 74 74 74 74 7k 7k 74 74 74 74 74 74 74 74 74 74 3cw,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 80 80 80 74 j6o g 76,76,76 3cw 74,74 74 74 74 izk,izk 74 d1e,d1e,d1e,d1e d1e,d1e,d1e,d1e 74 74 sg 74 74 ea,ea,d1e ea,ea,d1e ea,ea,d1e 74 74 cqo,cqo,cqo,cqo ea ea ea cxs g ea,ea,d1e ea,ea,d1e cnk 74 d1e,d1e,d1e,d1e d1e,d1e,d1e,d1e izo,izo ea,ea,d1e ea,ea,d1e d1f d1f 74,74 cn4 cqo cqo 74 cn4 cnk cnk cnk 74 78 74 74 g3k 74 74 74,3cw 74 mbk 3cw 3cw 3cw,74 74 74 78 74 75,3cw ea j5s k,1g 78",
-    "74 74 74 74 74 j60 74 3cw 74 74 74,74,74 74 74 74 74 3cw 3cw 3cw 9 74 74 74 cnk 74 74 75,74 3cw 74 g 74 g g 74 g g g 74 74 74 3 3 74 74 74 74 74 74 74 1 74 3cw 74 74,74,3cw,3cw 74 74 3cw 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 ea 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 g3k,3cw,g3k,74 3cw g3k,cy0 3cw 3cw 3cw 3cw 3cw 3cw 74 1 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74",
-    "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 75 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw cnk g3k,cy0 3cw 3cw 3cw 74 74 3cw 74 74 74 3cw 74 74 74 74,3cw sg,1kw,g,1lc 6 74 75 sg 74,74 g,g,g,g g,g,g,g g,g 2,2 g 1 7k k 74 74 74 74,74 74 sg 74 74 1,3 74 74 74 74 74 74 74 74 1 74 75 75,p,a 74 76 7l 7k 74 74 74 74 74 7d 7d 74 cu8 3cw 3cw 74 g00 74 75 3cw 74,74 74 cu8 74 3cw 74",
-    "j5s,j5s,mbk 74 cxs 74 1 3cw 74 74 74 74 74 74 74 74 74 1 74 74 74 3cw g 74 74 75 cxs 74 j5s cu8 cxs 74 cu8 cu8 cu8 74 j9c cxs cxs cxs 74,35t 3cw j5s 3cw cxs 74 74 74 74,j5s 74 74 3cw j5s 74 74 74 74,74 cu8 75 74 74 cy0 j5s 74 j9c j5s cu8 74 j5s 74 74 74 74 74 74 cxs 74 74 74 74 74 74 74,3cw 74 74 74 75 74 74 74 74 74 74 75 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 cxs 74 74 74,3cw,3cw 74 74 j5s 3cw 3cw 3cw 75 75 74 75 75 3cw 74 74 74 1,35t",
-    "3cw 3cw 3cw 74 mbk 3cw 74 3 3cw cqo 74 74 3cw 3cw cxs j5s 75 74 75 9 7d 75 cu8 cu8 74 3cw 3cw 3cw 3cw 3cw 77,1 74 74 74 cu8 74,74 74 3cw 74 74 74 74 74 74 3cx 74 3cw 3cw 3cw 3cw 74 74 74 g 74 g 74 74 j5s 74 j5s 74 74 74 j5s j5s,j5s 74 74,74,74 j5s 74 74 74 74 74,74 g 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 3cw,3cw 74 74 3cw 74 74 74 3cw,3cw 74 74 3cw 3cw 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74,74 74 3cw 74 1 74 j5s 74 74 g00 cxs cu8",
-    "j5s j5s j5s j9c 74 74 1 74 74 74 74 74 j5s,mbk 3cw j5s,74,3cw j5s j5s 74 74 74 74 74 j5s 74 74 3cw 74 3cw 74 74 j5s 74 74 74 74 j5s 74 74 75 76 g g cxs,j9c 74 74 74 74 2 cnk 74 75 74 74",
+    "74 74 74 74 7k 7k 7k 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74 7l 74 74 74 74 74 74 74 74 74 g g 75 g g,g,80,80 g,g,80,80 g g,g g cnk,cnk,cnk 74 75 o g g o cnk,cnk,cnk 74 74,74,74 74 74 74 74 74 74 3cw 74 74,74,74 g,75 74,80 80 3cw 78,74 74,74 74 j5s 74 d1e 80,80,74,74 j5s 74 74 74 74 74,74,74 74 74 74 74,74 74,74 74,74 74,74 74 80 8g 74 75 74 74 74 74 3cw 74 74 74 74 74 cv4 cu8 74 74 74 74 74 74 74 g,g,80 1c izk,izk cok 1c,g,co0 co0 cpc cog,co0 1c i 74,74,74,74 74,74,74,74 74 74 74 j60 74 ea,d1e,ea,d1f ea,d1e,ea,d1f",
+    "1 75 80,80 74 74 74 cu8 3cw 3cw 80,74,74 74 74 74 j6o g 80 74 74,74 74 74,74 74 74 74 74 74 74 74 74 74 74 g,g 74 3cw 74 74 74 74 74 74 74 74 74 7k 7k 74 74 74 74 74 74 74 74 74 74 3cw,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 80 80 80 74 j6o g 76,76,76 3cw 74,74 74 74 74 izk,izk 74 d1e,d1e,d1e,d1e d1e,d1e,d1e,d1e 74 74 sg 74 74 ea,ea,d1e ea,ea,d1e ea,ea,d1e 74 74 cqo,cqo,cqo,cqo ea ea ea cxs g ea,ea,d1e ea,ea,d1e cnk 74 d1e,d1e,d1e,d1e d1e,d1e,d1e,d1e izo,izo ea,ea,d1e ea,ea,d1e d1f d1f 74,74 cn4 cqo cqo 74 cn4 cnk",
+    "cnk cnk 74 78 74 74 g3k 74 74 74,3cw 74 mbk 3cw 3cw 3cw,74 74 74 78 74 75,3cw ea j5s k,1g 78 74 74 74 74 74 j60 74 3cw 74 74 74,74,74 74 74 74 74 3cw 3cw 3cw 9 74 74 74 cnk 74 74 75,74 3cw 74 g 74 g g 74 g g g 74 74 74 3 3 74 74 74 74 74 74 74 1 74 3cw 74 74,74,3cw,3cw 74 74 3cw 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 ea 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 g3k,3cw,g3k,74 3cw g3k,cy0 3cw 3cw",
+    "3cw 3cw 3cw 3cw 74 1 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 74 74 75 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw cnk g3k,cy0 3cw 3cw 3cw 74 74 3cw 74 74 74 3cw 74 74 74 74,3cw sg,1kw,g,1lc 6 74 75 sg 74,74 g,g,g,g g,g,g,g g,g 2,2 g 1 7k k 74 74 74 74,74 74 sg 74 74 1,3 74 74 74 74 74 74 74 74 1 74 75 75,p,a 74 76",
+    "7l 7k 74 74 74 74 74 7d 7d 74 cu8 3cw 3cw 74 g00 74 75 3cw 74,74 74 cu8 74 3cw 74 j5s,j5s,mbk 74 cxs 74 1 3cw 74 74 74 74 74 74 74 74 74 1 74 74 74 3cw g 74 74 75 cxs 74 j5s cu8 cxs 74 cu8 cu8 cu8 74 j9c cxs cxs cxs 74,35t 3cw j5s 3cw cxs 74 74 74 74,j5s 74 74 3cw j5s 74 74 74 74,74 cu8 75 74 74 cy0 j5s 74 j9c j5s cu8 74 j5s 74 74 74 74 74 74 cxs 74 74 74 74 74 74 74,3cw 74 74 74 75 74 74 74 74 74 74 75 74 3cw 74 74 74 74 74 74 74 74 74 74",
+    "3cw 74 74 74 cxs 74 74 74,3cw,3cw 74 74 j5s 3cw 3cw 3cw 75 75 74 75 75 3cw 74 74 74 1,35t 3cw 3cw 3cw 74 mbk 3cw 74 3 3cw cqo 74 74 3cw 3cw cxs j5s 75 74 75 9 7d 75 cu8 cu8 74 3cw 3cw 3cw 3cw 3cw 77,1 74 74 74 cu8 74,74 74 3cw 74 74 74 74 74 74 3cx 74 3cw 3cw 3cw 3cw 74 74 74 g 74 g 74 74 j5s 74 j5s 74 74 74 j5s j5s,j5s 74 74,74,74 j5s 74 74 74 74 74,74 g 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 3cw,3cw 74 74 3cw 74 74 74 3cw,3cw 74 74",
+    "3cw 3cw 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74,74 74 3cw 74 1 74 j5s 74 74 g00 cxs cu8 j5s j5s j5s j9c 74 74 1 74 74 74 74 74 j5s,mbk 3cw j5s,74,3cw j5s j5s 74 74 74 74 74 j5s 74 74 3cw 74 3cw 74 74 j5s 74 74",
   ],
 };

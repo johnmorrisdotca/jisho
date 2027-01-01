@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 63 of 173, from "funnel ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 63 of 173, from "funi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "funicle\tしゅへい",
+    "funiculus\tそくさく",
+    "funk\tファンク|バイレファンキ|バイレ・ファンキ|ファンキ",
+    "funky\tファンキー",
+    "funnel\tえんとつ|じょうご|ろうと|ロート|あさがお|アサガオ|ぶんえきろうと|ぶんえきロート|たなぐも|タナグモ|くさぐも|クサグモ|ろうときょう|ろときょう|ブフナーろうと|シドニージョウゴグモ|ろうとぐも",
     "funnel shaped\tあさがお|アサガオ",
     "funnel ship\tえんとつ",
     "funny\tおかしい|おかしな|こっけい|おもしろ|おもしろい|ファニー|おもしれー|おもしれえ|おもすれー|オカシイ|じょうだん|ぼけ|ボケ|ジョーカー|わらいばなし|おどけばなし|ざれうた|ちんだん|ひょうきんもの|しゃれにならない",
@@ -926,7 +931,7 @@ export const PIECE: WordsPiece = {
     "g red\tちんこう",
     "g regulations\tこうふ",
     "g relations\tだんぜつ",
-    "g relationship\tふかい",
+    "g relationship\tふかい|へだたる",
     "g religion\tふきょう",
     "g rent\tたてかえる",
     "g report\tかきかた|まつび",
@@ -947,7 +952,7 @@ export const PIECE: WordsPiece = {
     "g right\tわきまえる",
     "g ring\tはめる",
     "g risk\tはらむ",
-    "g river\tおうだん|わたす|げんりゅう|すいり|つらぬく|したがう",
+    "g river\tおうだん|わたす|げんりゅう|すいり|しりゅう|つらぬく|したがう",
     "g rivers\tであう",
     "g road\tひとすじ|かいつう|とおす|いく|ゆく|よこぎる|ひっこむ",
     "g role\tたいあたり",
@@ -959,7 +964,7 @@ export const PIECE: WordsPiece = {
     "g rubbish\tぶんべつ",
     "g rudeness\tきわまりない",
     "g rule\tおかす",
-    "g rumor\tばらまく",
+    "g rumor\tしんげん|ばらまく",
     "g rumour\tながれる",
     "g runway\tオーバーラン",
     "g sadness\tとざす",
@@ -1133,8 +1138,8 @@ export const PIECE: WordsPiece = {
     "g tent\tてっしゅう",
     "g test\tもんだい",
     "g text\tよみかた",
-    "g theater\tきゃくせき|うちあげる",
-    "g theatre\tばんづけ|だしもの",
+    "g theater\tきゃくせき|うちあげる|だしもの",
+    "g theatre\tばんづけ",
     "g theatrical\tはね|ハネ",
     "g their\tおもいしらせる",
     "g theory\tなりたつ|つうよう|うらうち",
@@ -1315,11 +1320,5 @@ export const PIECE: WordsPiece = {
     "gainful\tゆうり|ゆうしょく",
     "gainful employment\tゆうしょく",
     "gaining\tしゅとく|せいあつ|こうみょう|こうめい|かいがん|いっとくいっしつ|じかんかせぎ|えいだつ|えっきょうにゅうがく|かくぶつちち|なにもでない|うきなもうけ",
-    "gaining eyesight\tかいがん",
-    "gaining fame\tこうみょう|こうめい",
-    "gaining possession\tしゅとく",
-    "gaining total\tせいあつ",
-    "gains\tりえき|りやく|えき|やく|よう|うるおい|リターン|ちょうけし|りょう|せんか|そんじる|じょうとしょとく|たからさかっているときはさかってでる|しほんりとくぜい|キャピタルゲインかぜい|じょうとえき",
-    "gains accurate\tりょう",
   ],
 };

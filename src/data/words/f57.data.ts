@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 58 of 70, from "荒廃". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 58 of 70, from "荒川". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "荒川線\tあらかわせん",
+    "荒巻\tあらまき",
+    "荒布\tあらめ",
     "荒廃\tこうはい",
     "荒技\tあらわざ",
     "荒挽き\tあらびき",
@@ -633,7 +636,6 @@ export const PIECE: WordsPiece = {
     "落剥\tらくはく",
     "落勢\tらくせい",
     "落口\tおちぐち",
-    "落合う\tおちあう",
     "落命\tらくめい",
     "落地\tらくち",
     "落城\tらくじょう",
@@ -3529,6 +3531,5 @@ export const PIECE: WordsPiece = {
     "血流\tけつりゅう",
     "血流量\tけつりゅうりょう",
     "血流障害\tけつりゅうしょうがい",
-    "血浴\tけつよく",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 78 of 320, from "ぎゃくく". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 78 of 320, from "ぎゃくぎれ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ぎゃくぎれ\t逆ギレ|逆切れ\ts#19fak^01\tcol¦snapping back (at someone) despite being in the wrong¦getting mad back",
     "ぎゃくクリッピング\t逆クリッピング\t#1edg6\tcomp¦shielding¦reverse clipping",
     "ぎゃくぐう\t虐遇\ts#1k004\t¦ill-treatment¦abuse",
     "ぎゃくげん\t逆元\t#1m9ks\tmath¦inverse element",
@@ -324,6 +325,7 @@ export const PIECE: WordsPiece = {
     "ギュっと\t\tsC~s#liec\ton-mim¦tightly (hold, squeeze, etc.)¦firmly¦forcefully (e.g. push)",
     "ギュメ\t\t#1olt9\t¦angle bracket¦guillemet",
     "ギュヨー\t\t#1gxe6\t¦guyot",
+    "ギュられる\t\ti#1plhd\tnet-sl¦to lose one's job to artificial intelligence¦to get replaced by AI",
     "ギュルデン\t\t#1hamu\thist¦gulden (former currency of the Netherlands)¦guilder",
     "ぎゆう\t義勇\tC~n24#ylve\t¦heroism¦loyalty and courage",
     "ぎゆうぐん\t義勇軍\t#11mwy\t¦volunteer army",
@@ -832,17 +834,14 @@ export const PIECE: WordsPiece = {
     "ギリシアちょうこく\tギリシア彫刻\t#162uq^1\t¦Greek sculpture",
     "ギリシアてつがく\tギリシア哲学\t#162v0^1\t¦Greek philosophy",
     "ギリシアびじゅつ\tギリシア美術\t#162va^1\t¦Greek art",
-    "ギリシアもじ\tギリシア文字\t#mcy2^1\t¦Greek letter¦Greek alphabet",
-    "ギリシャ\t希臘\tCU~s#mcxi^2\tuk¦Greece",
-    "ギリシャきょうわこく\tギリシャ共和国\t#173eu\t¦Hellenic Republic (Greece)",
   ],
   senseTags: [
-    "3cw cu8 3cw cxs,g3k 74 74 74 74 3cw 3cw 3cw 74 74 j5s 74 74 j5s,3cw 3cw 74 74 7c 3cw,3cw 74 74 cu8 3d0 7c j9c,mf4 3cw 3cw,74 cxs g00 74 74 74,cxs 74 3cw 3cw 3cw 74 cxs 74 3cw 74 1 74 74 3cw 1 74 3cw cu8 75 cxs,cxs,cxs j5s,mbk 74 74 j5t cu8 74 3cw 7c 7k cu8 j5s 74 74 74 74 3cw,3cw,74,3cw 74 cu8 cnk j9c,j9c 3cw cxs 74 74 74 74 3cw 74 74 74 74 cxs 74 cxs 74 74 74 cug 3cw cug 2 g g 74 cnk 74 3cw 74 3cw cu8 1 75 3cw 74,7g 3cw 3cw 7c 3cw 74 3cw 3cw 3cw cu8,cu8 74 75,35t 74,3cw 74 g cxs g j5s j5s,j5s 74 j5s",
-    "3cw cxs 3cw 74 74 74 74 cn4 74 74 cu8 74 74 74 74 74 74 g g 74 74 cxs,g3k 74 3cw,3cw 74 3cw 74 74 74 74 74,74 74 7c 74 74 74 74 74 74 74 74 2 2 cnk 74 74 74 74 3cw 74 74,74 74 74,74,74,74 74 74 74,74 3cw 74,74 3cw 74,7c 74 3cw 3cw 3cw 74 7c 74,74 74 74,74 74 3cw 74 74 74 74 74,74 74 ea ea 74,74 74 74 74 3cw 74 74 74 74 cy0 74 74 74 74 74 74 74 g le,le 74 74 3cw 74 74 74 74 74,78 78 cnk 74 74 74 74,3cw,3cw ea,2,7c cxs 74 74 74 74 74 74 74 75 ea,eb,ea,eb 1 74 74 74,74 74",
-    "74 74 74 74 74 3cw 74 iyo cnk 3cw 3cw 3cw 74 3cw 74 74 1 3cw 3cw 3cw 74 3cw 74 74 74 74 74,74 74 74 74,74 74 74 3cw 74 3cw 74 3cw 3cw 3cw 74,74 74 74 74 74 74 74,74,74,74 74 74 74 ea 74 d1e d1e d1e d1e d1e d1e 74 74 3cw 74 74 74 74 35t 74 74 w,w 80,g 74 74,74 74,3cw,3cw,74 74 74 74 74 3cw 3cw 3cw 74 74 3cw 3cw 3cw 74 75 74 3cw 3cw 74 74 3cw 74 74 g 74 3cw 3cw 74 74 74 74 77 78 74 74 75 3cw 74 cnk cnk cnk cxs 74 cu8 74 3cw 74 74 74 j5s 74 74 3 74 1 cnk h",
-    "cnk cyo 74 78 cxs,g3k,g3k cxs 3cw 74 cxs 3cw 74 cxs 74 3cw 74 3cw 3cw 78,78 74 74 cxs 3,1 3cw 3cw 74 3dc j5s j5t 74 3cw 74,74 cu8 74 74 cxs,g3k,g3k,g3k 74 74 3cw 74 74 74 j9c,mf4 3cw 74 1 74 j5t 74 74,g 74 74 74 3cw 74 74 3cw 74 3cw 74 74 74 76 74 74 74 74 3cw cxs,cxs 74 cnk iys 74,74 74 78 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 1 74 74 74 74 3cw 74 1 74 3cw 3cw 74 74 3cw 74 74 74 74 g3k cu9 74 74 74 74 75 74 74 74",
-    "3 g 74 74 3cw 3cw cxs 74,74 74 3cw 3cw cxs 74 74 74 74 3cw cxs 74 74 3cw cnk 74 74 74 74 3cw 74 3cw 3cw 74 cu8 3cw 3cw 74,74 3cw 74,78 74,3cw 3cw 3cw j5s,j5s cu8 j5s 3cw 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 1,2 74 74 3cw 3cw 3cw 74 3cw 74 74 1 74 74 74 74 74 74 3cw 74 75 74 74 75 35t 74 cu8 74 cu8,3cw 3cw 3cw 3cw 3cw 7c 3cw 3cw 3cw cnk 74 80 74 g 74 74 74 74 74 74 j5s 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74",
-    "74 74,3cw,74,74 74,74 74 74,74 74 3cw 74 74,74 cxs,cy0 74 74 74 3cw 74 74 3cw 74 74 74 74 74 3cw 74 78 3cw 74,74 74 74 74 74,74 74 74 74 74 75 74 78 74 74 74 78 3cw 1 3cw 74 3cw 74 1 74 74 74 74 74 74 74 74 74 74 iyo,iyo iys,iyo iyo,iyo,iyo iys,iyo 74 74 74 74 74 74 74 84 74,7c 74 74 74 g 80 d1e d1e 74 74 74 74 74 74 3cw 3cw 3cw 74 3cw 74 74,3cw 74,3cw,74 74 74 7k ft4 74 74 74 7k 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74,74 74 74 74 74 80 74 74 d1e 75",
-    "75 ea ea 3,1 3cw 74 74 74 3cw 35t 74 74 3cw 74 74 74 74 74 d1e d1e ea ea ea cqo,cqo cqo,cqo ea ea 3cw 3cw 75,1 74 75 1 h lf lf ea,ea ea,ea p p p p g g 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74",
+    "cy0 3cw cu8 3cw cxs,g3k 74 74 74 74 3cw 3cw 3cw 74 74 j5s 74 74 j5s,3cw 3cw 74 74 7c 3cw,3cw 74 74 cu8 3d0 7c j9c,mf4 3cw 3cw,74 cxs g00 74 74 74,cxs 74 3cw 3cw 3cw 74 cxs 74 3cw 74 1 74 74 3cw 1 74 3cw cu8 75 cxs,cxs,cxs j5s,mbk 74 74 j5t cu8 74 3cw 7c 7k cu8 j5s 74 74 74 74 3cw,3cw,74,3cw 74 cu8 cnk j9c,j9c 3cw cxs 74 74 74 74 3cw 74 74 74 74 cxs 74 cxs 74 74 74 cug 3cw cug 2 g g 74 cnk 74 3cw 74 3cw cu8 1 75 3cw 74,7g 3cw 3cw 7c 3cw 74 3cw 3cw 3cw cu8,cu8 74 75,35t 74,3cw 74 g cxs g j5s j5s,j5s 74",
+    "j5s 3cw cxs 3cw 74 74 74 74 cn4 74 74 cu8 74 74 74 74 74 74 g g 74 74 cxs,g3k 74 3cw,3cw 74 3cw 74 74 74 74 74,74 74 7c 74 74 74 74 74 74 74 74 2 2 cnk 74 74 74 74 3cw 74 74,74 74 74,74,74,74 74 74 74,74 3cw 74,74 3cw 74,7c 74 3cw 3cw 3cw 74 7c 74,74 74 74,74 74 3cw 74 74 74 74 74,74 74 ea ea 74,74 74 74 74 3cw 74 74 74 74 cy0 74 74 74 74 74 74 74 g le,le 74 74 3cw 74 74 74 74 74,78 78 cnk 74 74 74 74,3cw,3cw ea,2,7c cxs 74 74 74 74 74 74 74 75 ea,eb,ea,eb 1 74 74 74,74",
+    "74 74 74 74 74 74 3cw 74 iyo cnk 3cw 3cw 3cw 74 3cw 74 74 1 3cw 3cw 3cw 74 3cw 74 74 74 74 74,74 74 74 74,74 74 74 3cw 74 3cw 74 3cw 3cw 3cw 74,74 74 74 74 74 74 74,74,74,74 74 74 74 ea 74 d1e d1e d1e d1e d1e d1e 74 74 cqw 3cw 74 74 74 74 35t 74 74 w,w 80,g 74 74,74 74,3cw,3cw,74 74 74 74 74 3cw 3cw 3cw 74 74 3cw 3cw 3cw 74 75 74 3cw 3cw 74 74 3cw 74 74 g 74 3cw 3cw 74 74 74 74 77 78 74 74 75 3cw 74 cnk cnk cnk cxs 74 cu8 74 3cw 74 74 74 j5s 74 74 3 74 1",
+    "cnk h cnk cyo 74 78 cxs,g3k,g3k cxs 3cw 74 cxs 3cw 74 cxs 74 3cw 74 3cw 3cw 78,78 74 74 cxs 3,1 3cw 3cw 74 3dc j5s j5t 74 3cw 74,74 cu8 74 74 cxs,g3k,g3k,g3k 74 74 3cw 74 74 74 j9c,mf4 3cw 74 1 74 j5t 74 74,g 74 74 74 3cw 74 74 3cw 74 3cw 74 74 74 76 74 74 74 74 3cw cxs,cxs 74 cnk iys 74,74 74 78 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 1 74 74 74 74 3cw 74 1 74 3cw 3cw 74 74 3cw 74 74 74 74 g3k cu9 74 74 74 74 75 74",
+    "74 74 3 g 74 74 3cw 3cw cxs 74,74 74 3cw 3cw cxs 74 74 74 74 3cw cxs 74 74 3cw cnk 74 74 74 74 3cw 74 3cw 3cw 74 cu8 3cw 3cw 74,74 3cw 74,78 74,3cw 3cw 3cw j5s,j5s cu8 j5s 3cw 74 74 74 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 1,2 74 74 3cw 3cw 3cw 74 3cw 74 74 1 74 74 74 74 74 74 3cw 74 75 74 74 75 35t 74 cu8 74 cu8,3cw 3cw 3cw 3cw 3cw 7c 3cw 3cw 3cw cnk 74 80 74 g 74 74 74 74 74 74 j5s 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74",
+    "3cw 74 74 74,3cw,74,74 74,74 74 74,74 74 3cw 74 74,74 cxs,cy0 74 74 74 3cw 74 74 3cw 74 74 74 74 74 3cw 74 78 3cw 74,74 74 74 74 74,74 74 74 74 74 75 74 78 74 74 74 78 3cw 1 3cw 74 3cw 74 1 74 74 74 74 74 74 74 74 74 74 iyo,iyo iys,iyo iyo,iyo,iyo iys,iyo 74 74 74 74 74 74 74 84 74,7c 74 74 74 g 80 d1e d1e 74 74 74 74 74 74 3cw 3cw 3cw 74 3cw 74 74,3cw 74,3cw,74 74 74 7k ft4 74 74 74 7k 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74,74 74 74 74 74 80 74 74",
+    "d1e 75 75 ea ea 3,1 3cw 74 74 74 3cw 35t 74 74 3cw 74 74 74 74 74 d1e d1e ea ea ea cqo,cqo cqo,cqo ea ea 3cw 3cw 75,1 74 75 1 h lf lf ea,ea ea,ea p p p p g g 74 3cw 74 74 74 74 74 74 74 74 74",
   ],
 };

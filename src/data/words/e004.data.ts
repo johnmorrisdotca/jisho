@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 5 of 220, from "0mbwu". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 5 of 220, from "0mbwa". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0mbwa\t\tキャプテン\tn¦¦captain",
+    "0mbwk\t\tキャプテンシステム|キャプテン・システム\tn¦¦Character and Pattern Telephone Access Information System¦CAPTAIN System",
     "0mbwu\t\tキャベツ|キャベジ~ik\tn¦¦cabbage (Brassica oleracea)",
     "0mbx4\t\tキャミソール\tn¦¦camisole",
     "0mbxe\t\tキャメル\tn¦¦camel",
@@ -779,11 +781,11 @@ export const PIECE: WordsPiece = {
     "0miic\t\tカッテージチーズ|カテージチーズ|コテージチーズ|コッテージチーズ|カッテージ・チーズ|カテージ・チーズ|コテージ・チーズ|コッテージ・チーズ\tn¦¦cottage cheese",
     "0miim\t\tコニーデ\tn¦¦stratovolcano¦composite volcano¦成層火山・せいそうかざん¦ger~Konide",
     "0miiw\t\tコニャック\tn¦¦cognac¦fre~",
-    "0mij6\t\tコネ\tn¦abbr¦connection¦pull¦コネクション",
+    "0mij6\t\tコネ\tn¦abbr¦connection¦pull¦コネクション・1",
     "0mijg\t\tコネクショニスト\tn¦¦connectionist",
     "0mijq\t\tコネクショニストモデル\tn¦¦connectionist-model",
     "0mik0\t\tコネクショニズム\tn¦¦connectionism",
-    "0mika\t\tコネクション\tn¦¦connection",
+    "0mika\t\tコネクション\tn¦¦connection¦personal contact\tn¦¦drug trafficking network¦drug connection",
     "0mikk\t\tコネクター|コネクタ\tn¦comp¦connector",
     "0mil4\t\tコネクト\tn,vs¦¦connect",
     "0mile\t\tコネチカット\tn¦¦Connecticut",
@@ -1182,8 +1184,5 @@ export const PIECE: WordsPiece = {
     "0mm1k\t\tサービス|サーヴィス~sk\tn,vs,vi¦¦service¦help¦assistance¦care¦concern\tn,vs,vt,vi¦¦discount¦discounted item\tn,vs,vt,vi¦¦free service¦freebie¦gift\tn¦¦service¦utility¦amenity¦resource\tn,vs,vi¦¦(after-sales) service¦servicing¦(product) maintenance\tn¦sports¦service (e.g. in tennis)¦serve¦サーブ・1",
     "0mm1u\t\tサービスエース|サービス・エース\tn¦sports¦ace (serve; in tennis, volleyball, etc.)¦eng~service ace",
     "0mm24\t\tサービスエリア|サービス・エリア\tn¦¦service area¦toll road rest stop¦rest area",
-    "0mm2e\t\tサービスカー|サービス・カー\tn¦¦service car",
-    "0mm2o\t\tサービスガール|サービス・ガール\tn¦¦waitress¦(restaurant) hostess¦engw~service girl",
-    "0mm2y\t\tサービスステーション|サービス・ステーション|サービスステイション~sk\tn¦¦service station¦gas station¦petrol station\tn¦¦agency providing information or maintenance services",
   ],
 };

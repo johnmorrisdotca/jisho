@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 44 of 220, from "0vkay". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 44 of 220, from "0vk4". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,30 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0vk40\t排斥\tはいせき\tn,vs,vt¦¦rejection¦expulsion¦boycott¦ostracism",
+    "0vk4a\t排斥運動\tはいせきうんどう\tn¦¦expulsion movement¦boycott",
+    "0vk4k\t排他\tはいた\tn¦¦exclusion",
+    "0vk4u\t排他的\tはいたてき\tadj-na¦¦exclusive¦exclusionary¦restrictive¦clannish",
+    "0vk54\t排他律\tはいたりつ\tn¦physics¦exclusion principle",
+    "0vk5e\t排日\tはいにち\tn¦¦anti-Japanese",
+    "0vk5o\t排尿\tはいにょう\tn,vs,vi¦med¦urination¦micturition",
+    "0vk5y\t排便\tはいべん\tn,vs,vi¦¦defecation",
+    "0vk68\t排卵\tはいらん\tn,vs,vi,adj-no¦¦ovulation",
+    "0vk6i\t排泄|排せつ~sK\tはいせつ\tn,vs,vt¦¦excretion",
+    "0vk72\t敗れる\tやぶれる\tv1,vi¦¦to be defeated¦to be beaten¦to be unsuccessful¦to lose",
+    "0vk7c\t敗因\tはいいん\tn¦¦cause of defeat",
+    "0vk7m\t敗残\tはいざん\tn,adj-no¦¦survival after defeat\tn,adj-no¦¦decline (of a person, business, etc.)¦ruin",
+    "0vk7w\t敗者\tはいしゃ\tn¦¦loser¦defeated person¦the defeated¦勝者",
+    "0vk86\t敗色が濃い\tはいしょくがこい\texp¦rare¦the team appears to be headed for defeat¦strong indications of defeat",
+    "0vk8g\t敗戦\tはいせん\tn,vs,vi¦¦defeat¦lost battle¦losing a war",
+    "0vk8q\t敗戦国\tはいせんこく\tn¦¦defeated country",
+    "0vk90\t敗訴\tはいそ\tn,vs,vi¦¦loss of a (legal) case¦勝訴",
+    "0vk9a\t敗走\tはいそう\tn,vs,vi¦¦flight¦rout¦debacle",
+    "0vk9k\t敗退\tはいたい\tn,vs,vi¦¦retreating in defeat¦being eliminated (from competition)",
+    "0vk9u\t敗北\tはいぼく\tn,vs,vi¦¦defeat¦loss¦reverse¦setback¦勝利",
+    "0vka4\t敗北感\tはいぼくかん\tn¦¦sense of defeat",
+    "0vkae\t杯|盃|坏~rK|觴~rK|盞~rK|觚~rK|巵~rK|卮~rK|酒盃~sK\tさかずき|さかづき~sk\tn¦¦sake cup¦cup for alcoholic beverages\tn¦¦ritual exchange of cups (to seal a bond or pledge)¦杯事",
+    "0vkao\t牌\tパイ\tn,ctr¦mahj¦tile¦chi~pái",
     "0vkay\t背|脊~rK\tせい\tn¦¦height¦stature¦背・せ・3",
     "0vkb8\t背が高い|背がたかい~sK|せが高い~sK\tせがたかい\texp,adj-i¦¦tall (of a person)¦背の高い¦背が低い",
     "0vkbi\t背が低い\tせがひくい\texp,adj-i¦¦short (of a person)¦背の低い¦背が高い",
@@ -966,20 +990,5 @@ export const PIECE: WordsPiece = {
     "0vs3s\t鄙言|卑言\tひげん\tn¦rare¦vulgar expression¦vulgarism¦language used in rural areas",
     "0vs42\t卑語|鄙語~rK\tひご\tn¦¦vulgar word¦vulgar expression¦vulgarism¦profanity¦swear word",
     "0vs4c\t卑小\tひしょう\tadj-na,n¦¦petty¦trifling",
-    "0vs4m\t卑称\tひしょう\tn¦¦disparaging form of address¦derogatory name¦deprecatory word¦deprecating language",
-    "0vs4w\t卑賤|鄙賤~rK|卑賎~sK|鄙賎~sK\tひせん\tadj-no,adj-na,n¦¦low class¦lowly (position)¦humble (condition)",
-    "0vs56\t卑俗|鄙俗\tひぞく\tadj-na,n¦¦vulgar¦coarse¦low",
-    "0vs5g\t卑劣|鄙劣~rK\tひれつ\tadj-na,n¦¦mean¦contemptible¦despicable¦dirty¦foul¦cowardly¦base",
-    "0vs60\t卑猥|卑わい|鄙猥~rK\tひわい\tadj-na,n¦¦indecent¦obscene",
-    "0vs6a\t卑陋|鄙陋\tひろう\tadj-na,n¦¦low rank¦wickedness¦vulgarity",
-    "0vs6k\t否\tひ\tn¦¦disapproval¦disagreement\tn¦¦no¦the noes¦in voting\tpref,suf¦¦not ...¦dis-¦un-",
-    "0vs74\t否か応か\tひかおうか\texp¦¦yes or no",
-    "0vs7e\t否でも応でも|嫌でも応でも~iK|いやでも応でも~sK\tいやでもおうでも\texp¦¦whether one likes it or not¦whether willing or not¦willy-nilly¦否が応でも",
-    "0vs7o\t嫌というほど|嫌と言う程|嫌と言うほど~sK|イヤと言うほど~sK|いやと言うほど~sK|嫌という程~sK|イヤという程~sK|いやという程~sK|イヤと言う程~sK|いやと言う程~sK|厭というほど~sK|厭と言うほど~sK|否というほど~sK|否と言うほど~sK\tいやというほど|イヤというほど~sk\texp,n,adv¦¦(more than) enough¦too much\texp,adv¦¦bitterly¦extremely¦keenly",
-    "0vs7y\t否む|辞む~rK\tいなむ\tv5m,vt¦¦to refuse¦to decline\tv5m,vt¦¦to deny¦否めない¦usu. in the negative",
-    "0vs88\t否む\tいやむ\tv5m,vt¦¦to detest¦to dislike",
-    "0vs8i\t否めない|否めん~sK|否めぬ~sK|否め無い~sK\tいなめない\texp,adj-i¦¦undeniable¦impossible to deny¦incontrovertible",
-    "0vs8s\t否や\tいなや\texp¦¦as soon as¦no sooner than¦one way or another\tn¦¦objection",
-    "0vs92\t否運|非運\tひうん\tn¦¦bad fortune¦misfortune",
   ],
 };

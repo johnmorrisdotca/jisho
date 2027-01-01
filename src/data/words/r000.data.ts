@@ -463,7 +463,7 @@ export const PIECE: WordsPiece = {
     "アイスバー\t\t#1oot3\t¦ice pop¦icy pole¦popsicle",
     "アイスバーグ\t\t#1gmoc\t¦iceberg",
     "アイスバーン\t\t#lqfi\t¦icy road\t¦frozen snow surface (e.g. on a ski slope)\t¦skating rink",
-    "アイスパック\t\t#1a6sa\t¦ice bag¦ice pack¦pack ice",
+    "アイスパック\t\t#1a6sa\t¦ice bag¦ice pack",
     "アイスピック\t\t#lqfs\t¦ice pick",
     "アイスピッケル\t\t#1peiv\t¦ice axe",
     "アイスフォール\t\t#15z86\t¦icefall",
@@ -530,7 +530,7 @@ export const PIECE: WordsPiece = {
     "アイス・トング\t\t#lqey\t¦ice tongs",
     "アイス・バケット\t\t#1a6s0\t¦ice bucket",
     "アイス・バー\t\t#1oot3\t¦ice pop¦icy pole¦popsicle",
-    "アイス・パック\t\t#1a6sa\t¦ice bag¦ice pack¦pack ice",
+    "アイス・パック\t\t#1a6sa\t¦ice bag¦ice pack",
     "アイス・ピック\t\t#lqfs\t¦ice pick",
     "アイス・ピッケル\t\t#1peiv\t¦ice axe",
     "アイス・ブリッジ\t\t#1a6sk\t¦ice bridge",
@@ -815,6 +815,7 @@ export const PIECE: WordsPiece = {
     "アイデンティティーカード\t\t#lqmq\t¦identity card",
     "アイデンティティークライシス\t\t#1a6y4\t¦identity crisis",
     "アイデンティティー・カード\t\t#lqmq\t¦identity card",
+    "アイデンティティー・クライシス\t\t#1a6y4\t¦identity crisis",
   ],
   senseTags: [
     "sg g,g g,g 74 sg,35s,74,74 sg,35s,74,74 74,74,74,4 74 g,g,g,g g,g,g,g g,g,g,g g,g,g,g g,g,g,g g,g,g,g 2 ee g,g,g,g g,g,g,g g g g g h i cnk h h sg g g g,g,g,g g g g 74 sg h 3cw d8i,d1e 3cw g,g,g,g 74 74,3cw,3cw,74 74,74,74 74,74,74 74,sg,sg,sg sg,sg 74 74,74 74,74 g,74 78 74 3,3 3 7 7 78,78 g 3cw 74 78 74 74,74 5 74 74 cqo 74 74 3cw 74 cn4 cn4 3cw,74 74 74 74 74 74 74 74 74 74 74,74,74,74 3cw 74 74 74 j5s 74 h cqo 75 74 j5s 74 74 74 74 74 74 74 74 74 74 74 7c 74 74 74,74 cqo 3cw 74 74 74,3cw 74 3cw 3cw 74 3cw 74 74 cu8 7c 3cw,3cw,74,3cw 74,3cw 3cw",
@@ -823,6 +824,6 @@ export const PIECE: WordsPiece = {
     "74 74 74,74 j5s 74 74,3cw 74,74 74 cu8 75 74 74 74 1 1 cnk 74,74,74 74 74 74 74 74,74,74,1 iyo 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74,74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 g 74 74 74 74 74 74 74 74 1 g 74 g 3cw,74 cqo,cqo 74 74 74 74 74 74 74 74 74 74 74 74 74 74 iyo 74 74 74 74 74 74 74 74 3cw 74 74 74 3cw 74 74",
     "74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw,74 74 74 j9c 74 74,74 74 3cw,74 3cw 74 j5s j5s cxs 74 cqo 75 74 75 74 7,3 3cw,74 cqo 3cw 3cw 74,74,74,74 j9c 74,74,74,74 cxs h cnk h 74 74 35t 74 3cw 74 74 74 35t 74 74 cu8 74 1 74 74 74 3cw 74 74 h h 74 1 74 3cw 74 1 74 74 74 cnk cnm 3cw 74 74 74 74 74 74 74 74 74 cxs cnk cnk 74 74 j5t cnk 74 74 74 74 74 74 74 74 74 74 g g 74 3,3,78 74 78 cqo,cqo cqo,cqo 74 74 74 cn4 2 h h h 74 74",
     "74 74 cn4 g g g g 74 74 cxs 74,76,74,74 74,74 3cw 74 74 74 i 74,74 h cnk cnk 74 74 3d0 cqs cnk g cnk cnk cnk 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cxs cnk 3cw 74 74 74 74 74 j5s cuc cu8 74 74 74 h 74 3cw,3cw 74 2 cu8 cqo,cqo,j28 cqo,cqo,j28 cqo iyo 74 74 3cw 74 74 74,74 cnk 74 74 74 74,74,74,74 74 3cw 74 74 74,74,74,74 7c 7c 74 74 74 74 74 o 74 3cw 3cw 74 3cw 3cw 75 3cw 3cw 3cw 74 74 iz4 cnk,cnk g 74,74,3cw 3cw 74 iyo cnk cnk cnk 74 74 74 3cw 3cw 74",
-    "74 74 74 74 1 3cw 74 74 74 74 74 3cw 3cw 74 74 74 74 1 74 74 74 3cw,3cw 74,3cw 74 3cw 74 74 74 1 74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 1 3cw 74 74 74 74 74 3cw 3cw 74 74 74 74 1 74 74 74 3cw,3cw 74,3cw 74 3cw 74 74 74 1 74 74 74 74 74 74 74 74 74 74",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 49 of 320, from "かおむ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 49 of 320, from "かおみせき". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "かおみせきょうげん\t顔見世狂言\t#1l2cy\t¦December kabuki performance at Kyoto's Minamiza Theater in which all famous actors perform",
     "かおむけ\t顔向け\ts~m45#11n3c\t¦showing one's face in public¦facing another person",
     "かおもじ\t顔文字\t#160lm\t¦emoticon¦smiley¦kaomoji",
     "かおやく\t顔役\t~m44#q3pq\t¦influential man¦boss",
@@ -437,7 +438,7 @@ export const PIECE: WordsPiece = {
     "かきおくる\t書き送る|書きおくる|書送る\tg#sswc^011\t¦to write (to someone)",
     "かきおこし\t書き起こし|描き起こし|書き起し|描き起し\t#10h4s^0111\t¦opening words¦opening sentence\t¦transcription (e.g. voice to text)¦transcript",
     "かきおこす\tかき起こす|掻き起こす\tg#13oys^01\t¦to stir up (e.g. a fire)",
-    "かきおこす\t書き起こす|書き起す\tg#13ymk^01\t¦to start writing¦to begin (a book, letter, etc.)",
+    "かきおこす\t書き起こす\tg#13ymk\t¦to start writing¦to begin (a book, letter, etc.)\t¦to transcribe (speech, a recording, etc.)",
     "かきおこす\t描き起こす|描き起す\tg#1gs46^01\t¦to begin drawing¦to begin painting",
     "かきおちば\t柿落葉\t#1o98s\tarch¦fallen red persimmon leaves",
     "かきおとす\t掻き落とす|かき落とす\tg#13ozc^01\t¦to scrape off¦to scrape away\tarch¦to chop off (someone's head)",
@@ -758,11 +759,11 @@ export const PIECE: WordsPiece = {
     "かぎょう\t課業\t#pmnk\t¦schoolwork¦lessons",
   ],
   senseTags: [
-    "cu8 74 74 3cw 74 74 cnk 1 cqo cqo 3cw 74 74 74 74 cqo cnk cnk cnk,cnk,cnk cnk,cnk,cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cu8 74 3cw ea 3cw,78 78 74 74 74 74 74 3cw 74 74 3cw 74,74 iyo iyo,iyo iyo,iyo,iyo 74 74 3cw 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74,74 74 74 3cw 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 7k 74 74 74 74 74 iyo,iyo,iyo,iyo 2 74,7c 74,74 74,74 74 74 iyo,iyo cqo,cqo,cqo cqw,cqo,cqo h cu8 g 74 3cw 74,3cw",
-    "74,74,3cw,74 74,74,3cw,74 74 cqo,cqo 74 3cw 74 74 3cw 74 3cw 74 74 1 74 7k 74 g 3cw 74 cqo cqo,cqo,cqo,cqo cqo cqo,cqo 1 cqs 4 g,g 74 74 cn4 cqo,cqo,cqo,cqo 1 cu8 cuc,78 3cw,74 74 74 3cw g00 74 35t 3cw 3cw 3cw 3cw 75 35t 3cw 74 3cw 74 74 3cw 3cw 75 cu8 74 74 78 75 74 74 74 3cw 74,iyo 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw",
-    "74 3cw 74 74 cu8 74 cu8 3cw 74 74 74 74 3cw cu8 74 74 74 74 74 74 74 74 74 74 1 1 74 3cw 74 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 cu8 3cw 74 74 74 3cw 74 3cw 74 74 74 74 74 74,74 74,74 78 cqo 74,74,3cw,74 74 74,74 74 74 74 cqo 74 74 74 74 cnk 74,74 3cw 74,74 74 3cw 74 cnk cqo,cqo iyo 74 1 iyo 74 cqo cqo,cqo,cqo 7k 1 cqs 74,74 74 74 iyo 74 74 74 74 74 74 74 74 74 74 74 78 74 74 74 74",
-    "74 74 74,74 74 74 75 75 74 74 74,74,74 74,74 74 74,sg 78 78 3cw 78 iyo,iyo cn4 iyo 74 iyo iyo 74 74 74 iyo iyo iyo,iyo cn4 iyo iyo 74 74 iyo cn4 75 iyo 74 74 iyo iyo 74,74 iyo iyo iyo 78 iyo,iys iyo 74 75 75 iyo iyo cn4 74,74,74 3cw 74 iyo 75 74,74,74,74 g cqo 3cw 3cw 3cw 74 cqo 74 74 74 iyo 74,74,74 74 iyo,iyo,iyo cqo cqo cqo,cqo iyo iyo 74 g 7c 7c 74 j9c,j9c,j9c 74 35t 3cw 3cw 3cx 3cw 3cw 3cw 3cw iyo,iyo,iyo,m4g iyo,iyo,iyo iyo iyo 3cw 74 74 74 74 74 iyo 3cw 74 iyo 74 iyo 74 g iyo 74,74 iyo,iyo 74,74 iyo,iyo 74 iyo iyo iyo,iyo 3cw 74 iyo iyo 74 74,74,3cw",
-    "iyo,iyo,iyo,m4g iyo cn4 74 iyo 74 3cw cqs,cqs,iys cn4 74 74,74 iyo iyo iyo iyo 74 74 iyo,iyo 74,74 74 iyo iyo 75,74 74 74 74 iyo 74,74 iyo,iyo 74 74 74 74 iyo iyo iyo iyo,iyo iyo iyo iyo 1 3cw 74 iyo 74,74 2,1 cnk 74 74 74 74 74 iyo iyo,iyo,iyo 74,74 3cw 3cw cn4 cn4,cn4 74 74 74 7c 74 74 74 74 74 78 iyo 74 iyo 74 cn4 74 iyo,iyo,iyo iyo iyo 3cw 74 74 3cw 74 74,74 74 iyo 74 74 74 74 74 75 cu8 75 74,3cw 74 7c 74 74 74 74 74 2 i 78 cxs cu8 74 74 74,74 j9c,74,j9c,mf4 74 74 74 3cw,3cw 74 3cw 3cw 74 3cw 74 74 iyo,iyo 74 74 74 74 iyo,iyo",
-    "iyo 74 cnk,cnk 74 cxs,cy0 74 74 74,74,74 74 3cw 74 3cw 74 3cw 3cw 74 74 3cw 74 74,74,74 74,74,74 74,74 74 74 74 7c 7c 74 74 iyo 74 74 74 74 74 74 74 3cw cnk 75 75 74 3cw 74 74 74 74 75 3cw 74 74 iyo 74 74 iyo 74 iyo,iyo 75 74 cnk 74 74 74 74 3cw 74 74 74 74 74 iyo,iyo 74 74 75,3cx 75 75 74 3cx 3cw 74 3cw 3cw 74 74 74 3cw 74 74 1 1 74 74 cu8 74 g g 74,3cw 3cw 74 7k 3cw 74 74 74,74 74 74 74",
+    "74 cu8 74 74 3cw 74 74 cnk 1 cqo cqo 3cw 74 74 74 74 cqo cnk cnk cnk,cnk,cnk cnk,cnk,cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cnk cu8 74 3cw ea 3cw,78 78 74 74 74 74 74 3cw 74 74 3cw 74,74 iyo iyo,iyo iyo,iyo,iyo 74 74 3cw 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74,74 74 74 3cw 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 7k 74 74 74 74 74 iyo,iyo,iyo,iyo 2 74,7c 74,74 74,74 74 74 iyo,iyo cqo,cqo,cqo cqw,cqo,cqo h cu8 g 74 3cw",
+    "74,3cw 74,74,3cw,74 74,74,3cw,74 74 cqo,cqo 74 3cw 74 74 3cw 74 3cw 74 74 1 74 7k 74 g 3cw 74 cqo cqo,cqo,cqo,cqo cqo cqo,cqo 1 cqs 4 g,g 74 74 cn4 cqo,cqo,cqo,cqo 1 cu8 cuc,78 3cw,74 74 74 3cw g00 74 35t 3cw 3cw 3cw 3cw 75 35t 3cw 74 3cw 74 74 3cw 3cw 75 cu8 74 74 78 75 74 74 74 3cw 74,iyo 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74",
+    "3cw 74 3cw 74 74 cu8 74 cu8 3cw 74 74 74 74 3cw cu8 74 74 74 74 74 74 74 74 74 74 1 1 74 3cw 74 74 74 74 cu8 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 cu8 3cw 74 74 74 3cw 74 3cw 74 74 74 74 74 74,74 74,74 78 cqo 74,74,3cw,74 74 74,74 74 74 74 cqo 74 74 74 74 cnk 74,74 3cw 74,74 74 3cw 74 cnk cqo,cqo iyo 74 1 iyo 74 cqo cqo,cqo,cqo 7k 1 cqs 74,74 74 74 iyo 74 74 74 74 74 74 74 74 74 74 74 78 74 74 74",
+    "74 74 74 74,74 74 74 75 75 74 74 74,74,74 74,74 74 74,sg 78 78 3cw 78 iyo,iyo cn4 iyo 74 iyo iyo 74 74 74 iyo iyo iyo,iyo cn4 iyo iyo 74 74 iyo cn4 75 iyo 74 74 iyo iyo 74,74 iyo iyo,iyo iyo 78 iyo,iys iyo 74 75 75 iyo iyo cn4 74,74,74 3cw 74 iyo 75 74,74,74,74 g cqo 3cw 3cw 3cw 74 cqo 74 74 74 iyo 74,74,74 74 iyo,iyo,iyo cqo cqo cqo,cqo iyo iyo 74 g 7c 7c 74 j9c,j9c,j9c 74 35t 3cw 3cw 3cx 3cw 3cw 3cw 3cw iyo,iyo,iyo,m4g iyo,iyo,iyo iyo iyo 3cw 74 74 74 74 74 iyo 3cw 74 iyo 74 iyo 74 g iyo 74,74 iyo,iyo 74,74 iyo,iyo 74 iyo iyo iyo,iyo 3cw 74 iyo iyo 74",
+    "74,74,3cw iyo,iyo,iyo,m4g iyo cn4 74 iyo 74 3cw cqs,cqs,iys cn4 74 74,74 iyo iyo iyo iyo 74 74 iyo,iyo 74,74 74 iyo iyo 75,74 74 74 74 iyo 74,74 iyo,iyo 74 74 74 74 iyo iyo iyo iyo,iyo iyo iyo iyo 1 3cw 74 iyo 74,74 2,1 cnk 74 74 74 74 74 iyo iyo,iyo,iyo 74,74 3cw 3cw cn4 cn4,cn4 74 74 74 7c 74 74 74 74 74 78 iyo 74 iyo 74 cn4 74 iyo,iyo,iyo iyo iyo 3cw 74 74 3cw 74 74,74 74 iyo 74 74 74 74 74 75 cu8 75 74,3cw 74 7c 74 74 74 74 74 2 i 78 cxs cu8 74 74 74,74 j9c,74,j9c,mf4 74 74 74 3cw,3cw 74 3cw 3cw 74 3cw 74 74 iyo,iyo 74 74 74 74",
+    "iyo,iyo iyo 74 cnk,cnk 74 cxs,cy0 74 74 74,74,74 74 3cw 74 3cw 74 3cw 3cw 74 74 3cw 74 74,74,74 74,74,74 74,74 74 74 74 7c 7c 74 74 iyo 74 74 74 74 74 74 74 3cw cnk 75 75 74 3cw 74 74 74 74 75 3cw 74 74 iyo 74 74 iyo 74 iyo,iyo 75 74 cnk 74 74 74 74 3cw 74 74 74 74 74 iyo,iyo 74 74 75,3cx 75 75 74 3cx 3cw 74 3cw 3cw 74 74 74 3cw 74 74 1 1 74 74 cu8 74 g g 74,3cw 3cw 74 7k 3cw 74 74 74,74 74 74 74",
   ],
 };

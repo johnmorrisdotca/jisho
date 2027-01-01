@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 42 of 173, from "defendi". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 42 of 173, from "defende". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "defender\tべんごにん|ディフェンダー|ぼうえいしゃ|ディー・エフ|ディーエフ|うちこみげいこ",
     "defending\tディフェンディング|ししゅ|ぼうぎょぶたい|かんじょう|ディフェンディングチャンピオン|ディフェンディング・チャンピオン|ディフェンディングゾーン|ディフェンディング・ゾーン|ほしんにはしる|たいのせん",
     "defending last\tししゅ",
     "defenestration\tそうがいほうしゅつ|そうがいとうてき",
@@ -629,6 +630,5 @@ export const PIECE: WordsPiece = {
     "depersonalization\tりじんしょう",
     "depict\tうつしだす|うつす|えがく|てんぐもの",
     "depicted\tドラゴン|やしゃ|まごらが|くじゃくみょうおう|マンガにく|まんがにく|ひだりうま|ナーロッパ",
-    "depicted demonic\tやしゃ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 49 of 220, from "0wp5". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 49 of 220, from "0woz". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0woz4\t末広がり\tすえひろがり\tn¦¦spreading out like an open fan¦末広・すえひろ・1\tn¦¦becoming prosperous¦末広・すえひろ・2\tn¦¦folding fan¦ceremonial folding fan¦末広・すえひろ・3",
+    "0woze\t末項\tまっこう\tn¦¦the last paragraph",
+    "0wozo\t末座\tまつざ\tn¦¦lowest seat",
+    "0wozy\t末始終\tすえしじゅう\tadv,n¦¦forever¦for life",
+    "0wp08\t末寺\tまつじ\tn¦¦branch temple",
+    "0wp0i\t末社\tまっしゃ\tn¦¦subordinate shrine¦本社・1\tn¦¦professional entertainer¦太鼓持ち・1",
+    "0wp0s\tうら若い|末若い~sK|裏若い~sK\tうらわかい\tadj-i¦¦young¦youthful",
+    "0wp12\t末女\tまつじょ\tn¦¦youngest daughter",
+    "0wp1c\t末梢\tまっしょう\tn¦¦tip of a twig\tn¦¦tip¦end\tn¦¦trifles¦trivial matters¦minor details¦末梢的",
+    "0wp1m\t末梢神経\tまっしょうしんけい\tn¦anat¦peripheral nerve",
+    "0wp1w\t末梢的\tまっしょうてき\tadj-na¦¦trivial¦minor¦insignificant¦peripheral",
+    "0wp26\t末世\tまっせ|まっせい\tn¦¦degenerate age¦corrupt world\tn¦Buddh¦age of the decline of Buddhism¦latter days of the law¦末法",
+    "0wp2g\t末生り|末成り|末成~io\tうらなり\tn¦¦fruit grown near the tip of the vine (hence stunted and unripe)¦本生り\tn¦¦weak-looking fellow¦pale-faced man¦pasty-faced man¦pallid man",
+    "0wp2q\t末生\tすえなり\tn¦¦fruit near end of the vine¦weak-looking fellow",
+    "0wp30\t末席を汚す\tまっせきをけがす|ばっせきをけがす\texp,v5s¦id,hum¦to have the honour of being present (at a meeting, etc.)¦to have the honour of being a member (of a society, etc.)¦to soil the lowest seat by one's presence",
+    "0wp3a\t末節\tまっせつ\tn¦¦minor details¦nonessentials",
+    "0wp3k\t末代\tまつだい\tn¦¦all ages to come¦all generations¦eternity",
+    "0wp3u\t末端\tまったん\tn,adj-no¦¦end¦tip¦extremities¦terminal¦末端価格|末端消費者\tn¦¦rank and file¦part of an organisation furthest from the centre",
+    "0wp44\t末男\tまつなん|ばつなん\tn¦¦youngest son",
+    "0wp4y\t末日\tまつじつ\tn¦¦last day (of a month)",
     "0wp58\t末年\tまつねん\tn¦¦the last days¦the final years¦the last generation",
     "0wp5i\t末派\tまっぱ\tn¦¦sect¦underling",
     "0wp5s\t末輩\tまっぱい\tn¦¦underling¦rank and file",
@@ -426,7 +446,7 @@ export const PIECE: WordsPiece = {
     "0wshs\t無限大\tむげんだい\tadj-na,n¦¦infinity",
     "0wsi2\t無効\tむこう\tadj-no,adj-na,n¦¦invalid¦void¦ineffective¦unavailable¦有効・1",
     "0wsic\t無口\tむくち\tadj-na,adj-no,n¦¦taciturn¦reticent¦quiet¦silent¦untalkative",
-    "0wsim\t無垢\tむく\tadj-na,adj-no,n¦¦pure¦innocent¦spotless¦immaculate¦unspoiled\tadj-na,adj-no,n¦¦pure¦unmixed¦unadulterated¦金無垢\tn¦¦long kimono made from the same plain-coloured cloth¦白無垢",
+    "0wsim\t無垢\tむく\tadj-na,adj-no,n¦¦pure¦innocent¦spotless¦immaculate¦unspoiled\tadj-na,adj-no,n¦¦pure¦unmixed¦unadulterated¦金無垢\tn¦¦long kimono made from the same plain-coloured cloth¦白無垢・1",
     "0wsiw\t無降水\tむこうすい\tn¦¦lack of rainfall¦drought",
     "0wsj6\t無差別\tむさべつ\tn¦¦indiscrimination¦without discrimination\tadj-na¦¦indiscriminate",
     "0wsjg\t無罪\tむざい\tn,adj-no¦¦innocence¦being not guilty¦有罪",
@@ -709,7 +729,7 @@ export const PIECE: WordsPiece = {
     "0wusk\t鳴り渡る\tなりわたる\tv5r,vi¦¦to resound (echo) far and wide",
     "0wusu\t鳴る\tなる\tv5r,vi¦¦to sound¦to ring¦to resound¦to echo¦to roar¦to rumble\tv5r,vi¦¦to be widely known¦to be renowned¦to be noted (for)",
     "0wut4\t鳴動\tめいどう\tn,vs,vi¦¦rumbling¦(ringing) cadence",
-    "0wute\t鳴門巻|鳴門巻き\tなるとまき\tn¦food¦kamaboko with a spiral whirlpool-like pattern¦蒲鉾・かまぼこ",
+    "0wute\t鳴門巻|鳴門巻き\tなるとまき\tn¦food¦kamaboko with a spiral whirlpool-like pattern¦蒲鉾・かまぼこ・1",
     "0wuto\t姪\tめい\tn¦¦niece",
     "0wuui\t滅却\tめっきゃく\tn,vs,vt,vi¦¦extinguishment¦destruction¦effacement",
     "0wuus\t滅多~ateji\tめった\tadj-na¦¦thoughtless¦reckless¦careless¦rash\tadj-na¦¦ordinary¦usual¦common¦usu. with a neg. sentence\tpref¦¦excessive¦indiscriminate¦メッタ打ち|メッタ切り",
@@ -974,20 +994,5 @@ export const PIECE: WordsPiece = {
     "0wx1e\t尤も~rK\tもっとも\tconj¦uk¦but then¦although¦though\tadj-na,n¦uk¦reasonable¦natural¦just",
     "0wx1o\t尤もらしい\tもっともらしい\tadj-i¦uk¦plausible¦believable\tadj-i¦uk¦solemn¦dignified¦serious",
     "0wx1y\t尤度\tゆうど\tn¦math¦likelihood",
-    "0wx28\t尤物\tゆうぶつ\tn¦¦something superior\tn¦¦beautiful woman",
-    "0wx2i\t戻す\tもどす\tv5s,vt¦¦to put back¦to return¦to give back¦to restore (to a previous state, e.g. defrosting, reconstituting, reconciling)¦to turn back (e.g. clock hand)\tv5s,vt¦¦to vomit¦to throw up\tv5s,vi¦finc¦to recover (of a market price)",
-    "0wx2s\t戻り\tもどり\tn¦¦return¦reaction¦recovery\tn¦comp¦return (from a procedure)",
-    "0wx32\t戻り道\tもどりみち\tn¦¦the way back",
-    "0wx3c\t戻る\tもどる\tv5r,vi¦¦to turn back (e.g. half-way)\tv5r,vi¦¦to return¦to go back\tv5r,vi¦¦to recover (e.g. something lost)¦to be returned\tv5r,vi¦¦to rebound¦to spring back\tv5r,vi¦¦to go back to a previous state¦to return to normal¦to revert",
-    "0wx3m\t籾\tもみ\tn¦¦unhulled rice¦rice in the husk¦paddy\tn¦abbr¦rice husks¦chaff¦籾殻",
-    "0wx3w\tもらい物|貰い物|貰いもの~sK\tもらいもの|もらいもん~sk\tn¦¦(received) present¦gift",
-    "0wx46\t貰う\tもらう\tv5u,vt¦uk¦to receive¦to take¦to accept\taux-v,v5u¦uk¦to get someone to do something¦follows a verb in \"-te\" form\tv5u,vt¦uk¦to have in one's pocket (a fight, match)\tv5u,vt¦uk¦to contract (a disease)¦to catch¦to be affected",
-    "0wx4g\tもらい泣き|貰い泣き|貰泣き\tもらいなき\tn,vs,vi¦¦crying in sympathy¦infectious crying",
-    "0wx4q\t問い|問\tとい\tn¦¦question¦query",
-    "0wx50\t問いかける|問い掛ける|問掛ける~sK\tといかける\tv1,vt¦¦to ask a question\tv1,vt¦¦to begin to ask a question",
-    "0wx5a\t問い詰める|問いつめる\tといつめる\tv1,vt¦¦to press a question¦to cross-examine",
-    "0wx5k\t問い合わせる|問合わせる|問合せる|問い合せる\tといあわせる\tv1,vt¦¦to enquire¦to inquire¦to seek information",
-    "0wx5u\t問いただす|問い質す|問い正す~iK|問い糾す~rK|問い糺す~rK\tといただす\tv5s,vt¦¦to inquire (about)¦to enquire¦to ask\tv5s,vt¦¦to interrogate¦to question intensely¦to grill (someone about something)¦to ask (someone) to explain",
-    "0wx6e\t問い返す|問返す\tといかえす\tv5s,vt¦¦to ask again¦to repeat one's question\tv5s,vt¦¦to ask back¦to ask in return¦to counter",
   ],
 };

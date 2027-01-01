@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 38 of 220, from "0u9ag". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 38 of 220, from "0u95g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0u95g\t黛青\tたいせい\tn¦¦blackish blue",
+    "0u95q\t鯛\tタイ~~~!|たい\tn¦uk¦sea bream (esp. Pagrus major)¦porgy",
+    "0u960\t代\tしろ\tn¦¦substitution\tn¦¦material\tn¦¦price\tn¦¦margin (e.g. for stapling, etc.)¦area required for something\tn¦arch¦shiro (unit of land area equal to one-fiftieth of a tan; approx. 19.83 m.sq.)¦反・たん・2",
+    "0u96a\t代わり映え|変わり映え|変わりばえ|かわり映え~sK|変り映え~sK|変わり栄え~sK|代わりばえ~sK|代り映え~sK|代わり栄え~sK|代り栄え~sK\tかわりばえ\tn,vs,vi¦¦change for the better¦improvement¦looking better (than before)¦usu. with neg. sentence",
+    "0u96u\t代わり代わり|代り代り\tかわりがわり\tadv¦¦alternately¦in turn¦one after the other",
+    "0u974\t代り役\tかわりやく\tn¦¦substitute actor¦stand-in¦double",
+    "0u97e\t代案\tだいあん\tn¦¦alternative plan",
+    "0u97o\t代位\tだいい\tn,vs¦¦subrogation¦substitution",
+    "0u97y\t代印\tだいいん\tn,vs¦¦signing by proxy",
+    "0u988\t代員\tだいいん\tn¦¦proxy",
+    "0u98i\t代演\tだいえん\tn,vs¦¦performing as a substitute¦standing in (for)",
+    "0u98s\t代価\tだいか\tn¦¦price¦cost¦charge¦consideration (in a contract)\tn¦¦price (of achieving something)¦cost¦sacrifice",
+    "0u992\t代官\tだいかん\tn¦hist¦local governor (Edo period)¦local magistrate¦bailiff\tn¦hist¦deputy official (Middle Ages)¦acting administrator",
+    "0u99c\t代艦\tだいかん\tn¦¦replacement warship",
+    "0u99m\t代願\tだいがん\tn,vs,vi¦¦praying by proxy¦applying by proxy",
+    "0u99w\t代願人\tだいがんにん\tn¦¦one who offers prayer in place of another",
+    "0u9a6\t代議\tだいぎ\tn,vs,vt¦¦representing others in a conference",
     "0u9ag\t代議員\tだいぎいん\tn¦¦representative¦delegate",
     "0u9aq\t代議員団\tだいぎいんだん\tn¦¦delegation",
     "0u9b0\t代議士\tだいぎし\tn¦¦parliamentarian¦member of a congress",
@@ -195,7 +212,7 @@ export const PIECE: WordsPiece = {
     "0uar8\t大言壮語\tたいげんそうご\tn,vs,vi,adj-no¦yoji¦big talk¦boasting¦bragging¦大言|壮語",
     "0uari\t大虎\tおおとら\tn¦¦big tiger\tn¦id¦drinker¦staggering drunkard",
     "0uars\t大鼓|大革\tおおつづみ~~大鼓|おおかわ\tn¦¦large hand drum",
-    "0uas2\t大公\tたいこう\tn,adj-no¦¦archduke",
+    "0uas2\t大公\tたいこう\tn,adj-no¦¦archduke¦grand duke",
     "0uasc\t大好き|大ちゅき~sK\tだいすき\tadj-na¦¦liking very much¦loving (something or someone)¦adoring¦being very fond of",
     "0uasm\t大好きになる\tだいすきになる\texp,v5r¦¦to come to like a lot¦to fall in love",
     "0uasw\t大好物\tだいこうぶつ\tn¦¦(one's) favourite food¦(one's) favorite food",
@@ -955,21 +972,5 @@ export const PIECE: WordsPiece = {
     "0ugvi\t地理学\tちりがく\tn¦¦geography",
     "0ugvs\t地力\tちりょく\tn¦agric¦soil fertility¦soil productivity",
     "0ugw2\t弛み\tたるみ\tn¦uk¦slack¦slackening¦sagginess¦flabbiness (skin, etc.)\tn¦uk¦dullness¦letdown¦depression¦ennui",
-    "0ugwc\t弛む\tたるむ|たゆむ\tv5m,vi¦uk¦to slacken¦to loosen¦to relax¦to droop (e.g. loose or flabby skin)¦to sag (ceiling)\tv5m,vi¦uk¦to slack off (e.g. one's work, attention)¦to not put one's heart in",
-    "0ugwm\t恥|辱|羞|耻|恥じ~io\tはじ|じょく~ok~辱\tn¦¦shame¦embarrassment¦disgrace",
-    "0ugww\t恥じらう|恥らう~io|羞じらう~rK\tはじらう\tv5u,vi¦¦to feel shy¦to be bashful¦to blush",
-    "0ugx6\t恥じる|羞じる~rK|耻じる~rK|愧じる~rK|慙じる~rK\tはじる\tv1,vt¦¦to feel ashamed",
-    "0ugxg\t恥じ入る|恥入る\tはじいる\tv5r,vi¦¦to feel deeply ashamed (of)",
-    "0ugxq\t恥ずかしい|恥かしい~sK|恥しい~sK|羞ずかしい~sK|羞しい~sK|羞かしい~sK\tはずかしい\tadj-i¦¦embarrassing¦embarrassed¦ashamed¦humiliated¦shy\tadj-i¦¦disgraceful¦shameful",
-    "0ugy0\t恥ずかしがる\tはずかしがる\tv5r¦¦to be shy of¦to be bashful¦to be abashed¦to blush",
-    "0ugya\t恥を忍ぶ|恥をしのぶ\tはじをしのぶ\texp,v5b¦¦to abide one's shame",
-    "0ugyu\t恥辱\tちじょく\tn¦¦disgrace¦shame¦insult",
-    "0ugz4\t恥部\tちぶ\tn¦¦disgraceful thing¦shame¦embarrassment¦underbelly¦2",
-    "0ugzo\t池\tいけ\tn¦¦pond",
-    "0ugzy\t痴漢\tちかん\tn¦¦molester¦groper¦masher¦pervert\tn¦arch¦fool¦idiot",
-    "0uh08\t痴情\tちじょう\tn¦¦being struck mad by love¦foolish passion¦blind love¦infatuation¦jealousy¦情痴",
-    "0uh0i\t痴人\tちじん\tn¦¦dunce¦fool¦idiot",
-    "0uh0s\t痴態\tちたい\tn¦¦foolishness¦silliness¦stupid conduct¦idiotic behavior",
-    "0uh12\t痴呆|痴ほう~sK|癡呆~sK\tちほう\tn¦¦stupidity¦foolishness¦fool¦idiot¦2",
   ],
 };

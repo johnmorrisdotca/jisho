@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 6 of 173, from "aeroplane ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 6 of 173, from "aeronautiq". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "aeronautique\tこくさいこうくうれんめい",
+    "aerophagia\tどんきしょう",
+    "aerophobia\tけんきしょう",
+    "aerophone\tきめいがっき",
+    "aeroplane\tひこうき|ジェットき|ミグ|しゅよく|たんぱつ|きじょう|いちにんのり|はっかん|せんようき|しゃばくじょう|きび|たはつき|あいき|ふくざき",
     "aeroplane airplane\tミグ|しゅよく|きじょう",
     "aeroplankton\tくうちゅうふゆうせいぶつ",
     "aerosol\tエアゾール|エアロゾル|エーロゾル|えんむしつ|ボンベ|パウダースプレー|パウダー・スプレー",
@@ -459,8 +464,9 @@ export const PIECE: WordsPiece = {
     "agrarius\tせすじねずみ|セスジネズミ",
     "agree\tとりきめる|どうじる|うけいれる|そくする|おもむく|うなずく|うなづく|きこえる|もうしあわせる|どうずる|でしょう|でしょ|わしてどうぜず|はげどう|はげど|もろてをあげて|うべなう|なはたいをあらわす|いちにとらあり|ほうしんをかためる",
     "agreeable\tかいてき|こころよい|きもちいい|きもちよい|きもちがいい|きもちがよい|アグレアブル|かいだんし",
-    "agreed\tまとまる|いっけつ|あおたがい|りょうかいじこう|ヤルタひみつきょうてい|きょうていけんぽう|きょうやくけんぽう|しゅうもくのいっちするところ|きめごと",
+    "agreed\tまとまる|いっけつ|あおたがい|まちあわせ|りょうかいじこう|ヤルタひみつきょうてい|きょうていけんぽう|きょうやくけんぽう|しゅうもくのいっちするところ|きめごと",
     "agreed date\tあおたがい",
+    "agreed time\tまちあわせ",
     "agreeing\tしょうふく|アグリー|みずがあわない",
     "agreement\tいっち|どうい|きやく|がっち|おりあい|きめ|けいやくしょ|きょうしょう|やくじょう|ふごう|かめい|きょうてい|けいやく|ごうい|さんせい|せいりつ|だんごう|やくそく|うけ|ウケ",
     "agreement disagreement\tいやおう",
@@ -524,7 +530,7 @@ export const PIECE: WordsPiece = {
     "aholic\tホリック",
     "ahoy\tおおい|おーい|オーイ|オオイ",
     "ahura\tアフラマズダ|アフラマズダー|アフラ・マズダ|アフラ・マズダー",
-    "ai\tいみネットワーク|うしろむきすいろん|こうほうすいろん|ぜんぽうすいろん|せいやくじゅうそくもんだい|りょうしエーアイ|とっかがたエーアイ|スマートのうぎょう|せいせいエーアイ|マルチモーダルエーアイ|シングルモーダルエーアイ|プロンプトエンジニアリング|プロンプト・エンジニアリング|ゆうじんオペレーター|ジェネレーティブエーアイ|エー・エックス|にんげんかくちょう|プロンプトせっけい|エーアイエンジニア|がぞうせいせいエーアイ",
+    "ai\tいみネットワーク|うしろむきすいろん|こうほうすいろん|ぜんぽうすいろん|シンギュラリティ|シンギュラリティー|せいやくじゅうそくもんだい|りょうしエーアイ|とっかがたエーアイ|スマートのうぎょう|せいせいエーアイ|マルチモーダルエーアイ|シングルモーダルエーアイ|プロンプトエンジニアリング|プロンプト・エンジニアリング|ゆうじんオペレーター|ジェネレーティブエーアイ|エー・エックス|にんげんかくちょう|プロンプトせっけい",
     "aiaibakama\tあいあいばかま",
     "aichi\tあいち|とうかい|ちゅうぶ|ちゅうきょう|せともの|あいちけん|とうかいちほう|せとやき|ちゅうぶちほう|いせ|みかわ|おわり|ちゅうきょうけん|みかわべん|あいだい|あいちみずほだいがく|あいちいかだいがく|あいちがくいんだいがく|あいちがくせんだいがく|あいちきょういくだいがく",
     "aichi nagano\tちゅうぶ",
@@ -693,6 +699,5 @@ export const PIECE: WordsPiece = {
     "airplanes\tごう",
     "airplanes etc\tごう",
     "airport\tくうこう|ひこうじょう|エアポート|そらのげんかん|かいこう|きこう|エプロン|スポット|デッキ|リムジン|リムジーン|エアポートタックス|エアポート・タックス|ターミナルビル|ターミナル・ビル|こくさいくうこう|りんくう|ぜいかんてつづき|リムジンバス|リムジン・バス",
-    "airport apron\tスポット",
   ],
 };

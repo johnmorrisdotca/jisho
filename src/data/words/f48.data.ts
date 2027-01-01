@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 49 of 70, from "疑似的". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 49 of 70, from "疑似恋". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "疑似恋愛\tぎじれんあい",
+    "疑似症\tぎじしょう",
     "疑似的\tぎじてき",
     "疑似直接目的語\tぎじちょくせつもくてきご",
     "疑似相関\tぎじそうかん",
@@ -3192,6 +3194,5 @@ export const PIECE: WordsPiece = {
     "直接\tちょくせつ",
     "直接アクセス\tちょくせつアクセス",
     "直接アクセス記憶装置\tちょくせつアクセスきおくそうち",
-    "直接アドレス\tちょくせつアドレス",
   ],
 };

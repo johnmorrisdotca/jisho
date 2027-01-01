@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 149 of 320, from "じんせいち". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 149 of 320, from "じんせいあ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,23 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "じんせいあんないらん\t人生案内欄\t#tbuu\t¦personal-question column",
+    "じんせいいきにかんず\t人生意気に感ず\t#1fu18\tproverb¦heart is won by heart",
+    "じんせいいちどきり\t人生一度きり|人生一度切り\t#1oxnf^01\tproverb¦you only live once¦you only have one life",
+    "じんせいオワタ\t人生オワタ\t#1ot52\tnet-sl¦(my) life is over",
+    "じんせいかん\t人生観\tC~n20#tbv4\t¦one's view of life¦attitude toward life¦outlook",
+    "じんせいきろく\t人生記録\t#tbve\t¦human document",
+    "じんせいくん\t人生訓\t#1pl0x\t¦words to live by¦precepts for living¦principles of life",
+    "じんせいけいけん\t人生経験\t#1pd1n\t¦life experience",
+    "じんせいゲーム\t人生ゲーム\t#3f1n6\tproduct¦Life (board game)",
+    "じんせいこうろ\t人生航路\t#113fk\t¦the path of one's life",
+    "じんせいこうろ\t人生行路\t#17jhg\tyoji¦journey of life",
+    "じんせいこうろかたし\t人生行路難し\t#1fu1s\tproverb¦life is not easy¦life is hard",
+    "じんせいさいあく\t人生最悪\t#tbvo\t¦worst ... of one's life",
+    "じんせいさいりょう\t人生最良\t#1kbw6\t¦best ... of one's life",
+    "じんせいせっけい\t人生設計\ts#1kobo\t¦life plan¦plan for one's life¦planning one's life",
+    "じんせいそうだん\t人生相談\t#1bym2\t¦counselling service (counseling)¦life matters advice service",
+    "じんせいそうだんらん\t人生相談欄\t#1bymc\t¦advice column¦agony aunt column",
     "じんせいちょうろ\t人生朝露\t#17vvu\tyoji¦man's life vanishes like a dew¦a person's life is as fleeting as a morning dew",
     "じんせいてつがく\t人生哲学\t#tbvy\tyoji¦philosophy of life",
     "じんせいとうにょう\t腎性糖尿\t#1phon\tmed¦renal glycosuria",
@@ -229,6 +246,8 @@ export const PIECE: WordsPiece = {
     "ジンベエザメ\t\tU#19n52\tuk¦whale shark (Rhincodon typus)",
     "ジンベエザメか\tジンベエザメ科\t#1ip10\t¦Rhincodontidae (family of whale sharks)",
     "ジンベエザメぞく\tジンベエザメ属\t#1ip1a\t¦Rhincodon (genus of whale sharks)",
+    "じんべん\t神変\t#11tze^2\tform¦miracle¦wonder",
+    "じんぺん\t神変\t#11tze^2\tform¦miracle¦wonder",
     "じんぼう\t人望\t~m32#tcig\t¦popularity¦favorable reputation¦high esteem",
     "じんぼうか\t人望家\t#tciq\t¦popular character",
     "じんぼつ\t陣没|陣歿\ts#z1mc^01\t¦death in battle",
@@ -822,35 +841,14 @@ export const PIECE: WordsPiece = {
     "すいせいこんちゅう\t水生昆虫\t#1bxua\t¦aquatic insect",
     "すいせいしゃ\t水声社\t#3f5kh\tcompany¦Suiseisha (publisher)",
     "すいせいしょくぶつ\t水生植物\t~m36#1185k\t¦aquatic plant",
-    "すいせいせいぶつ\t水生生物|水棲生物\t#15kk4^01\t¦aquatic life¦water creatures",
-    "すいせいとりょう\t水性塗料\t#118e6\t¦water-based paint¦emulsion",
-    "すいせいどうぶつ\t水生動物|水棲動物\t#1185a^01\t¦aquatic animal¦aquatic fauna",
-    "すいせいのようにあらわれる\t彗星のように現れる\ti#xkv6\t¦to become famous overnight¦to burst into fame",
-    "すいせいペン\t水性ペン\t#1p68c\t¦water-based pen",
-    "すいせいペンキ\t水性ペンキ\t#1fp68\t¦water-based paint¦emulsion",
-    "すいせいぼうし\t酔生夢死\t#tf60\tyoji¦idling one's life away¦living to no purpose",
-    "すいせいむし\t酔生夢死\t#tf60\tyoji¦idling one's life away¦living to no purpose",
-    "すいせいろん\t水成論\t#1ows0\tgeol¦neptunism",
-    "すいせき\t燧石\t#pldq^1\t¦flint¦firestone",
-    "すいせき\t水石\t#1cdbi\t¦viewing stone¦decorative stone¦scholar's rock",
-    "すいせきてっこう\t水赤鉄鉱\t#1pgil\tmin¦turgite",
-    "すいせん\t推薦\tsC~ni02#te02\t¦recommendation¦referral¦endorsement",
-    "すいせん\t水洗\tsC~mi28#tegg\t¦washing with water¦rinsing¦flushing",
-    "すいせん\t水仙\tCU~mt43#teg6\tuk¦daffodil (esp. Narcissus tazetta var. chinensis)¦narcissus",
-    "スイセン\t\tCU~mt43#teg6\tuk¦daffodil (esp. Narcissus tazetta var. chinensis)¦narcissus",
-    "すいせん\t垂線\t#tdui\t¦perpendicular line",
-    "すいせん\t水線\t#118xw\t¦waterline",
-    "すいせん\t水栓\t#14fms\t¦faucet¦water tap",
-    "すいせん\t垂涎\ts#tdwq^2\t¦avid desire¦craving¦thirst\t¦watering at the mouth¦drooling",
-    "すいせんしきトイレ\t水洗式トイレ\t#1otdy\t¦flush toilet",
   ],
   senseTags: [
-    "g 74 3cw 74 7k 7k 7k 74 g 74 g 75 74 74 74 g 74 74 75 j9c 74 74 74 3 74 74 74 75 75 75 3cw 3cw 3cw 75 74 3cw 74 3cw 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 78 74,74 74 74 74 3cw 74 74 74 74 74 74 74 74,74 75 74,74 74 3cw,3cw,3cw 74 74 3cw 74 74,74 3cw,3cw 74 74 74 74 74 75,75 3cw 74 75 cxs 74,3cw 74 74,7c,3cw 74 74 74,74 74 74 3cw 74 74 74 74 h 74 74 74 74 3cw 74 74 74 74,74 74 74 74 1 74 74 74 74 74 74 74 3cw",
-    "3cw 3cw ea,ea ea,ea 74,74 74,74 cu8 3cw 3cw 74 3cw 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 74 1 74 7k 74 3cw cqo 74 74 74 74 74 74 74 74 74,3cw 74 3cw 74,74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74,74,74 74 74 74 74 74 74 74 74 74 75 74,74 74 74 74 74 74 74 75 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 cxs 74 74 74 74 3cw 3cw 74 74 74 74,74 74 76 76 74 3cw 74 74 74 3cw 74 75 74 74 74 74 74 74 74 74 74 74 74 74",
-    "74 74 74 74 74 74 3cw 3 3cw 3 74 3cw 74 74 74 75 74 74 74 3cw 74 74 74 cu8 cu8,cu8 74 74 74 74 74 74 j5s 74 74 74 3cw 74 74 74,3cw 74,74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw cxs 74 74,74 74 74 74 74 74 74 74 74 74 75 g 74 74 74,74 74 ea,ea cnk cnk cnk 74 74 74 74 3cw 74 7k 74,74,3cw,74 ea,ea 7c 74 74 74 3cw 74,74,3cw,3cw 74 74 3cw 74 74 74 74,74,1 74 74 3cw 74 3cw 3cw 3cw 74 3cw,3cw,7c 3cw 3cw,3cw,7c 74 74 74 74 74 o o 74 ea,ea,ea ea,ea,ea 74 74 74 74 74,74 ea,ea d1e,d1e,ea,ea 74,74,74 74",
-    "74 74 3cw d1e,d1e,ea,ea 74 7c 3cw 74 74 74,74 3cw 3cw 74 74 3cw,3cw 3cw 3cw 74 74 74 74 74 74 74,74 3cw 74,74 74 3cw 3cw 74 74 74 74 74 74 74,74 74 74 74 74 ea,ea ea,ea cnk,cnk 74 3cw 74 74 3cw 7c 3cw 74,74,3cw,3cw 74 74 74 74,74,1 74 74 3cw,3cw,7c o 74 74 74,74,74 74 74 3cw 74,74 3cw 74 74 3cw,3cw 3cw 3cw 3cw 74,74,74,74 74,1,sg 74 4,4 74 cn4 cn4 74,1 10 74 74 3cw 78 74 3cw 75 74 74 74,74,74 g00 74 3cw 74,3cw,j5s g 74 74 75,75,75 74,3cw 74,3cw 1 74,74,74 74,74 2 2 74 74,74 74 74,75,75 3cw 74 iyo,iyo,iyo 74 74 74 74 74 cxs,cxs 74 74 74 74 1 74 iyo 74",
-    "74 cxs 74 74 74 74 74 74 74 74 74 3cw 74 cxs,cxs 74,74 3cw 74 78 3cw 7k 74 74 74 74 74 j9d cu8 j5s 74 74 74 3cw 74 74 74,74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74,3cw 74,74 3cw 75 74 74 74 74 74 74 74 74 74 3cw 3cw 3 74,74,74 cuc 74 74 74 j5s 78 cu8 75 74 74 74,74,74 74 74 74 74 74 74,74 74,74 g 74 74 7k 3cw 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 j5s 74 74 3cw 74 74 74 74 74,74,74 74 74 74 74 74 78 j5s j5s 75 j5s 74 74 74 74 74 74",
-    "74 74 iyo,iyo 74 74,74 74 74 74 3cw 3dc 74 74 3cw 74 74 j5s 75 czk,75 j5s cxs cu8 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74 75 74 cxs 74 74,3cw cu8 74 74 74 74 74 74 3cw 74 74,74 3cw 74 74 3cw j5s 74 j5s 74 74 74 74 3cw 74 74 74 74 3cw 74 3cw 74 3cw 74 3dc 74 74 74 74 j5s 74,74,74 74 j5s,j5s 74 74 74 74 74 74 74 74 74 74 74 cxs 74,3cw 74 74 74 74 74 cxt 3cw cu8 74,74 74 74 74 74 74 74 75,74 74 75 cu8 74 74 74 74 3cw",
-    "3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74,74,74 74 3cw 74 74 ea,ea ea,ea 74 74 74 74 74 74 3cw 74 74 3cw 3cw 1,1 75 3cw 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 cnk 74 74 74 74 3cw 74 74 3cw j5t j5s 74 74 74 74 74 cxs,cxs 74",
+    "74 g g o 74 74 74 74 74 74 74 g 1 1 cu8 74 74 g 74 3cw 74 7k 7k 7k 74 g 74 g 75 74 74 74 g 74 74 75 j9c 74 74 74 3 74 74 74 75 75 75 3cw 3cw 3cw 75 74 3cw 74 3cw 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 78 74,74 74 74 74 3cw 74 74 74 74 74 74 74 74,74 75 74,74 74 3cw,3cw,3cw 74 74 3cw 74 74,74 3cw,3cw 74 74 74 74 74 75,75 3cw 74 75 cxs 74,3cw 74 74,7c,3cw 74 74 74,74 74 74 3cw 74 74 74 74 h 74 74 74 74",
+    "3cw 74 74 74 74,74 74 74 74 1 74 74 74 74 74 74 74 3cw 3cw 3cw ea,ea ea,ea 74,74 74,74 cu8 3cw 3cw 74 3cw 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 74 1 74 7k 74 3cw cqo 74 74 74 74 74 74 74 74 74,3cw 74 3cw 74,74 74 74 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74,74,74 74 74 74 74 74 74 74 74 74 75 74,74 74 74 74 74 74 74 75 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 cxs 74 74 74 74 3cw 3cw 74 74 74 74,74 74 76 76 74",
+    "3cw 74 74 74 3cw 74 75 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3 3cw 3 74 3cw 74 74 74 75 74 74 74 3cw 74 74 74 cu8 cu8,cu8 74 74 74 74 74 74 j5s 74 74 74 3cw 74 74 74,3cw 74,74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 3cw cxs 74 74,74 74 74 74 74 74 74 74 74 74 75 g 74 74 74,74 74 ea,ea cnk cnk cnk 74 74 74 74 3cw 74 7k 74,74,3cw,74 ea,ea 7c 74 74 74 3cw 74,74,3cw,3cw 74 74 3cw 74 74 74 74,74,1 74 74 3cw 74 3cw 3cw 3cw 74 3cw,3cw,7c 3cw 3cw,3cw,7c",
+    "74 74 74 74 74 o o 74 ea,ea,ea ea,ea,ea 74 74 74 74 74,74 ea,ea d1e,d1e,ea,ea 74,74,74 74 74 74 3cw d1e,d1e,ea,ea 74 7c 3cw 74 74 74,74 3cw 3cw 74 74 3cw,3cw 3cw 3cw 74 74 74 74 74 74 74,74 3cw 74,74 74 3cw 3cw 74 74 74 74 74 74 74,74 74 74 74 74 ea,ea ea,ea cnk,cnk 74 3cw 74 74 3cw 7c 3cw 74,74,3cw,3cw 74 74 74 74,74,1 74 74 3cw,3cw,7c o 74 74 74,74,74 74 74 3cw 74,74 3cw 74 74 3cw,3cw 3cw 3cw 3cw 74,74,74,74 74,1,sg 74 4,4 74 cn4 cn4 74,1 10 74 74 3cw 78 74 3cw 75 74 74 74,74,74 g00 74 3cw 74,3cw,j5s g 74 74 75,75,75 74,3cw 74,3cw 1 74,74,74 74,74 2 2 74 74,74",
+    "74 74,75,75 3cw 74 iyo,iyo,iyo 74 74 74 74 74 cxs,cxs 74 74 74 74 1 74 iyo 74 74 cxs 74 74 74 74 74 74 74 74 74 3cw 74 cxs,cxs 74,74 3cw 74 78 3cw 7k 74 74 74 74 74 j9d cu8 j5s 74 74 74 3cw 74 74 74,74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74,3cw 74,74 3cw 75 74 74 74 74 74 74 74 74 74 3cw 3cw 3 74,74,74 cuc 74 74 74 j5s 78 cu8 75 74 74 74,74,74 74 74 74 74 74 74,74 74,74 g 74 74 7k 3cw 74 74 74 74 74 74 74 74 74 74 74 74,74 74 74 j5s 74 74 3cw 74 74",
+    "74 74 74,74,74 74 74 74 74 74 78 j5s j5s 75 j5s 74 74 74 74 74 74 74 74 iyo,iyo 74 74,74 74 74 74 3cw 3dc 74 74 3cw 74 74 j5s 75 czk,75 j5s cxs cu8 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74 75 74 cxs 74 74,3cw cu8 74 74 74 74 74 74 3cw 74 74,74 3cw 74 74 3cw j5s 74 j5s 74 74 74 74 3cw 74 74 74 74 3cw 74 3cw 74 3cw 74 3dc 74 74 74 74 j5s 74,74,74 74 j5s,j5s 74 74 74 74 74 74 74 74 74 74 74 cxs 74,3cw 74 74 74 74 74",
+    "cxt 3cw cu8 74,74 74 74 74 74 74 74 75,74 74 75 cu8 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74,74,74 74 3cw 74 74 ea,ea ea,ea 74 74 74 74 74 74 3cw 74 74 3cw 3cw 1,1 75 3cw 74 74 74 74 3cw 74 74 74 74 74 74",
   ],
 };

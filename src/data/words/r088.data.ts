@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 89 of 320, from "けせらんぱせ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 89 of 320, from "けずり". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "けずり\t削り\t#1bs5u\t¦shaving¦planing¦cutting\t¦shavings¦flakes",
+    "けずりおとす\t削り落とす|削り落す\tg#rtls^01\t¦to scrape off¦to plane off",
+    "けずりかす\t削り粕|削りかす|削り滓\t#1lxuu^011\t¦shavings¦filings",
+    "けずりくず\t削りくず|削り屑\t#rtky^01\t¦shavings",
+    "けずりクズ\t削りクズ\t#rtky^1\t¦shavings",
+    "けずりしろ\t削り代\t#1b7uq\t¦cutting stock (extra material cut off in machining operations as a safety margin for tolerances)¦machining allowance",
+    "けずりだす\t削り出す\tg#1fq08\t¦to machine¦to cut¦to scrape",
+    "けずりとる\t削り取る|削りとる\tg~m44#rtl8^01\t¦to shave off¦to scrape off",
+    "けずりばな\t削り花\t#1g10c\tarch¦wooden flower whittled from a log",
+    "けずりぶし\t削り節\tC~n17#rtli\t¦flaked bonito",
+    "けずる\t削る\tgC~ni20#rtm2\t¦to shave (wood, leather, etc.)¦to sharpen (e.g. pencil)¦to plane\t¦to cut down (budget, expenses, staff, time, etc.)¦to curtail¦to reduce\t¦to delete¦to erase¦to remove",
+    "けずる\t梳る\tg#187u4\t¦to comb",
+    "けずれる\t削れる\ti#17nqi\t¦to be shaved or planed",
+    "ケセラセラ\t\t#3f224\twork¦Que Sera, Sera (song title)¦Whatever Will Be, Will Be",
+    "ケセランパサラン\t\t#17p9s\t¦flock from a vine-seed weed, used for face powder, and believed to promote desire and happiness\t¦animal from popular folklore with a white fluffy down made from dandelions and a rabbit's tail resembling a fluffy hairball",
     "ケセランパセラン\t\t#17p9s\t¦flock from a vine-seed weed, used for face powder, and believed to promote desire and happiness\t¦animal from popular folklore with a white fluffy down made from dandelions and a rabbit's tail resembling a fluffy hairball",
     "けそう\t懸想\ts#z4x8\t¦falling in love¦attachment",
     "けそう\t化粧|仮粧\ts#xsuo^22\t¦make-up¦makeup¦cosmetics\t¦decoration¦dressing¦veneer",
@@ -812,34 +827,14 @@ export const PIECE: WordsPiece = {
     "ケモカイン\t\t#1p9ji\tbiochem¦chemokine",
     "けもない\t気もない|気も無い\t#1bvj8^01\t¦showing no signs of¦there being no hint of\tarch¦unthinkable",
     "ケモナー\t\t#1p764\tsl¦furry (enthusiast for animal characters with human characteristics)",
-    "けもの\t獣\tC~ni14#smjq\t¦beast¦brute¦animal",
-    "ケモノ\t\tC~ni14#smjq\t¦beast¦brute¦animal\tsl¦animal with human characteristics",
-    "けもののすうじ\t獣の数字\t#1b7z6\tChristn¦number of the beast (666)",
-    "けものびと\t獣人\t#18n9e\t¦therianthrope¦(fictional) fusion of human and animal¦furry",
-    "けものへん\t獣偏\t#145u0\t¦kanji \"dog\" or \"animal\" radical at left",
-    "けものみち\t獣道|けもの道|ケモノ道\t#z2ye^011\t¦animal trail¦game trail",
-    "けものみみ\t獣耳\t#1pd31\tm-sl¦kemonomimi¦character with animal ears",
-    "ケモノミミ\t獣耳\t#1pd31^2\tm-sl¦kemonomimi¦character with animal ears",
-    "けもみみ\t獣耳\t#1pd31\tm-sl¦kemonomimi¦character with animal ears",
-    "ケモミミ\t獣耳\t#1pd31^2\tm-sl¦kemonomimi¦character with animal ears",
-    "ケモメトリクス\t\t#1oncs\t¦chemometrics",
-    "ケモメトリックス\t\t#1oncs\t¦chemometrics",
-    "けやき\t欅|槻\tU#18b78^01\tuk¦Japanese zelkova (Zelkova serrata)",
-    "ケヤキ\t\tU#18b78\tuk¦Japanese zelkova (Zelkova serrata)",
-    "けやゴルフくらぶ\t芥屋ゴルフ倶楽部\t#32zju\torganization¦Keya Golf Club (Fukuoka)",
-    "けやぶる\t蹴破る\tg#13lge\t¦to break (by kicking)¦to kick down (e.g. a door)¦to kick open\tid¦to smash through (e.g. the enemy)¦to rout",
-    "けやり\t毛槍|毛鑓\t#1p7pp^01\thist¦keyari",
-    "けら\t啄木鳥\tU#uce4\tuk¦woodpecker",
-    "けら\t螻蛄|螻\tU#xp3y^01\tuk¦mole cricket (esp. the Oriental mole cricket, Gryllotalpa orientalis)",
-    "ケラ\t\tU#xp3y\tuk¦mole cricket (esp. the Oriental mole cricket, Gryllotalpa orientalis)",
   ],
   senseTags: [
-    "74,74 cxs j9c,j9c 74 3cw 3cw 74 3cw 3cw 74 74 74,74 3cw 3cw 3cw 3cw fsw 3cw j9c,mf4,g3k 3cw 5 3cw 3cw 3cw iyo 3cw cnk 3cw ea ea 74 74 1 75 iyo 75 75 74 74 74 j9c,g3k 1 2,2 iyo,iyo 74 74 74 74 74 74 1 1 75,75,75,74 75,75,75,74 74 74,74 cnk cnk g3k 1,1,1 1,1,1 cn6,2 cn6,2 cnk,cnk cnk,cnk 74,74 7c 3cw 74 74 74 74 eh iyo,iyo iyw iyw cnk,cnk cnk,cnk 75 75 75 ew j9c,2,1kw,cxs cxs 74 74 78 j9c 74 3cw,3cw,3cw,78 g g g 3cw,3cw 74,3cw 74 3cw 3cw 74 75 3cw 74 3cw 3cw 1 3cw 3cw 2 3cw 74 74 3cw 3cw 74 cnk 74 3cw 74 74,cu8 74 3cw 3cw 74 74 74 74 74 74",
-    "3cw,3cw 3cw 74 3cw 74 74 74 74 3cw 74 74 74 74 75 75 3cw 74 74 74 3cw 74 3cw 3cw cxs 74 74 1 1 74 74 cnk 74,cxs 74 cxt 3cw 3cw 2,75,74 i 74 cxs 74 74 74 74,2 75 74 1,1,1,2 j5s cxs 74 cu8 cxs,cxs 78 74 74 74 3cw g 3cw 74 74 78 cxs 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 g cnk 74 j5s j5s cxs 74 74 74 74,75 j5s 74 74 cxt 74 74 74 74 74 74 74 74 74 3cw 3cw 74 3cw 3cw 3cw 74 74 cxs,g3k 2 7k 74 7k 3cw j9c 74 cxs j5s 74,3cw,3cw,3cw",
-    "74,3cw cxs,cxs 74 35s cxs 74 74 74 74 74 74 74 74 75 74 74 74 1 74 74 74 74 74 3cw 74 3cw 74 3cw 3cw 74 74 3cw 74 74 74,74 j9c 74 1 74 j5s cxs cnk cnk 74 cnk cn4 74 j28,j28 cqs,cqs j5s 3cw 74 3cw 74 3cw 74 3cw 74 3cw 3cw 74 cxs 3cw 3cw 74 74 74 cu9 3cw 35t 3cw 3cw 74 cxs 3cw cxs 74 3cw 3cw 75 74 75 74 cnk j9c,j9c,j9g cu8 74 cxs,cxs 74 7c 7c cxs 1 1 cxs 74 74 cxs cnk 74 cnk 1 74 3cw 3cw 3cw 3cw 74 3cw 74 74 74 j9c 74 74 74 74 3cw 74 74 3cw 74 74 74,74 iyo 1 74 3cw",
-    "74 74,74 74 3cw 74,74 74 74 74 3cw 35t 74,74 74 74,74 74 j9c 74 cxs 74 cu8 74 74 3cw 74 74 74 3cw 74 74 3cw 74 iyo 74 j9c 75 cxt cu8 74 74 cxs 74 74,74 74 74 74 74 75,75 75 75,74 74 74 74,74 7c,7c,74,74 7c,7c,74,74 74 74 74 74 74 7c 7c 74 74 74 j5s h 74 74 74 74 74,74 74 74 3cw 3cw 74 74 3cw 74 3cw 3cw 1 74 74 3cw 75 3cw 74 1 74 3cw 74 74 74 74 74,74 75 74 74 74 7c 7c 7c h h 75 74 j5s 74 74 74 74 74 74 74 3cw 74 74 74 74 j9c,g3k,3cw 74 74 3cw 3cw 3cw 74 3cw 3cw",
-    "74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 3cw 3cw 3cw 74,3cw 74 cxs,cxs cxs cu8,cu8 cxs 74,74 75 3cw,3cw 74 74 74 3cw 74 3cw 74,74,78 cu8 3 3 3 74 74 74 74 j5s j9c 74 74 74,74 cu8 g 3cw 3cw 74,74,74,74 3cw cnk 74 74 74 cu8 74 74 74 74 cxs 3cw cxs cu8 74 3cw 3cw 3cw cqo,cqo 74 cqo,cqo 74,74 cxs cxs 3cw 7c 7c 7c,7c 3cw 74 74 cxs 74 3cw 74 3cw 74 74 cu8 74 74 74 j5s 74 cxs cxs 74 cxs,3cw g cn4 cnk cnk cnk cnk cns,cnk cnk,cnk cnk,cnk cns cns cu8 74,74 74 74 74 3cw 3cw 3cw 3cw 74 3cw 1 74 74 74,74,74,74 iyo,iyo 74 74 74",
-    "3cw 74 74 74 74 74 74 74 3cw 1kw,1l4 74 cu8 1kw,1l4 cqo iyo 74 5 75 74 74 74 74 74 74 74 74 74 74 75 iyo 74,74,7c 6 74 74 74 74 74 g 74 3cw,74 74 3cw 3cw 74 3cw 3cw 74 j5s 3dc 74 3cw 3cw 74 78 g 74,3cw g cnk 74 3cw iys,iys 74 74,74 9 9 d1e 1 1 74 74 cqo 3cw 74 74 3cw 3cw 3cw 74 75 3cw cnk 74 74 74 74 3cw 3cw 74 74 1 1 74 74 cqo 1,1 3cw 3cw 74 74 cqo,cqo 74 3dc 75 74 74 75 74 ea ea h 74 cu8 74 3cw 74 3cw 7c 1,1 74 74 74 74 74 cu8 74 74 74 74",
-    "74 74 cu8 74 cn4,cn4 74 74 74 cn4,cn4 74 74 1 cqo 75 74,74 1,1 cqo,iyo 74 1 cnk cnk 74 74 3cw 74 74 cnk cnk 74 cnk cnk cqo,cqo 3cw g,k 7c 74 74,7c 3dc 74 74 74 74 74 74 74 74 74 74 74 74 iyo,iyo 3cw 74 74 74",
+    "74,74 iyo 74 74 74 74 cn4 iyo 78 74 iyo,iyo,iyo iyo cn4 74 74,74 74,74 cxs j9c,j9c 74 3cw 3cw 74 3cw 3cw 74 74 74,74 3cw 3cw 3cw 3cw fsw 3cw j9c,mf4,g3k 3cw 5 3cw 3cw 3cw iyo 3cw cnk 3cw ea ea 74 74 1 75 iyo 75 75 74 74 74 j9c,g3k 1 2,2 iyo,iyo 74 74 74 74 74 74 1 1 75,75,75,74 75,75,75,74 74 74,74 cnk cnk g3k 1,1,1 1,1,1 cn6,2 cn6,2 cnk,cnk cnk,cnk 74,74 7c 3cw 74 74 74 74 eh iyo,iyo iyw iyw cnk,cnk cnk,cnk 75 75 75 ew j9c,2,1kw,cxs cxs 74 74 78 j9c 74 3cw,3cw,3cw,78 g g g 3cw,3cw 74,3cw 74 3cw 3cw 74 75 3cw 74 3cw 3cw 1 3cw 3cw 2 3cw 74 74 3cw 3cw",
+    "74 cnk 74 3cw 74 74,cu8 74 3cw 3cw 74 74 74 74 74 74 3cw,3cw 3cw 74 3cw 74 74 74 74 3cw 74 74 74 74 75 75 3cw 74 74 74 3cw 74 3cw 3cw cxs 74 74 1 1 74 74 cnk 74,cxs 74 cxt 3cw 3cw 2,75,74 i 74 cxs 74 74 74 74,2 75 74 1,1,1,2 j5s cxs 74 cu8 cxs,cxs 78 74 74 74 3cw g 3cw 74 74 78 cxs 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 cu8 74 74 74 74 74 74 g cnk 74 j5s j5s cxs 74 74 74 74,75 j5s 74 74 cxt 74 74 74 74 74 74 74 74 74 3cw 3cw 74 3cw",
+    "3cw 3cw 74 74 cxs,g3k 2 7k 74 7k 3cw j9c 74 cxs j5s 74,3cw,3cw,3cw 74,3cw cxs,cxs 74 35s cxs 74 74 74 74 74 74 74 74 75 74 74 74 1 74 74 74 74 74 3cw 74 3cw 74 3cw 3cw 74 74 3cw 74 74 74,74 j9c 74 1 74 j5s cxs cnk cnk 74 cnk cn4 74 j28,j28 cqs,cqs j5s 3cw 74 3cw 74 3cw 74 3cw 74 3cw 3cw 74 cxs 3cw 3cw 74 74 74 cu9 3cw 35t 3cw 3cw 74 cxs 3cw cxs 74 3cw 3cw 75 74 75 74 cnk j9c,j9c,j9g cu8 74 cxs,cxs 74 7c 7c cxs 1 1 cxs 74 74 cxs cnk 74 cnk 1 74 3cw 3cw 3cw 3cw 74 3cw 74 74 74 j9c",
+    "74 74 74 74 3cw 74 74 3cw 74 74 74,74 iyo 1 74 3cw 74 74,74 74 3cw 74,74 74 74 74 3cw 35t 74,74 74 74,74 74 j9c 74 cxs 74 cu8 74 74 3cw 74 74 74 3cw 74 74 3cw 74 iyo 74 j9c 75 cxt cu8 74 74 cxs 74 74,74 74 74 74 74 75,75 75 75,74 74 74 74,74 7c,7c,74,74 7c,7c,74,74 74 74 74 74 74 7c 7c 74 74 74 j5s h 74 74 74 74 74,74 74 74 3cw 3cw 74 74 3cw 74 3cw 3cw 1 74 74 3cw 75 3cw 74 1 74 3cw 74 74 74 74 74,74 75 74 74 74 7c 7c 7c h h 75 74 j5s 74 74 74 74 74 74",
+    "74 3cw 74 74 74 74 j9c,g3k,3cw 74 74 3cw 3cw 3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 74 3cw 3cw 3cw 74,3cw 74 cxs,cxs cxs cu8,cu8 cxs 74,74 75 3cw,3cw 74 74 74 3cw 74 3cw 74,74,78 cu8 3 3 3 74 74 74 74 j5s j9c 74 74 74,74 cu8 g 3cw 3cw 74,74,74,74 3cw cnk 74 74 74 cu8 74 74 74 74 cxs 3cw cxs cu8 74 3cw 3cw 3cw cqo,cqo 74 cqo,cqo 74,74 cxs cxs 3cw 7c 7c 7c,7c 3cw 74 74 cxs 74 3cw 74 3cw 74 74 cu8 74 74 74 j5s 74 cxs cxs 74 cxs,3cw g cn4 cnk cnk cnk cnk cns,cnk cnk,cnk cnk,cnk cns cns cu8 74,74 74 74",
+    "74 3cw 3cw 3cw 3cw 74 3cw 1 74 74 74,74,74,74 iyo,iyo 74 74 74 3cw 74 74 74 74 74 74 74 3cw 1kw,1l4 74 cu8 1kw,1l4 cqo iyo 74 5 75 74 74 74 74 74 74 74 74 74 74 75 iyo 74,74,7c 6 74 74 74 74 74 g 74 3cw,74 74 3cw 3cw 74 3cw 3cw 74 j5s 3dc 74 3cw 3cw 74 78 g 74,3cw g cnk 74 3cw iys,iys 74 74,74 9 9 d1e 1 1 74 74 cqo 3cw 74 74 3cw 3cw 3cw 74 75 3cw cnk 74 74 74 74 3cw 3cw 74 74 1 1 74 74 cqo 1,1 3cw 3cw 74 74 cqo,cqo 74 3dc 75 74 74 75 74 ea ea h 74 cu8 74",
+    "3cw 74 3cw 7c 1,1 74 74 74 74 74 cu8 74 74 74 74 74 74 cu8 74 cn4,cn4 74 74 74 cn4,cn4 74 74 1 cqo 75 74,74 1,1 cqo,iyo 74 1 cnk cnk 74 74 3cw 74 74 cnk cnk 74 cnk cnk cqo,cqo 3cw g,k 7c",
   ],
 };

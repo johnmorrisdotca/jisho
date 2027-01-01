@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 17 of 173, from "becoming brig". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 17 of 173, from "becoming b". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "becoming bride\tよめいり",
     "becoming bright\tカッと|かっと",
     "becoming buddha\tじょうぶつ|けごん",
     "becoming buddhist\tいえで",
@@ -532,6 +533,7 @@ export const PIECE: WordsPiece = {
     "being member\tざいせき|どうはんしゃ",
     "being mixed\tいりまじり",
     "being move\tとうほんせいそう",
+    "being narrowly\tふんし",
     "being native\tどちゃく",
     "being near\tせっきん",
     "being nearby\tきんせつ",
@@ -587,6 +589,7 @@ export const PIECE: WordsPiece = {
     "being resolved\tいちねんほっき",
     "being responsible\tたんとう|もち",
     "being reverse\tさかだち",
+    "being reversed\tみぎひだり",
     "being revised\tちょうれいぼかい",
     "being right\tおおあたり|てきやく",
     "being roused\tはっぷん",
@@ -667,6 +670,7 @@ export const PIECE: WordsPiece = {
     "being wits\tおうじょう",
     "being worth\tみごたえ",
     "being wrecked\tたいは",
+    "being wrong\tみぎひだり",
     "beings\tじゃま|ひと|ヒト|うじょう|うじょうむじょう|にんげんふざい|にんげんふしん|ほつがん|さった|しきょう|たいじんはせきしのこころをうしなわず|しま|ひてん|しおん|きょしんへい",
     "beings maintaining\tじゃま",
     "beira\tベイラ",
@@ -862,8 +866,7 @@ export const PIECE: WordsPiece = {
     "bensoni\tカワニナ|かわにな",
     "bent\tかたむき|まがった|ベント|ねこぜ|およびごし|がくしゃはだ|えびごし|おれくぎ|ぜんけいしせい|はこびあし|はんみ|ふたえごし|へっぴりごし|かいろうび|こぬかぐさ|コヌカグサ|わりざ|すみのまがりしもく|すみのまがりよんもく",
     "bent back\tねこぜ|およびごし",
-    "benten\tべんてん|べんてんこぞう",
-    "benten goddess\tべんてん",
+    "benten\tべんてんこぞう",
     "bentgrass\tベントしば",
     "benthic\tていせい|ていせいせいぶつ|ていせいどうぶつ",
     "benthos\tベントス",
@@ -872,7 +875,7 @@ export const PIECE: WordsPiece = {
     "bentonite\tベントナイト",
     "benumbed\tちぢかむ",
     "benz\tベンツ|メルセデスベンツ|メルセデス・ベンツ",
-    "benzaiten\tべんざいてん|べざいてん",
+    "benzaiten\tべんてん|べんざいてん|べざいてん",
     "benzaldehyde\tベンズアルデヒド",
     "benzene\tベンゼン|ベンゾール|アルキルベンゼンスルホンさんえん|ベンゼンスルホンさん|ベンゼンかく|ベンゼンかん|アルキルベンゼン|アルキル・ベンゼン",
     "benzenoid\tベンゼノイド",
@@ -906,6 +909,5 @@ export const PIECE: WordsPiece = {
     "bereavement\tしべつ|ふこう",
     "berenices\tかみのけざ",
     "beret\tベレー|ベレーぼう|グリーンベレー|グリーン・ベレー|バレット",
-    "beretta\tベレッタ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 57 of 173, from "fasteners". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 57 of 173, from "fast sp". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "fast speed\tマッハ",
+    "fast talking\tはやくち|はやぐち",
+    "fast walking\tあしばや",
+    "fastback\tファストバック|ファーストバック",
+    "fastball\tそっきゅう|ちょっきゅう|スピードボール|スピード・ボール|ごうそっきゅう|フォーシーム",
+    "fasten\tしばる|とざす|しめる|つなぐ|ゆう|いう|はめる|むすびつける|とどめる|くくりつける|しめつける|がんをつける|ガンをつける|じょうをかける|ボタンをかける|がんつける|ガンつける",
+    "fasten button\tはめる",
+    "fasten tight\tしめつける",
+    "fastened\tはずお|かざし|うず",
+    "fastener\tスナップ|チャック|ファスナー|ホック|マジックテープ|マジック・テープ|おびどめ|おじめ|めんファスナー|かぎホック|せんファスナー",
     "fasteners\tおびひも",
     "fastening\tていけつ|しめ|シメ|とじまり|ノット|ビンディング|ぐうもく|むすびきり|かたい|かりどめ",
     "fastening doors\tとじまり",
@@ -138,7 +148,7 @@ export const PIECE: WordsPiece = {
     "favour\tおん|ひいき|おんてん|うけ|ウケ|おんけい|こうい|たのみ|おぼえ|くださる|か|けいひん|りてん|おかえし|かり|おんがえし|かし|とくてん|とりこむ|うるおい",
     "favour ask\tおねがい",
     "favour owed\tかり",
-    "favourable\tこうちょう|じゅんちょう|ゆうり|おもしろい|こうつごう|ゆうぐう|じこく|おいかぜ|おいて|こうかん|さいゆうぐう|こうきょう|じゅんぷう|しゅっちょう|ひいきめ|えほう|きっぽう|えほうまいり|こうじょうけん|こうい",
+    "favourable\tこうちょう|じゅんちょう|ゆうり|おもしろい|こうつごう|ゆうぐう|じこく|おいかぜ|おいて|こうかん|さいゆうぐう|こうきょう|じゅんぷう|しゅっちょう|えほう|きっぽう|えほうまいり|こうじょうけん|こうい|むきりょくじあい",
     "favourable balance\tしゅっちょう",
     "favourable conditions\tこうきょう",
     "favourable impression\tこうかん",
@@ -685,7 +695,7 @@ export const PIECE: WordsPiece = {
     "festival seven\tななくさ",
     "festival trade\tしゅってん",
     "festival weaver\tたなばた|しちせき",
-    "festivals\tしゅくさい|ねり|はたがしら|ごせつ|ごせっく|さいふく|そうさい|ぼんくれ|ちとせあめ|たいこだい|じんじつ|ななくさのせっく|きくのせっく|ええじゃないか|かさぼこ|おねり|じかぶき|パンくいきょうそう|どうろしようきょかしょう",
+    "festivals\tしゅくさい|ねり|はたがしら|くまで|ごせつ|ごせっく|さいふく|そうさい|ぼんくれ|ちとせあめ|たいこだい|じんじつ|ななくさのせっく|きくのせっく|ええじゃないか|かさぼこ|おねり|じかぶき|パンくいきょうそう|どうろしようきょかしょう",
     "festive\tうかれる|こうはく|え|おぜん|いわいぎ|きちれい|きつれい|いわいうた|とそきぶん|いわいばし|ふとばし|ふくちゃ|おまつりきぶん|ぎょうじしょく|にらみだい",
     "festive auspicious\tこうはく",
     "festive etc\tえ",
@@ -704,15 +714,5 @@ export const PIECE: WordsPiece = {
     "fetida\tシマミミズ|しまみみず",
     "fetish\tじゅぶつ|フェティッシュ|フェチ|フェティシュ|くびれフェチ|クビレフェチ|ぶっしんせい",
     "fetishism\tフェティシズム|フェチシズム|はいぶつきょう|じゅぶつすうはい|はいぶつあい|ぶっしんすうはい|フェチズム|ぶっしんせい",
-    "fetlock\tきゅうせつ",
-    "fetter\tしばる|ほだす",
-    "fetterbush\tいわなんてん|イワナンテン",
-    "fetters\tきずな|きづな|そくばく|あしかせ|きそく|きはん|こくしつ|あしがせ",
-    "fettuccine\tフェットチーネ|フェトチーネ|フェットゥッチーネ|フェットゥチーネ|エッグパスタ|エッグ・パスタ",
-    "fetus\tたいじ|たいどう|みずこ|みずご|おろす|たいい|とうい|したい",
-    "fetuses\tみずこじぞう",
-    "feu\tポトフ|ポトフー",
-    "feud\tあらそい|こうそう|そうどう|あんとう|こつにくそうしょく|ちでちをあらう|こつにくあいはむ",
-    "feudal\tほうけんてき|かんさい|はん|だいみょう|とのさま|はんしゅ|キリシタン|かんとう|かちゅう|あんど|じんや|りょうしゅ|おうこう|きょじょう|かくはん|きゅうはん|きゅうはんしゅ|きゅうばく|みつぎ|しょこう",
   ],
 };

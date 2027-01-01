@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 10 of 173, from "anthropos". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 10 of 173, from "anthropop". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "anthropophobia\tたいじんきょうふしょう|ひとよい",
     "anthroposophy\tじんちがく",
     "anthropozoonosis\tどうぶつゆらいかんせんしょう",
     "anthurium\tアンスリウム|べにうちわ",
@@ -196,7 +197,7 @@ export const PIECE: WordsPiece = {
     "anxious looks\tきづかわしい",
     "anxiously\tきづかわしい|やきもき|ヤキモキ|まちどおしい|まちどお",
     "anxiously awaited\tまちどおしい",
-    "any\tなんでも|なにか|なんか|なんにも|どれでも|どんな|いずれか|なにぶん|どれも|いずれも|けっして|たけ|タケ|いまや|つる|ツル|なにびと|なんびと|なんぴと|けっこう",
+    "any\tなんでも|なにか|なんか|なんにも|どれでも|どんな|なんの|いずれか|なにぶん|どれも|けっして|たけ|タケ|いまや|つる|ツル|なにびと|なんびと|なんぴと|けっこう",
     "any bird\tつる|ツル|むしくい|ムシクイ",
     "any blend\tわさび|ワサビ",
     "any case\tなにしろ|どうせ|だいいち|ともあれ|おなじ|おんなじ",
@@ -263,8 +264,8 @@ export const PIECE: WordsPiece = {
     "apalopteron\tめぐろ|メグロ",
     "apalopteron familiare\tめぐろ|メグロ",
     "apareunia\tせいこうふのう",
-    "apart\tそれより|それはさておき|べつに|はなれる|として|ビリビリ|びりびり|ともかく|いがい|はなればなれ|へいこうせん|べっきょ|こわれる|ひきさく|のける|たんしんふにん|ほころびる|かけはなれる|ばらす|バラす",
-    "apart e\tへいこうせん",
+    "apart\tそれより|それはさておき|べつに|はなれる|として|ビリビリ|びりびり|ともかく|いがい|へだたる|へいこうせん|べっきょ|こわれる|ひきさく|のける|たんしんふにん|ほころびる|かけはなれる|ばらす|バラす",
+    "apart e\tへいこうせん|へだたる",
     "apart family\tたんしんふにん",
     "apart seams\tほころびる",
     "apart used\tとして",
@@ -564,7 +565,7 @@ export const PIECE: WordsPiece = {
     "appointer\tにんめいけんしゃ",
     "appointing\tじゅうよう|ちょうよう|じもく|じょもく",
     "appointive\tにんめいけん",
-    "appointment\tきよう|にんめい|とうよう|にんかん|まちあわせ|にんよう|さいよう|やくそく|よやく|やく|ふにん|とびこみ|じれい|ずらす|にんち|とくめい|アポイント|アポイントメント|キックバック|あうやくそく",
+    "appointment\tきよう|にんめい|とうよう|にんかん|にんよう|さいよう|やくそく|よやく|まちあわせ|やく|ふにん|とびこみ|じれい|ずらす|にんち|とくめい|アポイント|アポイントメント|キックバック|あうやくそく",
     "appointment dismissal\tじれい",
     "appointment meeting\tずらす",
     "appointment office\tにんかん",

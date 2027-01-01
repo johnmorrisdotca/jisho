@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 39 of 220, from "0uh1c". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 39 of 220, from "0ugwc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ugwc\t弛む\tたるむ|たゆむ\tv5m,vi¦uk¦to slacken¦to loosen¦to relax¦to droop (e.g. loose or flabby skin)¦to sag (ceiling)\tv5m,vi¦uk¦to slack off (e.g. one's work, attention)¦to not put one's heart in",
+    "0ugwm\t恥|辱|羞|耻|恥じ~io\tはじ|じょく~ok~辱\tn¦¦shame¦embarrassment¦disgrace",
+    "0ugww\t恥じらう|恥らう~io|羞じらう~rK\tはじらう\tv5u,vi¦¦to feel shy¦to be bashful¦to blush",
+    "0ugx6\t恥じる|羞じる~rK|耻じる~rK|愧じる~rK|慙じる~rK\tはじる\tv1,vt¦¦to feel ashamed",
+    "0ugxg\t恥じ入る|恥入る\tはじいる\tv5r,vi¦¦to feel deeply ashamed (of)",
+    "0ugxq\t恥ずかしい|恥かしい~sK|恥しい~sK|羞ずかしい~sK|羞しい~sK|羞かしい~sK\tはずかしい\tadj-i¦¦embarrassing¦embarrassed¦ashamed¦humiliated¦shy\tadj-i¦¦disgraceful¦shameful",
+    "0ugy0\t恥ずかしがる\tはずかしがる\tv5r¦¦to be shy of¦to be bashful¦to be abashed¦to blush",
+    "0ugya\t恥を忍ぶ|恥をしのぶ\tはじをしのぶ\texp,v5b¦¦to abide one's shame",
+    "0ugyu\t恥辱\tちじょく\tn¦¦disgrace¦shame¦insult",
+    "0ugz4\t恥部\tちぶ\tn¦¦disgraceful thing¦shame¦embarrassment¦underbelly¦2",
+    "0ugzo\t池\tいけ\tn¦¦pond",
+    "0ugzy\t痴漢\tちかん\tn¦¦molester¦groper¦masher¦pervert\tn¦arch¦fool¦idiot",
+    "0uh08\t痴情\tちじょう\tn¦¦being struck mad by love¦foolish passion¦blind love¦infatuation¦jealousy¦情痴",
+    "0uh0i\t痴人\tちじん\tn¦¦dunce¦fool¦idiot",
+    "0uh0s\t痴態\tちたい\tn¦¦foolishness¦silliness¦stupid conduct¦idiotic behavior",
+    "0uh12\t痴呆|痴ほう~sK|癡呆~sK\tちほう\tn¦¦stupidity¦foolishness¦fool¦idiot¦2",
     "0uh1c\t稚気|穉気~rK\tちき\tn¦¦childishness¦naivete",
     "0uh1m\t稚魚\tちぎょ\tn¦¦fry¦juvenile fish¦fingerling",
     "0uh1w\t稚児\tちご\tn¦¦infant¦child\tn¦hist¦pageboy¦page\tn¦¦child in a traditional festival procession",
@@ -977,23 +993,5 @@ export const PIECE: WordsPiece = {
     "0uouq\t珍獣\tちんじゅう\tn¦¦rare (or peculiar) animal",
     "0uov0\t珍重\tちんちょう\tn,vs¦¦prizing¦valuing highly¦esteeming",
     "0uova\t珍説|椿説~rK\tちんせつ\tn¦¦odd theory¦strange view¦absurd opinion\tn¦¦strange story",
-    "0uovk\t珍談\tちんだん\tn¦¦funny story¦anecdote¦gossip",
-    "0uovu\t珍道具\tちんどうぐ\tn¦¦gadget",
-    "0uow4\t珍品\tちんぴん\tn¦¦curio¦rare article",
-    "0uowe\t珍糞漢|珍紛漢|陳奮翰\tちんぷんかん|ちんぶんかん\tn¦uk¦babble¦gibberish¦gobbledygook¦gobbledegook",
-    "0uowy\t珍味\tちんみ\tn¦¦delicacy¦dainties",
-    "0uox8\t珍問\tちんもん\tn¦¦strange question¦offbeat question¦odd question¦funny question¦curious question",
-    "0uoxi\t賃金|賃銀~rK\tちんぎん|ちんきん~~賃金\tn¦¦wages¦pay\tn¦¦rental payment¦ちんきん",
-    "0uoxs\t賃借\tちんしゃく\tn,vs,vt¦¦renting¦rental¦hiring¦leasing (from)¦賃貸",
-    "0uoy2\t賃借り\tちんがり\tn,vs,vt¦¦renting¦rental¦hiring¦leasing (from)¦賃貸し",
-    "0uoyc\t賃上げ\tちんあげ\tn,vs,vi¦¦wage increase¦pay rise",
-    "0uoym\t賃貸\tちんたい\tn,vs,vt¦¦leasing (out)¦renting out¦hiring out¦letting¦賃借",
-    "0uoyw\t鎮圧\tちんあつ\tn,vs,vt¦¦suppression (of a riot, revolt, etc.)¦repression¦putting down¦quelling",
-    "0uoz6\t鎮火\tちんか\tn,vs,vt,vi¦¦extinguishing¦dying out (of a fire)¦putting out",
-    "0uozg\t鎮魂\tちんこん|たましずめ\tn,vs,vt¦¦repose of a soul¦ちんこん\tn¦¦ceremony for the repose of a departed soul",
-    "0uozq\t鎮魂ミサ曲\tちんこんミサきょく\tn¦¦Requiem Mass",
-    "0up00\t鎮魂帰神\tちんこんきしん\tn¦¦return to the divine through spiritual quietude",
-    "0up0a\t鎮魂曲\tちんこんきょく\tn¦¦requiem",
-    "0up0k\t鎮座|鎮坐~sK\tちんざ\tn,vs,vi¦¦enshrinement (of a deity)¦residing (in a shrine or sacred place)\tn,vs,vi¦joc¦sitting prominently (in a place)¦being plunked down¦being planted (in a spot)",
   ],
 };

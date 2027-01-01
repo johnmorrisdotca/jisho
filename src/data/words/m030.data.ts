@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 31 of 173, from "clinic ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 31 of 173, from "clingingl". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,8 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "clingingly\tべたっと|ベタッと|ベタっと",
+    "clinic\tクリニック|しんりょうじょ|しんりょうしょ|びょういん|いいん|がいらい|エステティックサロン|エステティック・サロン|ペインクリニック|ペイン・クリニック|エステサロン|しょしん|きゅうしん|いいんちょう|いりょうしゃ|きゅうしんび|しかいいん|じゅんかいしんりょうじょ|はんい|せっこついん",
     "clinic doctor's\tきゅうしん",
     "clinic hospital\tしょしん",
     "clinical\tりんしょう|りんしょうじょう|クリニカル|りんしょうてき|ちけん|カルテ|びょうれき|たいおんけい|けんおんき|たいおんき|りんしょうしけん|りんしょういがく|りんしょうじんもん|りんしょうこうぎ|りんしょうしんりがく|りんしょうデータ|りんしょうけんきゅう|りんしょうしょうじょう|けんしゅういせいど|りんしょうしんりし",
@@ -302,6 +304,7 @@ export const PIECE: WordsPiece = {
     "club's\tゆうれいぶいん",
     "clubber\tやりらふぃー|やりらふぃ〜",
     "clubbers\tパリピ",
+    "clubface\tロフト",
     "clubfoot\tないはんそく|せんそく",
     "clubhouse\tクラブハウス",
     "clubionidae\tフクログモ|ふくろぐも",
@@ -489,7 +492,7 @@ export const PIECE: WordsPiece = {
     "cock's\tけいとう|ケイトウ",
     "cockapoo\tコッカプー|コッカープー",
     "cockatiel\tおかめいんこ|オカメインコ",
-    "cockatoo\tばたん|バタン|オウム|おうむ|きばたん|おおばたん|オオバタン|こばたん|コバタン|くるまさかおうむ|くるまさオウム|かクルマサカオウム|やしおうむ|ヤシオウム",
+    "cockatoo\tばたん|バタン|オウム|おうむ|きばたん|おおばたん|オオバタン|こばたん|コバタン|くるまさかおうむ|くるまさかオウム|クルマサカオウム|やしおうむ|ヤシオウム",
     "cockatrice\tコカトリス",
     "cockchafer\tこふきこがね|コフキコガネ",
     "cockcrowing\tいちばんどり|さんばんどり|はつとり|はとり",
@@ -692,18 +695,5 @@ export const PIECE: WordsPiece = {
     "cold looking\tさむざむ",
     "cold medicine\tかぜぐすり|かざぐすり",
     "cold permanent\tコールド",
-    "cold reception\tれいぐう",
-    "cold rice\tひやめし|れいはん|ひえめし|つめためし",
-    "cold room\tひむろ|ひょうしつ",
-    "cold sake\tひや",
-    "cold season\tかん|かんちゅう",
-    "cold storage\tれいぞう|れいとう",
-    "cold summer\tれいか",
-    "cold sweat\tひやあせ|れいかん",
-    "cold touch\tつめたい|つべたい",
-    "cold war\tれいせん",
-    "cold water\tれいすい|ひや|みずあらい|ゆみず",
-    "cold wave\tかんぱ|コールド",
-    "cold weather\tかんてん|れいき|れいがい",
   ],
 };

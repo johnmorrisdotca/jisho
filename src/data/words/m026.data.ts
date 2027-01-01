@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 27 of 173, from "cellulo". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 27 of 173, from "cells". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,12 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "cells\tちんこう|しゅうかい|けっちん|そうはいきセルすう|きいろいち|はいいろののうさいぼう|いしょくぜんしょち",
+    "cellular\tセルラー|さいぼうじょう|セルラーフォン|セルラーホン|セルラー・フォン|セルラー・ホン|セルラーほうしき|セルラーでんわ|さいぼうせいねんきん|さいぼうこうがく|ハンドオーバー|さいぼうそしき",
+    "cellulase\tセルラーゼ",
+    "cellule\tしょうぼう",
+    "cellulite\tセルライト",
+    "cellulitis\tほうかしきえん|ほうそうえん|ほうそうしきえん",
     "celluloid\tセルロイド|セル",
     "cellulose\tセルロース|セルローズ|せんいそ|シェルロース|さくさんセルロース|さくさんせんいそ|しょうさんせんいそ|しょうさんセルロース|ナノけっしょうセルロース|しょうかめん",
     "celosia\tけいとう|ケイトウ",
@@ -51,6 +57,7 @@ export const PIECE: WordsPiece = {
     "centenarianism\tひゃくじゅ",
     "centenary\tひゃくねんさい",
     "center\tちゅうしん|ちゅうぶ|ちゅうおう|じく|ね|まんなか|ちゅうすう|ほんば|センター|センタ|ちゅうけん|ちゅうぜん|うちゅうかん|こうちしょ|ほいくしょ|ほいくじょ|ほけんじょ|ほけんしょ|こうみんかん|ないしん",
+    "center activity\tきじく",
     "center centre\tないしん",
     "center e\tほんば",
     "center etc\tテナント",
@@ -59,6 +66,7 @@ export const PIECE: WordsPiece = {
     "center fielder\tちゅうけん|センター|センタ",
     "center fielders\tうちゅうかん",
     "center fly\tちゅうひ",
+    "center gravity\tじゅうしん",
     "center offense\tしゅほう",
     "center pimple\tね",
     "center power\tすうじく",
@@ -118,7 +126,7 @@ export const PIECE: WordsPiece = {
     "centre explosion\tばくしん",
     "centre field\tちゅうけん|ちゅうぜん",
     "centre fly\tちゅうひ",
-    "centre gravity\tじゅうしん|いこう",
+    "centre gravity\tいこう",
     "centre some\tメッカ",
     "centred\tちゅうしん|べいしょく|みがって|オープンスクール|オープン・スクール|ひらはっこう",
     "centrepiece\tテーブルセンター|テーブル・センター|メインオブジェ|メイン・オブジェ",
@@ -244,8 +252,9 @@ export const PIECE: WordsPiece = {
     "cerebrum\tだいのう",
     "cerefolium\tセルフィーユ|チャービル",
     "cerekinon\tセレキノン",
-    "ceremonial\tはれ|ぎしきてき|だん|しきじょう|そうさい|かんこんそうさい|すえひろ|ゆいのう|しきじ|しきゅうしき|れいふく|ぎしきよう|ぎそう|ぎとう|ぎじょう|しきふく|じゅうにひとえ|おくりび|そくたい|ひたたれ",
+    "ceremonial\tはれ|ぎしきてき|だん|しきじょう|そうさい|かんこんそうさい|すえひろ|ゆいのう|しきじ|しきゅうしき|れいふく|しちごさん|ぎしきよう|ぎそう|ぎとう|ぎじょう|しきふく|じゅうにひとえ|おくりび|そくたい",
     "ceremonial address\tしきじ",
+    "ceremonial banquet\tしちごさん",
     "ceremonial dress\tれいふく",
     "ceremonial engagement\tゆいのう",
     "ceremonial first\tしきゅうしき",
@@ -695,20 +704,5 @@ export const PIECE: WordsPiece = {
     "chaptrel\tせりもと",
     "char\tこげる|いわな|イワナ|こったん|アークティックチャー|アークティック・チャー|ほっきょくいわな|ホッキョクイワナ|アルプスいわな|アルプスイワナ|あめます|アメマス",
     "chara\tしゃじくも|シャジクモ",
-    "characidae\tカラシンか",
-    "characins\tカラシンか",
-    "character\tせいかく|ひんせい|キャラクター|じ|とうじょうじんぶつ|きふう|にんげん|にんき|じんぶつ|もじ|すうじ|かた|もんじ|しつ|たいしつ|やく|しゅじんこう|ほんたい|かど|はだ",
-    "character anime\tコスプレ",
-    "character background\tかわりだね",
-    "character carved\tいんじ",
-    "character conduct\tせいこう",
-    "character costume\tぬいぐるみ|ヌイグルミ",
-    "character dai\tだいもんじ",
-    "character e\tじたい",
-    "character esp\tじ",
-    "character essence\tへんしつ",
-    "character etc\tかた|とうとい",
-    "character form\tじけい",
-    "character genji\tげんじ",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 22 of 173, from "bright d". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 22 of 173, from "brigan". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,13 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "brigand\tさんぞく|やとう",
+    "brigantine\tブリガンチン",
+    "bright\tあきらか|はればれ|あざやか|あかるい|しろい|めいろう|えいめい|さえる|ほがらか|バラいろ|きぼう|はなやか|まっか|こうみょう|こうめい|カッと|かっと|からり|コロコロ|ころころ",
+    "bright beautiful\tはなやか",
+    "bright blue\tまっさお",
+    "bright clear\tからり",
+    "bright colour\tあかるい",
     "bright day\tあざむく",
     "bright e\tバラいろ|ばらいろ",
     "bright future\tこうみょう|こうめい|あかるい",
@@ -99,7 +106,7 @@ export const PIECE: WordsPiece = {
     "bringing under\tしゅうしゅう",
     "bringing up\tよういく|ていじ|ていき|やしない",
     "bringing world\tうみ",
-    "brings\tジンクス|しゅっせさく|とおりま|あめおんな|あめおとこ|かくしあじ|ももあげ|げいはみをたすく|さくしさくにおぼれる|ねるこはそだつ|とおりもの|はれおとこ|はれおんな|かえりごと|かえりこと|よくのくまたかまたさく|げいはみをたすける|たたりがみ",
+    "brings\tジンクス|しゅっせさく|とおりま|あめおんな|あめおとこ|かくしあじ|ももあげ|げいはみをたすく|さくしさくにおぼれる|ねるこはそだつ|シンギュラリティ|シンギュラリティー|とおりもの|はれおとこ|はれおんな|かえりごと|かえりこと|よくのくまたかまたさく|げいはみをたすける|たたりがみ",
     "brings fame\tしゅっせさく",
     "brings good\tジンクス",
     "brings misfortune\tとおりま",
@@ -695,8 +702,5 @@ export const PIECE: WordsPiece = {
     "bulging\tぶかぶか|ブカブカ|ぶくぶく|ブクブク|ぽっこり|ポッコリ|おたふくめん|ギョロめ|ぎょろめ|なかぶくれ",
     "bulgogi\tプルコギ|ブルコギ|ブルゴギ|プルゴギ|ブルゴキ",
     "bulgur\tブルグル|ブルグア",
-    "bulimia\tかしょくおうと|しんけいせいたいしょくしょう|しんけいせいかしょくしょう",
-    "bulimic\tはきだこ",
-    "bulk\tかさ|ボリューム|バルク|ばらづみ|かいだし|ばらに|バルクキャリア|バルクキャリアー|バルク・キャリア|バルク・キャリアー|バルクライン|バルク・ライン|いっかつばいばい|まとめがい|はいさぎょうしゅにんしゃ|バルクひん|バルクカーゴ|バルク・カーゴ|かさみつど|バルクけいすう",
   ],
 };

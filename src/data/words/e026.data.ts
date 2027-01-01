@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 27 of 220, from "0rv1q". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 27 of 220, from "0ruye". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ruye\t三つ半\tみつばん\tn¦¦three-stroke alarm",
+    "0ruyo\t三つ又|三つ叉|三つまた|三つ股~rK|三叉~sK|三又~sK\tみつまた\tadj-no¦¦three-pronged¦three-way (e.g. outlet, intersection)¦trifurcated\tn¦¦three-pronged fork¦trident",
+    "0ruyy\t三つ紋\tみつもん\tn¦¦triple family crest",
+    "0ruz8\t三位一体\tさんみいったい\tn¦yoji,Christn¦the Trinity\tn¦yoji¦three parts¦three components¦three factors¦three aspects",
+    "0ruzs\t三尉|３尉\tさんい\tn¦abbr,mil¦second lieutenant (JGSDF)¦三等陸尉",
+    "0rv02\t三育\tさんいく\tn¦¦education of the head and hand and heart",
+    "0rv0c\t三羽烏|三羽ガラス|三羽がらす\tさんばがらす~~三羽烏,三羽がらす|さんばガラス~~三羽ガラス\tn¦¦trio¦triumvirate¦three famous retainers",
+    "0rv0w\t三夏\tさんか\tn¦¦three summer months",
+    "0rv16\t三が日|三ヶ日|三ケ日|三箇日|三賀日~sK\tさんがにち\tn¦¦first three days of the New Year (January 1-3)",
+    "0rv1g\t三回|３回\tさんかい\tn¦¦three times",
     "0rv1q\t三界\tさんがい\tn¦Buddh¦the three realms of existence¦欲界|色界|無色界\tn¦abbr,Buddh¦the whole universe (of a billion worlds) that Buddha enlightened¦三千大千世界\tn¦Buddh¦past, present and future existences¦三世・さんぜ・1\tsuf¦¦far-off ...¦distant ...",
     "0rv20\t三階|３階\tさんがい|さんかい\tn¦¦third floor",
     "0rv2a\t三角\tさんかく\tn¦¦triangle¦triangular shape",
@@ -365,7 +375,7 @@ export const PIECE: WordsPiece = {
     "0rxvo\t散歩|散步~sK\tさんぽ\tn,vs,vi¦¦walk¦stroll",
     "0rxvy\t散漫\tさんまん\tadj-na,n¦¦vague¦desultory¦distracted¦loose¦half-hearted¦diffuse¦scattered",
     "0rxw8\t散乱\tさんらん\tn,adj-f,vs,vi¦¦dispersion¦scattering¦spreading out¦diffusion",
-    "0rxwi\t桟橋|棧橋~oK\tさんばし|さんきょう\tn¦¦wharf¦bridge¦jetty¦pier",
+    "0rxwi\t桟橋|棧橋~oK\tさんばし|さんきょう~rk\tn¦¦wharf¦bridge¦jetty¦pier\tn¦¦scaffolding ramp (at a construction site)¦temporary access ramp",
     "0rxws\t桟道\tさんどう\tn¦¦plank path (on a steep mountainside, cliff face, etc.)¦walkway",
     "0rxx2\t桟敷|棧敷~sK\tさじき|さんじき\tn¦¦dress circle (of a theatre)¦(first) balcony¦box\tn¦¦stands (seating for spectators)",
     "0rxxc\t燦々|燦燦|粲粲~rK|粲々~rK\tさんさん\tadj-t,adv-to¦uk¦brilliant¦bright",
@@ -632,7 +642,7 @@ export const PIECE: WordsPiece = {
     "0s016\t刺し\tさし\tn¦abbr¦grain thief¦sharpened tube for testing rice in bags¦米刺し\tn¦abbr¦sashimi (sliced raw fish)¦刺身\tn¦¦stabbing¦piercing¦pricking¦刺す・1|刺す・2",
     "0s01g\t刺し貫く\tさしつらぬく\tv5k,vt¦¦to pierce",
     "0s01q\t刺し殺す\tさしころす\tv5s,vt¦¦to stab to death",
-    "0s020\t刺し傷|刺傷\tさしきず\tn¦¦stab wound¦puncture wound¦bite (e.g. from a insect)¦sting¦prick",
+    "0s020\t刺し傷|刺傷\tさしきず\tn¦¦stab wound¦puncture wound¦bite (e.g. from an insect)¦sting¦prick",
     "0s02a\t刺し通す|刺通す\tさしとおす\tv5s,vt¦¦to stab¦to pierce¦to run through (e.g. with a sword)",
     "0s02k\t刺し網|刺網\tさしあみ\tn¦fish¦gill net",
     "0s02u\t刺す|螫す~sK\tさす\tv5s,vt¦¦to pierce¦to stab¦to prick¦to stick¦to thrust\tv5s,vt¦¦to sting¦to bite¦rarely also written 螫す\tv5s,vt¦¦to sew¦to stitch¦to embroider\tv5s,vt¦¦to pole (a boat)¦差す・11\tv5s,vt¦¦to catch (with a limed pole)\tv5s,vt¦baseb¦to put (a runner) out¦to pick off",
@@ -957,18 +967,5 @@ export const PIECE: WordsPiece = {
     "0s2m8\t指結び\tゆびむすび\tn¦¦possum¦phalanger",
     "0s2mi\t指向\tしこう\tn,vs,vt¦¦being orientated (towards)¦pointing (towards)¦directing (towards)¦志向\tadj-no¦¦directional (e.g. microphone)\tn-suf¦¦-oriented",
     "0s2ms\t指向性爆薬\tしこうせいばくやく\tn¦¦shaped charge",
-    "0s2n2\t指差す|指さす|指指す~rK\tゆびさす\tv5s,vt¦¦to point at",
-    "0s2nc\t指示\tしじ|しし\tn,vs,vt¦¦indication¦denotation¦designation\tn,vs,vt¦¦instructions¦directions",
-    "0s2nm\t指示詞\tしじし\tn¦ling¦demonstrative",
-    "0s2nw\t指示先\tしじさき\tn¦¦target",
-    "0s2o6\t指示装置\tしじそうち\tn¦¦pointing device (e.g. laser pen)",
-    "0s2og\t指針\tししん\tn¦¦needle (compass, gauge, etc.)¦hand (clock)¦indicator¦pointer¦index\tn¦¦guiding principle¦guideline¦guide",
-    "0s2oq\t指図\tさしず\tn,vs,vt¦¦directions¦instructions¦orders¦command",
-    "0s2p0\t指数\tしすう\tn¦¦index¦index number¦indicator\tn¦math¦exponent",
-    "0s2pa\t指数関数\tしすうかんすう\tn¦math¦exponential function",
-    "0s2pk\t指数部\tしすうぶ\tn¦¦exponent portion¦characteristic (e.g. in floating-point representation)",
-    "0s2pu\t指先\tゆびさき\tn,adj-no¦¦fingertip¦finger\tn,adj-no¦¦toe tip¦toe",
-    "0s2q4\t指弾\tしだん\tn,vs,vt¦¦criticism¦blame¦rejection¦disdain¦contempt\tn,vs,vt¦¦flick (of the finger)¦orig. meaning",
-    "0s2qe\t指定\tしてい\tn,vs,vt¦¦designation¦specification¦assignment¦appointment¦pointing at",
   ],
 };

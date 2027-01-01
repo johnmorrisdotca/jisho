@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 67 of 70, from "限界効用逓". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 67 of 70, from "限界利". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "限界利潤\tげんかいりじゅん",
+    "限界利益\tげんかいりえき",
+    "限界効用\tげんかいこうよう",
+    "限界効用均等の法則\tげんかいこうようきんとうのほうそく",
     "限界効用逓減の法則\tげんかいこうようていげんのほうそく",
     "限界収入\tげんかいしゅうにゅう",
     "限界検査\tげんかいけんさ",
@@ -3159,12 +3163,5 @@ export const PIECE: WordsPiece = {
     "電飾\tでんしょく",
     "電髪\tでんぱつ",
     "電鳴楽器\tでんめいがっき",
-    "需品\tじゅひん",
-    "需品科\tじゅひんか",
-    "需用\tじゅよう",
-    "需用家\tじゅようか",
-    "需用費\tじゅようひ",
-    "需給\tじゅきゅう",
-    "需給逼迫\tじゅきゅうひっぱく",
   ],
 };

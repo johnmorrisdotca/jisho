@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 60 of 173, from "floodl". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 60 of 173, from "flood ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,16 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "flood control\tちすい",
+    "flood disaster\tすいがい",
+    "flood emotions\tばんかん",
+    "flood etc\tみずかさ",
+    "flood gate\tすいもん",
+    "flood plain\tかせんじき|かせんしき",
+    "flood tears\tごうきゅう",
+    "flood tide\tあげしお",
+    "flooded\tひたる|みずびたし|いりはま|あげはま|アゲハマ",
+    "flooding\tこうずい|どっと|ドッと|ドっと|フラッディング|たんすい|たたえみず|すいま|だいこうずい|しろかき|でんとつ|でんわとつげき|どうろかんすい|ないすいはんらん|かせんはんらん|がいすいはんらん",
     "floodlight\tとうこうき|とうこうしょうめいき|フラッドライト|フラッド・ライト",
     "floodlighting\tとうこうしょうめい",
     "floods\tあきでみず|かんすい",
@@ -271,8 +281,8 @@ export const PIECE: WordsPiece = {
     "foaming\tはっぽう|あわだち|はっぽうざい|こうはっぽうざい",
     "fob\tフォブポケット|フォブ・ポケット",
     "focaccia\tフォカッチャ",
-    "focal\tしょうてん|じく|じば|じじょう|ピント|しょうてんきょり|まえピン|マエピン|あとピン|アトピン|フォーカルプレーン|フォーカル・プレーン|フォーカルプレーンシャッター|フォーカルプレーン・シャッター|けっせつてん|きょりきじゅんマーク",
-    "focal point\tしょうてん|じく|じば|じじょう|ピント",
+    "focal\tしょうてん|じく|じば|じじょう|ピント|きじく|しょうてんきょり|まえピン|マエピン|あとピン|アトピン|フォーカルプレーン|フォーカル・プレーン|フォーカルプレーンシャッター|フォーカルプレーン・シャッター|けっせつてん|きょりきじゅんマーク",
+    "focal point\tしょうてん|じく|じば|じじょう|ピント|きじく",
     "focus\tしょうてん|ピント|フォーカス|びょうそう|しんげん|うつす|しゅがん|ほこさき|ベクトル|じくあし|せんもん|しゅりょく|こくおう|いっしょく|つめる|ぞ|みすえる|なんちょう|うつる|こらす",
     "focus attack\tほこさき",
     "focus attention\tしょうてん|いっしょく|フォーカス",
@@ -418,8 +428,7 @@ export const PIECE: WordsPiece = {
     "fond parent\tおやばか",
     "fondant\tフォンダン|フォンダンショコラ|フォンダン・ショコラ",
     "fondle\tかわいがる",
-    "fondly\tほれぼれ|ほれほれ|なつかしい|かいこ|のろけ|よびしたう",
-    "fondly past\tかいこ",
+    "fondly\tほれぼれ|ほれほれ|なつかしい|のろけ|よびしたう",
     "fondly remembered\tなつかしい",
     "fondness\tあいそ|あいそう|じあい|ひだり|あいけん|ひだりきき|あいしょう|さけずき|しゃこうしん|えいゆういろをこのむ|いやよいやよもすきのうち",
     "fondness alcohol\tひだり|ひだりきき|さけずき",
@@ -660,9 +669,5 @@ export const PIECE: WordsPiece = {
     "foregoing\tじょうぶん|ぜんぶん",
     "foregoing remark\tぜんぶん",
     "foreground\tフォアグラウンド|フォアグランド|ぜんけい|きんけい|ぜんけいがぞう|おもてプロセス|おもてプロセスグループ|おもてプロセスグループアイディー",
-    "foregrounding\tぜんけいか",
-    "forehand\tフォアハンド|フォア",
-    "forehead\tひたい|おでこ|ぜんがく|ぜんがくぶ|まっこう|カチューシャ|ひいでる|たんこぶ|タンコブ|すりあげびたい|はげあがる|ひたいつき|ぬかずく|ぬかづく|むこうきず|こうとう|でこピン|でこぴん|デコピン|さかやき",
-    "forehead eyebrows\tひいでる",
   ],
 };

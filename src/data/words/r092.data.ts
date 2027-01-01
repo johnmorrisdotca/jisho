@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 93 of 320, from "げんざいじょ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 93 of 320, from "げんさんこ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "げんさんこく\t原産国\t#1ouk4\t¦country of origin (of goods)",
+    "げんさんこくひょうじ\t原産国表示\t#1ouk5\t¦country of origin labeling¦COOL",
+    "げんさんち\t原産地\tC~n23#r1d4\t¦place of origin (of a plant or animal species, etc.)¦natural habitat¦original home\t¦place of origin (of manufactured goods)",
+    "げんさんちしょうめいしょ\t原産地証明書\t#1ouk6\t¦certificate of origin",
+    "げんさんぶつ\t原産物\t#r1de\t¦primary product",
+    "げんさんわおん\t減三和音\t#1ona9\tmusic¦diminished chord¦diminished triad",
+    "げんざい\t現在|見在\tsC~ni01#r31e^02\t¦the present¦present time¦now\t¦as of\tgramm¦present tense\tBuddh¦this world¦this life",
+    "げんざい\t原罪\t#r1c0\t¦original sin",
+    "げんざい\t弦材\t#146fy\tarchit¦chord member",
+    "げんざいいち\t現在位置\t#1p2ff\t¦current location¦(one's) current position¦present position",
+    "げんざいかち\t現在価値\t#1acu2\t¦present value",
+    "げんざいかんりょう\t現在完了\t#10s2y\tgramm¦present perfect tense",
+    "げんざいかんりょうけい\t現在完了形\t#1cauw\tgramm¦present perfect tense",
+    "げんざいぎょうばんごう\t現在行番号\t#1eg2c\tcomp¦current line number",
+    "げんざいけい\t現在形\t#1ca7a\tgramm¦present form¦present tense",
+    "げんざいこせき\t現在戸籍\t#1bdsw\t¦present family register",
+    "げんざいしんこうけい\t現在進行形\t#19zaa\tgramm¦present continuous tense¦present progressive form\t¦ongoing¦(currently) active¦currently in progress",
+    "げんざいじこく\t現在時刻\t#1pbt3\t¦present time¦now",
+    "げんざいじせい\t現在時制\t#1caiy\tgramm¦present¦present tense",
     "げんざいじょうたい\t現在状態\t#1eg2m\tcomp¦current situation¦current conditions",
     "げんざいせ\t現在世\t#1ba4e\tBuddh¦this world¦this life",
     "げんざいだか\t現在高\t#10s38\t¦amount on hand",
@@ -823,34 +842,14 @@ export const PIECE: WordsPiece = {
     "ゲームか\tゲーム化\ts#1n0ow\t¦turning a movie, comic, etc. into a (computer) game\t¦gamification",
     "ゲームかいはつ\tゲーム開発\t#1mwzu\t¦game development",
     "ゲームかいはつしゃ\tゲーム開発者\t#1owo3\t¦video game developer",
-    "ゲームカウント\t\t#mgz2\t¦game count",
-    "ゲームカセット\t\t#1j6gs\t¦game-cassette¦game cartridge",
-    "ゲームかんかく\tゲーム感覚\t#1ot9g\t¦thinking of (treating) something as though it were a game¦(with a) mindset as if one were playing a video game",
-    "ゲームカード\t\t#1phgs\tvidg¦game card\t¦prepaid IC cards used in pachinko parlors\t¦trading card game cards",
-    "ゲームき\tゲーム機\t#1g0nk\t¦game console¦games console¦video game console",
-    "ゲームき\tゲーム木\t#1n358\tcomp¦game tree (in combinatorial game theory)",
-    "ゲームきエミュレータ\tゲーム機エミュレータ\t#1g0nu\t¦game console emulator",
-    "ゲームキューブ\t\t#2zu80\tproduct¦(Nintendo) Gamecube",
-    "ゲームギア\t\t#2zu81\tproduct¦(Sega) Game Gear",
-    "ゲームぎょうかい\tゲーム業界\t#1mpgg\t¦game industry",
-    "ゲームクリア\t\t#1pbdg\tvidg¦completing a game¦beating a game",
-    "ゲームクリアー\t\t#1pbdg\tvidg¦completing a game¦beating a game",
-    "ゲームクリエイター\t\t#1pbdp\t¦game designer¦(video) game developer",
-    "ゲームクリエーター\t\t#1pbdp\t¦game designer¦(video) game developer",
-    "ゲームグラフィッカー\t\t#1p0v3\t¦video game artist",
-    "ゲームコントローラ\t\t#1pc2e\t¦game controller¦gaming controller",
-    "ゲームコントローラー\t\t#1pc2e\t¦game controller¦gaming controller",
-    "ゲームさ\tゲーム差\t#15bwg\tbaseb¦distance in the standings between two teams expressed as the difference in number of games won or lost",
-    "ゲームシステム\t\t#1p403\tvidg¦game mechanics",
-    "ゲームしょうがい\tゲーム障害\t#1oxin\t¦gaming disorder¦out-of-control obsession with gaming",
   ],
   senseTags: [
-    "3cw 3cw 74 74 3cw 3cw h,cnk i 3cw 74 74 3cw cxs j9c 3cw 3cw 74 75,75 74,74,74 74 74 74 74 74 74 cxs 74 78 74 74 3cw 3cw 74 74 74 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 74 3cw 3cw 3cw 3cw 74 74 74 74 75 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74,3cw 74 74 1 74 74 74 74 74 3cw 3cw 74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 74 3cw 3cw j9c 74 75 74 j5s 74,74 74 cxs 3cw 7k 1,1 j9c 74 75 74 j9d 74 3cw 74 74 3cw 74 74 74 74 3cw 3cw 75 74,74,74 cxs 74",
-    "74 3cw 74 74 74 1 3cw 74 74 3cw 75 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw,3cw 3cw 3cw 74 74,3cw 74 74 74 74 74,74 74 3cw cu8 74 74 3cw 74 74 74 3cw cu8 74 74 74 3cw 74 75 74 74 74 1 74 74 74 cxs 74 74 74 74 74 74 3cw 3cw 74 74 74 74 cu8 75 74 74 74 74 74 74 74 74 74,74 cu8 74 75 74 75 cu8 74 74 74 74 74 74 74 74 cqo,iyo,iyo 74 74 4 74 cxs cxs 74 74 3cw 3cw 74 74 3cw 3cw 3cw 74 3cw",
-    "cu8,g00 74 3cw 75 74 74 j28 cqo,iyo,iyo 3cw 75 3cw,74 75 74 74 74 74,74 cu8 74 j5s 74 74 74 74 74 3cw 74 74 74 74,74 75 75 74 74 74,74 74 74 cu8 74 74 74 cu8 cu8 3cw 74,74 74 j5s 74 74 74 74 75 74 74 75 74 74 3cw j9c 74 3cw 3 cxs 3 7,3 3cw,74,78 j5s j5s 74 74 74 3cw 74 1 74 74 74,76 j9d 74 74 3cw 74 1 g 3cw 74 74 74 74 3cw,74 cxt cxs 74 cu8 74 74 j5s 74 74 74 g3k 3cw cxt cxs 74 g00 3cw 74 3cw 74 j5s j9c j5s 74 74 74 75,75 74 3cw 74 74 74 74 cu8 74 74 74 3cw 74",
-    "74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 3cw 74 74 74 74 75 74 74,74 74 74 74 74 cxs 74,74 74,74 74 74 3cw 74 cu8 74 cu9 74 74 74 74 75 74 74 74 cu8 74 74 cu8 74 74 74 7c cu8 7c 75 74 74 74 74,74 74 cu8 3cw 3cw 74 3cw 75 3cw 74 74 74 cnk 74 74 74 74 74 j5t 74 74 3cw 3cw 3cw 74 3cw 74 1 74 74 74 3cw 3cw 74 74,3cw,74 j5s,74 74 74 74 cnk 3cw 78 74 74 74 74,74 74 cu8 74 74 74,74 74 74 74 3cw i 74 74 74 74 74 74 74 74 74",
-    "3cw 74 74 cnk 3cw 74 3cw cu8 cu8 7c 7c d1e,d1e,d1e d1e,d1e,d1e 2 2 74 cnk 74 75 3cw j5s 74 74 74 75 74 74 74 3cw 74,74,74 74 74 74 74 74 74 74 75 74 74 74 cu8 74 cu8 7k g 74 3cw cnk 74,74 74 74 74 j5s cxs 74,cu9 74 74 74 74 74 3cx 3cw 3cw 74 3cw 3cw 74 3cw 74 3cw 3cw 74,74 74 74 74 78 cu8 74 75 74 74 74 74 74 74,74 74,74 3cw 74,3cw j5s 74 1 3dc g00,g00 74,74,74 74 74 74 75 74 74 3cw 74 3cw 74 74 7k g 74 j5s g00,g00 74 74 74 74 74 74,74 cxs 3cw 3cw 74 3cw 74,74 74,74 cu9 74 74 74",
-    "74 74 cxs 3cw 1 3cw g g 75 74 74 74,3cw 74 j5s j5s 74 74 74 74 74 cxs j5s 74 74 j9c 74 74 3cw 3cw 74 74 74 74 j5t 74 74 74 74 74 74 74 74 cu8 cu8,cu8,cu8 cu8 74 3cw 3cw 74 74 74 74 74 74 74 74 1 74 3cw 74,74 1 74 74 74 j9c,j9c 74 3cw 74 74 74 74 3cw 3cw 3cw 74,3cw 3cw 3cw 3cw 74 74 74 74 74 74 74 74 7k cnk 3cw j5s j9c cu8 1 3cw cnk cnk cnk g cnk 74 74 3cw 7c g,74 g,74 3cw 7c ea ea 74,3cw,74,3cw 74 74 74 74 3cw 3cw 74 74 74 74 74 74 3cw 74,3cw,74,3cw 3cw 3cw g3k 3cw",
-    "3cw 74 3cw 74 3cw 3cw 74 74 3cw 3cw 74 74,74 74 74 3cw g3k 74 74 74 74 7c 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 368 74 cu8,cu8 74 74 74 74 74 3cw,74,74 74 3cw 74 74 74 74 3cw 3cw 74 74 74 74 74 3cw 3cw 74",
+    "74 74 74,74 74 74 3cw 77,74,3cw,3cw 74 3cw 74 75 3cw 3cw 3cw 3cw 74 3cw,1 74 3cx 3cw 3cw 74 74 3cw 3cw h,cnk i 3cw 74 74 3cw cxs j9c 3cw 3cw 74 75,75 74,74,74 74 74 74 74 74 74 cxs 74 78 74 74 3cw 3cw 74 74 74 3cw 3cw 74 3cw 3cw 3cw 74 74 74 74 3cw 74 3cw 3cw 3cw 3cw 74 74 74 74 75 74 74 74 74 74 74 3cw 74 74 3cw 74 74 74 74 74 74 74,3cw 74 74 1 74 74 74 74 74 3cw 3cw 74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 74 3cw 3cw j9c 74 75 74 j5s 74,74 74 cxs 3cw 7k 1,1 j9c",
+    "74 75 74 j9d 74 3cw 74 74 3cw 74 74 74 74 3cw 3cw 75 74,74,74 cxs 74 74 3cw 74 74 74 1 3cw 74 74 3cw 75 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw,3cw 3cw 3cw 74 74,3cw 74 74 74 74 74,74 74 3cw cu8 74 74 3cw 74 74 74 3cw cu8 74 74 74 3cw 74 75 74 74 74 1 74 74 74 cxs 74 74 74 74 74 74 3cw 3cw 74 74 74 74 cu8 75 74 74 74 74 74 74 74 74 74,74 cu8 74 75 74 75 cu8 74 74 74 74 74 74 74",
+    "74 cqo,iyo,iyo 74 74 4 74 cxs cxs 74 74 3cw 3cw 74 74 3cw 3cw 3cw 74 3cw cu8,g00 74 3cw 75 74 74 j28 cqo,iyo,iyo 3cw 75 3cw,74 75 74 74 74 74,74 cu8 74 j5s 74 74 74 74 74 3cw 74 74 74 74,74 75 75 74 74 74,74 74 74 cu8 74 74 74 cu8 cu8 3cw 74,74 74 j5s 74 74 74 74 75 74 74 75 74 74 3cw j9c 74 3cw 3 cxs 3 7,3 3cw,74,78 j5s j5s 74 74 74 3cw 74 1 74 74 74,76 j9d 74 74 3cw 74 1 g 3cw 74 74 74 74 3cw,74 cxt cxs 74 cu8 74 74 j5s 74 74 74 g3k 3cw cxt cxs 74 g00 3cw 74 3cw 74",
+    "j5s j9c j5s 74 74 74 75,75 74 3cw 74 74 74 74 cu8 74 74 74 3cw 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 3cw 74 74 74 74 75 74 74,74 74 74 74 74 cxs 74,74 74,74 74 74 3cw 74 cu8 74 cu9 74 74 74 74 75 74 74 74 cu8 74 74 cu8 74 74 74 7c cu8 7c 75 74 74 74 74,74 74 cu8 3cw 3cw 74 3cw 75 3cw 74 74 74 cnk 74 74 74 74 74 j5t 74 74 3cw 3cw 3cw 74 3cw 74 1 74 74 74 3cw 3cw 74 74,3cw,74 j5s,74 74 74 74 cnk 3cw 78 74 74 74 74,74",
+    "74 cu8 74 74 74,74 74 74 74 3cw i 74 74 74 74 74 74 74 74 74 3cw 74 74 cnk 3cw 74 3cw cu8 cu8 7c 7c d1e,d1e,d1e d1e,d1e,d1e 2 2 74 cnk 74 75 3cw j5s 74 74 74 75 74 74 74 3cw 74,74,74 74 74 74 74 74 74 74 75 74 74 74 cu8 74 cu8 7k g 74 3cw cnk 74,74 74 74 74 j5s cxs 74,cu9 74 74 74 74 74 3cx 3cw 3cw 74 3cw 3cw 74 3cw 74 3cw 3cw 74,74 74 74 74 78 cu8 74 75 74 74 74 74 74 74,74 74,74 3cw 74,3cw j5s 74 1 3dc g00,g00 74,74,74 74 74 74 75 74 74 3cw 74 3cw 74 74 7k g 74",
+    "j5s g00,g00 74 74 74 74 74 74,74 cxs 3cw 3cw 74 3cw 74,74 74,74 cu9 74 74 74 74 74 cxs 3cw 1 3cw g g 75 74 74 74,3cw 74 j5s j5s 74 74 74 74 74 cxs j5s 74 74 j9c 74 74 3cw 3cw 74 74 74 74 j5t 74 74 74 74 74 74 74 74 cu8 cu8,cu8,cu8 cu8 74 3cw 3cw 74 74 74 74 74 74 74 74 1 74 3cw 74,74 1 74 74 74 j9c,j9c 74 3cw 74 74 74 74 3cw 3cw 3cw 74,3cw 3cw 3cw 3cw 74 74 74 74 74 74 74 74 7k cnk 3cw j5s j9c cu8 1 3cw cnk cnk cnk g cnk 74 74 3cw 7c g,74 g,74 3cw 7c ea ea",
+    "74,3cw,74,3cw 74 74 74 74 3cw 3cw 74 74 74 74 74 74 3cw 74,3cw,74,3cw 3cw 3cw g3k 3cw 3cw 74 3cw 74 3cw 3cw 74 74 3cw 3cw 74 74,74 74 74 3cw g3k 74 74 74 74 7c 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 368 74 cu8,cu8 74 74",
   ],
 };

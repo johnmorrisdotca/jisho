@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 94 of 173, from "mariac". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 94 of 173, from "margin ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "margin between\tさや|サヤ",
+    "margin classic\tすいこでん",
+    "margin collateral\tマージン",
+    "margin page\tマージン",
+    "marginable\tしんようめいがら",
+    "marginal\tマージナル|さえき|かきいれ|マージナルコスト|マージナル・コスト|マージナルマン|マージナル・マン|ぼうくん|よはくちゅう|ぼうちゅう|ひょうちゅう|げんかいこうよう|げんかいこうようていげんのほうそく|げんかいひよう|げんかいりじゅん|げんかいりえき|げんかいしょうひせいこう|げんかいちょちくせいこう|げんかいしゅうにゅう|げんかいせいさんぶつていげんのほうそく",
+    "marginal notes\tかきいれ",
+    "marginal profits\tさえき",
+    "marginalis\tマージンドコーラルフィッシュ|マージンド・コーラルフィッシュ",
+    "marginalization\tしゅうへんか|しゅうえんか",
+    "marginally\tこだかい",
+    "marginally up\tこだかい",
+    "marginata\tこせみくじら|コセミクジラ|ヒナギキョウ|ひなぎきょう",
+    "marginatus\tハワイアングレゴリー|ハワイアン・グレゴリー|ストライプドフィンサージョンフィッシュ|ストライプドフィンサージャンフィッシュ|ストライプドフィン・サージョンフィッシュ|ストライプドフィン・サージャンフィッシュ",
+    "margined\tマージンドコーラルフィッシュ|マージンド・コーラルフィッシュ",
+    "margins\tのど|すていん",
+    "margins book\tのど",
+    "marguerite\tマーガレット",
+    "mari\tマリエル|マリ・エル",
+    "maria\tアヴェマリア|アベマリア|アヴェ・マリア|アベ・マリア|マリアかんのん",
     "mariachi\tマリアッチ",
     "marian\tロビンとマリアン",
     "mariana\tマリアナかいこう",
@@ -635,25 +655,5 @@ export const PIECE: WordsPiece = {
     "mauremys\tいしがめ|イシガメ|にほんいしがめ|ニホンイシガメ|ミナミイシガメ|みなみいしがめ",
     "mauritania\tモーリタニア|ヌアクショット|イスラムきょうわこく|モーリタニアイスラムきょうわこく|ウギア|ヌクアショット",
     "mauritia\tこやすがい|コヤスガイ|はちじょうだからがい|はちじょうたからがい|ハチジョウダカラガイ|ハチジョウタカラガイ",
-    "mauritian\tペリシアーズグレゴリー",
-    "mauritiana\tぜにあおい|ゼニアオイ|こやすがい|コヤスガイ|はちじょうだからがい|はちじょうたからがい|ハチジョウダカラガイ|ハチジョウタカラガイ",
-    "mauritius\tモーリシャス|マウリチウス|ブラックバーレッドサージョンフィッシュ|ブラックバーレッドサージャンフィッシュ|ブラックバーレッド・サージョンフィッシュ|ブラックバーレッド・サージャンフィッシュ|ポートルイス|ポート・ルイス|モーリシャスきょうわこく|モーリシャスこうくう",
-    "maurya\tマウリヤちょう",
-    "mauser\tモーゼル|モーゼルれんぱつじゅう",
-    "mausoleum\tおたまや|みたまや|たまや|れいびょう|びょうどう|びょう|ごびょう|びょうう|びょうしょ|みささぎ|みはか|りょう|りょうぼ|ていびょう|ていりょう|そびょう|こうりょう|へいばよう",
-    "mauve\tモーブ",
-    "mauzac\tモーザック",
-    "mawashi\tまわし|くいさがる|しんすもう|まえみつ|よこみつ|かいなをかえす",
-    "mawashi place\tくいさがる",
-    "mawile\tクチート",
-    "max\tマックス|まめ|マメ|だいず|ダイズ|せいげんだか|マックスヘッドルーム|マッドマックス|いいださんぎょう",
-    "maxell\tマクセル",
-    "maxi\tマキシ|マキシシングル|マキシ・シングル",
-    "maxi skirt\tマキシ",
-    "maxilla\tじょうがくこつ",
-    "maxillaris\tプリステラ",
-    "maxillary\tがくどうみゃく|じょうがくぜんとつしょう|じょうがくどうえん",
-    "maxilliped\tがっきゃく",
-    "maxim\tマキシ|かくげん|マキシム|マクシム|こうり|かくりつ|おおばみぞほおずき|ほうげん|ほうかくげん|どんぞこ",
   ],
 };

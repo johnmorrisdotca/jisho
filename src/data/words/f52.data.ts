@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 53 of 70, from "箱下". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 53 of 70, from "箱ず". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "箱ずし\tはこずし",
+    "箱のり\tはこのり",
+    "箱の底\tはこのそこ",
+    "箱ひげ図\tはこひげず",
+    "箱ブランコ\tはこブランコ",
     "箱下\tはこした",
     "箱乗り\tはこのり",
     "箱亀\tはこがめ",
@@ -850,7 +855,6 @@ export const PIECE: WordsPiece = {
     "粗服\tそふく",
     "粗木\tあらき",
     "粗末\tそまつ",
-    "粗末なお菜\tそまつなおさい",
     "粗末にする\tそまつにする",
     "粗末に扱う\tそまつにあつかう",
     "粗朶\tそだ",
@@ -3195,8 +3199,5 @@ export const PIECE: WordsPiece = {
     "組立て工場\tくみたてこうじょう",
     "組立て式\tくみたてしき",
     "組立住宅\tくみたてじゅうたく",
-    "組立単位\tくみたてたんい",
-    "組立除法\tくみたてじょほう",
-    "組糸\tくみいと",
   ],
 };

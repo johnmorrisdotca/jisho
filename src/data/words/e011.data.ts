@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 12 of 220, from "0odps". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 12 of 220, from "0odl". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,18 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0odl2\t\tユニバーシティー\tn¦¦university",
+    "0odlc\t\tユニバース\tn¦¦universe",
+    "0odlw\t\tユニファイ\tn¦¦unify",
+    "0odm6\t\tユニファイア\tn¦¦unifier",
+    "0odmg\t\tユニフィケーション\tn¦¦unification",
+    "0odmq\t\tユニフォーミティー\tn¦¦uniformity",
+    "0odna\t\tユニフォーム|ユニホーム\tn¦¦uniform",
+    "0odo4\t\tユマニスム\tn¦¦humanism¦fre~humanisme",
+    "0odoe\t\tユリア\tn¦chem¦urea¦carbamide¦尿素",
+    "0odoy\t\tヨガ|ヨーガ\tn¦¦yoga¦san~",
+    "0odp8\t\tヨーク\tn¦¦yoke",
+    "0odpi\t\tヨークシャーテリア|ヨークシャー・テリア\tn¦¦Yorkshire terrier (dog breed)",
     "0odps\t\tヨーグルト|ヨウグルト~sk|ヨグルト~sk\tn¦food¦yogurt¦yoghurt¦ger~Joghurt",
     "0odq2\t\tヨーチン\tn¦abbr¦tincture of iodine¦ヨードチンキ",
     "0odqc\t\tヨーデル\tn¦music¦yodel¦ger~Jodel",
@@ -909,7 +921,7 @@ export const PIECE: WordsPiece = {
     "0olnm\t\tロビイング|ロビーイング\tn¦¦lobbying¦ロビー活動",
     "0olnw\t\tロビイスト\tn¦¦lobbyist",
     "0olo6\t\tロビング\tn¦sports¦lobbing (a ball)¦ロブ",
-    "0olog\t\tロフト\tn¦¦loft",
+    "0olog\t\tロフト\tn¦¦loft¦attic\tn¦golf¦loft (angle of a clubface)",
     "0oloq\t\tロブ\tn¦sports¦lob (esp. in tennis)",
     "0olp0\t\tロブスター|ロブスタ\tn¦¦lobster",
     "0olpa\t\tロボット\tn¦¦robot\tn¦¦(mere) puppet¦pawn¦figurehead",
@@ -1217,9 +1229,5 @@ export const PIECE: WordsPiece = {
     "0ooj8\t悪感化\tあっかんか\tn,vs¦¦evil influence",
     "0ooji\t悪漢\tあっかん\tn¦¦rascal¦villain¦scoundrel¦ruffian¦crook",
     "0oojs\t悪気\tわるぎ\tn¦¦ill will¦malice¦evil intent",
-    "0ook2\t悪鬼\tあっき\tn¦¦evil spirit¦demon¦devil",
-    "0ookc\t悪戯|惡戲~sK\tいたずら~gikun|イタズラ~~~!|いたづら~sk\tn,vs,vt,vi¦uk¦mischief¦prank¦trick¦practical joke\tadj-na¦uk¦mischievous¦naughty\tn,vs,vt¦uk,hum¦pastime¦hobby\tn,vs,vt¦uk¦playing with (e.g. a lighter)¦fooling around with¦messing around with¦amusing oneself with¦tampering with",
-    "0ookm\tいたずらっ子|悪戯っ子|悪戯子\tいたずらっこ\tn¦¦mischievous child¦scamp¦rascal\tn¦¦elf¦imp",
-    "0ookw\tいたずら者|悪戯者|徒者~rK\tいたずらもの\tn¦¦mischief-maker¦trickster¦prankster\tn¦dated¦lascivious person (esp. a loose woman)\tn¦arch¦mouse¦rat",
   ],
 };

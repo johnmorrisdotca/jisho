@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 80 of 320, from "くぉーと". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 80 of 320, from "くぉーつ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "クォーツ\t\t#mdaa\t¦quartz",
+    "クォーツどけい\tクォーツ時計\t#1pivy^1\t¦quartz clock",
+    "クォーテーション\t\t#1hghe\t¦quotation",
+    "クォーテーションマーク\t\t#1gzui\t¦quotation marks¦quotation mark",
+    "クォーテーション・マーク\t\t#1gzui\t¦quotation marks¦quotation mark",
     "クォート\t\tC~g#mdc8\t¦quart",
     "クォート\t\t#1pen9\t¦quote",
     "クォート\t\t#1pena\t¦quarto",
@@ -70,6 +75,7 @@ export const PIECE: WordsPiece = {
     "くかくぎょぎょう\t区画漁業\t#1pe8x\t¦demarcated fishing¦fishing in specifically sectioned areas of water",
     "くかくず\t区画図\t#1p4ji\t¦cadastral map¦plat map¦plat",
     "くかくせいり\t区画整理\t#y4hk\t¦land readjustment¦town planning",
+    "くかくせん\t区画線\t#1owxm\t¦carriageway marking¦lane marker¦compartment line",
     "くかたち\t探湯|盟神探湯|誓湯\t#1bmga^012\thist¦trial by hot water¦putting a person's hand in boiling water to determine their guilt or innocence (with the belief that the innocent would not be scalded)",
     "くかだち\t探湯|盟神探湯|誓湯\t#1bmga^012\thist¦trial by hot water¦putting a person's hand in boiling water to determine their guilt or innocence (with the belief that the innocent would not be scalded)",
     "クかつよう\tク活用\t#1a2c0\tling¦classical form of i-adjective inflection (attributive form ends in \"ki\" and predicative in \"shi\")",
@@ -93,7 +99,6 @@ export const PIECE: WordsPiece = {
     "くがく\t苦学\ts~m44#qo6y\t¦working one's way through school¦earning one's own school fees\t¦studying under adversity¦studying in harsh economic circumstances",
     "くがくせい\t苦学生\t#qo78\t¦self-supporting student¦working student",
     "くがくりっこう\t苦学力行\ts#17iuy\tyoji¦strenuous pursuit of learning under difficulties",
-    "くがせん\t区画線\t#1owxm\t¦carriageway marking¦lane marker¦compartment line",
     "くがたち\t探湯|盟神探湯|誓湯\t#1bmga^012\thist¦trial by hot water¦putting a person's hand in boiling water to determine their guilt or innocence (with the belief that the innocent would not be scalded)",
     "くがつ\t９月|九月\tC~ns01#qnm4\t¦September\t¦ninth month of the lunar calendar",
     "くがね\t黄金\t#1outk^2\t¦gold\t¦gold coin\t¦gold colour (color)",
@@ -177,7 +182,7 @@ export const PIECE: WordsPiece = {
     "くぐもる\t\tg#182m2\t¦to be muffled¦to be mumbled¦to be muttered",
     "くぐらせる\t潜らせる\tiU#1nj4s\tuk¦to make something pass through (esp. in cooking)¦to dip something (into)",
     "くぐり\t潜り\tU#18y8e\tuk¦side door¦side gate¦wicket gate",
-    "くぐりど\t潜り戸|くぐり戸\t#ttie^01\t¦side door¦side gate",
+    "くぐりど\t潜り戸|くぐり戸\t#ttie^01\t¦side door¦wicket door¦side gate",
     "くぐりぬける\tくぐり抜ける|潜り抜ける\ti#16jr2^01\t¦to go through¦to pass through\t¦to struggle through¦to get through (difficulties, danger, etc.)¦to escape (through the cordon)",
     "くぐりもん\t潜り門|潜門\t#1iw54^01\t¦small gate",
     "くぐる\t潜る\tgCU~mi40#yi26\tuk¦to go under¦to pass under¦to go through\tuk¦to dive (into or under the water)\tuk¦to evade¦to get around¦to slip past\tuk¦to survive¦to surmount",
@@ -760,17 +765,13 @@ export const PIECE: WordsPiece = {
     "くだものや\t果物屋|くだもの屋\t#pkku^01\t¦fruit store¦fruit dealer¦fruit seller",
     "くだら\t百済\t#vwac\thist¦Baekje (ancient Korean kingdom; 18 BCE-660 CE)¦Paekche",
     "くだらがく\t百済楽\t#ygo6\t¦music in the Korean court",
-    "くだらごと\t百済琴\t#1bso6\trare¦konghou (ancient Chinese harp)",
-    "くだらない\t下らない\taCU~i#pduw\tuk¦trivial¦trifling¦insignificant\tuk¦stupid¦nonsensical¦absurd",
-    "くだらぬ\t下らぬ\tU#1amb6\tuk¦trivial¦trifling¦insignificant\tuk¦stupid¦nonsensical¦absurd",
-    "くだらん\t下らん\tU#1amaw\tuk¦trivial¦trifling¦insignificant\tuk¦stupid¦nonsensical¦absurd",
   ],
   senseTags: [
-    "74 74 74 sg 3cw 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 75 cu8 74 1 74 74 74 74 3cw 74,74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw j5s 74 74 74 3cw 3cw 3cw 74,3cw 75 74 74 74 74 74 74 3cw 74 78 3cw 74 74 74 74 3cw cxs,cxs 74 cu8 74 3cw 74,74 74,74,74 74 78,78 74 74 74 74 3cx cnk 3cw 74,74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 7c j5s,74,j5s j5s,74,j5s 3cw 74 74 74 74 74 cxs,cxs 3cw 74 3cw 74,74 3cw 3cw 3cw",
-    "3cw 3cw 3cw 3cw 3cw 3cw iyo,iyo cnk j9c 74 74 3,3 5 78 g,ea,ea,ea g,ea,ea,ea 74 iyo,iyo,iyo,iyo cqo 74,74,74 74 74 74 cn4 iyo 74 iyo,iyo,iyo,iyo 3cw 74 74 74 78 74,74 74 cqo cqo,cqo 7k cqo iyo 74 74 iyo,iyo 74 cqo,cqo,cqo,cqo 75 74 74,74 3cw 74 74 iyo 74 74 3cw,3cw 74 3cw 78 74 74 3cw 74 3cw cnk 74 74 3cw 3cw 74 74 74 74,74 74 74 74 74 74,78,7c,sg 74 74,74,74 74 74 1,1,1,1 74 3cw 74 7c,74 74 74 74 74 cnk cnk g cnk g 74 74 75 74 74 74 74 74 74,74 74,74 74,74 74 74 74,74 74,74 74 74 74 cnk 7k 74 74 74 74 cxs d1e d1e 1 74 74 74 74 74 74",
-    "74 74 iyo 74 74 74 74 74 74 74 74 74 74 74 g 74 74 74 74 74 cxs,74 74 74 74 7k,7k,7k 7k 3cw 7k cnk 74 74 cqw 74 74 74 7k 74 74,74 74,74 74,74 75 74 75 74 74 cnk cnk o 74 74 74 74 74 1 74 74 1 74 74 74 74 74,74 74 74,74 cxs cqo 74 cxs,g 3cw 74 74 74 74 74 74 iyo,iyo iyo,iyo 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74 cn4 3cw 74 74 cqo,cqo,cqo,cqo 7m sg sg 74 74 74 74 cqo 7c 74,74 74 78 j5s,j5s 74,7c 74 74 74 3cw 3cw,74 74 74 3cw 3cw 74 1 3cw 1 74 2",
-    "74 74 74 74 iyo 78 3cw,3d4 74,74 mbk 75 3cw 74 g g 74 74 74 3cw,74 74 3cw 74 74 74 78 74 74 74 eb,d1e,ea eb,d1e,ea 74 74 o ea,ea ea,ea ea,ea 74 cxs cxs o 3cw 3cw 3cw 74 e9,d1c 3cw eq eq cu8 cxs 3cw 3cw 3cw 78 74 74 cxs cxs 74 74 74 74 74 74 74 74 3cw 74 3cw 74 iyo,iyo cqo,cqo,cqo 74 74 cnk 74 g 74 cxs 74 74 74 74 74 3cw 74 74 74 3cw 74,74,74 74,74,74 74 74 74 74 3cw 74 j5s 74 cxt,74 74,74 74 7k 3cw cnk 3cw j5s 74 78 74 74 74 74 74 74 74 74 74 74 74 3cw 78 74 74 74 74 74 74 74",
-    "74 74 iyo cnk 74 74 cqs 75 3cw ea ea 74 cnk cnk 1,1 74,74 iyo,iyo,iyo 74 3cw 78 74,74 74 74 74 ea ea cnk cnk 74 iyo 74 74 74 74 cqo,cqo,cqo,cqo iyo 75 cqo,cqo 74,74,74,74 74,74,74,74 74 cnk cnk g 74 78 74 74 ea cnk 74 74 74,74 74,74 74,74 g cnk cnk cnk ea ea 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 368 74 74 cqo 74 74 74 74 74 74 74,3cw 74 74 iyo,iyo,iyo,iyo 74 74 74 74 74 74 74 74 74 74 3cw 74,74 74 74 74 74 74 74,74 cqo cn4,cn4 cqo cqo,cqo,cqo,cqo 74,74,74 74,74,74 74 74,74 74,74 74 74 74 1kw 74 3cw,74,74 3cw,74,74 74 74 74 1kw 1kw cnk,cnk",
-    "cnk,cnk h 74 74 74,74,74,74 74,74,74,74 cxs 74 1,1,1,1 74,74 3 g,7c,sg,sg g,7c,sg,sg 78 9 3cw 3cw 74 74 9 78 7c 74 g 7c 7c 7c 7c 7c 74 74 g g g 74 7c 7c 74 74 74 74 7c 7c 78,78,74 cug q,q q,q 1 1 1 1 cqs 1,1 1,1 cnk 74,74 g 7c 74 o g g 74,74 3cw 74 74,74 eb,e9,eb eb,e9,eb 74 cqo 74 cqo,cqo,cn4 74,74 74 74,74 74,74 iyo,iyo,iyo ea 1 74 74 74,74,74 1,1 7k cn4 74 cqo,cqo,cqo,cqo 1c,1c izk,izk 74 74 o,o 74 74 iyo,iyo,iyo,iyo o 1s,sg,sg 74 g cnk cnk 74 74 74 74 74 7k 74 74 3cw 74 74 1,1 1,1 1,1",
+    "74 74 74 74 74 74 74 74 sg 3cw 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 3cw 75 cu8 74 1 74 74 74 74 3cw 74,74 74 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw j5s 74 74 74 74 3cw 3cw 3cw 74,3cw 75 74 74 74 74 74 74 3cw 74 78 3cw 74 74 74 74 3cw cxs,cxs 74 cu8 3cw 74,74 74,74,74 74 78,78 74 74 74 74 3cx cnk 3cw 74,74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 7c j5s,74,j5s j5s,74,j5s 3cw 74 74 74 74 74 cxs,cxs 3cw 74",
+    "3cw 74,74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw 3cw iyo,iyo cnk j9c 74 74 3,3 5 78 g,ea,ea,ea g,ea,ea,ea 74 iyo,iyo,iyo,iyo cqo 74,74,74 74 74 74 cn4 iyo 74 iyo,iyo,iyo,iyo 3cw 74 74 74 78 74,74 74 cqo cqo,cqo 7k cqo iyo 74 74 iyo,iyo 74 cqo,cqo,cqo,cqo 75 74 74,74 3cw 74 74 iyo 74 74 3cw,3cw 74 3cw 78 74 74 3cw 74 3cw cnk 74 74 3cw 3cw 74 74 74 74,74 74 74 74 74 74,78,7c,sg 74 74,74,74 74 74 1,1,1,1 74 3cw 74 7c,74 74 74 74 74 cnk cnk g cnk g 74 74 75 74 74 74 74 74 74,74 74,74 74,74 74 74 74,74 74,74 74 74 74 cnk 7k 74 74 74 74 cxs d1e d1e 1 74",
+    "74 74 74 74 74 74 74 iyo 74 74 74 74 74 74 74 74 74 74 74 g 74 74 74 74 74 cxs,74 74 74 74 7k,7k,7k 7k 3cw 7k cnk 74 74 cqw 74 74 74 7k 74 74,74 74,74 74,74 75 74 75 74 74 cnk cnk o 74 74 74 74 74 1 74 74 1 74 74 74 74 74,74 74 74,74 cxs cqo 74 cxs,g 3cw 74 74 74 74 74 74 iyo,iyo iyo,iyo 74 74 74 74 74 1 74 74 74 74 74 74 74 74 74 74 74 cn4 3cw 74 74 cqo,cqo,cqo,cqo 7m sg sg 74 74 74 74 cqo 7c 74,74 74 78 j5s,j5s 74,7c 74 74 74 3cw 3cw,74 74 74 3cw 3cw 74",
+    "1 3cw 1 74 2 74 74 74 74 iyo 78 3cw,3d4 74,74 mbk 75 3cw 74 g g 74 74 74 3cw,74 74 3cw 74 74 74 78 74 74 74 eb,d1e,ea eb,d1e,ea 74 74 o ea,ea ea,ea ea,ea 74 cxs cxs o 3cw 3cw 3cw 74 e9,d1c 3cw eq eq cu8 cxs 3cw 3cw 3cw 78 74 74 cxs cxs 74 74 74 74 74 74 74 74 3cw 74 3cw 74 iyo,iyo cqo,cqo,cqo 74 74 cnk 74 g 74 cxs 74 74 74 74 74 3cw 74 74 74 3cw 74,74,74 74,74,74 74 74 74 74 3cw 74 j5s 74 cxt,74 74,74 74 7k 3cw cnk 3cw j5s 74 78 74 74 74 74 74 74 74 74 74 74 74 3cw 78 74 74",
+    "74 74 74 74 74 74 74 iyo cnk 74 74 cqs 75 3cw ea ea 74 cnk cnk 1,1 74,74 iyo,iyo,iyo 74 3cw 78 74,74 74 74 74 ea ea cnk cnk 74 iyo 74 74 74 74 cqo,cqo,cqo,cqo iyo 75 cqo,cqo 74,74,74,74 74,74,74,74 74 cnk cnk g 74 78 74 74 ea cnk 74 74 74,74 74,74 74,74 g cnk cnk cnk ea ea 74 74 74 74,74 74,74 74 74 74 74 74 74 74 74 368 74 74 cqo 74 74 74 74 74 74 74,3cw 74 74 iyo,iyo,iyo,iyo 74 74 74 74 74 74 74 74 74 74 3cw 74,74 74 74 74 74 74 74,74 cqo cn4,cn4 cqo cqo,cqo,cqo,cqo 74,74,74 74,74,74 74 74,74 74,74 74 74 74 1kw 74 3cw,74,74 3cw,74,74 74",
+    "74 74 1kw 1kw cnk,cnk cnk,cnk h 74 74 74,74,74,74 74,74,74,74 cxs 74 1,1,1,1 74,74 3 g,7c,sg,sg g,7c,sg,sg 78 9 3cw 3cw 74 74 9 78 7c 74 g 7c 7c 7c 7c 7c 74 74 g g g 74 7c 7c 74 74 74 74 7c 7c 78,78,74 cug q,q q,q 1 1 1 1 cqs 1,1 1,1 cnk 74,74 g 7c 74 o g g 74,74 3cw 74 74,74 eb,e9,eb eb,e9,eb 74 cqo 74 cqo,cqo,cn4 74,74 74 74,74 74,74 iyo,iyo,iyo ea 1 74 74 74,74,74 1,1 7k cn4 74 cqo,cqo,cqo,cqo 1c,1c izk,izk 74 74 o,o 74 74 iyo,iyo,iyo,iyo o 1s,sg,sg 74 g cnk cnk 74 74 74 74 74 7k 74 74 3cw 74",
   ],
 };

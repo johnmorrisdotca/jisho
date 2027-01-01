@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 65 of 70, from "郡内". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 65 of 70, from "郡の". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "郡の司\tこおりのつかさ",
+    "郡の造\tこおりのみやつこ",
+    "郡代\tぐんだい",
+    "郡保安官\tぐんほあんかん",
     "郡内織\tぐんないおり",
     "郡制\tぐんせい",
     "郡司\tぐんじ|こおりのつかさ",
@@ -2143,7 +2147,7 @@ export const PIECE: WordsPiece = {
     "金比羅\tこんぴら",
     "金毘羅\tこんぴら",
     "金毛\tきんもう",
-    "金気\tかなけ",
+    "金気\tかなけ|かねけ",
     "金水引\tきんみずひき",
     "金沢\tかなざわ",
     "金沢シーサイド線\tかなざわシーサイドせん",
@@ -2856,7 +2860,7 @@ export const PIECE: WordsPiece = {
     "鉄槌を下す\tてっついをくだす",
     "鉄橋\tてっきょう",
     "鉄欠乏性貧血\tてつけつぼうせいひんけつ",
-    "鉄気\tかなけ",
+    "鉄気\tかなけ|かねけ",
     "鉄沓\tかなぐつ",
     "鉄泉\tてっせん",
     "鉄渋\tかなしぶ",
@@ -3171,12 +3175,5 @@ export const PIECE: WordsPiece = {
     "銀位\tぎんい",
     "銀側\tぎんがわ",
     "銀光\tぎんこう|ぎんびかり",
-    "銀古美\tぎんふるび",
-    "銀合歓\tぎんねむ",
-    "銀名\tギニア",
-    "銀器\tぎんき",
-    "銀地\tぎんじ",
-    "銀坑\tぎんこう",
-    "銀塊\tぎんかい",
   ],
 };

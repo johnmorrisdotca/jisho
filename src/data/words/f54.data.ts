@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 55 of 70, from "織物業". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 55 of 70, from "織機". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "織機\tしょっき|おりき",
+    "織物\tおりもの",
+    "織物の耳\tおりもののみみ",
+    "織物商\tおりものしょう",
     "織物業\tおりものぎょう",
     "織物組織\tおりものそしき",
     "織目\tおりめ",
@@ -2075,7 +2079,6 @@ export const PIECE: WordsPiece = {
     "聞きつける\tききつける",
     "聞きづらい\tききづらい",
     "聞きとがめる\tききとがめる",
-    "聞きとどける\tききとどける",
     "聞きなおす\tききなおす",
     "聞きなす\tききなす",
     "聞きなれる\tききなれる",
@@ -2204,7 +2207,6 @@ export const PIECE: WordsPiece = {
     "聞分け\tききわけ",
     "聞取り\tききとり",
     "聞外す\tききはずす",
-    "聞届ける\tききとどける",
     "聞屋\tぶんや",
     "聞役\tききやく",
     "聞得大君\tきこえおおぎみ",
@@ -2220,7 +2222,6 @@ export const PIECE: WordsPiece = {
     "聞苦しい\tききぐるしい",
     "聞茶\tききちゃ",
     "聞見\tぶんけん|もんけん",
-    "聞込み\tききこみ",
     "聞込み捜査\tききこみそうさ",
     "聞込む\tききこむ",
     "聞過ごす\tききすごす",
@@ -3267,6 +3268,5 @@ export const PIECE: WordsPiece = {
     "背中を向ける\tせなかをむける",
     "背中を押す\tせなかをおす",
     "背中を流す\tせなかをながす",
-    "背中を追う\tせなかをおう",
   ],
 };

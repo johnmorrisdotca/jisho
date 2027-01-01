@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 6 of 220, from "0mm3". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 6 of 220, from "0mm2e". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,9 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0mm2e\t\tサービスカー|サービス・カー\tn¦¦service car",
+    "0mm2o\t\tサービスガール|サービス・ガール\tn¦¦waitress¦(restaurant) hostess¦engw~service girl",
+    "0mm2y\t\tサービスステーション|サービス・ステーション|サービスステイション~sk\tn¦¦service station¦gas station¦petrol station\tn¦¦agency providing information or maintenance services",
     "0mm38\t\tサービスヤード|サービス・ヤード\tn¦¦service yard",
     "0mm3i\t\tサービスルーム|サービス・ルーム\tn¦¦(windowless) storage room¦nonhabitable room¦non-conforming bedroom¦engw~service room",
     "0mm3s\t\tサーファー\tn¦¦surfer",
@@ -170,7 +173,7 @@ export const PIECE: WordsPiece = {
     "0mneg\t\tサッシ|サッシュ\tn¦¦sash¦sliding window frame (esp. metal)",
     "0mnf0\t察\tさつ|サツ~~~!\tn¦sl,uk¦cops¦police",
     "0mnfa\t\tサティスファクション\tn¦¦satisfaction",
-    "0mnfk\t\tサテライト\tn¦¦satellite",
+    "0mnfk\t\tサテライト\tn¦¦satellite\tn¦¦satellite facility¦branch facility\tn¦abbr¦satellite studio¦サテライトスタジオ",
     "0mnfu\t\tサテライトオフィス|サテライト・オフィス\tn¦¦satellite office",
     "0mnge\t\tサテライトスタジオ|サテライト・スタジオ\tn¦¦satellite studio",
     "0mngo\t\tサテライトステーション|サテライト・ステーション\tn¦¦satellite station",
@@ -1223,11 +1226,5 @@ export const PIECE: WordsPiece = {
     "0mwi8\t\tスクリーントーン|スクリーン・トーン\tn¦¦screentone¦adhesive mechanical tint",
     "0mwii\t\tスクリーンプレー|スクリーン・プレー\tn¦¦screen play",
     "0mwis\t\tスクリーンプロセス|スクリーン・プロセス\tn¦¦screen process",
-    "0mwj2\t\tスクリーンミュージック|スクリーン・ミュージック\tn¦¦screen music",
-    "0mwjc\t\tスクリーンモード|スクリーン・モード\tn¦¦screen mode",
-    "0mwjm\t\tスクリプター\tn¦¦script supervisor¦continuity supervisor¦engw~scripter",
-    "0mwjw\t\tスクリプチャー\tn¦¦Scripture",
-    "0mwk6\t\tスクリプト|スプリクト~sk\tn¦¦script (for a TV show, film, etc.)¦台本\tn¦¦script (printed type imitating handwriting)\tn¦comp¦script",
-    "0mwkg\t\tスクリプトガール|スクリプト・ガール\tn¦¦script girl¦(female) script supervisor",
   ],
 };

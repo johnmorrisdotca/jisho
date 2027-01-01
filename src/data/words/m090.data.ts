@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 91 of 173, from "lor". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 91 of 173, from "loose ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,36 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "loose bowels\tしぶりばら",
+    "loose clothing\tだぶだぶ|ダブダブ",
+    "loose fitting\tぶかぶか|ブカブカ|ルーズ",
+    "loose lipped\tかるくち",
+    "looseleaf\tかじょしき",
+    "loosely\tたっぷり|くねる|あらごも|あらこも|あらむしろ|そけつごう|そけつごうシステム|そけつごうマルチプロセッサ|はんグレ|でんとつ|でんわとつげき|じゅんぼうりょくだん|ぶらん|ぷらぷら|プラプラ",
+    "loosen\tゆるめる|たるむ|たゆむ|ほどける|たづなをゆるめる|こいぐちをきる|さいふのひもをゆるめる",
+    "loosen control\tゆるめる",
+    "loosen up\tほどける",
+    "looseness\tゆるみ|ほうまん|しちょう|ちちょう",
+    "loosestrife\tぬまとらのお|ヌマトラノオ|おかとらのお|オカトラノオ|みそはぎ|みぞはぎ|ミソハギ|ミゾハギ|ぬまはぎ|クサレダマ|くされだま",
+    "loot\tぶんどりひん|えもの|とうひん|ぶんどりもの|りゃくだつひん|ルート|ルートボックス|ルート・ボックス|かみびき|おちむしゃがり",
+    "looter\tかじどろ|かじばどろぼう|りゃくだつしゃ",
+    "looting\tりゃくだつ|りゃくしゅ|りゃくだつこうい",
+    "lop\tきる|きりおとす|たれみみ",
+    "lop off\tきりおとす|きる",
+    "lopezi\tナガテングハギモドキ",
+    "lophiidae\tあんこう|アンコウ",
+    "lophophorate\tしょくしゅかんどうぶつ",
+    "lophophore\tしょくしゅかん",
+    "lophotrochozoa\tかんりんどうぶつじょうもん",
+    "lophotrochozoan\tかんりんどうぶつ",
+    "lophotus\tあかなまだ|アカナマダ",
+    "lophura\tはっかん|ハッカン",
+    "lopping\tばっさり|バッサリ",
+    "lopseed\tはえどくそう|ハエドクソウ",
+    "lopsidedness\tふきんこう",
+    "loquacious\tまめぞう",
+    "loquacity\tじょうぜつ|たべん",
+    "loquat\tびわ|ビワ|びわしゅ|びわよう|ビワヨウ",
     "loramet\tロラメット",
     "loran\tロラン",
     "loratadine\tロラタジン",
@@ -446,6 +476,7 @@ export const PIECE: WordsPiece = {
     "lucky morning\tせんしょう|せんかち|さきがち",
     "lucky numbers\tしちごさん",
     "lucky omen\tきっちょう",
+    "lucky rake\tくまで",
     "lucky whole\tたいあん|だいあん",
     "lucky year\tあたりどし",
     "lucrative\tゆうり|ぼろい|ボロい|あまくだり|もうけやく",
@@ -597,7 +628,7 @@ export const PIECE: WordsPiece = {
     "lust etc\tとりこ",
     "luster\tせいさい|つや|ツヤ|てり|こうしょくしゃ|ラスター|くろびかり|しきたく|あぶらいし|あきんぞくこうたく|こんごうこうたく|ガラスこうたく|けんしこうたく|せいさいをかく",
     "lusterleaf\tたらよう",
-    "lustre\tせいさい|こうたく|つや|ツヤ|くろびかり|いろつや|きんぞくこうたく|あぶらいし|こんごうこうたく|ガラスこうたく|しぼうこうたく|じゅしこうたく|しんじゅこうたく|ろうこうたく|むこうたく",
+    "lustre\tせいさい|こうたく|つや|ツヤ|てり|くろびかり|いろつや|きんぞくこうたく|あぶらいし|こんごうこうたく|ガラスこうたく|しぼうこうたく|じゅしこうたく|しんじゅこうたく|ろうこうたく|むこうたく",
     "lustrous\tじゅんたく|あおうま",
     "lute\tリュート|ふうでい|びわ|さんげん|げっきん|げんかん|ウード|かいろうび|びわのこと|よつのお|サズ|サーズ|びわほうし",
     "lutea\tゲンチアナ|そうしちょう|ソウシチョウ",
@@ -747,23 +778,5 @@ export const PIECE: WordsPiece = {
     "mabo nasu\tマーボー|マーボ",
     "mabo tofu\tマーボー|マーボ",
     "mac\tマッキントッシュ|マック|ばいたいアクセスせいぎょ|インフォマック|サッドマック|サッド・マック|マックばん|ばいたいアクセスせいぎょプロトコル|ビッグマックしすう|フレディ・マック|フレディマック|ビッグマック|ビッグ・マック",
-    "mac personal\tマック",
-    "maca\tマカ",
-    "macabeo\tマカベオ",
-    "macabeu\tマカベウ",
-    "macaca\tさる|サル|にほんざる|ニホンザル|カニクイザル|かにくいざる|あかげざる|アカゲザル|やくざる|ヤクザル|まさる|ぶたおざる|ブタオザル|くろざる|クロザル|たいわんざる|タイワンザル|シシオザル|ししおざる",
-    "macaca fuscata\tさる|サル",
-    "macaco\tくろきつねざる|クロキツネザル",
-    "macadam\tマカダム|さいせき|マカダムローラー|マカダム・ローラー",
-    "macadamia\tマカダミア|マカデミア|マカダミアナッツ|マカデミアナッツ|マカダミア・ナッツ|マカデミア・ナッツ",
-    "macao\tあまこう|マカオ|あまかわ|ちゅうかけん|パタカ",
-    "macaque\tさる|サル|にほんざる|ニホンザル|カニクイザル|かにくいざる|やくざる|ヤクザル|リーサス|まさる|ぶたおざる|ブタオザル|くろざる|クロザル|たいわんざる|タイワンザル|シシオザル|ししおざる",
-    "macaque macaca\tさる|サル",
-    "macaron\tマカロン|ピエ|トゥンカロン",
-    "macaroni\tマカロニ|マカロニペンギン|マカロニ・ペンギン|マカロニグラタン|マカロニ・グラタン|マカロニサラダ|マカロニ・サラダ",
-    "macarthur\tマげんすい",
-    "macaw\tこんごういんこ|コンゴウインコ|べにこんごういんこ|ベニコンゴウインコ",
-    "maccabean\tマカベアせんそう",
-    "macchiato\tマキアート|マッキアート|カフェマキアート|カフェ・マキアート|カフェマッキアート|カフェ・マッキアート",
   ],
 };

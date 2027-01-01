@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 41 of 220, from "0uw6w". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 41 of 220, from "0uw2q". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,20 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0uw2q\t転送|轉送~sK\tてんそう\tn,vs,vt¦¦transfer (of a call, patient, etc.)¦forwarding (a letter, email, etc.)¦redirection\tn,vs,vt¦¦transfer (of data)¦transmission",
+    "0uw30\t転送電話\tてんそうでんわ\tn¦¦(telephone) call forwarding¦call diversion",
+    "0uw3a\t転置行列\tてんちぎょうれつ\tn¦math¦transposed matrix¦transpose",
+    "0uw3k\t転調\tてんちょう\tn,vs,vt,vi¦music¦modulation¦change of key",
+    "0uw44\t転入\tてんにゅう\tn,vs,vi¦¦moving into (a city, etc.)¦転出・1\tn,vs,vi¦¦transfer (to a new school)",
+    "0uw4e\t転入届\tてんにゅうとどけ\tn¦¦notification of moving in",
+    "0uw4o\t転任|轉任~sK\tてんにん\tn,vs,vi¦¦change of post",
+    "0uw4y\t転売\tてんばい\tn,vs,vt¦¦resale",
+    "0uw58\t転覆|顛覆~rK|顚覆~rK|転ぷく~sK\tてんぷく\tn,vs,vt,vi¦¦overturning¦capsizing\tn,vs,vt,vi¦¦overthrow (e.g. of a government)",
+    "0uw5i\t転変\tてんぺん\tn,vs,vi¦¦mutation¦change¦vicissitude",
+    "0uw5s\t転用\tてんよう\tn,vs,vt,adj-no¦¦diversion¦putting something to another use",
+    "0uw62\t転落|顛落~rK\tてんらく\tn,vs,vi¦¦fall¦tumble¦spill¦plunge¦dive\tn,vs,vi¦¦fall (in position, standing, etc.)¦downfall¦descent¦degradation¦comedown¦demotion",
+    "0uw6c\t顛末|顚末\tてんまつ\tn¦¦details (of an incident, event, etc.)¦whole story¦course of events¦facts¦circumstances¦particulars",
+    "0uw6m\t点\tてん\tn¦¦dot¦spot¦point¦speck¦mark\tn¦¦mark (in an exam, etc.)¦grade¦score¦points\tn¦¦point (in a game)¦score¦goal¦run\tn¦geom¦point\tn¦¦point¦aspect¦matter¦detail¦part¦respect¦way¦viewpoint\tn¦¦(punctuation) mark (e.g. comma, period, decimal point)¦dot\tn¦¦\"dot\" stroke (in a Chinese character)\tctr¦¦counter for points, marks, goals, etc.\tctr¦¦counter for goods, items, articles of clothing, works of art, etc.",
     "0uw6w\t点く\tつく\tv5k,vi¦uk¦to be lit (of a lamp, burner, etc.)¦to catch fire¦to ignite¦to start burning¦付く・9\tv5k,vi¦uk¦to be turned on (of a light, appliance, etc.)¦to come on",
     "0uw76\t点じる\tてんじる\tv1,vt¦¦to drop¦to light¦to kindle¦to make tea",
     "0uw7q\t点ずる\tてんずる\tvz,vt¦¦to drop¦to light¦to kindle¦to make tea",
@@ -127,7 +141,7 @@ export const PIECE: WordsPiece = {
     "0ux3y\t殿上の間\tてんじょうのま\tn¦¦palace floor",
     "0ux48\t殿上人\tてんじょうびと\tn¦¦courtier¦court official",
     "0ux4i\t殿達\tとのたち\tn¦¦the nobility\tn¦pol¦visitors",
-    "0ux4s\t殿中\tでんちゅう\tn¦¦in the palace",
+    "0ux4s\t殿中\tでんちゅう\tn¦¦in the palace\tn¦hist¦residence of a shogun or daimyo",
     "0ux52\t殿堂\tでんどう\tn¦¦palace¦hall\tn¦¦shrine¦temple¦sanctuary\tn¦¦hall of fame",
     "0ux5c\t殿方\tとのがた|とのかた\tn¦hon,fem¦gentlemen¦men\tn¦¦the men's (sign on toilet, bathroom, etc. doors)¦often 殿方用",
     "0ux5m\t殿様\tとのさま\tn¦hon¦nobleman¦dignitary¦lord\tn¦hist,hon¦feudal lord (of the Edo period)¦daimyo¦大名\tn¦¦man brought up away from the world¦arrogant man with little knowledge of the ways of the world",
@@ -514,7 +528,7 @@ export const PIECE: WordsPiece = {
     "0v08q\t唐音\tとうおん|とういん\tn¦¦tō-on¦Tang reading¦on reading of a kanji based on Song dynasty and later Chinese¦呉音・ごおん|漢音・かんおん|唐・とう・1",
     "0v090\t唐茄子\tとうなす\tn¦¦squash¦pumpkin",
     "0v09a\t唐詩\tとうし\tn¦¦poetry of the Tang period¦Tang poetry",
-    "0v09k\t唐辛子|唐芥子~rK|蕃椒~rK\tとうがらし|とんがらし~~唐辛子|トウガラシ~~~!\tn¦¦capsicum (Capsicum annuum, esp. the cultivated chili peppers)¦chili pepper (chile, chilli)¦cayenne¦red pepper\tn¦abbr¦shichimi pepper¦七味唐辛子",
+    "0v09k\t唐辛子|唐芥子~rK|蕃椒~rK\tとうがらし|とんがらし~~唐辛子|トウガラシ~~~!\tn¦¦capsicum (Capsicum annuum, esp. the cultivated chili peppers)¦chili pepper¦cayenne¦red pepper\tn¦abbr¦shichimi pepper¦七味唐辛子",
     "0v09u\t唐草\tからくさ\tn¦abbr¦arabesque pattern¦唐草模様\tn¦¦toothed medick (Medicago polymorpha)¦馬肥やし・1",
     "0v0a4\t唐草模様\tからくさもよう\tn¦¦arabesque¦scrollwork",
     "0v0ae\t唐突\tとうとつ\tadj-na,n¦¦abrupt¦sudden",
@@ -966,29 +980,5 @@ export const PIECE: WordsPiece = {
     "0v3yc\t動転|動顛~rK|動顚~rK\tどうてん\tn,vs,vi¦¦disturbance of mind¦losing one's head¦being upset¦being astonished¦being frightened¦気が動転する\tn,vs,vi¦¦transition¦changing¦moving",
     "0v3ym\t動物\tどうぶつ\tn¦¦animal¦living creature¦beast¦fauna\tn¦¦animal other than humans (esp. mammals)",
     "0v3yw\t動物愛\tどうぶつあい\tn¦¦love for animals",
-    "0v3z6\t動物園\tどうぶつえん\tn¦¦zoo¦zoological gardens",
-    "0v3zg\t動物化\tどうぶつか\tn,vs¦¦animalization¦animalisation",
-    "0v3zq\t動物界\tどうぶつかい\tn¦¦Animalia¦animal kingdom",
-    "0v400\t動物学\tどうぶつがく\tn¦¦zoology",
-    "0v40a\t動物誌\tどうぶつし\tn¦¦fauna",
-    "0v40k\t動物質\tどうぶつしつ\tn¦¦animal matter",
-    "0v40u\t動物崇拝\tどうぶつすうはい\tn¦¦zoolatry",
-    "0v414\t動物相\tどうぶつそう\tn¦¦fauna",
-    "0v41e\t動物油脂\tどうぶつゆし\tn¦¦animal fat",
-    "0v41o\t動脈\tどうみゃく\tn¦anat¦artery\tn¦¦arterial road¦major route",
-    "0v41y\t動脈血\tどうみゃくけつ|どうみゃっけつ\tn¦¦arterial blood¦静脈血",
-    "0v428\t動脈硬化\tどうみゃくこうか\tn¦abbr,med¦arteriosclerosis¦hardening of the arteries¦動脈硬化症\tn¦¦loss of flexibility (in thinking, systems, etc.)¦inflexibility¦institutional rigidity",
-    "0v42i\t動脈硬化症\tどうみゃくこうかしょう\tn¦med¦arteriosclerosis¦hardening of the arteries",
-    "0v42s\t動名詞\tどうめいし\tn¦gramm¦gerund",
-    "0v432\t動揺\tどうよう\tn,vs,vi¦¦shaking¦trembling¦pitching¦rolling¦oscillation\tn,vs,vi¦¦disturbance¦unrest¦agitation¦excitement¦commotion¦turmoil¦discomposure¦feeling shaken",
-    "0v43c\t動乱\tどうらん\tn¦¦disturbance¦upheaval¦unrest¦war¦riot",
-    "0v43m\t動量\tどうりょう\tn¦¦momentum",
-    "0v43w\t動力\tどうりょく\tn¦¦power¦motive power\tn¦engr¦three-phase electricity¦三相交流",
-    "0v446\t動力学\tどうりきがく\tn¦¦dynamics",
-    "0v44g\t動力源\tどうりょくげん\tn¦¦source of power",
-    "0v44q\t動力降下\tどうりょくこうか\tn¦aviat¦power dive",
-    "0v450\t動力資源\tどうりょくしげん\tn¦¦energy resource¦source of energy",
-    "0v45a\t動力炉\tどうりょくろ\tn¦¦nuclear power reactor",
-    "0v45k\t動輪\tどうりん\tn¦¦driving wheel",
   ],
 };

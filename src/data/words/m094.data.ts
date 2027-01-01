@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 95 of 173, from "maxima". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 95 of 173, from "mauritian". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "mauritian\tペリシアーズグレゴリー",
+    "mauritiana\tぜにあおい|ゼニアオイ|こやすがい|コヤスガイ|はちじょうだからがい|はちじょうたからがい|ハチジョウダカラガイ|ハチジョウタカラガイ",
+    "mauritius\tモーリシャス|マウリチウス|ブラックバーレッドサージョンフィッシュ|ブラックバーレッドサージャンフィッシュ|ブラックバーレッド・サージョンフィッシュ|ブラックバーレッド・サージャンフィッシュ|ポートルイス|ポート・ルイス|モーリシャスきょうわこく|モーリシャスこうくう",
+    "maurya\tマウリヤちょう",
+    "mauser\tモーゼル|モーゼルれんぱつじゅう",
+    "mausoleum\tおたまや|みたまや|たまや|れいびょう|びょうどう|びょう|ごびょう|びょうう|びょうしょ|みささぎ|みはか|りょう|りょうぼ|ていびょう|ていりょう|そびょう|こうりょう|へいばよう",
+    "mauve\tモーブ",
+    "mauzac\tモーザック",
+    "mawashi\tまわし|くいさがる|しんすもう|まえみつ|よこみつ|かいなをかえす",
+    "mawashi place\tくいさがる",
+    "mawile\tクチート",
+    "max\tマックス|まめ|マメ|だいず|ダイズ|せいげんだか|マックスヘッドルーム|マッドマックス|いいださんぎょう",
+    "maxell\tマクセル",
+    "maxi\tマキシ|マキシシングル|マキシ・シングル",
+    "maxi skirt\tマキシ",
+    "maxilla\tじょうがくこつ",
+    "maxillaris\tプリステラ",
+    "maxillary\tがくどうみゃく|じょうがくぜんとつしょう|じょうがくどうえん",
+    "maxilliped\tがっきゃく",
+    "maxim\tマキシ|かくげん|マキシム|マクシム|こうり|かくりつ|おおばみぞほおずき|ほうげん|ほうかくげん|どんぞこ",
     "maxima\tザボン|ざぼん|ぶんたん|ぼんたん|ブンタン|ボンタン|ちょうがい|ばんぺいゆ|バンペイユ|せいようカボチャ|せいようかぼちゃ|しろちょうがい|シロチョウガイ|スウィーティー|スィーティー",
     "maximalist\tマキシマリスト",
     "maximin\tマクシミン|マキシミンルール|マキシミン・ルール|マックスミンルール",
@@ -436,7 +456,7 @@ export const PIECE: WordsPiece = {
     "meeting specifications\tごうかく",
     "meeting stadium\tたいじょう",
     "meeting two\tであいがしら",
-    "meeting up\tしゅうごう",
+    "meeting up\tしゅうごう|まちあわせ",
     "meeting view\tみあい",
     "meeting year\tのうかい",
     "meetings\tそうかいや|レンチャン|しゅうちゅうび|かしざしき",
@@ -739,30 +759,5 @@ export const PIECE: WordsPiece = {
     "memorial service\tいれいさい|えこう|くよう|ほうよう|つとめる|ほうじ|こころざす|とむらう|ほうえ",
     "memorial services\tふたなぬか|ふたなのか",
     "memories\tおもいで|おもひで|ふうか|おもいでばなし|ひたる|よびもどす|よびおこす|よみがえる|じゅっかい|おうじびょうぼう|おうじぼうぼう|かんじゅ|そうまとうのようにかけめぐる",
-    "memories alcohol\tひたる",
-    "memories etc\tよびもどす|じゅっかい",
-    "memorisation\tあんき|まるあんき",
-    "memorise\tおぼえる",
-    "memorised\tあんきもの",
-    "memorization\tあんき|きめい|しょうしゅう|まるあんき|まるおぼえ|あんきりょく",
-    "memorize\tおぼえる|そらんじる|おぼえこむ|そらんずる",
-    "memorized\tあんきもの",
-    "memorizing\tきしょう|あんぷ",
-    "memory\tきおく|おぼえ|メモリー|メモリ|みおぼえ|ものおぼえ|ちゅう|こころおぼえ|きおくりょく|オンメモリ|かいほう|なまなましい|よいん|ストア|ストアー|スワップ|リフレッシュ|ロム|おもいあたる|たどる",
-    "memory address\tばんち",
-    "memory card\tメモリーカード|メモリカード|メモリー・カード|メモリ・カード",
-    "memory dead\tしょうこう",
-    "memory description\tなまなましい",
-    "memory etc\tストア|ストアー",
-    "memory having\tみおぼえ",
-    "memory refresh\tリフレッシュ",
-    "memory swapping\tスワップ",
-    "memphis\tメンフィス",
-    "men\tおとこたち|しんしよう|だんしよう|おとこしゅう|おとこしゅ|おとこし|メン|ひとびと|だんじょ|なんにょ|しょうへい|ろうにゃくなんにょ|りょうゆう|だんじょどうけん|すいこでん|じゅうにんといろ|しむける|つかいこなす|じんちく|ヘアリキッド",
-    "men animals\tじんちく",
-    "men brothers\tすいこでん",
-    "men several\tじゅうにんといろ",
-    "men women\tだんじょ|なんにょ|ひとびと|ろうにゃくなんにょ|だんじょどうけん",
-    "men's\tおとこもち|メンズ|パンチパーマ|パンチ・パーマ|おとこぶろ|おとこべんじょ|こうた|おとこもの|しんしぐつ|ステテコ|すててこ|おとこおび|おにいけい|オニイけい|ベリーショート|ベリー・ショート|ダブレット|だんせいざっし|だんせいようパウダールーム|おとこことば",
   ],
 };

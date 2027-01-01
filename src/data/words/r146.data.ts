@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 147 of 320, from "じょうたい". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 147 of 320, from "じょうそうす". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "じょうそうすい\t上層水\t#1byju\t¦surface water (depth: 0-200 meters)",
+    "じょうそうど\t上層土\t#t0kq\t¦topsoil",
+    "じょうそうふう\t上層風\t#t0l0\t¦winds aloft",
+    "じょうそうぶ\t上層部\t#1kl0s\t¦top brass¦upper echelon¦higher-ups",
+    "じょうそうぶん\t上奏文\t#t0is\t¦report to the throne",
+    "じょうそうほうげん\t上層方言\t#1m05c\trare,ling¦acrolect",
+    "じょうそく\t上足\t#t0lk\t¦high retainer",
+    "じょうそん\t仍孫\t#17awk\t¦seventh-generation descendant¦great-great-great-great-great-grandchild",
+    "じょうぞう\t醸造\tsC~n19#t34y\t¦brewing",
+    "じょうぞうアルコール\t醸造アルコール\t#1okp7\t¦distilled alcohol (esp. that used in some sakes and liqueurs)¦brewer's alcohol¦jōzō alcohol",
+    "じょうぞうか\t醸造家\t#13gjq\t¦brewer",
+    "じょうぞうがく\t醸造学\t#t358\t¦zymurgy",
+    "じょうぞうぎょう\t醸造業\t#13gk0\t¦brewing industry",
+    "じょうぞうしゅ\t醸造酒\t#z22g\t¦brewage¦liquor",
+    "じょうぞうしょ\t醸造所\t#t35i\t¦brewery¦distillery",
+    "じょうぞうじょ\t醸造所\t#t35i\t¦brewery¦distillery",
+    "じょうぞうす\t醸造酢\t#14fau\t¦brewed vinegar",
+    "じょうぞうちょうみりょう\t醸造調味料\t#1ouir\t¦fermented seasoning (e.g. mirin, cooking sake, miso)",
+    "じょうぞく\t上蔟|上簇\ts#t178^01\t¦spinning of cocoons¦silkworm's last sleep¦transformation to the pupa stage",
+    "じょうた\t冗多\tn#t1xm\t¦superabundance",
     "じょうたい\t状態|情態\tC~ni01#t2uy^02\t¦state¦condition¦situation",
     "じょうたい\t上体\tC~n21#t0lu\t¦upper body",
     "じょうたい\t常態\t~m27#z21w\t¦normal state (condition)",
@@ -536,7 +556,7 @@ export const PIECE: WordsPiece = {
     "じょうろう\t上臈|上﨟\t#t16y^01\t¦court lady¦noblewoman",
     "じょうろう\t城楼\t#1j43s\t¦watchtower of a castle",
     "じょうろく\t丈六\t#1onff\t¦one jō and six shaku (4.85m)\t¦statue of Buddha measuring one jō and six shaku\t¦sitting cross-legged",
-    "じょうわ\t情話\t#11iqe\t¦conversing from the heart¦love story",
+    "じょうわ\t情話\t#11iqe\t¦conversing from the heart¦love story\t¦intimate conversation (between lovers)¦pillow talk",
     "じょうわ\t承和\t#18spi\t¦Jōwa era (834.1.3-848.6.13)¦Shōwa era",
     "じょうわ\t貞和\t#18tru\t¦Jōwa era (of the Northern Court) (1345.10.21-1350.2.27)¦Teiwa era",
     "じょうわん\t上腕\t#t164\t¦upper arm",
@@ -779,34 +799,14 @@ export const PIECE: WordsPiece = {
     "じょせいきん\t助成金\t#stl2\t¦subsidy¦grant-in-aid",
     "じょせいぐん\t女性軍\t#14fge\t¦women's team",
     "じょせいけい\t女性形\t#1owds\tgramm¦feminine form",
-    "じょせいけいさつかん\t女性警察官\t#1cm6o\t¦policewoman",
-    "じょせいけんお\t女性嫌悪\t#1binm\t¦misogyny",
-    "じょせいこうほ\t女性候補\t#16rho\t¦female candidate",
-    "じょせいご\t女性語\t#1a0tk\t¦female language¦feminine expression",
-    "じょせいさいし\t女性祭司\t#1jzbe\trare¦priestess",
-    "じょせいさべつ\t女性差別\t#su0w\t¦discrimination against women¦sexism",
-    "じょせいさんせいけん\t女性参政権\t#1a0ya\t¦women's suffrage",
-    "じょせいざいだん\t女性財団\t#371lj\torganization¦Women's Foundation",
-    "じょせいし\t女性史\t#1l4b8\t¦women's history¦history of women",
-    "じょせいし\t女性誌\t#1o5v4\t¦women's magazine",
-    "じょせいしゅうかんし\t女性週刊誌\t#1p60o\t¦women's weekly magazine",
-    "じょせいじつぎょうか\t女性実業家\t#1l1uc\t¦businesswoman",
-    "じょせいじょうい\t女性上位\t#1a0tu\t¦female dominance¦female supremacy",
-    "じょせいせい\t女性性\t#1nw0e\t¦femininity",
-    "じょせいせんようしゃ\t女性専用車\t#1ouhr\t¦women-only carriage (e.g. on a train)",
-    "じょせいせんようしゃりょう\t女性専用車両\t#1bsfk\t¦women-only carriage (e.g. on a train)",
-    "じょせいぞう\t女性像\t#su16\t¦female image",
-    "じょせいだんたい\t女性団体\t#1c2p0\t¦women's organization¦women's group¦women's movement",
-    "じょせいてき\t女性的\tnC~mi42#yi94\t¦feminine¦effeminate",
-    "じょせいてんのう\t女性天皇\t#19ore\t¦female emperor (of Japan)",
   ],
   senseTags: [
-    "74 74 74 74 3cw 74 74 3cw 3cw 3cw 3cw 3cw 3cw,3cw,7c 3cw 3cw 3cw 3cw cnk cxs,j9c 74,74,7c 74 75,74 74 3cw 74,3cw 3cw 3cw 3cw 3cw 74,74,7c 74 74,74,74,74 74,78 cnk 74 74 74 g cnk g 74 74 i cnk cnk 74 j5t 74 74 74 74 mbk 74 cxs,35t 74 74 74 3cw 74,74 3d0 3cw 3cw 74 75,75 74 75,75 74 3cw 3cw 74 3cw 3cw 3cw 74 3cw 74 3cw 3cw 3cw cu8 74 1 77 75 cu8 cxs,3cw 75,74 j5s 74,3cw 74 74,74,74 74 75 74 74 j5s 75,g 74 cu8 78 75 74,74 74 74 74 74 74 74 74 3cw 3cw 74 3cw 74 74 35t 74 74 74 74 74 3cw 74 74 74 35t 3cw,74 74,74",
-    "74 74 74 cxs 74 3cw 3cw 74 74 74 74 74 74,74 74 74 74 h 74 74 cnk cnk h cxt 74 74 74 74 74 74 74 74 74 cu8,74 74 1 74 j5s,3cw 74 74,74,3cw 74 h mbk 74 74 3cw 74 74 cxs,cy0 74 74 74 74 75,g 75 368 74 74 75 cnk cxs,74 74 74 74,74 74 74 74 75 74 cxs 74 78,3cw 3cw 74 74 3cx 74 74 74 74 3cw 74 j5s 3cw 1,74 cn4 j5s,1 74 74 3cw 74 74 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 74 75,75,75 1 mbk,j5s 74 74 3cw,3cw 74 74 74 g3k,cxs 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74",
-    "74 3cw j9d 74 74,74,74 75 3cx 74,74 74 74 3cw 3cw g00 74 74 74 74 3cw cu8 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74,3cw 74 3cw 74 3cw 3cw 74,3cw 74,74 74 3cw 74 3cw 74 74 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74 74 j5s 74 74 3cw 3cw 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 cu8 3cw 74 74 3cw 74 75 74 74 74 74 cxs 74,3cw 74 3cw 74 3cw 74 3cw 74 cxs 74 3cw 3cw 74 75 3cw 74 3cw 3cw 3cw 74 74 74 74 74 74 3cw 74 74,74 h 1 74 74 74 74 3cw",
-    "74 74 3cw 74 cu8,74 74 74 74 74 74 74 75 74 74 3cw 74 3cw 3cw 74 3cw 74 3cw 74 74 3cw,3cw 3cw 1 74 3cw 3cw 74 74 74,74 cxs 74 74 74 74 74 74 cxs 74 74 74 74,3cw 74 74 3cw 3cw 3cw 3cw 74 76,75 74,74 74 74 3cw 74 75,74 74 74 74 74 74 j5t 74 74,3cw 74 j5t 74 3cw j5t j5s,74 74 74 1 74 74 74 74 74 3cw 74 3cw 74 3cw 74 74 3cw 74 3cw 74 7d cxs 74 j5s j9c 3cw 74 74 74 74 cxs,cxs 74 74 74 74 3cw cxs 74 74,1,75 j5s 75 74 74 3cw 75 74 74 74 74 74 75 74 74 74 74 3cw",
-    "74 74 74 74,74 1,74 74 74 74 75,74 74 74 74 74 74 74,74,74 74 74 74 74 74 3cw 74 3cw 74 cnk cnk cnk j9c cu8 74 74 74,74,3cw,3cw 74 74 74 80 74 g 1 74 cu8 74 mbk,j5s 3cw 74 74 74 74 j5s cu8 74 74,74 74 74 74 74 74 74 le le cu8 74 j5s 74 74 74 74 74 74 j5s 74 74 cxs 74 74 74 74 74 74 74 1,74 3cw 3cw 3cw 74 75 74 74 j5s 74 74 74 74 74,7c 74 74 74 74 74 74 74 74 78,74 j9c 75 74 cnk cxs 74 78 74 74 cu8 74 74 3cx 74 3cw 74 3cw j9c 74 3cw 79 74 h 74 74",
-    "74 1 74 mbk 74 3cw 74 74 74 3cw mbk 3cw 74 74,80 3cw cu8 74,74 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 74,74 74 cxs 74 74 3cw 74 74 74 74 74 74,74 74 74 74 74,74 74 3cw 75 74 7c 3cw 74 74 74 74 74,74 3cw,3cw,3cw 74 74 74 74 78 3cw 1 74 j5s,3cw 3cw 74 3cw 3cw 3cw 7,7 75 75 74 74 74 1 74 74 74 2 74 74 74 74 iyo,iyo 74 3cw 3cx 3cw 3cw iyo,iyo cn4,cn4 iyo 75,3cx j5s 74 74 j9c 74 74 74 74 cu8 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74",
-    "74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 75 74 74 74 74 74 1 74",
+    "74 74 74 74 74 3cw 74 74 j5s 74 74 74 74 74 74 74 74 74 j9c 75 74 74 74 74 3cw 74 74 3cw 3cw 3cw 3cw 3cw 3cw,3cw,7c 3cw 3cw 3cw 3cw cnk cxs,j9c 74,74,7c 74 75,74 74 3cw 74,3cw 3cw 3cw 3cw 3cw 74,74,7c 74 74,74,74,74 74,78 cnk 74 74 74 g cnk g 74 74 i cnk cnk 74 j5t 74 74 74 74 mbk 74 cxs,35t 74 74 74 3cw 74,74 3d0 3cw 3cw 74 75,75 74 75,75 74 3cw 3cw 74 3cw 3cw 3cw 74 3cw 74 3cw 3cw 3cw cu8 74 1 77 75 cu8 cxs,3cw 75,74 j5s 74,3cw 74 74,74,74 74 75 74 74 j5s 75,g 74 cu8 78 75 74,74 74 74 74 74 74 74",
+    "74 3cw 3cw 74 3cw 74 74 35t 74 74 74 74 74 3cw 74 74 74 35t 3cw,74 74,74 74 74 74 cxs 74 3cw 3cw 74 74 74 74 74 74,74 74 74 74 h 74 74 cnk cnk h cxt 74 74 74 74 74 74 74 74 74 cu8,74 74 1 74 j5s,3cw 74 74,74,3cw 74 h mbk 74 74 3cw 74 74 cxs,cy0 74 74 74 74 75,g 75 368 74 74 75 cnk cxs,74 74 74 74,74 74 74 74 75 74 cxs 74 78,3cw 3cw 74 74 3cx 74 74 74 74 3cw 74 j5s 3cw 1,74 cn4 j5s,1 74 74 3cw 74 74 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 74 75,75,75 1 mbk,j5s 74",
+    "74 3cw,3cw 74 74 74 g3k,cxs 74 3cw 74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw j9d 74 74,74,74 75 3cx 74,74 74 74 3cw 3cw g00 74 74 74 74 3cw cu8 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74,3cw 74 3cw 74 3cw 3cw 74,3cw 74,74 74 3cw 74 3cw 74 74 74 74 74 74 3cw 3cw 3cw 3cw 74 74 74 74 j5s 74 74 3cw 3cw 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 74 cu8 3cw 74 74 3cw 74 75 74 74 74 74 cxs 74,3cw 74 3cw 74 3cw 74 3cw 74 cxs 74 3cw 3cw 74 75 3cw",
+    "74 3cw 3cw 3cw 74 74 74 74 74 74 3cw 74 74,74 h 1 74 74 74 74 3cw 74 74 3cw 74 cu8,74 74 74 74 74 74 74 75 74 74 3cw 74 3cw 3cw 74 3cw 74 3cw 74 74 3cw,3cw 3cw 1 74 3cw 3cw 74 74 74,74 cxs 74 74 74 74 74 74 cxs 74 74 74 74,3cw 74 74 3cw 3cw 3cw 3cw 74 76,75 74,74 74 74 3cw 74 75,74 74 74 74 74 74 j5t 74 74,3cw 74 j5t 74 3cw j5t j5s,74 74 74 1 74 74 74 74 74 3cw 74 3cw 74 3cw 74 74 3cw 74 3cw 74 7d cxs 74 j5s j9c 3cw 74 74 74 74 cxs,cxs 74 74 74 74 3cw",
+    "cxs 74 74,1,75 j5s 75 74 74 3cw 75 74 74 74 74 74 75 74 74 74 74 3cw 74 74 74 74,74 1,74 74 74 74 75,74 74 74 74 74 74 74,74,74 74,74 74 74 74 74 3cw 74 3cw 74 cnk cnk cnk j9c cu8 74 74 74,74,3cw,3cw 74 74 74 80 74 g 1 74 cu8 74 mbk,j5s 3cw 74 74 74 74 j5s cu8 74 74,74 74 74 74 74 74 74 le le cu8 74 j5s 74 74 74 74 74 74 j5s 74 74 cxs 74 74 74 74 74 74 74 1,74 3cw 3cw 3cw 74 75 74 74 j5s 74 74 74 74 74,7c 74 74 74 74 74 74 74 74 78,74 j9c 75 74 cnk cxs",
+    "74 78 74 74 cu8 74 74 3cx 74 3cw 74 3cw j9c 74 3cw 79 74 h 74 74 74 1 74 mbk 74 3cw 74 74 74 3cw mbk 3cw 74 74,80 3cw cu8 74,74 78 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1 74 74 74 74 74,74 74 cxs 74 74 3cw 74 74 74 74 74 74,74 74 74 74 74,74 74 3cw 75 74 7c 3cw 74 74 74 74 74,74 3cw,3cw,3cw 74 74 74 74 78 3cw 1 74 j5s,3cw 3cw 74 3cw 3cw 3cw 7,7 75 75 74 74 74 1 74 74 74 2 74 74 74 74 iyo,iyo 74 3cw 3cx 3cw 3cw iyo,iyo cn4,cn4 iyo 75,3cx j5s 74 74",
+    "j9c 74 74 74 74 cu8 74 74 74 74 74 3cw 74 74 74 3cw 74 74 74 74 74 3cw",
   ],
 };

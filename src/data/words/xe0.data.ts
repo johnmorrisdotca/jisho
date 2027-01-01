@@ -309,7 +309,7 @@ export const PIECE: WordsPiece = {
     "0t3bc\t植物人間\tしょくぶつにんげん\tn¦sens¦human vegetable (i.e. someone in a vegetative state)",
     "0t3h6\t職工\tしょっこう\tn¦sens¦factory worker¦工員\tn¦¦craftsman¦artisan¦職人",
     "0t3je\t色っぽい\tいろっぽい\tadj-i¦¦amorous¦sexy¦voluptuous¦erotic",
-    "0t3l2\t色気\tいろけ\tn¦¦colouring¦coloring¦shade of colour (color)¦色合い・1\tn¦¦sex appeal (esp. of women)¦sexiness¦sexual allure¦seductiveness\tn¦¦interest in the opposite sex¦sexual feelings¦sexual urge\tn¦¦charm¦elegance¦romance¦graciousness\tn¦¦feminine presence\tn¦¦desire¦interest¦ambition¦inclination",
+    "0t3l2\t色気\tいろけ\tn¦¦coloring¦shade of color¦色合い・1\tn¦¦sex appeal (esp. of women)¦sexiness¦sexual allure¦seductiveness\tn¦¦interest in the opposite sex¦sexual feelings¦sexual urge\tn¦¦charm¦elegance¦romance¦graciousness\tn¦¦feminine presence\tn¦¦desire¦interest¦ambition¦inclination",
     "0t3lc\t色狂い|色気違い|色きちがい~sK|色狂~sK\tいろきちがい|いろぐるい~~色狂い\tn¦sens¦erotomania¦sexual obsession\tn¦¦sexual maniac",
     "0t3oo\t色女\tいろおんな\tn¦¦good-looking woman\tn¦¦concubine",
     "0t3p8\t色情\tしきじょう\tn¦¦sexual passion¦lust",

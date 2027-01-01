@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 94 of 320, from "げーむじ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 94 of 320, from "げーむかう". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "ゲームカウント\t\t#mgz2\t¦game count",
+    "ゲームカセット\t\t#1j6gs\t¦game-cassette¦game cartridge",
+    "ゲームかんかく\tゲーム感覚\t#1ot9g\t¦thinking of (treating) something as though it were a game¦(with a) mindset as if one were playing a video game",
+    "ゲームカード\t\t#1phgs\tvidg¦game card\t¦prepaid IC cards used in pachinko parlors\t¦trading card game cards",
+    "ゲームき\tゲーム機\t#1g0nk\t¦game console¦games console¦video game console",
+    "ゲームき\tゲーム木\t#1n358\tcomp¦game tree (in combinatorial game theory)",
+    "ゲームきエミュレータ\tゲーム機エミュレータ\t#1g0nu\t¦game console emulator",
+    "ゲームキューブ\t\t#2zu80\tproduct¦(Nintendo) Gamecube",
+    "ゲームギア\t\t#2zu81\tproduct¦(Sega) Game Gear",
+    "ゲームぎょうかい\tゲーム業界\t#1mpgg\t¦game industry",
+    "ゲームクリア\t\t#1pbdg\tvidg¦completing a game¦beating a game",
+    "ゲームクリアー\t\t#1pbdg\tvidg¦completing a game¦beating a game",
+    "ゲームクリエイター\t\t#1pbdp\t¦game designer¦(video) game developer",
+    "ゲームクリエーター\t\t#1pbdp\t¦game designer¦(video) game developer",
+    "ゲームグラフィッカー\t\t#1p0v3\t¦video game artist",
+    "ゲームコントローラ\t\t#1pc2e\t¦game controller¦gaming controller",
+    "ゲームコントローラー\t\t#1pc2e\t¦game controller¦gaming controller",
+    "ゲームさ\tゲーム差\t#15bwg\tbaseb¦distance in the standings between two teams expressed as the difference in number of games won or lost",
+    "ゲームシステム\t\t#1p403\tvidg¦game mechanics",
+    "ゲームしょうがい\tゲーム障害\t#1oxin\t¦gaming disorder¦out-of-control obsession with gaming",
     "ゲームじっきょう\tゲーム実況\t#1pk3w\t¦video game commentary¦Let's Play",
     "ゲームスタート\t\t#1nhj0\t¦beginning of a game",
     "ゲームせい\tゲーム性\t#1onvt\t¦playability¦game-like quality",
@@ -457,7 +477,7 @@ export const PIECE: WordsPiece = {
     "こういち\t好位置\t#1kvl2\t¦good position¦favourable situation",
     "こういった\tこう言った\tCU~s#1b7om\tuk¦this sort of¦this type of",
     "こういっつい\t好一対\tn#13cdg\t¦well-matched",
-    "こういってん\t紅一点\t#13deo\t¦the lone woman (e.g. bright flower) in a group",
+    "こういってん\t紅一点\t#13deo\t¦only woman in a group of men\t¦sole standout in a group",
     "こういつ\t後逸\ts#yoji\tbaseb¦letting (a ball) pass¦missed catch",
     "こういてき\t好意的\tn#13cn6\t¦favorable¦favourable",
     "こういど\t高緯度\t~m47#12sbi\t¦high latitudes",
@@ -880,27 +900,14 @@ export const PIECE: WordsPiece = {
     "こうがい\t香害\t#1oquj\t¦upsetting others with one's odour (strong perfume, etc.)",
     "こうがい\t蝗害\t#1ouz4\t¦locust plague¦damage to crops by grasshoppers",
     "こうがい\t後害\t#1p3xo\trare¦future calamities",
-    "こうがいおん\t口蓋音\t#zyzq\tling¦palatal",
-    "こうがいか\t郊外化\ts#1oock\t¦suburbanization",
-    "こうがいか\t口蓋化\t#1opg7\tling¦palatalization",
-    "こうがいがくしゅう\t校外学習\t#1or0t\t¦field trip¦excursion¦off-campus learning activity",
-    "こうがいきょじゅうしゃ\t郊外居住者\t#1knla\t¦suburbanite¦suburban resident",
-    "こうがいぐる\t笄ぐる\t#1jjlu\t¦type of Japanese woman's hairstyle using a hairpin (Edo period)",
-    "こうがいけんこうひがいほしょうきょうかい\t公害健康被害補償協会\t#34wq0\torganization¦Pollution-related Health Damage Compensation Association",
-    "こうがいけんこうひがいほしょうほう\t公害健康被害補償法\t#1p4v5\tlaw¦Act on Compensation for Pollution-related Health Damage",
-    "こうがいけんこうひがいほしょうよぼうきょうかい\t公害健康被害補償予防協会\t#34wq1\torganization¦Pollution-Related Health Damage Compensation and Prevention Association",
-    "こうがいこつ\t口蓋骨\t#1a450\tanat¦palatine bone (of the skull)",
-    "こうがいざい\t公害罪\t#zy5g\t¦(act or crime of) pollution",
-    "こうがいすい\t口蓋垂\t#z5a0\t¦uvula",
-    "こうがいすいおん\t口蓋垂音\t#1m2im\tling¦uvular¦uvular consonant",
   ],
   senseTags: [
-    "74 74 74 74 74 74 74 74 74 7k 74 74 3cw 3cw 74 74 3cw 3cw 74 74 74 74 3cw 74 74 g3k 74 74 g3k 74 74 74 74 3cw 74 368 74 74 3cw,74,74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 g3k 74 g3k 1 74 74 74 74 74,74,74,74 74,74 74 74,74,74,7c 74,74,74,7c sg,sg,sg,sg 74 sg 74 sg sg 74 3cw sg,sg,sg 74 75,74 78 74 74,9 74 74 74 74 74 1 74 74 74 74 74 74 3cw 74 74 74,74 3cw 1 74 3cw 74,74,74 74 74 74 74 74 74 74 75 74 74 3cw 3cw 74 74 cu8,74 3cw 3cw 74 74 74 74 74 3cw 74",
-    "74 74 74 3cw 74 74 74 74,78 3cw ftc 3cw 74 74 74 74 74 74 3cw 74 74 74 3cw 74 3cw 74 75,3cw 74 74 1,1,1,1 74 74 74 1 g cn4 74 74 74 74 74 74 cug 74 74 74 74 75,79 74 74,74 75,74 3cw iys 74 74,74 cnk 3cw cqo 3cw cqs 74 74 80 74 74 74 1 cn4 3cw iyo 74 cn4 74 74 cu8 74 j28 74 7c cn4 74 74 74 74 74 74 74 74 74 74 74 74 74 cn4 74 7c 74 74,74 2 cnk g g 74 74,74 74 3cw 74 iyo i 74 74 7k 7k g 74 74 74 74 7k 7k g 74 g g 74 cug cug cug 74",
-    "74 74 74 7c 74 7k 74 3cw 3cw 74 3cw 74 cqs 74 75 74 74 cn4 74 74 74 74 74 iyo 74 74 74 74 74 74 74 74 74 cu8 cnk 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74,74,3cw 74,74 cu8 2,2,g iyo,iyo 74 74 74 74 3cw,3cw 74,74 74 74 74 74,3cw,3cw,78 iyo 74,74,sg,sg 3cw,3cw 3cw 74 sg 74 sg 3cw 74,sg 78,78 74 3cw 78,74 3d1 78 74,74 74 74,74,74,74 74 74,74 74 sg 74,74,74 74 74 74 74 74,74,74 3cw 74,74 74,74 74 74 74,74 3cw 1 3cw 74 74 75 3cw cxs 74 74 74 74 74 74 74 74 74 1 74 74 3cw 3cw 74 3cw",
-    "74 3cw 3cw 74 74,74 j5s 3cw 74 74 cuc 74 74 74 3cw 74 74 74 74 74 74,74 74 74,74 75,75 74 74 74 74 cu8,78 74 cu8 3cw 78 74 1 74 74 74 74 74,74 1 3cw 74 74 74 3cw 3cw 3cw 3cw 74 74 75 74 74 74 3cw 3cw 3cw 74 74 74 74 74 g 75 74 mbk 1 74 3cw 3cw 3dc 3cw 74 cnk,cnk 74 74 74 74 j5s 74 78 74 74 74 74 74 74 74 3cw 3cw g 74 74 74 3cw 78 1 74 74 74 74 74 74 3cw 3cw 74 74 75 74 74 78 j5s 3cw 74 74 h 74 3cw 75 75 74 74,3cw 3cw 74 74 74 74 74",
-    "74 74 74 75 j9c 74 74 74 3cw 74 74 74 74 74 74 74 74 74,74 74 74 cnk j5s 74 74 74 j5s,mbk j9c j9c j5s 74 74 j5s 3cw 75 74,3cw 75 74 74,74 cu8 74 3cw 3cw 74 74 74 74 3cw 74 3cw 74 74 74 74 1 74 74 74 74 74 74 3cw 74,74 h 74 74 74 74 74 75 74 3cw 3cw 74 74 3cw 74 74 74 74 74 3cw 75 74 74 74 74 74 3cw 75,74 75 74 74,74 74 75 cxs,cxs cxs,cxs,g3k 3cw 74,7g 74,74,74 74 74 74 cu8 3cw cxs cxs 74 74 cu8 74 74 74,74 74 84 j5s cxs j5s 74 74 j9d 74 74 cu8 cxs 74 78 74 3cw",
-    "3cw 3cw 3cw 3cw 3cw 3cw 74 74 74,74 74 74 74 3cw 74 75 74 74 g 74 3cw 74 3cw 74 74 74 j5s,j60 74 74 74 74 74 3cx h 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 3cw 74 74 74 74 74 75 cnk 3cw 74 74 74 74 74 74 74 j9c 75 74 75 74 3cw 75 74 74 3cx 77 78 cuc 74 cnk 3cw 3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 74 74 cnk 74 74 75 3cw 74 1 74,74 3cw 74 75 75 75 74 75 1 75 74 g 74 74 75 74 3cw g 74 74",
-    "74 74 74 74 3cw 3cw 74 74 3cw 74 cnk j5s 74 74 74 cxs 74 cxt 3cw 74 74 75 74 74 j5s 3cw,3cw cu8 74 74 j5s 74 74 74 3cw 74 74 1 74 35t 74 3cw 3cw 3cw 74 74 74 74,74 74 3cw cu8 3cw 74 3cw 3cw 3cw 74 74,74 74 74 3cw 74 cu8 74,7c 74 3cw 74 75,75 74 74 74 74,74 74 3cw 74 3cw 3cw 3cw 74 74 3cw 74 74 74 75 74 78 cnk 74 74 75 j5s 3cw 74 74 j9c 74 74 74 74 74 74 74 74 3cw cu8 3cw 74 74 74 74 3cw 74 3cw 74 74 3cw",
+    "74 74 74 3cw,74,74 74 3cw 74 74 74 74 3cw 3cw 74 74 74 74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 74 7k 74 74 3cw 3cw 74 74 3cw 3cw 74 74 74 74 3cw 74 74 g3k 74 74 g3k 74 74 74 74 3cw 74 368 74 74 3cw,74,74 3cw 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 g3k 74 g3k 1 74 74 74 74 74,74,74,74 74,74 74 74,74,74,7c 74,74,74,7c sg,sg,sg,sg 74 sg 74 sg sg 74 3cw sg,sg,sg 74 75,74 78 74 74,9 74 74 74 74 74 1 74 74 74 74 74 74 3cw 74 74 74,74 3cw 1 74 3cw 74,74,74 74 74 74 74",
+    "74 74 74 75 74 74 3cw 3cw 74 74 cu8,74 3cw 3cw 74 74 74 74 74 3cw 74 74 74 74 3cw 74 74 74 74,78 3cw ftc 3cw 74 74 74 74 74 74 3cw 74 74 74 3cw 74 3cw 74 75,3cw 74 74 1,1,1,1 74 74 74 1 g cn4 74 74 74 74 74 74 cug 74 74 74 74 75,79 74 74,74 75,74 3cw iys 74 74,74 cnk 3cw cqo 3cw cqs 74 74 80 74 74 74 1 cn4 3cw iyo 74 cn4 74 74 cu8 74 j28 74 7c cn4 74 74 74 74 74 74 74 74 74 74 74 74 74 cn4 74 7c 74 74,74 2 cnk g g 74 74,74 74 3cw 74 iyo i",
+    "74 74 7k 7k g 74 74 74 74 7k 7k g 74 g g 74 cug cug cug 74 74 74 74 7c 74 7k 74 3cw 3cw 74 3cw 74 cqs 74 75 74 74 cn4 74 74 74 74 74 iyo 74 74 74 74 74 74 74 74 74 cu8 cnk 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74,74,3cw 74,74 cu8 2,2,g iyo,iyo 74 74 74 74 3cw,3cw 74,74 74 74 74 74,3cw,3cw,78 iyo 74,74,sg,sg 3cw,3cw 3cw 74 sg 74 sg 3cw 74,sg 78,78 74 3cw 78,74 3d1 78 74,74 74 74,74,74,74 74 74,74 74 sg 74,74,74 74 74 74 74 74,74,74 3cw 74,74 74,74 74 74 74,74 3cw 1 3cw 74",
+    "74 75 3cw cxs 74 74 74 74 74 74 74 74 74 1 74 74 3cw 3cw 74 3cw 74 3cw 3cw 74 74,74 j5s 3cw 74 74 cuc 74 74 74 3cw 74 74 74 74 74 74,74 74 74,74 75,75 74 74 74 74 cu8,78 74 cu8 3cw 78 74 1 74 74 74 74 74,74 1 3cw 74 74 74 3cw 3cw 3cw 3cw 74 74 75 74 74 74 3cw 3cw 3cw 74 74 74 74 74 g 75 74,74 mbk 1 74 3cw 3cw 3dc 3cw 74 cnk,cnk 74 74 74 74 j5s 74 78 74 74 74 74 74 74 74 3cw 3cw g 74 74 74 3cw 78 1 74 74 74 74 74 74 3cw 3cw 74 74 75",
+    "74 74 78 j5s 3cw 74 74 h 74 3cw 75 75 74 74,3cw 3cw 74 74 74 74 74 74 74 74 75 j9c 74 74 74 3cw 74 74 74 74 74 74 74 74 74,74 74 74 cnk j5s 74 74 74 j5s,mbk j9c j9c j5s 74 74 j5s 3cw 75 74,3cw 75 74 74,74 cu8 74 3cw 3cw 74 74 74 74 3cw 74 3cw 74 74 74 74 1 74 74 74 74 74 74 3cw 74,74 h 74 74 74 74 74 75 74 3cw 3cw 74 74 3cw 74 74 74 74 74 3cw 75 74 74 74 74 74 3cw 75,74 75 74 74,74 74 75 cxs,cxs cxs,cxs,g3k 3cw 74,7g 74,74,74 74 74 74 cu8 3cw cxs cxs 74 74",
+    "cu8 74 74 74,74 74 84 j5s cxs j5s 74 74 j9d 74 74 cu8 cxs 74 78 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 74,74 74 74 74 3cw 74 75 74 74 g 74 3cw 74 3cw 74 74 74 j5s,j60 74 74 74 74 74 3cx h 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw 3cw 3cw 3cw 3cw 74 74 3cw 74 74 74 74 74 75 cnk 3cw 74 74 74 74 74 74 74 j9c 75 74 75 74 3cw 75 74 74 3cx 77 78 cuc 74 cnk 3cw 3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 74 74 cnk 74 74 75 3cw 74 1",
+    "74,74 3cw 74 75 75 75 74 75 1 75 74 g 74 74 75 74 3cw g 74 74 74 74 74 74 3cw 3cw 74 74 3cw 74 cnk j5s 74 74 74 cxs 74 cxt 3cw 74 74 75 74 74 j5s 3cw,3cw cu8 74 74 j5s 74 74 74 3cw 74 74 1 74 35t 74 3cw 3cw 3cw 74 74 74 74,74 74 3cw cu8 3cw 74 3cw 3cw 3cw 74 74,74 74 74 3cw 74 cu8 74,7c 74 3cw 74 75,75 74 74 74 74,74 74 3cw 74 3cw 3cw 3cw 74 74 3cw 74 74 74 75 74 78 cnk 74 74 75 j5s 3cw 74 74 j9c 74 74 74 74 74 74 74 74",
   ],
 };

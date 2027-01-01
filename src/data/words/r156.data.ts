@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 157 of 320, from "せいきろん". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 157 of 320, from "せいきょうい". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "せいきょういく\t性教育\tC~n17#th7c\t¦sex education",
+    "せいきょういっち\t政教一致\t#1175g\tyoji¦unity of church and state",
+    "せいきょういん\t正教員\t#tigc\t¦regular teacher¦licensed teacher",
+    "せいきょうかい\t正教会\t#tigm\t¦Eastern Orthodox Church¦Orthodox Church",
+    "せいきょうし\t正教師\t#tigw\t¦ordained minister¦regular teacher",
+    "せいきょうじゅ\t正教授\t#14gdq\t¦full professor",
+    "せいきょうと\t清教徒\t#z9ro\t¦Puritan",
+    "せいきょうとかくめい\t清教徒革命\t#11it6\thist¦Puritan Revolution",
+    "せいきょうぶんり\t政教分離\t#thnq\tyoji¦separation of church and state",
+    "せいきょえんすいずほう\t正距円錐図法\t#1p61m\t¦equidistant conical projection",
+    "せいきょく\t政局\tC~ni03#tho0\t¦political situation",
+    "せいきょく\t世局\t#tg6y\t¦world developments",
+    "せいきょく\t正極\t#195gy\t¦cathode¦positive pole¦positive electrode",
+    "せいきょく\t成極\t#1p7de\tphysics¦(electric) polarization",
+    "せいきょくざい\t正極材\t#1p1k8\telectr¦positive electrode material",
+    "せいきょくせい\t正極性\t#195g4\t¦positive polarity¦straight polarity",
+    "せいきょずほう\t正距図法\t#1p61n\t¦equidistant projection",
+    "せいきょほういずほう\t正距方位図法\t#1p61l\t¦azimuthal equidistant projection",
+    "せいきろうどうしゃ\t正規労働者\t#1g0p8\t¦fulltime worker¦permanent worker",
     "せいきろん\t生気論\t#1onnr\tphil,biol¦vitalism",
     "せいきん\t精勤\ts#z9qa\t¦diligence¦good attendance",
     "せいきん\t生擒|生禽\ts#1a1wq^01\trare¦capturing something alive",
@@ -588,6 +607,7 @@ export const PIECE: WordsPiece = {
     "せいしん\t静振\t#1mvjc\t¦seiche",
     "せいしん\t星震\t#1ove1\tastron¦stellar oscillation¦starquake",
     "せいしん\t聖心\t#1pa39\tChristn¦Sacred Heart",
+    "せいしん\t清真\t#1plh2\tpoet¦purity¦innocence¦honesty",
     "せいしん\t盛進\t#38mfd\tcompany¦Seishin",
     "せいしんあんていざい\t精神安定剤\t~m41#11j7m\t¦tranquilizer¦tranquiliser",
     "せいしんあんていやく\t精神安定薬\t#1o6zy\t¦tranquilizer",
@@ -821,35 +841,14 @@ export const PIECE: WordsPiece = {
     "せいじゃ\t正邪\t#tirg\t¦right and wrong¦right or wrong",
     "せいじゃ\t盛者\t#znma\t¦prosperous person¦powerful person",
     "せいじゃきょくちょく\t正邪曲直\t#17wau\tyoji¦right and wrong¦right or wrong",
-    "せいじゃく\t静寂\tnC~mi27#tmae\t¦silence¦stillness¦quietness",
-    "せいじゃくしゅぎ\t静寂主義\t#1ked2\t¦quietism",
-    "せいじゃぜんあく\t正邪善悪\t#17wb4\t¦right and wrong¦right or wrong",
-    "せいじゃひっすい\t盛者必衰\t#xvtw\tyoji,Buddh¦even the prosperous inevitably decay¦sic transit gloria mundi¦all that's fair must fade",
-    "せいじゅ\t聖寿\t#12lh4\t¦age or life of the emperor",
-    "せいじゅ\t星寿\t#1i7ou\t¦90th birthday",
-    "せいじゅ\t聖樹\t#1l9ww\t¦holy tree¦sacred tree\t¦Christmas tree",
-    "せいじゅう\t西戎\t#17hau\thist¦Xirong¦Rong",
-    "せいじゅう\t聖獣\t#17pd4\t¦sacred beast",
-    "せいじゅう\t成獣\t#1p1dp\t¦adult animal",
-    "せいじゅうかこう\t正獣下綱\t#1lsv4\t¦Eutheria (mammalian infraclass)",
-    "せいじゅうにめんたい\t正十二面体\t#1ong0\tmath¦regular dodecahedron",
-    "せいじゅく\t成熟\tsC~ni13#thiq\t¦maturity¦ripeness",
-    "せいじゅくき\t成熟期\t#11tcw\t¦period of maturity¦adolescence¦puberty",
-    "せいじゅくど\t成熟度\t#19rik\t¦(degree of) maturity",
-    "せいじゅくぶんれつ\t成熟分裂\t#1by4u\trare¦meiosis",
-    "せいじゅん\t清純\tn~m45#tjg6\t¦purity¦innocence",
-    "せいじゅん\t正閏\t#ti8u\t¦normal and leap (years)\t¦legitimate and illegitimate dynasties",
-    "せいじゅん\t正準\t#1p8ba\t¦canonical",
-    "せいじゅんけいしき\t正準形式\t#1fkfy\tcomp¦canonical format",
-    "せいじゅんこうかんかんけい\t正準交換関係\t#1p8b9\tphysics¦canonical commutation relation (quantum mechanics)¦CCR",
   ],
   senseTags: [
-    "3cw cxs cu8 74 74 74 74 74 3cw 74 74,74 74 74 74 3cw 74 74 74 g 7k 1 74 j5s,j5s 74 74,74 3cw 3cw 3cw 74 74,74 74 74 cxs 74 3cw 74 3cw 74 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 74 h 3cw 74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 3cw 3cw 3cw 74,74 74,74 74 74 74 74 cxs 74 cxs 74 3cw 74,3cw 74 74 j5t,j5t j5s,j5s,3cw 74 74 74 74 74,74,3cw 74,74 74,74 74 74 74 74 74,7c 74,74 74 74 74 74 74 74 74 74 74 74 74 cnk 75,75 74 74 74 74 74 cu8 74 74 74 74",
-    "3cw 74 74 74 h 74 74 74 74 3cw 74 74 74 74 74 74 cnk 74 j5s 3cw cxs 1 74 78 74 74 74 74 75 74 74 74 3cw 74 74 74 74 74 74 1 3cw 3cw 3cw 74 3cw 3cw 74 74,74 cxs,cxs j9c 74 75 74 74 75 74 74 3cw 78,74 74,cn4 cu8 3cw 74 74 74 74 cxs 74 74 74 74 74 3cw 74 3cw 3cw 74 74 3cw 74 7k 7k 3cw 74,74 74 75 74 74 cnk cnk 74 74 3cw 74 cnk cnk 74 74 74 74 74 74 74 74 74 74 74 74 cnk cnk cnk 74 74 74 76 74,74 74 74 74 74 74 cxt 3cw 3cw 74 cu8 74 74",
-    "74 cxs j5s 74 j5s 74,74 75 74,74 74,74 74 3cw 3cw cnk 74 j5s,j5s j5s,j5s 74 3cw 74 74 74 1 74 74 74 3cw 74 75 74 74 74 74 74,74 74 74 74 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 j5s 74 cu8 j5s 74 74 74 j5s j5s,j5s,j5s j5s 74 74 75 74 3cw 74 j5s 3cw 74 74 3cw 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw,3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 1,1 74 74 74 74 74 74 74 74 74 74 74 74",
-    "74 74 74 74 74 74 74 74 74 74 74,74 cxs cxs 74 j9c j9c 74 74 74 74 74 74 74 74 3cw 74,74 74 3cw 74 74 74 74 74 74 74 74 cxs 74 74 74 j5s j5s,j5s,3cw 74 74,3cw 74 74 74 74 j9c 74 74 74 cu8 74 cu8 3cw 74 3cw 3cw g 3cw 74 74 3cw 74 74 74 74 74 74 74 75 3cw,3cw 74 j5s 74 cxs 74 7k 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw 74 74 74,74 74,74,74 74 3cw 3cw 74 7k 74 75 3cw 3cw 74 74 cxs 74 cu8 74 3cw 74 74 74 3cw 74 75 75 3cw,3d0,3cw 2,g 75 74 74 74 74 74 74 74",
-    "3cw j5s 74 74 74 74 74 j5s 74 cu8 74 74 74 74 74 3cw 74 74,3cw 74 3cw 74 74 3cw 74 74 74 74 cxt 75 74 3cw 74,74 74,3cw 74 74 j5s j5s 3cw 3cw 3cw 3cw 74 3cw 74 74 74 74 74 74 74 74 3cw 74 1 74 74 74,74,74 75 74 74 74 74 cu8 cxs 74 3cw 3cw 74 74 75 74 74 74 74 74 g 75 75 74 74 3cw 74 74 74 74 74 74 74 j5s 74 74 74 78 3cw 74 74 74 3cw 75 75 3cw 74 74 cu8 74 74 74 74 74 74 1 3cw 3cw 74 74 74 74 74 3cw 74 77 74 74 74 3cw 74 3cw 1",
-    "74 74 74 74 74 74 74 74 74 78 78 75 74 74 74 74 78 3cw 74 74 3cx 3cw 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 3cw 74 3cx 74 3cw 74 74 74 74 74 74 74 74 74,74,3cw 74 cu8 74 74 75 1 74 74 74 74 74 74 74 74 74 74 74 74 7k 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 75 74 74 74 74 cu8 1,2 74 74 74 74 74 74 74 74 74 74 74 75 74",
-    "74 1,1,1 74 74 74 74 74 74 74 74 74 74 74 h 74 74 74 74 3cw 74 74 7k 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 75 74 74 368 74 74 74,74 3cw 74 74 74 3cw cxs 74 74 74 75 74,74 1 3cw 3cw",
+    "74 74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 3cw 74 74 74 74 3cw cxs cu8 74 74 74 74 74 3cw 74 74,74 74 74 74 3cw 74 74 74 g 7k 1 74 j5s,j5s 74 74,74 3cw 3cw 3cw 74 74,74 74 74 cxs 74 3cw 74 3cw 74 3cw 3cw 3cw 3cw 74 3cw 3cw 3cw 74 3cw 3cw 74 74 3cw 3cw 3cw 74 3cw 3cw 3cw 3cw 3cw 3cw 74 h 3cw 74 3cw 3cw 3cw 3cw 3cw 74 74 3cw 3cw 3cw 3cw 74,74 74,74 74 74 74 74 cxs 74 cxs 74 3cw 74,3cw 74 74 j5t,j5t j5s,j5s,3cw 74 74 74 74 74,74,3cw 74,74 74,74 74 74 74 74 74,7c 74,74 74 74 74 74",
+    "74 74 74 74 74 74 74 cnk 75,75 74 74 74 74 74 cu8 74 74 74 74 3cw 74 74 74 h 74 74 74 74 3cw 74 74 74 74 74 74 cnk 74 j5s 3cw cxs 1 74 78 74 74 74 74 75 74 74 74 3cw 74 74 74 74 74 74 1 3cw 3cw 3cw 74 3cw 3cw 74 74,74 cxs,cxs j9c 74 75 74 74 75 74 74 3cw 78,74 74,cn4 cu8 3cw 74 74 74 74 cxs 74 74 74 74 74 3cw 74 3cw 3cw 74 74 3cw 74 7k 7k 3cw 74,74 74 75 74 74 cnk cnk 74 74 3cw 74 cnk cnk 74 74 74 74 74 74 74 74 74 74 74 74 cnk",
+    "cnk cnk 74 74 74 76 74,74 74 74 74 74 74 cxt 3cw 3cw 74 cu8 74 74 74 cxs j5s 74 j5s 74,74 75 74,74 74,74 74 3cw 3cw cnk 74 j5s,j5s j5s,j5s 74 3cw 74 74 74 1 74 74 74 3cw 74 75 74 74 74 74 74,74 74 74 74 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 j5s 74 cu8 j5s 74 74 74 j5s j5s,j5s,j5s j5s 74 74 75 74 3cw 74 j5s 3cw 74 74 3cw 3cw 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw,3cw 74 74 74 74 74 74 74 74 74 74 74 74",
+    "74 74 74 74 74 74 1,1 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74,74 cxs cxs 74 j9c j9c 74 74 74 74 74 74 74 74 3cw 74,74 74 3cw 74 74 74 74 74 74 74 74 cxs 74 74 74 j5s j5s,j5s,3cw 74 74,3cw 74 74 74 74 j9c 74 74 74 cu8 74 cu8 3cw 74 3cw 3cw g 3cw 74 74 3cw 74 74 74 74 74 74 74 75 3cw,3cw 74 j5s 74 cxs 74 7k 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw 74 74 74,74 74,74,74 74 3cw 3cw 74 7k 74 75 3cw 3cw 74 74 cxs 74 cu8",
+    "74 3cw 74 74 74 3cw 74 75 75 3cw,3d0,3cw 2,g 75 74 74 74 74 74 74 74 3cw j5s 74 74 74 74 74 j5s 74 cu8 74 74 74 74 74 3cw 74 74,3cw 74 3cw 74 74 3cw 74 74 74 74 cxt 75 74 3cw 74,74 74,3cw 74 74 j5s j5s 3cw 3cw 3cw 3cw 74 3cw 74 74 74 74 74 74 74 74 3cw 74 1 74 74 74,74,74 75 74 74 74 74 cu8 cxs 74 3cw 3cw 74 74 74 75 74 74 74 74 74 g 75 75 74 74 3cw 74 74 74 74 74 74 74 j5s 74 74 74 78 3cw 74 74 74 3cw 75 75 3cw 74 74 cu8 74 74 74 74",
+    "74 74 1 3cw 3cw 74 74 74 74 74 3cw 74 77 74 74 74 3cw 74 3cw 1 74 74 74 74 74 74 74 74 74 78 78 75 74 74 74 74 78 3cw 74 74 3cx 3cw 3cw 74 74 74 74 74 74 74 74 74 74 3cw 74 74 3cw 3cw 74 3cx 74 3cw 74 74 74 74 74 74 74 74 74,74,3cw 74 cu8 74 74 75 1 74 74 74 74 74 74 74 74 74 74 74 74 7k 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74",
+    "75 74 74 74 74 cu8 1,2 74 74 74 74 74 74 74 74 74 74 74 75 74 74 1,1,1 74 74 74 74 74 74 74 74 74 74 74 h 74 74 74 74 3cw 74 74 7k 74 74 74 74,74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74",
   ],
 };

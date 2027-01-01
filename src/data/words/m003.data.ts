@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 4 of 173, from "acanthit". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 4 of 173, from "acala ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "acala wisdom\tふどう",
+    "acala's\tてんちげん",
+    "acanthamoeba\tアカントアメーバ",
+    "acanthaster\tおにひとで|オニヒトデ",
+    "acanthias\tあぶらつのざめ|アブラツノザメ|あぶらざめ|アブラザメ",
     "acanthite\tしんぎんこう",
     "acanthocephala\tこうとうどうぶつもん|こうとうちゅう",
     "acanthocephalans\tこうとうちゅうるい",
@@ -87,10 +92,11 @@ export const PIECE: WordsPiece = {
     "accepting pleasure\tかのう",
     "acceptor\tじゅだくがわ|アクセプター|アクセプタ|でんしじゅようたい",
     "accepts\tユーロバンク|ほけんい|ぐけい",
-    "access\tアクセス|さんにゅう|もんこ|さんしょうアクセス|かいほう|たんまつ|あしば|くるまどめ|こばむ|きやすい|アクセスタイム|アクセス・タイム|キャプテンシステム|キャプテン・システム|しゅっそ|かいか|しんにゅうろ|こうつうのべん|クロスランゲージじょうほうアクセス|ハートビルほう",
+    "access\tアクセス|さんにゅう|もんこ|さんしょうアクセス|かいほう|たんまつ|あしば|さんばし|さんきょう|くるまどめ|こばむ|きやすい|アクセスタイム|アクセス・タイム|キャプテンシステム|キャプテン・システム|しゅっそ|かいか|しんにゅうろ|こうつうのべん",
     "access device\tたんまつ",
     "access place\tアクセス",
     "access profession\tもんこ",
+    "access ramp\tさんばし|さんきょう",
     "access road\tあしば",
     "access website\tアクセス",
     "accesses\tアクセスすう",
@@ -374,7 +380,7 @@ export const PIECE: WordsPiece = {
     "acqua\tアクアパッツァ|アクアパッツア|アクア・パッツァ|アクア・パッツア|アックアパッツァ",
     "acquaint\tアクウェイント|アクエイント",
     "acquaintance\tしりあい|ちかづき|めんしき|かおみしり|かおなじみ|ちき|まじわり|ちじん|ごぞんじ|こうゆう|こじん|しりあう|はじめまして|おなじみ|きゅうち|いちめんしき|こきゅう|こうさいはんい|そうしき|はんめんしき",
-    "acquaintances\tしんせきちき|ちきほうゆう",
+    "acquaintances\tしんせきちき|ちきほうゆう|サシオフ",
     "acquaintanceship\tしき",
     "acquainted\tしる|ぞんじる|くわしい|せいつう|ちかづく|なじみぶかい|こんいになる|ボンナカ|ぼんなか",
     "acquiesce\tアクイエス|アクウィエス",
@@ -611,14 +617,5 @@ export const PIECE: WordsPiece = {
     "actual location\tげんち",
     "actual measurements\tじっそく",
     "actual number\tじっすう",
-    "actual opposed\tけんざい",
-    "actual place\tげんち",
-    "actual practice\tじっち",
-    "actual profit\tじつえき|じつり",
-    "actual results\tじっせき",
-    "actual scene\tじっきょう",
-    "actual site\tじっち",
-    "actual situation\tじょう",
-    "actual size\tじつぶつだい|げんすん",
   ],
 };

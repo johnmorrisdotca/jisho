@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 43 of 220, from "0vc7k". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 43 of 220, from "0vc1g". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,25 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0vc1g\t二者選一\tにしゃせんいつ\tn¦yoji¦choosing between two things¦two choices¦二者択一",
+    "0vc20\t二者択一\tにしゃたくいつ\tn,adj-no¦yoji¦choosing between two things¦two choices",
+    "0vc2a\t二手|ふた手\tふたて\tn,adj-no¦¦two groups¦two bands",
+    "0vc2k\t二種\tにしゅ\tn¦¦two kinds\tn¦¦second-class (e.g. mail)",
+    "0vc2u\t二週間|２週間\tにしゅうかん\tn¦¦two weeks¦fortnight",
+    "0vc34\t２０|二十|廿|弐拾|二〇|卄\tにじゅう|はた~ok~二十\tnum¦¦twenty¦20",
+    "0vc3e\t二十四時間制\tにじゅうよじかんせい\tn¦¦around-the-clock system",
+    "0vc3o\t二十四節気|２４節気~sK\tにじゅうしせっき\tn¦¦24 solar stems (terms used to denote the changing of the seasons)¦24 divisions of the Chinese solar year",
+    "0vc3y\t二十重\tはたえ\tn¦¦many-fold",
+    "0vc48\t二十世紀|２０世紀\tにじっせいき|にじゅっせいき\tn¦¦twentieth century\tn¦¦Nijisseiki pear (variety of nashi)¦Nijusseiki pear¦梨",
+    "0vc4i\t２０代|二十代\tにじゅうだい\tn¦¦(one's) 20s¦twenties",
+    "0vc4s\t二十日鼠|廿日鼠~oK\tはつかねずみ|ハツカネズミ~~~!\tn¦uk¦house mouse (Mus musculus)",
+    "0vc52\t二十日大根|廿日大根\tはつかだいこん|ハツカダイコン~~~!\tn¦uk¦radish (Raphanus sativus var. sativus)",
+    "0vc5c\t二重|２重\tにじゅう|ふたえ\tn,adj-no¦¦double¦two-fold¦two layers¦duplex\tpref¦¦diplo-¦dipl-\tn¦abbr¦double-edged eyelid¦double eyelid¦creased eyelid¦ふたえ¦二重まぶた・ふたえまぶた",
+    "0vc5w\t二重外交\tにじゅうがいこう\tn¦¦dual diplomacy",
+    "0vc66\t二重顎|二重あご\tにじゅうあご|ふたえあご\tn¦¦double chin",
+    "0vc6g\t二重釜\tにじゅうがま\tn¦¦jacketed kettle¦double boiler",
+    "0vc70\t二重結婚\tにじゅうけっこん\tn¦¦bigamy",
+    "0vc7a\t二重国籍\tにじゅうこくせき\tn¦¦dual nationality¦dual citizenship",
     "0vc7k\t二重撮影\tにじゅうさつえい\tn¦¦double exposure",
     "0vc7u\t二重写し\tにじゅううつし\tn¦¦double exposure",
     "0vc84\t二重唱\tにじゅうしょう\tn¦¦vocal duet",
@@ -293,7 +312,7 @@ export const PIECE: WordsPiece = {
     "0veiw\t乳児脚気\tにゅうじかっけ\tn¦¦infantile beriberi",
     "0vej6\t乳児死亡率\tにゅうじしぼうりつ\tn¦¦infant mortality",
     "0vejg\t乳臭\tにゅうしゅう\tn¦¦boyishness¦inexperience",
-    "0vejq\t乳臭い\tちちくさい\tadj-i¦id¦green¦wet behind the ears¦immature¦smelling of milk",
+    "0vejq\t乳臭い\tちちくさい\tadj-i¦¦smelling of milk\tadj-i¦id¦green¦wet behind the ears¦immature",
     "0vek0\t乳臭児\tにゅうしゅうじ\tn¦¦greenhorn¦fledgling",
     "0veka\t乳汁\tにゅうじゅう|ちしる|ちちしる\tn¦¦milk (of a mammal)¦乳・1\tn¦¦latex (milky fluid found in plants)¦ちちしる¦乳液・1",
     "0vekk\t乳状\tにゅうじょう\tadj-no,n¦¦milky¦emulsified",
@@ -990,29 +1009,5 @@ export const PIECE: WordsPiece = {
     "0vk36\t排除\tはいじょ\tn,vs,vt¦¦exclusion¦removal¦elimination¦clearing away¦getting rid of",
     "0vk3g\t排水\tはいすい\tn,vs,vt,vi¦¦drainage¦draining¦pumping out (water)¦sewerage\tn,vs,vt,vi¦¦displacement",
     "0vk3q\t排水溝\tはいすいこう\tn¦¦drainage¦gutter¦ditch",
-    "0vk40\t排斥\tはいせき\tn,vs,vt¦¦rejection¦expulsion¦boycott¦ostracism",
-    "0vk4a\t排斥運動\tはいせきうんどう\tn¦¦expulsion movement¦boycott",
-    "0vk4k\t排他\tはいた\tn¦¦exclusion",
-    "0vk4u\t排他的\tはいたてき\tadj-na¦¦exclusive¦exclusionary¦restrictive¦clannish",
-    "0vk54\t排他律\tはいたりつ\tn¦physics¦exclusion principle",
-    "0vk5e\t排日\tはいにち\tn¦¦anti-Japanese",
-    "0vk5o\t排尿\tはいにょう\tn,vs,vi¦med¦urination¦micturition",
-    "0vk5y\t排便\tはいべん\tn,vs,vi¦¦defecation",
-    "0vk68\t排卵\tはいらん\tn,vs,vi,adj-no¦¦ovulation",
-    "0vk6i\t排泄|排せつ~sK\tはいせつ\tn,vs,vt¦¦excretion",
-    "0vk72\t敗れる\tやぶれる\tv1,vi¦¦to be defeated¦to be beaten¦to be unsuccessful¦to lose",
-    "0vk7c\t敗因\tはいいん\tn¦¦cause of defeat",
-    "0vk7m\t敗残\tはいざん\tn,adj-no¦¦survival after defeat\tn,adj-no¦¦decline (of a person, business, etc.)¦ruin",
-    "0vk7w\t敗者\tはいしゃ\tn¦¦loser¦defeated person¦the defeated¦勝者",
-    "0vk86\t敗色が濃い\tはいしょくがこい\texp¦rare¦the team appears to be headed for defeat¦strong indications of defeat",
-    "0vk8g\t敗戦\tはいせん\tn,vs,vi¦¦defeat¦lost battle¦losing a war",
-    "0vk8q\t敗戦国\tはいせんこく\tn¦¦defeated country",
-    "0vk90\t敗訴\tはいそ\tn,vs,vi¦¦loss of a (legal) case¦勝訴",
-    "0vk9a\t敗走\tはいそう\tn,vs,vi¦¦flight¦rout¦debacle",
-    "0vk9k\t敗退\tはいたい\tn,vs,vi¦¦retreating in defeat¦being eliminated (from competition)",
-    "0vk9u\t敗北\tはいぼく\tn,vs,vi¦¦defeat¦loss¦reverse¦setback¦勝利",
-    "0vka4\t敗北感\tはいぼくかん\tn¦¦sense of defeat",
-    "0vkae\t杯|盃|坏~rK|觴~rK|盞~rK|觚~rK|巵~rK|卮~rK|酒盃~sK\tさかずき|さかづき~sk\tn¦¦sake cup¦cup for alcoholic beverages\tn¦¦ritual exchange of cups (to seal a bond or pledge)¦杯事",
-    "0vkao\t牌\tパイ\tn,ctr¦mahj¦tile¦chi~pái",
   ],
 };

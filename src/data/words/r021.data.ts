@@ -201,7 +201,7 @@ export const PIECE: WordsPiece = {
     "いろぎめ\t色決め\t#1lyv8\t¦final color (e.g. in auto paint shop)",
     "いろくうかん\t色空間\t#1epyq\t¦colour space¦color space",
     "いろぐろ\t色黒\tn#12yte\t¦swarthy¦dark-skinned",
-    "いろけ\t色気\tC~n20#t3l2\t¦colouring¦coloring¦shade of colour (color)\t¦charm¦elegance¦romance\t¦feminine presence\t¦desire¦interest¦ambition",
+    "いろけ\t色気\tC~n20#t3l2\t¦coloring¦shade of color\t¦charm¦elegance¦romance\t¦feminine presence\t¦desire¦interest¦ambition",
     "いろけし\t色消し\tn#t3oy\t¦achromatism",
     "いろけよりくいけ\t色気より食い気|色気より食気\t#1fdg0^01\tproverb¦fair words fill not the belly¦food before romance",
     "イロコイ\t\t#lwny\t¦Iroquois",

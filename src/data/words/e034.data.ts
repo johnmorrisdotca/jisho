@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 35 of 220, from "0tlq". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 35 of 220, from "0tliw". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,28 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0tliw\t西岸\tせいがん\tn¦¦west coast¦west bank",
+    "0tlj6\t西寄り\tにしより\tn,adj-no¦¦westerly¦東寄り",
+    "0tljg\t西経\tせいけい\tn¦¦west longitude",
+    "0tljq\t西口\tにしぐち\tn¦¦west entrance¦west exit",
+    "0tlk0\t西向き\tにしむき\tn¦¦facing west",
+    "0tlkk\t西側\tにしがわ\tn,adj-no¦¦west side¦west bank",
+    "0tlku\t西南\tせいなん|にしみなみ\tn¦¦south-west",
+    "0tll4\t西南西\tせいなんせい\tn¦¦west-southwest",
+    "0tlle\t西日|西陽\tにしび\tn¦¦westering sun¦setting sun¦afternoon sun",
+    "0tllo\t西半球\tにしはんきゅう\tn¦¦western hemisphere¦the Occident¦東半球",
+    "0tlm8\t西部\tせいぶ\tn¦¦western part¦the west (of a region)\tn¦¦the West (United States)",
+    "0tlmi\t西部劇\tせいぶげき\tn¦¦Western (film genre)",
+    "0tlms\t西風\tにしかぜ|せいふう\tn,adj-no¦¦west wind",
+    "0tln2\t西北\tせいほく|にしきた\tn¦¦north-west",
+    "0tlnc\t西北西\tせいほくせい\tn¦¦west-northwest",
+    "0tlnw\t西洋\tせいよう\tn¦¦the West¦the Occident¦Western countries¦東洋・1",
+    "0tlo6\t西洋松露\tせいようしょうろ\tn¦¦(European) truffle",
+    "0tlog\t西洋人\tせいようじん\tn¦¦Western person¦Westerner¦東洋人",
+    "0tloq\t西洋ネギ|西洋ねぎ|西洋葱\tせいようねぎ\tn¦¦leek (Allium porrum)\tn¦¦chive (Allium schoenoprasum)",
+    "0tlp0\t西暦\tせいれき\tn¦¦Common Era¦CE¦Christian Era¦anno domini¦AD\tn¦¦Western (Gregorian) calendar",
+    "0tlpk\t誠に|真に|寔に~rK|実に~rK|洵に~rK\tまことに\tadv¦¦really¦truly¦very¦extremely¦exceedingly¦sincerely",
+    "0tlpu\t誠意\tせいい\tn¦¦sincerity¦good faith",
     "0tlq4\t誠実\tせいじつ\tadj-na,n¦¦sincere¦honest¦faithful",
     "0tlqe\t誠心誠意\tせいしんせいい\tadv,n,adj-no¦yoji¦in all sincerity¦with one's whole heart¦whole-hearted devotion",
     "0tlqo\t誓い\tちかい\tn¦¦oath¦vow",
@@ -921,19 +943,5 @@ export const PIECE: WordsPiece = {
     "0tt5w\t浅海\tせんかい\tn¦¦shallow sea",
     "0tt66\t浅学\tせんがく\tn,adj-no¦¦shallow knowledge¦superficial learning¦oft. self-deprecating",
     "0tt6g\t浅黒い\tあさぐろい\tadj-i¦¦dark (skin, complexion, etc.)¦swarthy¦tanned",
-    "0tt6q\t浅瀬\tあさせ\tn,adj-no¦¦shoal¦shallows¦sand bar¦ford",
-    "0tt70\t浅薄\tせんぱく\tadj-na,n¦¦shallow¦superficial",
-    "0tt7a\t洗い出す|洗いだす\tあらいだす\tv5s,vt¦¦to reveal by washing the surface¦to expose by washing away dirt, earth, etc.\tv5s,vt¦¦to discover (by investigation)¦to bring to light¦to find out¦to dig up¦to examine closely¦to clarify\tv5s,vt¦¦to start washing",
-    "0tt7k\t洗い清める\tあらいきよめる\tv1¦¦to wash clean¦to cleanse",
-    "0tt7u\t洗い分ける\tあらいわける\tv1¦¦to separate by washing",
-    "0tt84\t洗い落とす|洗い落す~sK|洗いおとす~sK\tあらいおとす\tv5s,vt¦¦to wash off¦to wash out",
-    "0tt8e\t洗い立てる\tあらいたてる\tv1,vt¦¦to examine closely¦to check up on¦to ferret out\tv1,vt¦¦to wash carefully",
-    "0tt8o\t洗い流す\tあらいながす\tv5s,vt¦¦to wash away¦to rinse off",
-    "0tt8y\t洗う\tあらう\tv5u,vt¦¦to wash¦to cleanse¦to rinse\tv5u,vt¦¦to inquire into¦to investigate\tv5u,vt¦¦to purify (one's heart)\tv5u,vt¦¦to lave (e.g. shore)¦to wash over (e.g. deck)¦to sweep",
-    "0tt98\t洗顔\tせんがん\tn,vs,vi¦¦face-washing",
-    "0tt9i\t洗剤\tせんざい\tn¦¦detergent¦cleanser¦cleaning agent¦washing material",
-    "0tt9s\t洗車\tせんしゃ\tn,vs,vi¦¦car washing",
-    "0tta2\t洗浄\tせんじょう\tn,vs,vt¦¦washing¦cleansing¦cleaning¦laundering\tn,vs,vt¦Buddh¦cleansing (one's mind and body)",
-    "0ttac\t洗濯|洗たく~sK\tせんたく|せんだく~ok\tn,vs,vt¦¦washing¦laundry\tn¦¦relaxation¦rejuvenation¦melting away (of worries, fatigue, etc.)¦命の洗濯",
   ],
 };

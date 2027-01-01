@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 29 of 173, from "chinab". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 29 of 173, from "china ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,21 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "china 1644\tしんちょう",
+    "china 1912\tちゅうかみんこく",
+    "china 1934\tちょうせい",
+    "china 420\tなんぼくちょう",
+    "china 618\tとう",
+    "china 9\tしん",
+    "china approx\tしょう",
+    "china country\tちゅうかみんこく",
+    "china e\tとくべつく",
+    "china i\tこくふ",
+    "china japan\tちゅうにち|かんわ",
+    "china spoon\tれんげ|レンゲ",
+    "china taiwan\tけん",
+    "china vietnam\tちゅうえつ",
+    "china's\tぶんかだいかくめい|ぶんかく|しょしひゃっか|だいてん|しょうてん|ちゅうしょ|ちゅうぶん|りっこく|ろっこく|りくこく|しき|かいきん|きゅうだんせん",
     "chinaberry\tせんだん|おうち",
     "chinamanfish\tいとひきふえだい|イトヒキフエダイ",
     "chinatown\tちゅうかがい|ナンキンまち|ちゅうごくじんがい|チャイナタウン|とうじんまち",
@@ -684,9 +699,5 @@ export const PIECE: WordsPiece = {
     "cinerary urn\tこつつぼ",
     "cinerascens\tクロミスキネラセンス|ダスキークロミス",
     "cinerea\tコメツキバッタ|こめつきばった|あおさぎ|アオサギ|ショウリョウバッタ|しょうりょうばった|きちきちばった|キチキチバッタ|まみじろくいな|マミジロクイナ|きせきれい|キセキレイ|こつめかわうそ|コツメカワウソ|ボトリチス",
-    "cinereoargenteus\tはいいろぎつね|ハイイロギツネ",
-    "cinereous\tくろはげわし|クロハゲワシ",
-    "cinereum\tほしくさ|ホシクサ",
-    "cinereus\tはも|はむ|ハモ|けり|ケリ|そりはししぎ|ソリハシシギ|ふくろぐま|フクログマ|バルカンみみずとかげ|バルカンミミズトカゲ|こもりぐま|コモリグマ",
   ],
 };

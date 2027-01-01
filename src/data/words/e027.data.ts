@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 28 of 220, from "0s2qo". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 28 of 220, from "0s2n". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,19 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0s2n2\t指差す|指さす|指指す~rK\tゆびさす\tv5s,vt¦¦to point at",
+    "0s2nc\t指示\tしじ|しし\tn,vs,vt¦¦indication¦denotation¦designation\tn,vs,vt¦¦instructions¦directions",
+    "0s2nm\t指示詞\tしじし\tn¦ling¦demonstrative",
+    "0s2nw\t指示先\tしじさき\tn¦¦target",
+    "0s2o6\t指示装置\tしじそうち\tn¦¦pointing device (e.g. laser pen)",
+    "0s2og\t指針\tししん\tn¦¦needle (compass, gauge, etc.)¦hand (clock)¦indicator¦pointer¦index\tn¦¦guiding principle¦guideline¦guide",
+    "0s2oq\t指図\tさしず\tn,vs,vt¦¦directions¦instructions¦orders¦command",
+    "0s2p0\t指数\tしすう\tn¦¦index¦index number¦indicator\tn¦math¦exponent",
+    "0s2pa\t指数関数\tしすうかんすう\tn¦math¦exponential function",
+    "0s2pk\t指数部\tしすうぶ\tn¦¦exponent portion¦characteristic (e.g. in floating-point representation)",
+    "0s2pu\t指先\tゆびさき\tn,adj-no¦¦fingertip¦finger\tn,adj-no¦¦toe tip¦toe",
+    "0s2q4\t指弾\tしだん\tn,vs,vt¦¦criticism¦blame¦rejection¦disdain¦contempt\tn,vs,vt¦¦flick (of the finger)¦orig. meaning",
+    "0s2qe\t指定\tしてい\tn,vs,vt¦¦designation¦specification¦assignment¦appointment¦pointing at",
     "0s2qo\t指定券\tしていけん\tn¦¦ticket (reserved seat)",
     "0s2qy\t指定席\tしていせき\tn¦¦reserved seat¦自由席",
     "0s2r8\t指摘\tしてき\tn,vs,vt¦¦pointing out¦identification",
@@ -50,7 +63,7 @@ export const PIECE: WordsPiece = {
     "0s318\t支払う~ateji|仕払う~sK\tしはらう\tv5u,vt¦¦to pay¦支 is ateji",
     "0s31i\t支脈\tしみゃく\tn¦¦spur¦feed¦branch",
     "0s31s\t支離滅裂\tしりめつれつ\tadj-na,adj-no¦yoji¦incoherent¦inconsistent¦illogical¦disorderly¦confused¦nonsensical",
-    "0s322\t支流\tしりゅう\tn¦¦tributary¦branch",
+    "0s322\t支流\tしりゅう\tn¦¦tributary¦distributary¦branch (e.g. of a river)\tn¦¦offshoot (of a school or movement)¦collateral branch (of a family)",
     "0s32c\t斯くて\tかくて\tadv,conj¦uk¦thus¦in this way",
     "0s32m\t施し\tほどこし\tn¦¦charity¦almsgiving",
     "0s32w\t施し物\tほどこしもの\tn¦¦alms",
@@ -742,7 +755,7 @@ export const PIECE: WordsPiece = {
     "0s8jk\t自家撞着\tじかどうちゃく\tn,vs,vi¦yoji¦self-contradiction",
     "0s8ju\t自家発電\tじかはつでん\tn¦¦private power generation",
     "0s8k4\t自我\tじが\tn¦phil¦ego¦非我\tn¦psych¦self\tn¦psyanal¦ego¦超自我|イド",
-    "0s8ke\t自画自賛|自画自讃~rK|自我自賛~sK\tじがじさん\tn,vs,vt¦yoji¦singing one's own praises¦praising one's own wares",
+    "0s8ke\t自画自賛|自画自讃~rK|自我自賛~sK\tじがじさん\tn,vs,vi¦yoji¦singing one's own praises¦praising one's own wares\tn,vs,vi¦yoji¦inscribing a verse or comment on one's own painting",
     "0s8ko\t自画像\tじがぞう\tn¦¦self-portrait",
     "0s8ky\t自覚\tじかく\tn,vs,vt,vi¦¦self-awareness¦awareness (of one's position, abilities, duty, etc.)¦consciousness¦realization\tn,vs,vt,vi¦¦perceiving (something)¦taking in (a sensation)¦sensing¦feeling\tn,vs,vi¦phil¦self-consciousness¦自己意識",
     "0s8l8\t自覚症状\tじかくしょうじょう\tn¦¦subjective symptoms¦patient's complaints",
@@ -915,7 +928,7 @@ export const PIECE: WordsPiece = {
     "0s9ye\t七曲がり\tななまがり\tn¦¦tortuous or spiral (path)",
     "0s9yo\t７月|七月\tしちがつ|なながつ\tn¦¦July\tn¦¦seventh month of the lunar calendar",
     "0s9yy\t七賢\tしちけん\tn¦¦the Seven Wise Men (of Confucius's Analects)¦七賢人\tn¦¦Seven Sages of the Bamboo Grove¦竹林の七賢",
-    "0s9zi\t七五三|７５３~sK\tしちごさん\tn¦¦shichi-go-san¦7-5-3 day¦festival day for children aged 7, 5 and 3 held on or around November 15\tn¦¦lucky numbers 7, 5 and 3",
+    "0s9zi\t七五三|７５３~sK\tしちごさん\tn¦¦shichi-go-san¦7-5-3 day¦festival day for children aged 7, 5 and 3 held on or around November 15\tn¦¦lucky numbers 7, 5 and 3\tn¦¦ceremonial banquet with seven, five and three side dishes on successive trays",
     "0s9zs\t七五調\tしちごちょう\tn¦¦seven-and-five-syllable meter",
     "0sa02\t七週の祭\tななまわりのいわい\tn¦¦the Feast of Weeks¦Pentecost",
     "0sa0c\t七週の祭り\tななしゅうのまつり\tn¦¦the Feast of Weeks¦Pentecost",
@@ -1040,21 +1053,5 @@ export const PIECE: WordsPiece = {
     "0saxo\t漆黒\tしっこく\tadj-no,n¦¦pitch-black¦jet-black",
     "0saxy\t漆喰~ateji|漆食~sK\tしっくい\tn¦¦mortar¦plaster¦stucco",
     "0say8\t漆塗り\tうるしぬり\tn¦¦lacquering¦lacquer ware",
-    "0sayi\t疾っくに~rK\tとっくに\tadv¦uk¦long ago¦a long time ago¦already",
-    "0says\t疾患\tしっかん\tn¦med¦disease¦illness¦disorder¦condition¦ailment",
-    "0saz2\t疾走\tしっそう\tn,vs,vi¦¦sprint¦dash¦scampering",
-    "0sazc\t疾病\tしっぺい\tn¦¦illness¦disease",
-    "0sazm\t疾風|早手\tしっぷう~~疾風|はやて\tn¦¦gale¦strong wind¦swift wind¦fresh breeze (Beaufort scale)",
-    "0sazw\t疾風迅雷\tしっぷうじんらい\tn¦yoji¦with lightning speed",
-    "0sb06\t疾風怒濤|疾風怒涛\tしっぷうどとう\tn¦yoji¦storm and stress¦Sturm und Drang",
-    "0sb0g\t質\tしつ\tn,n-suf¦¦quality¦value\tn¦¦nature¦inherent quality¦character\tn¦¦logical quality",
-    "0sb0q\t質\tたち|タチ~~~!\tn¦uk¦nature (of a person)¦disposition¦temperament\tn¦uk¦nature (of something)¦character¦kind¦sort",
-    "0sb10\t質す|正す~iK\tただす\tv5s,vt¦uk¦to ask (about)¦to inquire¦to enquire¦to question¦to make sure of",
-    "0sb1a\t質屋\tしちや\tn¦¦pawnshop",
-    "0sb1k\t質疑\tしつぎ\tn,vs¦¦question\tn,vs¦¦interpellation",
-    "0sb1u\t質疑応答\tしつぎおうとう\tn¦yoji¦question and answer session",
-    "0sb24\t質実剛健\tしつじつごうけん\tn,adj-na¦yoji¦unaffected and sincere, with fortitude and vigor (vigour)",
-    "0sb2e\t質素\tしっそ\tadj-na,n¦¦simple¦plain\tadj-na,n¦¦modest¦frugal¦reserved",
-    "0sb2o\t質的\tしつてき\tadj-na¦¦qualitative",
   ],
 };

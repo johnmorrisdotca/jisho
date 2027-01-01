@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 40 of 220, from "0up0u". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 40 of 220, from "0uovk". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,24 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0uovk\t珍談\tちんだん\tn¦¦funny story¦anecdote¦gossip",
+    "0uovu\t珍道具\tちんどうぐ\tn¦¦gadget",
+    "0uow4\t珍品\tちんぴん\tn¦¦curio¦rare article",
+    "0uowe\t珍糞漢|珍紛漢|陳奮翰\tちんぷんかん|ちんぶんかん\tn¦uk¦babble¦gibberish¦gobbledygook¦gobbledegook",
+    "0uowy\t珍味\tちんみ\tn¦¦delicacy¦dainties",
+    "0uox8\t珍問\tちんもん\tn¦¦strange question¦offbeat question¦odd question¦funny question¦curious question",
+    "0uoxi\t賃金|賃銀~rK\tちんぎん|ちんきん~~賃金\tn¦¦wages¦pay\tn¦¦rental payment¦ちんきん",
+    "0uoxs\t賃借\tちんしゃく\tn,vs,vt¦¦renting¦rental¦hiring¦leasing (from)¦賃貸",
+    "0uoy2\t賃借り\tちんがり\tn,vs,vt¦¦renting¦rental¦hiring¦leasing (from)¦賃貸し",
+    "0uoyc\t賃上げ\tちんあげ\tn,vs,vi¦¦wage increase¦pay rise",
+    "0uoym\t賃貸\tちんたい\tn,vs,vt¦¦leasing (out)¦renting out¦hiring out¦letting¦賃借",
+    "0uoyw\t鎮圧\tちんあつ\tn,vs,vt¦¦suppression (of a riot, revolt, etc.)¦repression¦putting down¦quelling",
+    "0uoz6\t鎮火\tちんか\tn,vs,vt,vi¦¦extinguishing¦dying out (of a fire)¦putting out",
+    "0uozg\t鎮魂\tちんこん|たましずめ\tn,vs,vt¦¦repose of a soul¦ちんこん\tn¦¦ceremony for the repose of a departed soul",
+    "0uozq\t鎮魂ミサ曲\tちんこんミサきょく\tn¦¦Requiem Mass",
+    "0up00\t鎮魂帰神\tちんこんきしん\tn¦¦return to the divine through spiritual quietude",
+    "0up0a\t鎮魂曲\tちんこんきょく\tn¦¦requiem",
+    "0up0k\t鎮座|鎮坐~sK\tちんざ\tn,vs,vi¦¦enshrinement (of a deity)¦residing (in a shrine or sacred place)\tn,vs,vi¦joc¦sitting prominently (in a place)¦being plunked down¦being planted (in a spot)",
     "0up0u\t鎮守|鎮主~rK\tちんじゅ\tn¦¦local Shinto deity¦tutelary god",
     "0up14\t鎮静\tちんせい\tn,vs,vt,vi¦¦calming down¦settling down¦quieting down¦quietening down¦subsiding¦pacification¦appeasement\tn,vs,vt,vi¦¦sedation",
     "0up1e\t鎮静剤\tちんせいざい\tn¦¦sedative¦tranquilizer¦tranquiliser",
@@ -891,19 +909,5 @@ export const PIECE: WordsPiece = {
     "0uw1m\t転職\tてんしょく\tn,vs,vi¦¦change of job¦change of occupation¦career change",
     "0uw26\t転身\tてんしん\tn,vs,vi¦¦changing (job, career, lifestyle, social position, beliefs, etc.)",
     "0uw2g\t転生\tてんせい|てんしょう\tn,vs,vi¦¦reincarnation¦rebirth¦transmigration¦metempsychosis",
-    "0uw2q\t転送|轉送~sK\tてんそう\tn,vs,vt¦¦transfer (of a call, patient, etc.)¦forwarding (a letter, email, etc.)¦redirection\tn,vs,vt¦¦transfer (of data)¦transmission",
-    "0uw30\t転送電話\tてんそうでんわ\tn¦¦(telephone) call forwarding¦call diversion",
-    "0uw3a\t転置行列\tてんちぎょうれつ\tn¦math¦transposed matrix¦transpose",
-    "0uw3k\t転調\tてんちょう\tn,vs,vt,vi¦music¦modulation¦change of key",
-    "0uw44\t転入\tてんにゅう\tn,vs,vi¦¦moving into (a city, etc.)¦転出・1\tn,vs,vi¦¦transfer (to a new school)",
-    "0uw4e\t転入届\tてんにゅうとどけ\tn¦¦notification of moving in",
-    "0uw4o\t転任|轉任~sK\tてんにん\tn,vs,vi¦¦change of post",
-    "0uw4y\t転売\tてんばい\tn,vs,vt¦¦resale",
-    "0uw58\t転覆|顛覆~rK|顚覆~rK|転ぷく~sK\tてんぷく\tn,vs,vt,vi¦¦overturning¦capsizing\tn,vs,vt,vi¦¦overthrow (e.g. of a government)",
-    "0uw5i\t転変\tてんぺん\tn,vs,vi¦¦mutation¦change¦vicissitude",
-    "0uw5s\t転用\tてんよう\tn,vs,vt,adj-no¦¦diversion¦putting something to another use",
-    "0uw62\t転落|顛落~rK\tてんらく\tn,vs,vi¦¦fall¦tumble¦spill¦plunge¦dive\tn,vs,vi¦¦fall (in position, standing, etc.)¦downfall¦descent¦degradation¦comedown¦demotion",
-    "0uw6c\t顛末|顚末\tてんまつ\tn¦¦details (of an incident, event, etc.)¦whole story¦course of events¦facts¦circumstances¦particulars",
-    "0uw6m\t点\tてん\tn¦¦dot¦spot¦point¦speck¦mark\tn¦¦mark (in an exam, etc.)¦grade¦score¦points\tn¦¦point (in a game)¦score¦goal¦run\tn¦geom¦point\tn¦¦point¦aspect¦matter¦detail¦part¦respect¦way¦viewpoint\tn¦¦(punctuation) mark (e.g. comma, period, decimal point)¦dot\tn¦¦\"dot\" stroke (in a Chinese character)\tctr¦¦counter for points, marks, goals, etc.\tctr¦¦counter for goods, items, articles of clothing, works of art, etc.",
   ],
 };

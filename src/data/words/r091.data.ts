@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 92 of 320, from "げこ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 92 of 320, from "げきりょ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,26 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "げきりょ\t逆旅\t#1468q\t¦inn",
+    "げきりょく\t撃力\t#1bqxy\t¦impulsive force",
+    "げきりん\t逆鱗\t#qaz4\tid¦one's superior's anger\t¦imperial wrath",
+    "げきりんにふれる\t逆鱗に触れる\ti#18rx6\tid¦to infuriate one's superior¦to incur the anger of one's boss¦to bring (a superior's) wrath down upon one\tid¦to incur the Imperial wrath¦to offend the Emperor",
+    "げきレア\t激レア\tn#1pd4x\tcol¦extremely rare",
+    "げきれい\t激励\tsC~ni12#qveo\t¦encouragement¦spurring (on)¦cheering (on)",
+    "げきれいえんぜつ\t激励演説\t#1hz6g\t¦speech of encouragement¦pep talk",
+    "げきれいかい\t激励会\t#1bhg0\t¦encouragement rally¦pep rally¦spirit rally",
+    "げきれつ\t激烈|劇烈\tn~m25#qvey^01\t¦violence¦vehemence¦fury",
+    "げきろう\t逆浪\t#10aou^1\t¦choppy seas¦head sea",
+    "げきろう\t激浪\t#1301u\t¦raging sea",
+    "げきろん\t激論|劇論\tsC~n17#y4zw^01\t¦heated argument¦heated discussion¦heated debate",
+    "げきをえんじる\t劇を演じる\ti#14690\t¦to perform a play",
+    "げきをとばす\t檄を飛ばす\tg#xm6e\t¦to make an appeal (to the public)¦to rally (people) to one's cause¦to call to action\tcol¦to spur on¦to fire (someone) up¦to rally (troops, employees, etc.)",
+    "げぎ\t解義\t#1oxp8^2\trare¦explanation (of the meaning)¦interpretation",
+    "げぎょ\t下御\ts#pe9m\tpol¦dismounting",
+    "げくう\t外宮\t~m41#12q4c\t¦outer shrine of the Ise Grand Shrine",
+    "げぐう\t外宮\t~m41#12q4c\t¦outer shrine of the Ise Grand Shrine",
+    "げぐう\t下宮\t#1aq5s\t¦building of a Shinto shrine complex built upon the lowest ground",
+    "げけつ\t下血\ts#pe74\tmed¦bloody bowel discharge",
     "げこ\t下戸\tC~mt42#pe9c\t¦non-drinker¦someone who cannot drink",
     "ゲコ\t\tC~mt42#pe9c\t¦non-drinker¦someone who cannot drink",
     "げこう\t下校\ts~m28#peag\t¦leaving school (at the end of the day)¦getting out of school¦coming home from school",
@@ -838,33 +858,14 @@ export const PIECE: WordsPiece = {
     "げんさつ\t減殺\ts~m34#ynlw\t¦lessening¦diminishing¦reducing",
     "げんさん\t減産\tsC~n12#r2oc\t¦decrease in production",
     "げんさん\t原産\tC~n18#r1cu\t¦place of origin¦habitat",
-    "げんさんこく\t原産国\t#1ouk4\t¦country of origin (of goods)",
-    "げんさんこくひょうじ\t原産国表示\t#1ouk5\t¦country of origin labeling¦COOL",
-    "げんさんち\t原産地\tC~n23#r1d4\t¦place of origin (of a plant or animal species, etc.)¦natural habitat¦original home\t¦place of origin (of manufactured goods)",
-    "げんさんちしょうめいしょ\t原産地証明書\t#1ouk6\t¦certificate of origin",
-    "げんさんぶつ\t原産物\t#r1de\t¦primary product",
-    "げんさんわおん\t減三和音\t#1ona9\tmusic¦diminished chord¦diminished triad",
-    "げんざい\t現在|見在\tsC~ni01#r31e^02\t¦the present¦present time¦now\t¦as of\tgramm¦present tense\tBuddh¦this world¦this life",
-    "げんざい\t原罪\t#r1c0\t¦original sin",
-    "げんざい\t弦材\t#146fy\tarchit¦chord member",
-    "げんざいいち\t現在位置\t#1p2ff\t¦current location¦(one's) current position¦present position",
-    "げんざいかち\t現在価値\t#1acu2\t¦present value",
-    "げんざいかんりょう\t現在完了\t#10s2y\tgramm¦present perfect tense",
-    "げんざいかんりょうけい\t現在完了形\t#1cauw\tgramm¦present perfect tense",
-    "げんざいぎょうばんごう\t現在行番号\t#1eg2c\tcomp¦current line number",
-    "げんざいけい\t現在形\t#1ca7a\tgramm¦present form¦present tense",
-    "げんざいこせき\t現在戸籍\t#1bdsw\t¦present family register",
-    "げんざいしんこうけい\t現在進行形\t#19zaa\tgramm¦present continuous tense¦present progressive form\t¦ongoing¦(currently) active¦currently in progress",
-    "げんざいじこく\t現在時刻\t#1pbt3\t¦present time¦now",
-    "げんざいじせい\t現在時制\t#1caiy\tgramm¦present¦present tense",
   ],
   senseTags: [
-    "74 74 cxs cxs,cxs,cxs 74,cuc 74 74 ea ea h h cxs 74 74 75 74,74 74 74 74 cxs,g3k cxs,74,74 74 3cw 74 74 cxs,g3k 74 74 3cw 74 74 cxs 74 cxs,74 74 74 74 cnk 74 74 3cw 74 74 3cw 74 74 74 74 74 j5s 74,74 74,74 74 74 74 74 74 74 cxs,cxs cxs 74 74 75,78 iyo 4 74,74 9 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw cu8 74 74 74 74 74 74 3cw 74 74 74 74 74 g 7k cn4 h iyo 75,75 cxs 75,1 74 7c 7c 74 74 74 74 74 74 74 ea ea 74 74 74,3cw,3cw 74,3cw,3cw j9c,g3k 74 ea 74 j5s g 74 74,7c 74",
-    "74 74 74 cnk cnk 74 74 74 ea g3k 74 74,74 j5s 3cw j5s g g j9c 74 74 74 2 74 74 74 75 74 74 74 74 74 74 74 74 74,74,78 74 74 74 75 74 74 74 74,74,74 78 74 74 74 74 74 74 74 3cw 74 74 74 1 3cw 3cw 3cw 3cw 74 3cw 3cw 74 1 3cw 3cw 74 74 cxs 74 74 7c 74 74 74 3cw 74,74 74 74 74 74 74 3cw 74 74 74 74 74 3cw d1e,d1e d1e,d1e 76,74 74 74 3cw 3cw j5s,g3k cu8 74 74 g 3cw cu8 g 3cw 74 74 74 74 lc lc 74 74 74 74 74 74 3cw 74 74 76 74 74 74 74 74 74",
-    "74 7k 75 74 3cw 74 76 74 74 74 74 74 74 3cw 74 74 76 74 74 1 74,74 74 74 74,74 74,74 cu8,74 75,3cx 3cw 74 74 75,3cx iyw 3cw,74,74,74 g3k 74 74 74 2 6 74 74 74 cxt cu8 3cw 74 74 g 74 3cw 74 3cw 74 74 74 3cw 74 74 74 3cw 74 74 74 74 7c 74 74 cu8 cxs 74 74 74 3cw 74 74 75 74 cqo 3cw 3cw eo eo 74 74 74 3cw d1e d1e d1e d1e d1e d1e 74 74 74 3cw,74 74 74 74 74 74,74 368 368 74 cxs,cxs 74 74 3cw,3cw 90 74 74 cxs ea ea cnk cnk 3cw 74 74 74 74 74,74 74 cxs 74 74 7c 7c",
-    "74 74 cxs 74,1 7k 74 74 74 74 74 3cw 74 7c cxs 74 74 74,1 74 74 74 74 74 1 74 74 74 74 74 74,74 75 74 3cw 74,74 cy0,cy0,8 cy0,cy0,8 74 74 ea,ea,g ea,ea,g cnk cnk 7c 7c j2g,iyw cns cns 74 74 sg 3 sg 74,74 sg 74,3cw,78 3cw,3cw,74,74 74,74,3cw,3cw 78,78 74,3cw 74 74 74,3cw 74 j9c 74 74 cu8 74 74 74 74 3cw cxs j9c 74 3cw cu8 74 74 74 g 75 74 75 3cw 3cw 75 3cw 74 75,75 cu8 74 74 74 74 74 74 75 74 74 74 74 3cw 74 cu8,g00 74,74 74,1 74 74 cxs 74 74 75 j5t 75 74 74 cxs,78 74 3cw 74 74 74 74 74 3cw 74 74 74",
-    "74 74 75 74 74 74 74 3cw 3cw 3cw 74 74 74 75 74 74 3cw 75 74 3cw 74 3cw 74 74 74 74 74 74 74 74 g 74 74 cu8 74 74,74 74 3cw 74 75 74 74 74 74,74 74,74 75 74 74 i cnk 7k 3cw 3cw 74 74 j5s 74 74 3cw 3cw 74 3cw 74 74 74 1 74 74 74 74 75,75 74 74 3cw 74 3cw 3cw,74 77 75 74 cnk 74 3cw g g cqo 74 iyo g 75 75 74 h h 74 cu8 cxs j9d 74,3cw 3cw 74 3cw cnk 74 74 74 74 74,74 74 74 74 74 cu8 74 74 1 3cw 3cw 2 cnk cnk 74,1 j5s 74 3cw j5s 74 g",
-    "74 74 74 74,74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 80 74 3cw 74,74 74 cxs 74 3cw 3cw j5s,mbk 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3 75 74 74 3cw 74 j9c 74 3cw 3cw 74 j9c,g3k cu9 74 74 74 3cw,3cw 3cw 3dc 3dc 74 j5s 74 74 74 75 74 74 3cw 74 74 74 cnk 3cw 75 74 74 74 74 74 74 74 74 74 75 74 74 74,74 74 74 74 74 3cw 3cw 3cw j5s 74 74,74 74 74 1 3cw 3cw 74 74 3cw 74 74 cu8 3cw 74",
-    "74,74 74 74 3cw 3cw 3cw 3cw 74 3cw 74 74 74 3cw 3cw,3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 74 3cw 74 3cw cnk 74 3cw 3cw 3cw 74 3cw 3cw 74 3cw 74 74 74,74 74,74 74 74 74 j5s cu8 74 74 74 74 74 74 75 cxs 74 74 j5s j9c 75 74 74 74,74 74 74 3cw 77,74,3cw,3cw 74 3cw 74 75 3cw 3cw 3cw 3cw 74 3cw,1 74 3cx",
+    "74 74 74,74 cnk,cnk 7d j5t 74 74 75 74 74 cxs cnk cnk,cns 74 cu8 74 74 74 g3k 74 74 cxs cxs,cxs,cxs 74,cuc 74 74 ea ea h h cxs 74 74 75 74,74 74 74 74 cxs,g3k cxs,74,74 74 3cw 74 74 cxs,g3k 74 74 3cw 74 74 cxs 74 cxs,74 74 74 74 cnk 74 74 3cw 74 74 3cw 74 74 74 74 74 j5s 74,74 74,74 74 74 74 74 74 74 cxs,cxs cxs 74 74 75,78 iyo 4 74,74 9 74 74 74 74 74 74 74 74 74 74 74 74 3cw 3cw 3cw cu8 74 74 74 74 74 74 3cw 74 74 74 74 74 g 7k cn4 h iyo 75,75 cxs 75,1 74 7c 7c 74 74",
+    "74 74 74 74 74 ea ea 74 74 74,3cw,3cw 74,3cw,3cw j9c,g3k 74 ea 74 j5s g 74 74,7c 74 74 74 74 cnk cnk 74 74 74 ea g3k 74 74,74 j5s 3cw j5s g g j9c 74 74 74 2 74 74 74 75 74 74 74 74 74 74 74 74 74,74,78 74 74 74 75 74 74 74 74,74,74 78 74 74 74 74 74 74 74 3cw 74 74 74 1 3cw 3cw 3cw 3cw 74 3cw 3cw 74 1 3cw 3cw 74 74 cxs 74 74 7c 74 74 74 3cw 74,74 74 74 74 74 74 3cw 74 74 74 74 74 3cw d1e,d1e d1e,d1e 76,74 74 74 3cw 3cw j5s,g3k cu8 74 74 g 3cw cu8 g 3cw 74 74",
+    "74 74 lc lc 74 74 74 74 74 74 3cw 74 74 76 74 74 74 74 74 74 74 7k 75 74 3cw 74 76 74 74 74 74 74 74 3cw 74 74 76 74 74 1 74,74 74 74 74,74 74,74 cu8,74 75,3cx 3cw 74 74 75,3cx iyw 3cw,74,74,74 g3k 74 74 74 2 6 74 74 74 cxt cu8 3cw 74 74 g 74 3cw 74 3cw 74 74 74 3cw 74 74 74 3cw 74 74 74 74 7c 74 74 cu8 cxs 74 74 74 3cw 74 74 75 74 cqo 3cw 3cw eo eo 74 74 74 3cw d1e d1e d1e d1e d1e d1e 74 74 74 3cw,74 74 74 74 74 74,74 368 368 74 cxs,cxs 74 74 3cw,3cw",
+    "90 74 74 cxs ea ea cnk cnk 3cw 74 74 74 74 74,74 74 cxs 74 74 7c 7c 74 74 cxs 74,1 7k 74 74 74 74 74 3cw 74 7c cxs 74 74 74,1 74 74 74 74 74 1 74 74 74 74 74 74,74 75 74 3cw 74,74 cy0,cy0,8 cy0,cy0,8 74 74 ea,ea,g ea,ea,g cnk cnk 7c 7c j2g,iyw cns cns 74 74 sg 3 sg 74,74 sg 74,3cw,78 3cw,3cw,74,74 74,74,3cw,3cw 78,78 74,3cw 74 74 74,3cw 74 j9c 74 74 cu8 74 74 74 74 3cw cxs j9c 74 3cw cu8 74 74 74 g 75 74 75 3cw 3cw 75 3cw 74 75,75 cu8 74 74 74 74 74 74 75 74 74 74 74 3cw 74 cu8,g00 74,74 74,1 74 74",
+    "cxs 74 74 75 j5t 75 74 74 cxs,78 74 3cw 74 74 74 74 74 3cw 74 74 74 74 74 75 74 74 74 74 3cw 3cw 3cw 74 74 74 75 74 74 3cw 75 74 3cw 74 3cw 74 74 74 74 74 74 74 74 g 74 74 cu8 74 74,74 74 3cw 74 75 74 74 74 74,74 74,74 75 74 74 i cnk 7k 3cw 3cw 74 74 j5s 74 74 3cw 3cw 74 3cw 74 74 74 1 74 74 74 74 75,75 74 74 3cw 74 3cw 3cw,74 77 75 74 cnk 74 3cw g g cqo 74 iyo g 75 75 74 h h 74 cu8 cxs j9d 74,3cw 3cw 74 3cw cnk 74 74 74 74 74,74",
+    "74 74 74 74 cu8 74 74 1 3cw 3cw 2 cnk cnk 74,1 j5s 74 3cw j5s 74 g 74 74 74 74,74 74 74 74 74 74 3cw 74 74 74 74 74 3cw 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 74 80 74 3cw 74,74 74 cxs 74 3cw 3cw j5s,mbk 74 74 3cw 74 74 74 74 74 74 74 74 74 74 3 75 74 74 3cw 74 j9c 74 3cw 3cw 74 j9c,g3k cu9 74 74 74 3cw,3cw 3cw 3dc 3dc 74 j5s 74 74 74 75 74 74 3cw 74 74 74 cnk 3cw 75 74 74 74 74 74 74 74 74 74 75 74 74 74,74 74 74 74",
+    "74 3cw 3cw 3cw j5s 74 74,74 74 74 1 3cw 3cw 74 74 3cw 74 74 cu8 3cw 74 74,74 74 74 3cw 3cw 3cw 3cw 74 3cw 74 74 74 3cw 3cw,3cw 74 3cw 3cw 74 3cw 74 74 74 74 74 74 74 3cw 74 3cw cnk 74 3cw 3cw 3cw 74 3cw 3cw 74 3cw 74 74 74,74 74,74 74 74 74 j5s cu8 74 74 74 74 74 74 75 cxs 74 74 j5s j9c 75",
   ],
 };

@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 50 of 173, from "efflu". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 50 of 173, from "efficient". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,11 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "efficient\tこうりつてき|のうりつてき|こうりつか|かいがいしい|どうりょくいん|さよういん|エコポイント|エコ・ポイント",
+    "efficiently\tてぎわよく",
+    "effigies\tせきせいもぞうひん",
+    "effigy\tにすがた",
+    "efflorescence\tふうか|ふうかい",
     "effluence\tりゅうしゅつ|たれながし",
     "effluent\tはいしゅつきじゅん",
     "efflux\tりゅうしゅつ",
@@ -646,12 +651,5 @@ export const PIECE: WordsPiece = {
     "emergency demands\tとくじゅ",
     "emergency dispatch\tスクランブル",
     "emergency exit\tひじょうぐち",
-    "emergency fix\tおうきゅう",
-    "emergency fund\tユニセフ",
-    "emergency funds\tよびひ",
-    "emergency landing\tふじちゃく",
-    "emergency measures\tひじょうしゅだん",
-    "emergency medical\tドクターヘリ|ドクター・ヘリ",
-    "emergency medicine\tきゅうきゅういりょう",
   ],
 };

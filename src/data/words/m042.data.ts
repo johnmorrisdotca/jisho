@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 43 of 173, from "depicted w". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Terms of the English meanings of JMdict that safe mode keeps, each: the key, then the readings of the words that have it joined by "|", the commonest first. Piece 43 of 173, from "depicted ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "depicted demonic\tやしゃ",
     "depicted western\tドラゴン",
     "depicting\tしゃじつ|うつしえ|びょうは|ふうぞくしょうせつ|ふじょし|えかんばん|らくちゅうらくがいず|さんがく|ふだんし|ふけい|みんが|なまずえ|かっせんえまき|おにのねんぶつ|しんぺんしょうせつ",
     "depicting realistically\tしゃじつ",
@@ -126,8 +127,9 @@ export const PIECE: WordsPiece = {
     "derivative\tはせいご|はせいてき|ゆうどうたい|どうかんすう|びぶんけいすう|はせいぶつ|てんちゅう|へんびぶん|クレジットデリバティブ|クレジット・デリバティブ|はせいぶんけん|にじそうさく|ポリチオフェンゆうどうたい|へんどうかんすう|きんゆうはせいしょうひん|こうじどうかんすう|にじてきちょさくぶつ",
     "derivatives\tデリバティブ|デリバティブとりひき",
     "derive\tくる|みちびく|みちびきだす|ほうていしきをみちびく",
-    "derived\tこくご|おんどく|おん|わおん|しょうじんりょうり|じおん|かんようおん|こじせいご|フィトンチッド|はせいじゅよう|くみたてたんい|ゆうどうたんい|こうぞうがた|しおう|きに|ゆうどうかせき|てんねんゆらい|つうようおん|イングリッシュネーム|イングリッシュ・ネーム",
+    "derived\tこくご|こうよう|おんどく|おん|わおん|しょうじんりょうり|じおん|かんようおん|こじせいご|フィトンチッド|はせいじゅよう|くみたてたんい|ゆうどうたんい|こうぞうがた|しおう|きに|ゆうどうかせき|てんねんゆらい|つうようおん|イングリッシュネーム",
     "derived chinese\tわおん",
+    "derived good\tこうよう",
     "derived pronunciation\tおんどく",
     "derived reading\tおん",
     "derived words\tこくご",

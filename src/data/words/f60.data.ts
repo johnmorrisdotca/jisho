@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 61 of 70, from "話をふ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Written forms of JMdict that safe mode keeps, each: form, then the readings it has joined by "|". Piece 61 of 70, from "話をそ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,7 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "話をそらす\tはなしをそらす",
     "話をふる\tはなしをふる",
     "話を付ける\tはなしをつける",
     "話を切りだす\tはなしをきりだす",
@@ -839,6 +840,7 @@ export const PIECE: WordsPiece = {
     "誰うま\tだれうま",
     "誰か\tだれか",
     "誰かさん\tだれかさん",
+    "誰かしら\tだれかしら",
     "誰かれ\tだれかれ|たれかれ",
     "誰かれとなく\tだれかれとなく",
     "誰が\tたが",
@@ -2505,6 +2507,7 @@ export const PIECE: WordsPiece = {
     "貝割\tかいわり",
     "貝割り\tかいわり",
     "貝割り菜\tかいわりな",
+    "貝割れ\tかいわれ",
     "貝割れ大根\tかいわれだいこん",
     "貝割れ菜\tかいわれな",
     "貝割菜\tかいわれな|かいわりな",
@@ -3299,7 +3302,5 @@ export const PIECE: WordsPiece = {
     "買い物依存症\tかいものいぞんしょう",
     "買い物好き\tかいものずき",
     "買い物客\tかいものきゃく",
-    "買い物帰り\tかいものがえり",
-    "買い物欲\tかいものよく",
   ],
 };

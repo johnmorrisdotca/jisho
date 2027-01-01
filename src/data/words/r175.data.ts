@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 176 of 320, from "たてや". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * Rows of JMdict that safe mode keeps, by reading, each: reading, written forms joined by "|", flags, then one field for each sense. Piece 176 of 320, from "たてふ". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,27 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "たてふだ\t立て札|立札\tC~mi47#yiui\t¦sign on a post (usu. wooden and with a small roof, containing information about a sight, warning, congratulations, etc.)¦public notice¦bulletin board",
+    "たてぶえ\t縦笛|たて笛|竪笛\t#10n1u^012\t¦end-blown flute (esp. the recorder)",
+    "たてほうこう\t縦方向\t#1l0to\t¦longitudinal direction¦vertical direction¦portrait orientation",
+    "たてぼう\t縦棒\t#1iuhy\t¦vertical line¦vertical bar¦upright",
+    "たてぼり\t竪堀|縦堀\t#1l32s^01\t¦ascending trench or pathway cut into a naturally-occurring slope",
+    "たてまえ\t建前|建て前|立前|立て前\tC~ni10#y8c6^0011\t¦face¦official stance¦public position or attitude (as opposed to private thoughts)\t¦ceremony for the erection of the framework of a house",
+    "たてまえ\t点前|立て前|立前\t#1oxg0^011\t¦tea ceremony procedure¦tea ceremony etiquette",
+    "たてまえしゅぎ\t建前主義\t#198sy\t¦tokenism¦appearance for appearance's sake",
+    "たてまき\t縦巻き\t#1ow34\t¦longitudinal winding¦curling (e.g. hair)",
+    "たてまきロール\t縦巻きロール\t#1ow1u\t¦ringlets¦ringlet curls¦sausage curls",
+    "たてまし\t建増し|建て増し\ts#10qrg^01\t¦building addition or extension¦an annex",
+    "たてます\t建て増す\tg#qy6e\t¦to extend (building)¦to build on",
+    "たてまつる\t奉る\tg#xy9y\thum¦to offer¦to present\t¦to set someone up in a high position¦to revere at a distance\thum¦to do respectfully",
+    "たてまわす\t建て回す\tg#qy64\t¦to build around",
+    "たてむき\t縦向き\t#1nac4\t¦portrait orientation¦vertical orientation",
+    "たてむすび\t縦結び\t#10n2o\t¦granny knot",
+    "たてめ\t縦目|タテ目\t#1ozl0^01\t¦long grain (paper)",
+    "たてもの\t建物\tC~ni03#qybo\t¦building",
+    "たてもの\t立者|立て物\t#13e9s^01\t¦leading actor\t¦leading figure¦leader",
+    "たてもの\t竪物\t#1njxo\t¦vertical scroll",
+    "たてものめんせき\t建物面積\t#1p4ir\tarchit¦total floor area",
     "たてや\t建屋\t#1fpyk\t¦structure for housing heavy machinery",
     "たてや\t建家\t#1oocn^1\t¦house¦building",
     "たてやく\t立役|立て役\t#18jmk^01\t¦leading actor¦protagonist",
@@ -752,36 +773,13 @@ export const PIECE: WordsPiece = {
     "たまほめぼし\t魂讃め星\t#1aoey\tabbr,astron¦Chinese \"ghost\" constellation (one of the 28 mansions)\t¦\"day of the ghost\"",
     "たままつり\t魂祭|魂祭り|霊祭|霊祭り\t#1jjuq^0111\t¦ceremony honouring the spirits of ancestors (esp. the Bon festival)",
     "たままゆ\t玉繭\t#1i6jq\t¦dupion (double cocoon formed jointly by two or more silkworms)¦dupioni\t¦cocoon",
-    "たまみがかざればひかりなし\t玉磨かざれば光なし\t#1pgco\tproverb¦success does not come from talent alone",
-    "たまみず\t玉水\t#1pfv7\t¦raindrops\t¦clean water",
-    "たまみそ\t玉味噌\t#1gymm\tfood¦miso ball",
-    "たまむかえ\t霊迎え|魂迎え\t#13ais^01\t¦welcoming the spirits of one's ancestors on the first day of the Bon Festival (by lighting small fires)",
-    "たまむかえどり\t魂迎え鳥\t#1jb7c\trare¦lesser cuckoo (Cuculus poliocephalus)",
-    "たまむし\t玉虫|吉丁虫\tU#qla8^01\tuk¦jewel beetle (esp. Chrysochroa fulgidissima)¦buprestid",
-    "タマムシ\t\tU#qla8\tuk¦jewel beetle (esp. Chrysochroa fulgidissima)¦buprestid",
-    "たまむしいろ\t玉虫色\tC~n19#qlai\t¦iridescent colour\t¦equivocal (reply, statement, etc.)¦ambiguous¦vague",
-    "たまむすび\t玉結び\t#1gflw\t¦thread knot (end of the thread tied up to a knot)",
-    "たまも\t玉藻\t#136z0\tpoet¦seaweed",
-    "たまもの\t賜物|賜|賚\t#zlta^012\t¦gift¦boon¦godsend\t¦fruit (e.g. of one's efforts)¦(good) result",
-    "たまモノレール\t多摩モノレール\t#3f42c\tserv¦Tokyo Tama Intercity Monorail (abbr)",
-    "たまや\t霊屋|魂屋|廟\t#11oze^011\t¦mausoleum¦(temporary) resting place of a corpse",
-    "たまや\t玉屋\t#136ws\t¦jeweler\tarch¦soap bubble vendor",
-    "たまや\t\t#1owhq\t¦tamaya! (word shouted when viewing fireworks)",
-    "たまやー\t\t#1owhq\t¦tamaya! (word shouted when viewing fireworks)",
-    "たまゆら\t玉響\t#1iyum\tarch¦short time¦fleeting moment",
-    "たまよけ\t弾除け|弾よけ\t#zltk^01\t¦bulletproof¦protection (or charm) against bullets",
-    "たまよばい\t魂呼ばい\t#1oygv\t¦calling a dead soul back from the afterlife",
-    "たまよりひめ\t玉依姫\t#1p3s5\tleg¦Tamayori-hime (deity; mother of Emperor Jimmu)",
-    "たまよりびめ\t玉依姫\t#1p3s5\tleg¦Tamayori-hime (deity; mother of Emperor Jimmu)",
-    "たまらしゃ\t玉羅紗\t#1opuc\t¦type of woolen fabric, esp. used for overcoats",
-    "たまラシャ\t玉ラシャ\t#1opuc^1\t¦type of woolen fabric, esp. used for overcoats",
   ],
   senseTags: [
-    "74 74 74 74,74 cxs,cxs 74,74 74 3cw j5s iyo iyo,iyo,iyo,iyo iyo 74 74 74 74 74,74 74,74 74 74 74 74 g 3cw iyo,iyo 2 74 74 74 74 74 74 74 74 74 74 1,1 3cw 74 74 74,74 74,74 74 74 74 74 74 74 74 3cw 74,74 2 74,74 g cnk 2,2 74 h iyo g 5,5 cnk 3cw 74 3cw 3cw 74 3cw 1 74 j5s 78,78 1 cug cqo iyo,iyo,iyo 74 74,74 74,74,74 74 j5s,j5s 74 74,74 74 74 j9c,j9c 74 74 3cw 7k cu8 74 74 74 3cw 74 74 74 74 74 74 74 7k cnk,cnk cnk 74 j9c 75,75 7k 74 74 74 cu8 cnk 74 74 3cw,3cw 3cw 74 cnk 74 74 74,3cw 74 cqo cnk 74 74",
-    "74 74 75 74 74 74 74 3cw 74 74 74 74 75 3cw 74 3cw 78 74 74 74 74 74 74 74 74 74 74 74,74,74 3cw 74 3cw 74 3cw 3cw 74,74 74,74,74 j5s 75 74 3cw 74 74 3cw 3cw h 7k g cnk 74 74 74,74,3cw,74 74,74,3cw,74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 3cw cxs 7k 368 74 74 74 3cw 74,74,74,74 74 74,74,74,74 cxs,cxs 74 74 74,74 74 74 74 74 74 cu8 74 3cw 74 74 75,74 74 cxs cnk 74 74,74 7c 75 cxs 74 74 74 74 75,75 74 74 3cw 74 74,74 3cw 74,74 74 74 cxs 74 g g 74,3cw,3cw 74 cnk,cnk cnk 76 76 74 3cx,3cw 3cw 74 2 74",
-    "g 75 74 75 80 7k 3cw 74 1 7k j28 1 iyo 75,75 cnk cnk iyo,iyo 74 h 74,74 iyo 74 iyo 74 1 7k iyo,iyo,iyo,iyo 74 g 74 k 74 1,1 3cw 74 j5s 74 74 cxt 74 35t 3cw 3cw 3cw 74 j5s 3cw 3cw 3cw iyo,cqs,cqs 74 74,74 74,74 74 74 74 74 74 74 74 74 74 74 74 7c 74 74 cnk cnk cnk 74 3cw 3cw cnk cnk 74 cn4 iyo,iyo 3cw 3cw 3cw 74 3cw 3cw 7c 7c 3cw 3cw 74 75 74 74 74 74 74 74 74 74 3cw 3cw cqo,cqo,cqo,fwg o o o 74 74 cqw,cqw 74 3cw 3cw 3cw 74 74 74 cu8 74 74 cxs cqo 74 cu8 74 74 74 74 2 74 74",
-    "74 74 74 cxs,74 75 cqo 74 74 2 g cxs cqo,cqo 74 74 74 74 cqo 2 74 cnk 74 cu8 74 g g 7k 74 g g g g 74 74 74 74 74 74 74 74 75 74 74 74 74,74 3cw 3cw 74 74 74 74 74 74 74 cug 74,74 74,74 cnc 1 74 3cw 3cw 74 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74,3cw,74 74 g00 74 3cw 3cw 74 3cw 78 3cw ea,2 74,74 3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 iyo 3cw 74 74 74 74 74 3cw 74,74,74,74 74 74 74 3cw 3cw 74 74 3cw 3cw 74 74 74 74 2,1 74 74 74 74,1 74 2 74 3cw 3cw 3cw 3cw",
-    "3cw 3cw 74 74 cu8 3cw d1f d1f 3cw 3cw ea,ea ea,ea 74 3cw 1 3cw 3cw iyo cu8,cu8 74 cqw 74 cn4 iyo 1 cn4 74,74 74,74 74 1 iyo 74 75 74 74 iyo 75 cn4 74 74 iyo iyo 74 74 cnk 74 74 cn4 1 75 iyo cn4 74 74 74 iyo cqo,1 iyo,iyo 3dc 74 74 75,35t,35t 74 74,74 74,74 3cw 74 74 75,sg 35t 3cw 3cx 74 74 75 2 74 75 75 d1f d1f 74,74,74,74 74,74,74,74 75 74 74 74 74 izk,co0 izo,j0k 74 74 sg 74 74 74 3cw,74 74 74 74 74,74 74,74 74 74 74 74 1 74 74 74 78,74 74 74,74 74,74 cqs 74 3cw 3cw,74 cxs 3cw,74 3cw 3cw 74 74 74 7c 74,7c cqo",
-    "74,74,74,74 74 35t 74 3cw 75 74 74 74 74 3cw 74 74 74 1 74 74 74 3cw 74 3cw 7k 74 74 j5s,74 3cw 3cw,3cw,74 74 74 g 2,2 74 74 74,74,74,74 74 cnk 79 74 74 74 74 74 74,74 74 74 74 74 74 74 75 3cw,3cw 74,74 74,74 74 2,2 74 74 cqo,cqo h,h,h g,g,g h,h,h h,h,h 74,74 74 74,74 74 74 74 3cw 74 74 7d,75 2 7k 7k 74 74 7k 74 7k,7k cnk 7k 74 74 74 74,74,74 74 74 74 74 74,74,74 7c 7c 74,74 74 74 74 7c 74 74 3cw,74 74 74,74 g 74,74 3cw 74 74 74 74 75,75 74 74 74,74 74 74 74,78 g g 7b 74 74 3cw 3cw 74 74",
+    "74 74 75 74 74 74,74 74 74 74 74 j5s iyo j0g,iyo,cow cn4 74 74 74 74 74,74 74 3cw 74 74 74 74,74 cxs,cxs 74,74 74 3cw j5s iyo iyo,iyo,iyo,iyo iyo 74 74 74 74 74,74 74,74 74 74 74 74 g 3cw iyo,iyo 2 74 74 74 74 74 74 74 74 74 74 1,1 3cw 74 74 74,74 74,74 74 74 74 74 74 74 74 3cw 74,74 2 74,74 g cnk 2,2 74 h iyo g 5,5 cnk 3cw 74 3cw 3cw 74 3cw 1 74 j5s 78,78 1 cug cqo iyo,iyo,iyo 74 74,74 74,74,74 74 j5s,j5s 74 74,74 74 74 j9c,j9c 74 74 3cw 7k cu8 74 74 74 3cw 74 74 74 74 74 74 74 7k cnk,cnk cnk 74 j9c",
+    "75,75 7k 74 74 74 cu8 cnk 74 74 3cw,3cw 3cw 74 cnk 74 74 74,3cw 74 cqo cnk 74 74 74 74 75 74 74 74 74 3cw 74 74 74 74 75 3cw 74 3cw 78 74 74 74 74 74 74 74 74 74 74 74,74,74 3cw 74 3cw 74 3cw 3cw 74,74 74,74,74 j5s 75 74 3cw 74 74 3cw 3cw h 7k g cnk 74 74 74,74,3cw,74 74,74,3cw,74 74 3cw 3cw 74 74 74 74 74 74 74 74 74 3cw cxs 7k 368 74 74 74 3cw 74,74,74,74 74 74,74,74,74 cxs,cxs 74 74 74,74 74 74 74 74 74 cu8 74 3cw 74 74 75,74 74 cxs cnk 74 74,74 7c 75 cxs 74 74 74 74 75,75 74 74 3cw 74",
+    "74,74 3cw 74,74 74 74 cxs 74 g g 74,3cw,3cw 74 cnk,cnk cnk 76 76 74 3cx,3cw 3cw 74 2 74 g 75 74 75 80 7k 3cw 74 1 7k j28 1 iyo 75,75 cnk cnk iyo,iyo 74 h 74,74 iyo 74 iyo 74 1 7k iyo,iyo,iyo,iyo 74 g 74 k 74 1,1 3cw 74 j5s 74 74 cxt 74 35t 3cw 3cw 3cw 74 j5s 3cw 3cw 3cw iyo,cqs,cqs 74 74,74 74,74 74 74 74 74 74 74 74 74 74 74 74 7c 74 74 cnk cnk cnk 74 3cw 3cw cnk cnk 74 cn4 iyo,iyo 3cw 3cw 3cw 74 3cw 3cw 7c 7c 3cw 3cw 74 75 74 74 74 74 74 74 74 74 3cw 3cw cqo,cqo,cqo,fwg o o o 74 74 cqw,cqw",
+    "74 3cw 3cw 3cw 74 74 74 cu8 74 74 cxs cqo 74 cu8 74 74 74 74 2 74 74 74 74 74 cxs,74 75 cqo 74 74 2 g cxs cqo,cqo 74 74 74 74 cqo 2 74 cnk 74 cu8 74 g g 7k 74 g g g g 74 74 74 74 74 74 74 74 75 74 74 74 74,74 3cw 3cw 74 74 74 74 74 74 74 cug 74,74 74,74 cnc 1 74 3cw 3cw 74 74 3cw 3cw 3cw 74 74 74 74 74 74 74 74,3cw,74 74 g00 74 3cw 3cw 74 3cw 78 3cw ea,2 74,74 3cw 74 74 3cw 3cw 3cw 3cw 3cw 74 iyo 3cw 74 74 74 74 74 3cw 74,74,74,74 74 74 74 3cw",
+    "3cw 74 74 3cw 3cw 74 74 74 74 2,1 74 74 74 74,1 74 2 74 3cw 3cw 3cw 3cw 3cw 3cw 74 74 cu8 3cw d1f d1f 3cw 3cw ea,ea ea,ea 74 3cw 1 3cw 3cw iyo cu8,cu8 74 cqw 74 cn4 iyo 1 cn4 74,74 74,74 74 1 iyo 74 75 74 74 iyo 75 cn4 74 74 iyo iyo 74 74 cnk 74 74 cn4 1 75 iyo cn4 74 74 74 iyo cqo,1 iyo,iyo 3dc 74 74 75,35t,35t 74 74,74 74,74 3cw 74 74 75,sg 35t 3cw 3cx 74 74 75 2 74 75 75 d1f d1f 74,74,74,74 74,74,74,74 75 74 74 74 74 izk,co0 izo,j0k 74 74 sg 74 74 74 3cw,74 74 74 74 74,74 74,74 74 74 74 74 1",
+    "74 74 74 78,74 74 74,74 74,74 cqs 74 3cw 3cw,74 cxs 3cw,74 3cw 3cw 74 74 74 7c 74,7c cqo 74,74,74,74 74 35t 74 3cw 75 74 74 74 74 3cw 74 74 74 1 74 74 74 3cw 74 3cw 7k 74 74 j5s,74 3cw 3cw,3cw,74 74 74 g 2,2 74 74 74,74,74,74 74 cnk 79 74 74 74 74 74 74,74 74 74 74 74 74 74 75 3cw,3cw 74,74 74,74 74 2,2 74 74 cqo,cqo h,h,h g,g,g h,h,h h,h,h 74,74 74 74,74 74 74 74 3cw 74 74 7d,75 2 7k 7k 74 74 7k 74 7k,7k cnk 7k 74 74 74 74,74,74 74 74 74 74 74,74,74 7c 7c 74,74 74 74 74 7c 74 74 3cw,74 74 74,74",
   ],
 };

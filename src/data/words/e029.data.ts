@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 30 of 220, from "0simc". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 30 of 220, from "0sihw". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,22 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0sihw\t授賞\tじゅしょう\tn,vs,vt,vi¦¦awarding a prize¦giving an award¦受賞",
+    "0sii6\t授乳\tじゅにゅう\tn,vs,vi¦¦breastfeeding¦nursing¦suckling",
+    "0siig\t授与\tじゅよ\tn,vs,vt¦¦awarding¦conferment¦granting¦presentation",
+    "0siiq\t樹脂\tじゅし\tn,adj-no¦¦resin¦rosin",
+    "0sij0\t樹皮\tじゅひ\tn¦¦bark (of a tree, etc.)",
+    "0sija\t樹氷\tじゅひょう\tn¦¦frost on trees¦hoarfrost (on trees)\tn¦¦snow monsters (frost-covered trees)",
+    "0sijk\t樹木\tじゅもく\tn¦¦tree¦trees and shrubs",
+    "0siju\t樹立\tじゅりつ\tn,vs,vt,vi¦¦establishment¦founding¦setting (a record)",
+    "0sik4\t樹齢\tじゅれい\tn¦¦age of a tree",
+    "0sike\t需給\tじゅきゅう\tn¦¦supply and demand",
+    "0siko\t需品\tじゅひん\tn¦¦supplies\tadj-f¦mil¦quartermaster",
+    "0siky\t需要\tじゅよう\tn¦¦demand¦need\tn¦econ¦demand¦供給・2",
+    "0sil8\t需要供給\tじゅようきょうきゅう\tn¦¦supply and demand",
+    "0sili\t囚人\tしゅうじん|めしゅうど|めしうど\tn¦¦prisoner¦convict",
+    "0sils\t囚人労働\tしゅうじんろうどう\tn¦¦prison labor¦prison labour¦forced labor¦forced labour",
+    "0sim2\t収まる|納まる|収る~sK\tおさまる\tv5r,vi¦¦to fit into (a box, frame, category, etc.)¦to be contained within¦to fall within (e.g. a budget)\tv5r,vi¦¦to settle down (into)¦to be installed (in one's rightful place)¦to be returned (to one's original position)\tv5r,vi¦¦to settle into (one's position)¦to take up (a post)¦to occupy (a role)¦esp. 納まる\tv5r,vi¦¦to be delivered¦to be paid (e.g. taxes)¦納まる\tv5r,vi¦¦to be settled (dispute, conflict, etc.)¦to be sorted¦to subside (e.g. wind)¦to calm down¦to abate¦収まる¦治まる・1\tv5r,vi¦¦to be satisfied (e.g. with an answer)¦to consent¦to agree",
     "0simc\t収益\tしゅうえき\tn¦¦earnings¦proceeds¦returns¦revenue",
     "0simm\t収穫\tしゅうかく\tn,vs,vt¦¦harvest¦crop¦ingathering\tn¦¦fruits (of one's labors)¦gain¦result¦returns\tn,vs,vt¦¦catch (fishing)¦bag (hunting)¦haul¦収獲",
     "0simw\t収穫感謝祭\tしゅうかくかんしゃさい\tn¦¦Thanksgiving Day¦harvest festival",
@@ -570,7 +586,7 @@ export const PIECE: WordsPiece = {
     "0sn4a\t重症例\tじゅうしょうれい\tn¦¦serious cases (of illness)",
     "0sn4k\t重畳\tちょうじょう|じゅうじょう~rk\tn,vs,vi,adj-t,adv-to¦form¦being placed one upon another¦piling up¦being atop another\tn,vs,vt,vi¦physics,elec,comp¦superimposition¦superposition\tadj-na,int,n,adj-no¦dated¦excellent¦splendid¦satisfactory¦exquisite¦wonderful¦ちょうじょう",
     "0sn4u\t重職\tじゅうしょく\tn¦¦responsible position",
-    "0sn54\t重心\tじゅうしん\tn¦¦centre of gravity (center)\tn¦¦centroid¦barycenter\tn¦¦(one's) balance",
+    "0sn54\t重心\tじゅうしん\tn¦¦center of gravity\tn¦¦centroid¦barycenter\tn¦¦(one's) balance",
     "0sn5e\t重臣\tじゅうしん\tn¦¦chief vassal¦senior statesman",
     "0sn5o\t重水\tじゅうすい\tn¦¦heavy water",
     "0sn5y\t重水素\tじゅうすいそ\tn¦chem¦deuterium¦heavy hydrogen",
@@ -736,7 +752,7 @@ export const PIECE: WordsPiece = {
     "0sohg\t出し入れ\tだしいれ\tn,vs,vt¦¦deposit and withdraw¦taking in and out",
     "0sohq\t出し抜く|出しぬく~sK|だし抜く~sK\tだしぬく\tv5k,vt¦¦to outwit¦to outmanoeuvre¦to steal a march on¦to get the jump on¦to anticipate¦to forestall",
     "0soi0\t出し抜け|出しぬけ\tだしぬけ\tadj-na,adj-no,n¦¦all of a sudden¦unexpected¦abrupt¦sudden",
-    "0soik\t出し物|演し物|出物~io\tだしもの\tn¦¦program (e.g. theatre, theater)¦programme\tn¦¦(theatrical) piece¦number¦performance¦feature",
+    "0soik\t出し物|演し物|出物~io\tだしもの\tn¦¦program (e.g. theater)\tn¦¦(theatrical) piece¦number¦performance¦feature",
     "0soiu\t出し分\tだしぶん\tn¦¦one's share (in the expenses)",
     "0soje\t出し放題\tだしほうだい\tn¦¦free flow of water",
     "0sojo\t出す\tだす\tv5s,vt¦¦to take out¦to get out\tv5s,vt¦¦to put out¦to reveal¦to show\tv5s,vt¦¦to submit (e.g. a thesis)¦to turn in\tv5s,vt¦¦to publish¦to make public¦あぶり出す・1\tv5s,vt¦¦to send (e.g. a letter)¦手紙を出す\tv5s,vt¦¦to produce (a sound, result, etc.)¦to start (e.g. a fire)¦声を出す\tv5s,vt¦¦to serve (food)\tv5s,vt¦¦to pay (an amount, wage, etc.)¦to put up (money)¦to provide (funds)\tv5s,vt¦¦to put (someone) through school\tv5s,vt¦¦to open (a shop or office)¦to establish (e.g. a branch)\tsuf,v5s¦¦... out (e.g. to jump out, to carry out)¦飛び出す・1¦after the -masu stem of a verb\tsuf,v5s¦¦to begin ...¦to start to ...¦to burst into ...¦歌いだす¦after the -masu stem of a verb",
@@ -969,23 +985,5 @@ export const PIECE: WordsPiece = {
     "0sqd8\t出来高払い\tできだかばらい\tn¦¦piecework payment",
     "0sqdi\t出来合い|出来合\tできあい\tadj-no,n¦¦ready-made\tn¦¦common-law (wife)",
     "0sqds\t出来合う\tできあう\tv5u,vi¦¦to be ready-made¦to become intimate with",
-    "0sqe2\t出来事|出来ごと~sK|でき事~sK\tできごと\tn¦¦occurrence¦happening¦incident¦event",
-    "0sqec\tでき次第|出来次第\tできしだい\texp¦¦as soon as ... is completed¦as soon as ... is done¦as soon as one is able to ...¦as soon as one has (free time)",
-    "0sqem\t出来秋\tできあき\tn¦¦autumn at harvest time¦fall at harvest time",
-    "0sqew\t出来上がり|でき上がり~sK|出来上り~sK\tできあがり\tn¦¦completion¦finish\tn¦¦workmanship¦result¦outcome",
-    "0sqf6\t出来上がる|でき上がる~sK|出来あがる~sK|出来上る~sK\tできあがる\tv5r,vi¦¦to be completed¦to be finished¦to be ready (e.g. to serve or eat)\tv5r,vi¦col¦to be very drunk¦to get plastered",
-    "0sqfg\t出来心\tできごころ\tn¦¦sudden impulse¦passing fancy",
-    "0sqfq\t出来星\tできぼし\tn¦¦upstart¦mushroom millionaire",
-    "0sqg0\t出来損なう\tできそこなう\tv5u¦rare¦to be badly made¦to fail",
-    "0sqga\t出来値\tできね\tn¦¦selling price",
-    "0sqgk\t出来立て|出来たて\tできたて\tadj-no¦uk¦just made¦fresh (e.g. from the oven)¦newly built (e.g. house)¦brand-new",
-    "0sqgu\t出藍\tしゅつらん\tn¦¦pupil excelling his master¦青は藍より出でて藍より青し",
-    "0sqh4\t出立\tしゅったつ\tn,vs,vi¦¦departure",
-    "0sqhe\t出猟\tしゅつりょう\tn,vs,vi¦¦going hunting",
-    "0sqho\t出力\tしゅつりょく\tn,vs,vt¦¦output (electrical, signal, etc.)",
-    "0sqhy\t出力線\tしゅつりょくせん\tn¦¦output-line",
-    "0sqi8\t出力装置\tしゅつりょくそうち\tn¦¦output unit¦output device",
-    "0sqii\t出塁\tしゅつるい\tn,vs,vi¦baseb¦getting on base¦reaching first base\tn¦baseb¦times on base¦TOB",
-    "0sqis\t出廬\tしゅつろ\tn,vs,vi¦¦coming out of retirement",
   ],
 };

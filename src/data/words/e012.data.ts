@@ -1,7 +1,7 @@
 import type { WordsPiece } from "../../words.types.ts";
 
 /**
- * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 13 of 220, from "0ool". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
+ * The entries of JMdict as safe mode has them, each: its number in base 36, its written forms, its readings, then one field for each sense. Only for a lookup of a whole entry. Piece 13 of 220, from "0ook". Written by `scripts/build-words.ts` from JMdict, never edited by hand.
  *
  * JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG), used under the Creative
  * Commons Attribution-ShareAlike 4.0 licence and the Group's conditions: https://www.edrdg.org/edrdg/licence.html.
@@ -9,6 +9,10 @@ import type { WordsPiece } from "../../words.types.ts";
  */
 export const PIECE: WordsPiece = {
   rows: [
+    "0ook2\t悪鬼\tあっき\tn¦¦evil spirit¦demon¦devil",
+    "0ookc\t悪戯|惡戲~sK\tいたずら~gikun|イタズラ~~~!|いたづら~sk\tn,vs,vt,vi¦uk¦mischief¦prank¦trick¦practical joke\tadj-na¦uk¦mischievous¦naughty\tn,vs,vt¦uk,hum¦pastime¦hobby\tn,vs,vt¦uk¦playing with (e.g. a lighter)¦fooling around with¦messing around with¦amusing oneself with¦tampering with",
+    "0ookm\tいたずらっ子|悪戯っ子|悪戯子\tいたずらっこ\tn¦¦mischievous child¦scamp¦rascal\tn¦¦elf¦imp",
+    "0ookw\tいたずら者|悪戯者|徒者~rK\tいたずらもの\tn¦¦mischief-maker¦trickster¦prankster\tn¦dated¦lascivious person (esp. a loose woman)\tn¦arch¦mouse¦rat",
     "0ool6\tいたずら小僧|イタズラ小僧|悪戯小僧\tいたずらこぞう\tn¦¦mischievous boy",
     "0oolg\t悪戯盛り|いたずら盛り\tいたずらざかり\tn¦¦mischievous age",
     "0oolq\t悪戯着\tいたずらぎ\tn¦¦rompers¦play suit",
@@ -1018,13 +1022,5 @@ export const PIECE: WordsPiece = {
     "0owqs\t一見識\tいちけんしき|いっけんしき\tn¦¦well-informed opinion",
     "0owr2\t一軒|１軒\tいっけん\tn¦¦one house",
     "0owrc\t一軒一軒\tいっけんいっけん\tn¦¦each house¦every house\tadv¦¦house to house¦door to door",
-    "0owrm\t一元\tいちげん\tn,adj-no¦¦single element¦unitary\tn¦¦one era\tn¦math¦one unknown",
-    "0owrw\t一元化\tいちげんか\tn,vs,vt,vi¦¦unification¦centralization¦centralisation",
-    "0ows6\t一元的\tいちげんてき\tadj-na¦¦monistic¦unitary¦unified¦centralized¦centralised",
-    "0owsg\t一元論\tいちげんろん\tn¦¦monism",
-    "0owsq\t一弦琴|一絃琴\tいちげんきん\tn¦¦single-stringed Japanese zither",
-    "0owt0\t一言一行\tいちげんいっこう\tn¦yoji¦every word and act¦just a word or an act",
-    "0owta\t一言居士\tいちげんこじ|いちごんこじ\tn¦yoji¦person who is ready to comment on every subject¦ready critic",
-    "0owtk\t一言二言\tひとことふたこと\texp¦¦a word or two",
   ],
 };
